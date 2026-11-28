@@ -1,6 +1,111 @@
 {
- "maj": "2026-11-28T07:57:01Z",
+ "maj": "2026-11-28T23:58:17Z",
  "alertes": [
+  {
+   "id": "2026-11-29-alerte-01",
+   "date": "2026-11-29",
+   "publiee_a": "2026-11-28T23:54:32Z",
+   "titre": "Benyamin Netanyahu propose à Gadi Eisenkot de diriger un gouvernement rotatif",
+   "texte": "Le premier ministre israélien sortant Benyamin Netanyahu a offert samedi 28 novembre à son rival centriste Gadi Eisenkot le premier mandat de chef du gouvernement dans le cadre d'un pouvoir partagé. En réponse à cette proposition d'alliance en Israël, les deux hommes politiques se rencontrent ce dimanche 29 novembre pour entamer des négociations.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmd7122nrnygo"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/diretta-live/26_novembre_28/iran-usa-news-diretta.shtml"
+    }
+   ],
+   "cluster": "fadfefe71ee45309",
+   "urls": [
+    "https://aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+    "https://bbc.co.uk/news/articles/cmd7122nrnygo",
+    "https://bloomberg.com/news/articles/2026-11-28/netanyahu-willing-to-let-eisenkot-serve-as-pm-first-in-rotation",
+    "https://chicagotribune.com/2026/11/28/netanyahu-to-step-aside-unity-deal-eisenkot",
+    "https://corriere.it/esteri/diretta-live/26_novembre_28/iran-usa-news-diretta.shtml",
+    "https://dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
+    "https://france24.com/fr/moyen-orient/20261128-isra%C3%ABl-benjamin-netanyahu-propose-rival-gadi-eisenkot-occupe-poste-premier-ministre-alternance",
+    "https://franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html",
+    "https://ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+    "https://haaretz.com/israel-news/2026-11-28/ty-article/.premium/netanyahu-proposes-rotational-agreement-with-eisenkot-serving-first-as-pm/000001a2-22ef-d809-adef-6befad4f0000",
+    "https://lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
+    "https://news.webindia123.com/news/Articles/World/20261129/4525853.html",
+    "https://rfi.fr/fr/moyen-orient/20261127-isra%C3%ABl-gadi-eisenkot-poursuit-ses-tractations-pour-former-le-prochain-gouvernement",
+    "https://rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
+    "https://straitstimes.com/world/middle-east/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
+    "https://thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece",
+    "https://thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
+    "https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml"
+   ]
+  },
+  {
+   "id": "2026-11-29-alerte-02",
+   "date": "2026-11-29",
+   "publiee_a": "2026-11-28T23:58:17Z",
+   "titre": "Un séisme de magnitude 5 frappe la côte de Los Angeles",
+   "texte": "Un tremblement de terre de magnitude 5 a secoué la côte de Los Angeles le samedi 28 novembre 2026 à 9 h 30. Les pompiers locaux n'ont signalé aucun blessé ni dégât matériel important.",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/terremoto-magnitud-sacude-angeles-mayor-temblor-ciudad-20261128204614-nt.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/terremoto-a-los-angeles-gli-aerei-sono-costretti-a-rimandare-l-atterraggio/260da635-2c71-40a7-9da0-9df10d8f8xlk"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/kalifornien-staerkstes-erdbeben-seit-einem-jahrzehnt-erschuettert-los-angeles-a-439163be-9144-4754-8292-f2ec7e4896a6"
+    }
+   ],
+   "cluster": "080e8cd7bddafaa6",
+   "urls": [
+    "https://abc.es/internacional/terremoto-magnitud-sacude-angeles-mayor-temblor-ciudad-20261128204614-nt.html",
+    "https://lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
+    "https://spiegel.de/panorama/kalifornien-staerkstes-erdbeben-seit-einem-jahrzehnt-erschuettert-los-angeles-a-439163be-9144-4754-8292-f2ec7e4896a6",
+    "https://thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
+    "https://video.corriere.it/esteri/terremoto-a-los-angeles-gli-aerei-sono-costretti-a-rimandare-l-atterraggio/260da635-2c71-40a7-9da0-9df10d8f8xlk",
+    "https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml"
+   ]
+  },
   {
    "id": "2026-11-28-alerte-03",
    "date": "2026-11-28",
@@ -1082,144 +1187,6 @@
     "https://lemonde.fr/societe/article/2026/11/21/fuites-de-beauvau-vers-le-rn-d-un-email-trouve-au-domicile-d-un-ami-de-marine-le-pen-aux-suspicions-visant-le-prefet-moutouh-itineraire-d-une-enquete-sensible_6814067_3224.html",
     "https://liberation.fr/societe/police-justice/suspecte-detre-une-taupe-du-rn-le-prefet-moutouh-demande-a-etre-releve-de-ses-fonctions-20261121_LUXHW7N52BELTCNJHZ6VHWMFHU",
     "https://rfi.fr/fr/france/20261121-france-soup%C3%A7onn%C3%A9-de-fuites-li%C3%A9es-au-rn-le-pr%C3%A9fet-moutouh-demande-%C3%A0-%C3%AAtre-relev%C3%A9-de-ses-fonctions"
-   ]
-  },
-  {
-   "id": "2026-11-21-alerte-01",
-   "date": "2026-11-21",
-   "publiee_a": "2026-11-20T20:31:32Z",
-   "titre": "Le Danemark expulse un diplomate russe soupçonné de projet d'assassinat",
-   "texte": "Le gouvernement danois a annoncé vendredi 20 novembre 2026 l'expulsion de l'attaché de défense russe. Copenhague soupçonne Moscou d'avoir planifié la tentative d'assassinat d'un rappeur ukrainien sur son territoire.",
-   "sources": [
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/europe/20261120-le-danemark-va-expulser-un-diplomate-russe-apr%C3%A8s-la-tentative-d-assassinat-d-un-ukrainien-sur-son-sol"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/11/20/le-danemark-accuse-la-russie-d-avoir-commandite-la-tentative-d-assassinat-d-un-rappeur-ukrainien-sur-son-territoire_6813695_3210.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/union-europeenne/le-danemark-soupconne-la-russie-d-avoir-planifie-l-assassinat-d-un-ukrainien-sur-son-sol_8292689.html"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/daenemark-macht-russischen-geheimdienst-fuer-mordkomplott-gegen-ukrainischen-rapper-verantwortlich-a-38bdaa9f-19c3-448d-8c67-7493d0a798f8"
-    },
-    {
-     "nom": "The Guardian",
-     "url": "https://theguardian.com/world/2026/nov/20/denmark-russian-diplomat-us-ukrainian-rapper-attempted-killing"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/au-danemark-les-autorites-accusent-la-russie-davoir-commandite-le-meurtre-dun-rappeur-ukrainien-20261120_IHVAG2EHGBDZTPAZP3AK7NU43A"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-11-20/dinamarca-acusa-a-rusia-de-intentar-asesinar-en-su-territorio-a-un-rapero-ucranio-estadounidense.html"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/denmark-expels-russian-diplomat-over-attempt-to-kill-ukrainian-rapper"
-    }
-   ],
-   "cluster": "1a3368e6857f97b3",
-   "urls": [
-    "https://bloomberg.com/news/articles/2026-11-20/denmark-says-russia-orchestrated-assassination-plot-on-rapper",
-    "https://elpais.com/internacional/2026-11-20/dinamarca-acusa-a-rusia-de-intentar-asesinar-en-su-territorio-a-un-rapero-ucranio-estadounidense.html",
-    "https://franceinfo.fr/monde/europe/union-europeenne/le-danemark-soupconne-la-russie-d-avoir-planifie-l-assassinat-d-un-ukrainien-sur-son-sol_8292689.html",
-    "https://lemonde.fr/international/article/2026/11/20/le-danemark-accuse-la-russie-d-avoir-commandite-la-tentative-d-assassinat-d-un-rappeur-ukrainien-sur-son-territoire_6813695_3210.html",
-    "https://liberation.fr/international/europe/au-danemark-les-autorites-accusent-la-russie-davoir-commandite-le-meurtre-dun-rappeur-ukrainien-20261120_IHVAG2EHGBDZTPAZP3AK7NU43A",
-    "https://rfi.fr/fr/europe/20261120-le-danemark-va-expulser-un-diplomate-russe-apr%C3%A8s-la-tentative-d-assassinat-d-un-ukrainien-sur-son-sol",
-    "https://spiegel.de/ausland/daenemark-macht-russischen-geheimdienst-fuer-mordkomplott-gegen-ukrainischen-rapper-verantwortlich-a-38bdaa9f-19c3-448d-8c67-7493d0a798f8",
-    "https://straitstimes.com/world/europe/denmark-expels-russian-diplomat-over-attempt-to-kill-ukrainian-rapper",
-    "https://theguardian.com/world/2026/nov/20/denmark-russian-diplomat-us-ukrainian-rapper-attempted-killing"
-   ]
-  },
-  {
-   "id": "2026-11-21-alerte-02",
-   "date": "2026-11-21",
-   "publiee_a": "2026-11-20T20:34:23Z",
-   "titre": "Un chercheur affirme avoir résolu l'hypothèse de Riemann grâce à une intelligence artificielle",
-   "texte": "Le chercheur Levent Alpöge, employé de l'entreprise Anthropic, a déclaré vendredi 20 novembre 2026 sur son site internet avoir démontré l'hypothèse de Riemann grâce au programme Claude. Formulée en 1859, cette conjecture porte sur la répartition des nombres premiers, c'est-à-dire des entiers divisibles uniquement par un et par eux-mêmes.",
-   "sources": [
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/wissenschaft/riemann-vermutung-mathematiker-behauptet-mit-ki-einen-beweis-fuer-den-heiligen-gral-der-mathematik-gefunden-zu-haben-a-cb24fb59-9f4e-44f7-a7cc-c3c19418721b"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/sciences/l-hypothese-de-riemann-plus-celebre-probleme-de-mathematiques-au-monde-aurait-ete-resolue-par-claude-l-ia-d-anthropic-20261120"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/fa8eeb49-2cb4-4286-8131-03db15383d87?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/sci-tech/technology/anthropic-researcher-says-claude-solved-maths-greatest-riddle/article71725942.ece"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/tecnologia/26_novembre_20/un-matematico-dice-che-usando-l-ai-di-anthropic-ha-dimostrato-l-ipotesi-di-riemann-il-sacro-graal-della-matematica-67fcf2a1-be05-496f-af61-96b412000xlk.shtml"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/grace-a-lia-un-chercheur-affirme-avoir-resolu-lun-des-problemes-mathematiques-les-plus-importants-du-monde-20261120_2UWLZTQX6JF6DBEBDW6EJ7SUS4"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/anthropic-researcher-says-ai-chatbot-claude-solved-maths-greatest-riddle"
-    }
-   ],
-   "cluster": "1496e8e679ae1529",
-   "urls": [
-    "https://corriere.it/tecnologia/26_novembre_20/un-matematico-dice-che-usando-l-ai-di-anthropic-ha-dimostrato-l-ipotesi-di-riemann-il-sacro-graal-della-matematica-67fcf2a1-be05-496f-af61-96b412000xlk.shtml",
-    "https://ft.com/content/fa8eeb49-2cb4-4286-8131-03db15383d87?syn-25a6b1a6=1",
-    "https://lefigaro.fr/sciences/l-hypothese-de-riemann-plus-celebre-probleme-de-mathematiques-au-monde-aurait-ete-resolue-par-claude-l-ia-d-anthropic-20261120",
-    "https://liberation.fr/international/grace-a-lia-un-chercheur-affirme-avoir-resolu-lun-des-problemes-mathematiques-les-plus-importants-du-monde-20261120_2UWLZTQX6JF6DBEBDW6EJ7SUS4",
-    "https://spiegel.de/wissenschaft/riemann-vermutung-mathematiker-behauptet-mit-ki-einen-beweis-fuer-den-heiligen-gral-der-mathematik-gefunden-zu-haben-a-cb24fb59-9f4e-44f7-a7cc-c3c19418721b",
-    "https://straitstimes.com/world/united-states/anthropic-researcher-says-ai-chatbot-claude-solved-maths-greatest-riddle",
-    "https://thehindu.com/sci-tech/technology/anthropic-researcher-says-claude-solved-maths-greatest-riddle/article71725942.ece"
-   ]
-  },
-  {
-   "id": "2026-11-21-alerte-03",
-   "date": "2026-11-21",
-   "publiee_a": "2026-11-20T20:36:24Z",
-   "titre": "Le Parlement français valide la présomption d'usage d'arme pour la police",
-   "texte": "Le Parlement français a voté vendredi 20 novembre 2026 un texte instaurant une présomption d'usage légal des armes pour les forces de l'ordre. Les sénateurs ont approuvé la proposition de loi par 205 voix contre 110 à Paris.",
-   "sources": [
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/france/20261120-france-le-parlement-adopte-d%C3%A9finitivement-la-pr%C3%A9somption-d-usage-l%C3%A9gitime-des-armes-par-les-forces-de-l-ordre"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/11/20/la-loi-sur-la-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-definitivement-adoptee-par-le-parlement-ayant-ete-approuvee-au-senat_6813692_3224.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/police-la-presomption-d-usage-legal-des-armes-enterinee-au-parlement-avant-un-nouvel-acte-social-20261120"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/faits-divers/police/le-parlement-adopte-definitivement-la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8292845.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/actualite-france/la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-definitivement-adoptee-au-parlement-20261120"
-    }
-   ],
-   "cluster": "40b5ae6bd6a2cfac",
-   "urls": [
-    "https://franceinfo.fr/faits-divers/police/le-parlement-adopte-definitivement-la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8292845.html",
-    "https://la-croix.com/police-la-presomption-d-usage-legal-des-armes-enterinee-au-parlement-avant-un-nouvel-acte-social-20261120",
-    "https://lefigaro.fr/actualite-france/la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-definitivement-adoptee-au-parlement-20261120",
-    "https://lemonde.fr/societe/article/2026/11/20/la-loi-sur-la-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-definitivement-adoptee-par-le-parlement-ayant-ete-approuvee-au-senat_6813692_3224.html",
-    "https://liberation.fr/societe/police-justice/le-senat-se-fracture-sur-la-presomption-de-legitime-defense-pour-les-forces-de-lordre-20261120_WPSHZYWZYRBYNHESCLCJHQEMSU",
-    "https://rfi.fr/fr/france/20261120-france-le-parlement-adopte-d%C3%A9finitivement-la-pr%C3%A9somption-d-usage-l%C3%A9gitime-des-armes-par-les-forces-de-l-ordre"
    ]
   }
  ]

@@ -1,6 +1,64 @@
 {
- "maj": "2026-11-28T23:58:17Z",
+ "maj": "2026-11-29T07:33:17Z",
  "alertes": [
+  {
+   "id": "2026-11-29-alerte-03",
+   "date": "2026-11-29",
+   "publiee_a": "2026-11-29T07:33:17Z",
+   "titre": "Mike Love, le cofondateur du groupe Beach Boys, est mort",
+   "texte": "Le chanteur américain Mike Love est décédé à l'âge de 85 ans, a déclaré son attachée de presse samedi 28 novembre 2026. Ce cofondateur de la formation musicale des Beach Boys s'est fait connaître avec des chansons célèbres comme California Girls.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/spettacoli/26_novembre_29/e-morto-mike-love-il-cofondatore-dei-beach-boys-aveva-85-anni-9572c6af-e475-438c-bc44-c969cd579xlk.shtml"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/culture/mike-love-cofondateur-du-mythique-groupe-des-beach-boys-est-decede-20261129"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw0k6n23453jo"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+    }
+   ],
+   "cluster": "30fb1cefa6ca39bb",
+   "urls": [
+    "https://bbc.co.uk/news/articles/cw0k6n23453jo",
+    "https://borehamwoodtimes.co.uk/news/national/26772112.beach-boys-frontman-mike-love-dies-aged-85-representative-says",
+    "https://corriere.it/spettacoli/26_novembre_29/e-morto-mike-love-il-cofondatore-dei-beach-boys-aveva-85-anni-9572c6af-e475-438c-bc44-c969cd579xlk.shtml",
+    "https://dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss",
+    "https://france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
+    "https://franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html",
+    "https://impartialreporter.com/news/national/26772112.beach-boys-frontman-mike-love-dies-aged-85-representative-says",
+    "https://lefigaro.fr/culture/mike-love-cofondateur-du-mythique-groupe-des-beach-boys-est-decede-20261129",
+    "https://lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+    "https://npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+    "https://rfi.fr/fr/musique/20261129-%C3%A9tats-unis-mike-love-cofondateur-du-groupe-the-beach-boys-est-mort-%C3%A0-l-%C3%A2ge-de-85-ans",
+    "https://spiegel.de/kultur/musik/beach-boys-saenger-mike-love-ist-tot-a-0737721a-1fa1-4070-8f01-71359fcfd010",
+    "https://stratford-herald.com/national/beach-boys-frontman-mike-love-dies-aged-85-representative-says-174897",
+    "https://www1.folha.uol.com.br/ilustrada/2026/11/mike-love-cantor-dos-beach-boys-que-dividiu-opinioes-e-levou-colegas-a-justica-morre-aos-85-anos.shtml"
+   ]
+  },
   {
    "id": "2026-11-29-alerte-01",
    "date": "2026-11-29",

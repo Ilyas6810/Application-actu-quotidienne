@@ -1,0 +1,344 @@
+{
+ "date": "2026-11-29",
+ "genere_a": "2026-11-29T08:15:50Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-11-29-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Israël : Benyamin Nétanyahou et Gadi Eisenkot préparent des négociations politiques",
+   "chapeau": "Le Premier ministre sortant d'Israël, Benyamin Nétanyahou, et le centriste Gadi Eisenkot doivent se rencontrer ce dimanche 29 novembre 2026 à Tel-Aviv. Cette réunion vise à discuter d'une proposition de gouvernement d'alternance après des élections législatives sans majorité claire.",
+   "corps": "Benyamin Nétanyahou a proposé samedi 28 novembre 2026 à son rival Gadi Eisenkot d'exercer en premier le poste de Premier ministre dans le cadre d'un cabinet dirigé par alternance, selon les informations publiées le même jour par Le Monde. Gadi Eisenkot, chargé de former un gouvernement après les législatives de la fin octobre 2026, a invité le Premier ministre sortant à entamer des discussions immédiates, d'après RFI le 29 novembre 2026.\n\nLe Likoud, parti de Benyamin Nétanyahou, a confirmé la tenue d'une rencontre entre les deux hommes pour le dimanche matin 29 novembre 2026, relayé par RFI. Cette entrevue doit se dérouler au quartier général de l'armée à Tel-Aviv, selon Haaretz le 29 novembre 2026.\n\nAvant cette proposition, Gadi Eisenkot avait conclu des accords de coalition avec le parti de gauche des Démocrates et la formation de droite Israël Beiteinu, totalisant trente-six législateurs, d'après The Hindu le 29 novembre 2026. Ce total reste inférieur aux soixante et un sièges nécessaires pour obtenir une majorité au Parlement israélien, qui en compte cent vingt, selon la même source à la même date. Le délai imparti pour former un gouvernement expire dans huit jours, d'après El País le 28 novembre 2026.\n\n## Ce que disent les sources\n\nFranceinfo indique le 29 novembre 2026 que Gadi Eisenkot n'avait pas réagi dans l'immédiat à la proposition et qu'il avait récemment affirmé refuser de partager le pouvoir avec son rival. À l'inverse, Deutsche Welle rapporte le 29 novembre 2026 que Gadi Eisenkot a invité Benyamin Nétanyahou à des pourparlers après l'offre de ce dernier. Par ailleurs, Haaretz mentionne le 29 novembre 2026 qu'une source du Likoud affirme que Benyamin Nétanyahou cherche à suspendre l'entrée en fonction de Gadi Eisenkot pour des considérations de sécurité.\n\nCertaines précisions sur le contenu exact des accords préalables conclus par Gadi Eisenkot manquent dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/2026-11-29/ty-article/.premium/eisenkot-to-meet-netanyahu-discuss-unity-government-offer/000001a2-25e7-d62f-a5ff-efef38e90000"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot"
+    }
+   ],
+   "premiere_parution": "2026-11-27T14:49:16Z",
+   "suite_de": null,
+   "mots": 343,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-11-29-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La rapporteure de l'ONU Francesca Albanese refoulée au Costa Rica",
+   "chapeau": "La rapporteure spéciale de l'ONU Francesca Albanese s'est vue refuser l'entrée au Costa Rica le jeudi 26 novembre 2026. Elle devait y recevoir un doctorat honoris causa avant de partir pour le Mexique le samedi 28 novembre 2026.",
+   "corps": "Les autorités costariciennes ont bloqué Francesca Albanese à l'aéroport en invoquant des motifs de sécurité nationale et une alerte internationale concernant des liens avec des actes terroristes, selon les informations rapportées le vendredi 27 novembre 2026 par El País et le samedi 28 novembre 2026 par The Straits Times.\n\nFrancesca Albanese occupait ses fonctions depuis 2022 pour enquêter sur les atteintes aux droits fondamentaux dans les zones palestiniennes, d'après les indications publiées le vendredi 27 novembre 2026 par Le Figaro. Elle s'est ensuite dirigée vers le Mexique où elle est arrivée le samedi 28 novembre 2026, ainsi que l'ont mentionné Al Jazeera et plusieurs autres médias ce même jour.\n\n## Ce que disent les sources\n\nLe journal Le Monde indique le dimanche 29 novembre 2026 que le Costa Rica s'aligne sur les États-Unis par cette décision. Le journal The Hindu précise le même jour que les États-Unis avaient sanctionné la rapporteure en 2025 en raison de ses critiques.\n\nCertains détails concernant les discussions exactes entre la rapporteure et les services d'immigration costariciens manquent dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/america/2026-11-27/costa-rica-niega-el-ingreso-a-francesca-albanese-relatora-de-la-onu-para-territorios-palestinos.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/un-rapporteur-halted-at-costa-rica-airport-to-leave-on-saturday"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/refoulee-du-costa-rica-desavouee-par-paris-qui-est-francesca-albanese-la-controversee-rapporteuse-de-l-onu-20261127"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/11/27/vn-rapporteur-voor-palestijnse-gebieden-mag-costa-rica-niet-in-om-onbewezen-banden-met-terrorisme-a4942430"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261128-la-rapporteure-de-l-onu-francesca-albanese-refoul%C3%A9e-par-le-costa-rica"
+    }
+   ],
+   "premiere_parution": "2026-11-27T04:16:06Z",
+   "suite_de": null,
+   "mots": 213,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-11-29-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le parti au pouvoir progresse mais perd la mairie de Taipei",
+   "chapeau": "Les électeurs taïwanais ont renouvelé leurs dirigeants locaux le samedi 28 novembre 2026. Le parti au pouvoir a gagné plusieurs municipalités mais le maire sortant a conservé la capitale.",
+   "corps": "Les électeurs de Taïwan ont voté pour désigner leurs responsables municipaux le samedi 28 novembre 2026. Le Parti démocrate progressiste, au pouvoir, a remporté neuf des vingt-deux gouvernements locaux d'après Deutsche Welle le 28 novembre 2026.\n\nLe maire sortant de Taipei, Chiang Wan-an, membre du Kuomintang, a battu le candidat Puma Shen selon Deutsche Welle le 28 novembre 2026. Le Parti démocrate progressiste a reconnu sa défaite dans cette ville d'après Bloomberg le 28 novembre 2026. Le Kuomintang est un parti qui privilégie des liens étroits avec la Chine d'après The Hindu le 28 novembre 2026.\n\nLe parti d'opposition conserve également le contrôle de la ville voisine du Nouveau Taipei d'après The Straits Times le 28 novembre 2026. Le parti au pouvoir a progressé dans d'autres zones d'après Deutsche Welle le 28 novembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/a-taiwan-la-mairie-de-taipei-a-portee-de-main-de-l-independantiste-puma-shen-20261127"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/taiwan-realiza-eleicoes-locais-com-disputa-acirrada-pela-prefeitura-da-capital-taipe.shtml"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/elections-locales-a-taiwan-le-candidat-pro-chinois-conserve-la-mairie-de-taipei-20261128"
+    }
+   ],
+   "premiere_parution": "2026-11-26T14:30:06Z",
+   "suite_de": "2026-11-28-monde-001",
+   "mots": 163,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-11-29-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Huit pays demandent des elections en Palestine d'ici mars 2027",
+   "chapeau": "La France et sept autres pays demandent à l'Autorité palestinienne d'organiser des scrutins au premier trimestre 2027. Cette déclaration conjointe a été publiée fin novembre.",
+   "corps": "Huit États, parmi lesquels la France et le Royaume-Uni, demandent la tenue de scrutins présidentiel et législatif au cours du premier trimestre de l'année 2027. Selon un communiqué publié le samedi 28 novembre 2026 par le ministère français des Affaires étrangères, cité par The Straits Times le 28 novembre 2026, ces gouvernements estiment que des votes libres garantissent les principes démocratiques et renouvellent la légitimité des dirigeants.\n\nLe président palestinien Mahmoud Abbas a repoussé le scrutin législatif qui devait se dérouler le samedi 28 novembre 2026, d'après France 24 le 29 novembre 2026. Le dirigeant palestinien justifie ce report par des entraves attribuées à Israël et par l'exigence de conditions politiques et sécuritaires stables, d'après franceinfo le 28 novembre 2026. Les précédents votes législatifs s'étaient tenus en 2006, année où le Hamas l'avait emporté face au Fatah de Mahmoud Abbas, relève Le Monde le 28 novembre 2026.\n\n## Ce que disent les sources\n\nAl Jazeera indique le 29 novembre 2026 que huit pays européens formulent cette demande, tandis que d'autres sources précisent que le Canada figure parmi les signataires aux côtés de pays européens.\n\nCertains éléments relatifs aux pays signataires exacts manquent dans les dépêches.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/es/ocho-pa%C3%ADses-piden-elecciones-palestinas-en-el-primer-trimestre-de-2027/a-80088344"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections"
+    },
+    {
+     "nom": "infobae.com",
+     "url": "https://infobae.com/america/mundo/2026/11/29/francia-reino-unido-y-otros-seis-paises-instaron-a-la-autoridad-palestina-a-celebrar-elecciones-a-principios-de-2027"
+    }
+   ],
+   "premiere_parution": "2026-11-28T03:15:00Z",
+   "suite_de": null,
+   "mots": 219,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-11-29-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Deux agents de Médecins sans frontières tués dans une frappe à Gaza",
+   "chapeau": "Deux employés de l'organisation Médecins sans frontières ont perdu la vie le 27 novembre 2026 lors d'un bombardement israélien contre une clinique de Gaza. L'armée israélienne et l'organisation humanitaire opposent des versions contradictoires sur l'identité des victimes.",
+   "corps": "Une frappe aérienne menée par l'armée israélienne a touché une clinique de Médecins sans frontières située à Gaza le 27 novembre 2026. Cette attaque a entraîné la mort de deux agents de l'organisation humanitaire qui travaillaient comme gardiens dans cet établissement médical.\n\n## Ce que disent les sources\n\nMédecins sans frontières affirme que les deux victimes étaient des employés non armés assurant la sécurité de la structure de santé, selon des déclarations rapportées le 28 novembre 2026 par The Guardian et La Croix. L'organisation humanitaire, ainsi que l'Organisation mondiale de la santé et le secrétaire général des Nations unies, ont condamné cet événement d'après les informations de la BBC et du Straits Times publiées les 28 et 29 novembre 2026.\n\nDe son côté, l'armée israélienne soutient que les deux hommes abattus étaient des membres du Hamas, qualifiés de terroristes, selon ses déclarations transmises le 28 novembre 2026 à Franceinfo et Libération.\n\nCertains détails concernant les circonstances précises de l'opération militaire restent absents des sources fournies.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/israel-palestine/deux-employes-de-medecins-sans-frontieres-tues-par-une-frappe-israelienne-a-gaza_8304309.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm5y10yydln3o"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/gaza-deux-employes-de-medecins-sans-frontieres-tues-dans-une-frappe-israelienne-20261128"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece"
+    },
+    {
+     "nom": "The Guardian",
+     "url": "https://theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/israel-zwei-mitarbeiter-von-aerzte-ohne-grenzen-im-gazastreifen-getoetet-a-b7f92961-db16-4829-947d-77893f9d6ca5"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html"
+    }
+   ],
+   "premiere_parution": "2026-11-27T23:58:41Z",
+   "suite_de": null,
+   "mots": 201,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-11-29-culture-001",
+   "rubrique": "culture",
+   "format": "breve",
+   "titre": "Mort de Mike Love, chanteur et cofondateur des Beach Boys",
+   "chapeau": "Le chanteur américain Mike Love est décédé samedi 28 novembre 2026 à l'âge de 85 ans. Il a cofondé le groupe de pop-rock The Beach Boys au début des années 1960.",
+   "corps": "Mike Love est mort à l'âge de 85 ans, selon une annonce de son attachée de presse relayée samedi 29 novembre 2026 par France 24 [9]. L'artiste est né le 15 mars 1941 à Los Angeles, d'après franceinfo le 29 novembre 2026 [8]. Il a créé le groupe américain en 1961 en compagnie de Brian, Carl et Dennis Wilson ainsi que d'Al Jardine, selon franceinfo le 29 novembre 2026 [8].\n\nIl a interprété les parties vocales principales de morceaux connus comme \"Surfin' U.S.A.\" et \"California Girls\", d'après Le Monde le 29 novembre 2026 [4]. Le chanteur a également participé à l'écriture de ces compositions, selon Le Monde le 29 novembre 2026 [4]. La formation musicale a popularisé la musique surf, d'après Le Figaro le 29 novembre 2026 [12].\n\nAu cours de son existence, le musicien a annulé plusieurs représentations publiques au cours de l'année 2026, d'après Deutsche Welle le 29 novembre 2026 [6]. Son parcours a également été marqué par des procédures judiciaires impliquant les membres de la formation, selon Folha de S.Paulo le 29 novembre 2026 [1].\n\n## Ce que disent les sources\n\nLes causes du décès ne sont pas précisées, d'après le Corriere della Sera le 29 novembre 2026 [5]. L'annonce de la disparition provient de ses représentants, d'après stratford-herald.com le 29 novembre 2026 [2].",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/11/mike-love-cantor-dos-beach-boys-que-dividiu-opinioes-e-levou-colegas-a-justica-morre-aos-85-anos.shtml"
+    },
+    {
+     "nom": "stratford-herald.com",
+     "url": "https://stratford-herald.com/national/beach-boys-frontman-mike-love-dies-aged-85-representative-says-174897"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/kultur/musik/beach-boys-saenger-mike-love-ist-tot-a-0737721a-1fa1-4070-8f01-71359fcfd010"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/spettacoli/26_novembre_29/e-morto-mike-love-il-cofondatore-dei-beach-boys-aveva-85-anni-9572c6af-e475-438c-bc44-c969cd579xlk.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/musique/20261129-%C3%A9tats-unis-mike-love-cofondateur-du-groupe-the-beach-boys-est-mort-%C3%A0-l-%C3%A2ge-de-85-ans"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html"
+    }
+   ],
+   "premiere_parution": "2026-11-29T05:15:00Z",
+   "suite_de": null,
+   "mots": 251,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-11-29-culture-001",
+  "2026-11-29-monde-001",
+  "2026-11-29-geopolitique-001",
+  "2026-11-29-monde-002",
+  "2026-11-29-monde-003",
+  "2026-11-29-monde-004"
+ ]
+}

@@ -1,6 +1,165 @@
 {
- "maj": "2026-11-30T00:25:28Z",
+ "maj": "2026-11-30T08:48:15Z",
  "alertes": [
+  {
+   "id": "2026-11-30-alerte-02",
+   "date": "2026-11-30",
+   "publiee_a": "2026-11-30T08:38:31Z",
+   "titre": "Élections législatives en Espagne : la droite gagne la majorité absolue",
+   "texte": "Le Parti populaire et la formation Vox ont remporté la majorité absolue aux élections législatives du dimanche 29 novembre 2026 en Espagne. Le premier ministre socialiste sortant Pedro Sanchez a reconnu sa défaite à la suite du vote.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261130-victoire-de-la-droite-et-de-l-extr%C3%AAme-droite-en-espagne-alternance-ou-recul"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/espagne-sanchez-dos-au-mur-droite-et-extreme-droite-aux-portes-du-pouvoir-20261128"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/11/30/legislatives-en-espagne-le-resume-en-images-de-la-soiree-des-resultats_6816606_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/espagne/espagne-la-droite-et-l-extreme-droite-remportent-les-elections-legislatives_8306544.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/legislatives-en-espagne-trump-salvini-et-bardella-se-rejouissent-de-la-defaite-de-sanchez-macron-salue-son-engagement-europeen-20261129"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/diretta-live/26_novembre_29/elezioni-spagna-2026-risultati.shtml"
+    }
+   ],
+   "cluster": "c6684880c9389d01",
+   "urls": [
+    "https://corriere.it/esteri/26_novembre_29/elezioni-spagna-quando-sondaggi-44698c1a-145f-4b61-9104-78def5d8dxlk.shtml",
+    "https://corriere.it/esteri/26_novembre_29/sanchez-in-bici-feijoo-a-ceuta-alle-urne-spagna-divisa-b380ac0d-c6e6-409e-bd61-4b8f9d714xlk.shtml",
+    "https://corriere.it/esteri/diretta-live/26_novembre_29/elezioni-spagna-2026-risultati.shtml",
+    "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html",
+    "https://france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261129-beno%C3%AEt-pellistrandi-invit%C3%A9-de-l-edition-sp%C3%A9ciale-consacr%C3%A9e-aux-l%C3%A9gislatives-anticip%C3%A9es-en-espagne",
+    "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261130-victoire-de-la-droite-et-de-l-extr%C3%AAme-droite-en-espagne-alternance-ou-recul",
+    "https://france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
+    "https://france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
+    "https://france24.com/fr/europe/20261129-l%C3%A9gislatives-anticip%C3%A9es-en-espagne-alberto-nu%C3%B1ez-feijoo-l-anti-sanchez-qui-devrait-lui-succ%C3%A9der",
+    "https://france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
+    "https://france24.com/fr/vid%C3%A9o/20261128-%C3%A9lections-en-espagne-sous-sanchez-les-salaires-en-hausse-les-prix-aussi",
+    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-en-espagne-un-niveau-de-participation-record-%C3%A0-la-mi-journ%C3%A9e",
+    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-ce-que-les-%C3%A9lecteurs-en-pensent",
+    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-le-pp-en-t%C3%AAte-avec-33-sondage",
+    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-enjeux-du-scrutin",
+    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-premiers-r%C3%A9sultats-tombent",
+    "https://france24.com/fr/vid%C3%A9o/20261129-en-espagne-pedro-sanchez-joue-son-futur-politique",
+    "https://france24.com/fr/vid%C3%A9o/20261129-espagne-il-semblerait-que-la-mobilisation-ait-%C3%A9t%C3%A9-plus-importante-%C3%A0-droite-qu-%C3%A0-gauche",
+    "https://france24.com/fr/vid%C3%A9o/20261129-espagne-nous-risquons-de-revenir-plusieurs-d%C3%A9cennies-en-arri%C3%A8re",
+    "https://france24.com/fr/vid%C3%A9o/20261130-la-droite-et-l-extr%C3%AAme-droite-en-passe-d-obtenir-la-majorit%C3%A9-absolue-aux-%C3%A9lections-l%C3%A9gislatives",
+    "https://franceinfo.fr/monde/espagne/espagne-la-droite-et-l-extreme-droite-remportent-les-elections-legislatives_8306544.html",
+    "https://franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html",
+    "https://franceinfo.fr/monde/espagne/reportage-vox-est-le-grand-gagnant-en-espagne-les-militants-de-l-extreme-droite-exultent-apres-les-resultats-des-elections-legislatives_8306421.html",
+    "https://franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
+    "https://franceinfo.fr/monde/espagne/victoire-de-la-droite-d-alberto-nunez-feijoo-percee-de-l-extreme-droite-revers-pour-pedro-sanchez-ce-qu-il-faut-retenir-des-elections-legislatives-espagnoles_8306352.html",
+    "https://franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html",
+    "https://la-croix.com/espagne-sanchez-dos-au-mur-droite-et-extreme-droite-aux-portes-du-pouvoir-20261128",
+    "https://la-croix.com/international/elections-en-espagne-vox-le-parti-d-extreme-droite-qui-seduit-de-plus-en-plus-de-jeunes-20261127",
+    "https://la-croix.com/international/espagne-vers-une-mobilisation-record-aux-elections-legislatives-20261129",
+    "https://lefigaro.fr/international/legislatives-en-espagne-le-parti-populaire-legerement-en-tete-devant-la-gauche-de-pedro-sanchez-20261129",
+    "https://lefigaro.fr/international/legislatives-en-espagne-pedro-sanchez-en-mauvaise-posture-face-a-l-alliance-entre-le-parti-populaire-et-l-extreme-droite-20261127",
+    "https://lefigaro.fr/international/legislatives-en-espagne-que-disent-les-tout-derniers-sondages-20261128",
+    "https://lefigaro.fr/international/legislatives-en-espagne-trump-salvini-et-bardella-se-rejouissent-de-la-defaite-de-sanchez-macron-salue-son-engagement-europeen-20261129",
+    "https://lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
+    "https://lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
+    "https://lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+    "https://lemonde.fr/international/article/2026/11/30/victoire-de-la-droite-et-de-l-extreme-droite-en-espagne-reactions-internationales-apres-les-legislatives_6816484_3210.html",
+    "https://lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+    "https://lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-victoire-de-la-droite-aux-legislatives-les-dernieres-informations-et-reactions_6816331_3210.html",
+    "https://lemonde.fr/international/video/2026/11/30/legislatives-en-espagne-le-resume-en-images-de-la-soiree-des-resultats_6816606_3210.html",
+    "https://lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
+    "https://liberation.fr/international/europe/elections-en-espagne-devant-un-bureau-de-vote-a-madrid-defense-des-services-publics-contre-louange-envers-lesprit-dentreprise-20261129_T5PNUMTQ2JBG5NKQRV4TRHIDZU",
+    "https://liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A",
+    "https://liberation.fr/international/europe/en-espagne-un-scrutin-serre-ouvre-la-porte-du-pouvoir-a-la-droite-et-lextreme-droite-20261129_4AU2UUEFGVANVG74ONJEABM3IA",
+    "https://liberation.fr/international/europe/lespagne-renoue-avec-lextreme-droite-un-demi-siecle-apres-la-fin-de-la-dictature-franquiste-20261130_LOUQRF4ZM5BTDLCYW3C34ZKDSE",
+    "https://liberation.fr/international/europe/pourquoi-la-droite-espagnole-peut-sattendre-a-un-rebond-lors-des-legislatives-20261128_62EUORF3PVGB7JKRS3TGQGMCYM",
+    "https://rfi.fr/fr/europe/20261128-%C3%A9lections-l%C3%A9gislatives-en-espagne-nous-pouvons-les-qualifier-d-historiques",
+    "https://rfi.fr/fr/europe/20261129-direct-%E2%80%93-%C3%A9lections-l%C3%A9gislatives-en-espagne-participation-record-pour-un-scrutin-d%C3%A9cisif-pour-pedro-sanchez",
+    "https://rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
+    "https://rfi.fr/fr/europe/20261130-l%C3%A9gislatives-en-espagne-la-victoire-des-conservateurs-ouvre-la-porte-%C3%A0-une-alliance-in%C3%A9dite-avec-vox",
+    "https://rfi.fr/fr/podcasts/g%C3%A9opolitique/20261128-l%C3%A9gislatives-anticip%C3%A9es-en-espagne-une-alliance-droite-extr%C3%AAme-droite-peut-elle-arriver-au-pouvoir",
+    "https://rfi.fr/fr/podcasts/invit%C3%A9-international/20261129-l%C3%A9gislatives-en-espagne-le-taux-de-participation-va-d%C3%A9terminer-l-issue-de-ce-scrutin",
+    "https://rfi.fr/fr/podcasts/reportage-international/20261127-l%C3%A9gislatives-en-espagne-le-vote-des-jeunes-de-plus-en-plus-%C3%A0-droite",
+    "https://video.corriere.it/esteri/elezioni-in-spagna-feijoo-vota-a-suo-seggio-a-madrid/924382b6-7cc8-4ea7-bd4e-6d569c98axlk",
+    "https://video.corriere.it/esteri/elezioni-in-spagna-sanchez-vota-a-madrid-ho-buone-sensazioni/0fca2bb3-3a5c-4dbe-af74-c24b11e35xlk"
+   ]
+  },
+  {
+   "id": "2026-11-30-alerte-03",
+   "date": "2026-11-30",
+   "publiee_a": "2026-11-30T08:48:15Z",
+   "titre": "Le dirigeant nord-coréen Kim Jong-un va se rendre en Chine",
+   "texte": "Le chef du pouvoir nord-coréen Kim Jong-un doit voyager prochainement vers le territoire chinois pour y rencontrer le président Xi Jinping. Selon les services de renseignement sud-coréens cités le 30 novembre 2026, ce séjour officiel se déroulera du 1er au 3 décembre 2026.",
+   "sources": [
+    {
+     "nom": "ANSA",
+     "url": "https://ansa.it/sito/notizie/mondo/asia/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_61b929cd-e83c-4291-a99d-c9cde2475c3b.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-s-appr%C3%AAte-%C3%A0-effectuer-une-nouvelle-visite-en-chine"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6zjrp3lk84zo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/asie-pacifique/le-nord-coreen-kim-jong-un-prend-le-train-pour-une-visite-en-voisin-a-pekin-20261130_HQO5YLDV3VHS3I6R5XLLI6RASM"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi"
+    }
+   ],
+   "cluster": "d4771f3a7eb6755d",
+   "urls": [
+    "https://ansa.it/sito/notizie/mondo/asia/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_61b929cd-e83c-4291-a99d-c9cde2475c3b.html",
+    "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
+    "https://bbc.co.uk/news/articles/c6zjrp3lk84zo",
+    "https://bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
+    "https://france24.com/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-devrait-effectuer-prochainement-une-visite-d-%C3%A9tat-en-chine",
+    "https://franceinfo.fr/monde/coree-du-nord/la-coree-du-sud-surveille-les-signes-d-une-eventuelle-visite-de-kim-jong-un-en-chine_8304330.html",
+    "https://idahopress.com/news/world/china-s-xi-jinping-to-host-north-korea-s-kim-jong-un-in-state-visit/article_bdeb0e90-122d-5d90-a51a-8ba14ca7db4f.html",
+    "https://liberation.fr/international/asie-pacifique/le-nord-coreen-kim-jong-un-prend-le-train-pour-une-visite-en-voisin-a-pekin-20261130_HQO5YLDV3VHS3I6R5XLLI6RASM",
+    "https://rfi.fr/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-s-appr%C3%AAte-%C3%A0-effectuer-une-nouvelle-visite-en-chine",
+    "https://slguardian.org/kim-jong-un-heads-to-china-as-beijing-positions-itself-between-pyongyang-and-washington",
+    "https://straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation",
+    "https://straitstimes.com/asia/east-asia/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china",
+    "https://straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable",
+    "https://thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+    "https://toronto.citynews.ca/2026/11/29/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping",
+    "https://www1.folha.uol.com.br/mundo/2026/11/espionagem-sul-coreana-monitora-possivel-encontro-de-kim-jong-un-com-xi-jinping-na-china.shtml"
+   ]
+  },
   {
    "id": "2026-11-30-alerte-01",
    "date": "2026-11-30",

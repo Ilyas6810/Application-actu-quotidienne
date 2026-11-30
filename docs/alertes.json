@@ -1,6 +1,140 @@
 {
- "maj": "2026-11-30T08:48:15Z",
+ "maj": "2026-11-30T22:41:31Z",
  "alertes": [
+  {
+   "id": "2026-12-01-alerte-01",
+   "date": "2026-12-01",
+   "publiee_a": "2026-11-30T22:41:22Z",
+   "titre": "La cour d'appel confirme la peine de prison de Nicolas Sarkozy",
+   "texte": "La cour d'appel de Paris a confirmé lundi 30 novembre 2026 la condamnation de l'ancien président Nicolas Sarkozy à cinq années de détention ferme pour association de malfaiteurs dans l'affaire du financement libyen. L'ex-chef de l'État ne sera pas immédiatement incarcéré en raison de son pourvoi formé devant la Cour de cassation.",
+   "sources": [
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/11/30/oud-president-nicolas-sarkozy-veroordeeld-tot-vijf-jaar-onvoorwaardelijke-gevangenisstraf-wegens-criminele-samenwerking-a4942586"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/societe/nicolas-sarkozy-de-nouveau-condamne-a-cinq-ans-de-prison-ferme-dans-l-affaire-libyenne-20261130"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi"
+    }
+   ],
+   "cluster": "3908753685f6ac5a",
+   "urls": [
+    "https://abc.es/internacional/tribunal-apelacion-paris-declara-culpable-conspiracion-criminal-20261130140937-nt.html",
+    "https://corriere.it/esteri/26_novembre_30/francia-ex-presidente-sarkozy-condannato-appello-fondi-libia-no-carcere-5a3165b3-84ab-4967-b03b-40b6203d7xlk.shtml",
+    "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+    "https://france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
+    "https://france24.com/fr/%C3%A9missions/questions-directes/20261130-n-sarkozy-un-verdict-historique",
+    "https://france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+    "https://france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+    "https://france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
+    "https://france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-reconnu-coupable-en-appel-du-seul-chef-d-association-de-malfaiteurs",
+    "https://france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-condamn%C3%A9-%C3%A0-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-en-appel",
+    "https://france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-se-pourvoit-en-cassation-dans-le-dossier-libyen",
+    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html",
+    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme_8307489.html",
+    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-va-t-il-retourner-en-prison_8306517.html",
+    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
+    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html",
+    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html",
+    "https://franceinfo.fr/politique/nicolas-sarkozy/direct-nicolas-sarkozy-va-t-il-retourner-en-prison-la-cour-d-appel-de-paris-rend-sa-decision-tres-attendue-dans-l-affaire-des-soupcons-de-financement-libyen_8301552.html",
+    "https://franceinfo.fr/replay-radio/les-informes-de-france-info/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-quelles-affaires-guettent-encore-l-ancien-president-les-informes-du-lundi-30-novembre-2026_8296551.html",
+    "https://franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html",
+    "https://la-croix.com/politique/bygmalion-bismuth-libye-ou-en-sont-les-affaires-judiciaires-de-nicolas-sarkozy-20251125",
+    "https://la-croix.com/politique/financement-libyen-sarkozy-reconnu-coupable-d-association-de-malfaiteurs-20261130",
+    "https://la-croix.com/societe/nicolas-sarkozy-de-nouveau-condamne-a-cinq-ans-de-prison-ferme-dans-l-affaire-libyenne-20261130",
+    "https://la-croix.com/societe/nicolas-sarkozy-peut-il-retourner-en-prison-la-decision-du-proces-en-appel-du-financement-libyen-rendue-lundi-20261129",
+    "https://lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
+    "https://lefigaro.fr/actualite-france/financement-libyen-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
+    "https://lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130",
+    "https://lefigaro.fr/actualite-france/operation-sauver-sarko-en-2027-l-autre-perilleux-proces-qui-attend-l-ancien-president-de-la-republique-dans-l-affaire-libyenne-20261130",
+    "https://lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+    "https://lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130",
+    "https://lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
+    "https://lemonde.fr/les-decodeurs/article/2026/11/30/ou-en-sont-les-affaires-concernant-nicolas-sarkozy_6071603_4355771.html",
+    "https://lemonde.fr/politique/video/2026/11/30/financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-souhaite-se-pourvoir-en-cassation_6816661_823448.html",
+    "https://lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html",
+    "https://lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html",
+    "https://lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html",
+    "https://lemonde.fr/videos/video/2026/11/29/sarkozy-kadhafi-ou-en-est-on-dans-l-affaire-du-financement-libyen_6694236_1669089.html",
+    "https://lemonde.fr/videos/video/2026/11/30/visualisez-en-un-coup-d-il-toutes-les-affaires-de-nicolas-sarkozy_6816649_1669088.html",
+    "https://liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-une-condamnation-qui-ecorne-la-fonction-presidentielle-et-limage-de-la-politique-20261130_IIGSWSV4OJANZO22GPU5MUVDNQ",
+    "https://liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U",
+    "https://liberation.fr/societe/police-justice/nicolas-sarkozy-condamne-dans-le-dossier-libyen-la-cour-dappel-reste-ferme-20261130_ON2OUKP3WJDWFMA6FIO23DH2BQ",
+    "https://liberation.fr/societe/police-justice/pour-nicolas-sarkozy-un-casier-judiciaire-de-plus-en-plus-garni-20261130_42ZGKGNR3NCNVLWMG42PD3GAAA",
+    "https://liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4",
+    "https://liberation.fr/societe/police-justice/proces-libyen-en-appel-nicolas-sarkozy-pourrait-repartir-en-prison-20261129_IUDUGAHHDFBNNLXC5MFLTCVF7M",
+    "https://madame.lefigaro.fr/celebrites/actu-people/carla-bruni-ses-fils-louis-et-jean-sarkozy-aurelien-enthoven-le-clan-de-nicolas-sarkozy-presque-au-complet-au-palais-de-justice-de-paris-20261130",
+    "https://nrc.nl/nieuws/2026/11/30/oud-president-nicolas-sarkozy-veroordeeld-tot-vijf-jaar-onvoorwaardelijke-gevangenisstraf-wegens-criminele-samenwerking-a4942586",
+    "https://rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
+    "https://rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
+    "https://rfi.fr/fr/france/20261130-france-nicolas-sarkozy-fix%C3%A9-sur-son-sort-ce-30-novembre-en-appel-du-proc%C3%A8s-libyen",
+    "https://spiegel.de/ausland/nicolas-sarkozy-frankreich-berufungsgericht-spricht-altpraesident-schuldig-a-fb33eaf4-2d21-4b09-b33f-aee49b8a97a5",
+    "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-01-alerte-02",
+   "date": "2026-12-01",
+   "publiee_a": "2026-11-30T22:41:31Z",
+   "titre": "Les Écologistes et La France insoumise concluent un accord de coalition",
+   "texte": "Marine Tondelier a annoncé lundi 30 novembre 2026 la conclusion d'un accord de coalition entre Les Écologistes et La France insoumise. Les adhérents écologistes voteront du 10 au 13 décembre 2026 pour valider ce soutien à Jean-Luc Mélenchon.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi"
+    }
+   ],
+   "cluster": "25f42bdd28dd5a9b",
+   "urls": [
+    "https://france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
+    "https://franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
+    "https://franceinfo.fr/elections/marine-tondelier-nous-sommes-tombes-d-accord-sur-une-coalition-avec-lfi_8307582.html",
+    "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130",
+    "https://lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
+    "https://liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4",
+    "https://liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A"
+   ]
+  },
   {
    "id": "2026-11-30-alerte-02",
    "date": "2026-11-30",
@@ -1167,142 +1301,6 @@
     "https://times-standard.com/2026/11/23/nvidia-jensen-huang-11-days",
     "https://timesherald.com/2026/11/23/nvidia-jensen-huang-11-days",
     "https://www1.folha.uol.com.br/colunas/joel-pinheiro-da-fonseca/2026/11/jensen-huang-comprova-o-trumpismo-nao-morreu.shtml"
-   ]
-  },
-  {
-   "id": "2026-11-23-alerte-01",
-   "date": "2026-11-23",
-   "publiee_a": "2026-11-23T12:49:23Z",
-   "titre": "L Union europeenne ouvre une enquete contre Coca Cola Europacific Partners",
-   "texte": "La Commission europeenne a lance une enquete formelle le 23 novembre 2026 concernant Coca Cola Europacific Partners pour des soupcons d entrave au commerce transfrontalier de boissons. Cette procedure vise a verifier si l entreprise enfreint les regles de concurrence de l Union europeenne.",
-   "sources": [
-    {
-     "nom": "Commission européenne",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2530"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-11-23/coca-cola-bottler-hit-by-eu-probe-into-abuse-of-market-power"
-    },
-    {
-     "nom": "Politico Europe",
-     "url": "https://politico.eu/article/eu-opens-antitrust-probe-into-coca-cola-bottler"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/economia/union-europea-abre-investigacion-cocacola-practicas-monopolisticas-20261123124355-nt.html"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/wirtschaft/unternehmen/coca-cola-eu-kommission-leitet-wettbewerbsverfahren-gegen-abfueller-ein-a-299661c2-fc74-4333-bc61-2025aaea1f44"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/economia/2026-11-23/bruselas-investiga-a-la-embotelladora-de-coca-cola-por-una-posible-conducta-anticompetitiva.html"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/11/23/le-principal-producteur-europeen-de-coca-cola-vise-par-une-enquete-approfondie-de-l-ue-pour-des-soupcons-de-pratiques-anticoncurrentielles_6814382_3210.html"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/a9686a35-ba71-4f5c-8fe8-ca3bc34a67b1?syn-25a6b1a6=1"
-    }
-   ],
-   "cluster": "1014d52c1957d441",
-   "urls": [
-    "https://abc.es/economia/union-europea-abre-investigacion-cocacola-practicas-monopolisticas-20261123124355-nt.html",
-    "https://bloomberg.com/news/articles/2026-11-23/coca-cola-bottler-hit-by-eu-probe-into-abuse-of-market-power",
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2530",
-    "https://elpais.com/economia/2026-11-23/bruselas-investiga-a-la-embotelladora-de-coca-cola-por-una-posible-conducta-anticompetitiva.html",
-    "https://ft.com/content/a9686a35-ba71-4f5c-8fe8-ca3bc34a67b1?syn-25a6b1a6=1",
-    "https://lemonde.fr/international/article/2026/11/23/le-principal-producteur-europeen-de-coca-cola-vise-par-une-enquete-approfondie-de-l-ue-pour-des-soupcons-de-pratiques-anticoncurrentielles_6814382_3210.html",
-    "https://politico.eu/article/eu-opens-antitrust-probe-into-coca-cola-bottler",
-    "https://spiegel.de/wirtschaft/unternehmen/coca-cola-eu-kommission-leitet-wettbewerbsverfahren-gegen-abfueller-ein-a-299661c2-fc74-4333-bc61-2025aaea1f44"
-   ]
-  },
-  {
-   "id": "2026-11-23-alerte-02",
-   "date": "2026-11-23",
-   "publiee_a": "2026-11-23T12:55:06Z",
-   "titre": "Plus de quatre cent cinquante écoles ciblées par des alertes à la bombe",
-   "texte": "Plus de quatre cent cinquante écoles en Allemagne et des établissements au Danemark ont reçu des messages d'alerte le lundi 23 novembre 2026. La police écarte tout danger réel.",
-   "sources": [
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/german-police-respond-to-multiple-school-bomb-threats/a-80018842?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/allemagne-des-alertes-a-la-bombe-contre-plus-de-450-ecoles-dans-plusieurs-regions-20261123_BERLKHVTY5BXTONWDAXJHBNUEY"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/450-escuelas-alemania-reciben-amenaza-bomba-correo-20261123114505-nt.html"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/11/23/en-allemagne-et-au-danemark-des-alertes-a-la-bombe-dans-des-etablissements-scolaires-sans-menace-concrete-ou-jugees-infondees-par-les-autorites_6814378_3210.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/allemagne-une-vague-de-fausses-alertes-a-la-bombe-contre-plus-de-450-ecoles-20261123"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/schools-across-germany-denmark-receive-bomb-threats"
-    }
-   ],
-   "cluster": "0d1f170178f2fd81",
-   "urls": [
-    "https://abc.es/internacional/450-escuelas-alemania-reciben-amenaza-bomba-correo-20261123114505-nt.html",
-    "https://dw.com/en/german-police-respond-to-multiple-school-bomb-threats/a-80018842?maca=en-rss-en-all-1573-xml-mrss",
-    "https://la-croix.com/international/allemagne-une-vague-de-fausses-alertes-a-la-bombe-contre-plus-de-450-ecoles-20261123",
-    "https://lemonde.fr/international/article/2026/11/23/en-allemagne-et-au-danemark-des-alertes-a-la-bombe-dans-des-etablissements-scolaires-sans-menace-concrete-ou-jugees-infondees-par-les-autorites_6814378_3210.html",
-    "https://liberation.fr/international/europe/allemagne-des-alertes-a-la-bombe-contre-plus-de-450-ecoles-dans-plusieurs-regions-20261123_BERLKHVTY5BXTONWDAXJHBNUEY",
-    "https://straitstimes.com/world/europe/schools-across-germany-denmark-receive-bomb-threats"
-   ]
-  },
-  {
-   "id": "2026-11-23-alerte-03",
-   "date": "2026-11-23",
-   "publiee_a": "2026-11-23T12:55:15Z",
-   "titre": "Le Tribunal arbitral du sport annonce son verdict pour la Coupe d'Afrique des nations",
-   "texte": "Le Tribunal arbitral du sport communiquera sa décision ce mardi 24 novembre 2026 concernant l'identité du vainqueur de la finale de la Coupe d'Afrique des nations 2025 entre le Maroc et le Sénégal. L'institution judiciaire sportive tranche ainsi un différend opposant les deux fédérations nationales.",
-   "sources": [
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/sports/20261123-can-2025-maroc-senegal-verdict-tas"
-    },
-    {
-     "nom": "L'Équipe",
-     "url": "https://lequipe.fr/Football/Actualites/Can-2025-le-tas-rendra-son-verdict-ce-mardi-pour-la-designation-definitive-du-vainqueur-entre-le-maroc-et-le-senegal/1745543"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/sports/football/can-2025-le-verdict-de-la-finale-maroc-senegal-sera-rendu-mardi-apres-midi-par-le-tas-20261123"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/sports/2026/11/23/senegal-africa-cup-of-nations-afcon-morocco-cas-decision-appeal"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/sports/football/finale-maroc-senegal-de-la-can-2025-le-tribunal-arbitral-du-sport-rendra-sa-decision-mardi-20261123_LG5SAI3QC5BPHNBQNMCUMTVJLA"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/sport/football/articles/ckjw5jj2l26lo"
-    }
-   ],
-   "cluster": "3acea38446e8ae1f",
-   "urls": [
-    "https://aljazeera.com/sports/2026/11/23/senegal-africa-cup-of-nations-afcon-morocco-cas-decision-appeal",
-    "https://bbc.co.uk/sport/football/articles/ckjw5jj2l26lo",
-    "https://france24.com/fr/sports/20261123-can-2025-maroc-senegal-verdict-tas",
-    "https://lefigaro.fr/sports/football/can-2025-le-verdict-de-la-finale-maroc-senegal-sera-rendu-mardi-apres-midi-par-le-tas-20261123",
-    "https://lequipe.fr/Football/Actualites/Can-2025-le-tas-rendra-son-verdict-ce-mardi-pour-la-designation-definitive-du-vainqueur-entre-le-maroc-et-le-senegal/1745543",
-    "https://liberation.fr/sports/football/finale-maroc-senegal-de-la-can-2025-le-tribunal-arbitral-du-sport-rendra-sa-decision-mardi-20261123_LG5SAI3QC5BPHNBQNMCUMTVJLA"
    ]
   }
  ]

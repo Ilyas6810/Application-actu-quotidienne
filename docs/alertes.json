@@ -1,6 +1,64 @@
 {
- "maj": "2026-11-30T22:41:31Z",
+ "maj": "2026-12-01T16:14:52Z",
  "alertes": [
+  {
+   "id": "2026-12-01-alerte-03",
+   "date": "2026-12-01",
+   "publiee_a": "2026-12-01T16:14:52Z",
+   "titre": "Jensen Huang nie toute transmission de secrets au Congrès américain",
+   "texte": "Le dirigeant de Nvidia, Jensen Huang, a déclaré le mardi 1 décembre 2026 devant le Congrès américain qu'il n'avait transmis aucune information sensible à Alice Huang. Il a affirmé qu'il ignorait les activités d'espionnage présumées de cette dernière pendant leur liaison.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cj5y12ge4rd3o"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/finanza/26_dicembre_01/nvidia-huang-si-difende-al-congresso-e-trump-valuta-l-acquisto-di-una-quota-a7b6584b-623c-4be8-b8d0-09a32078cxlk.shtml"
+    }
+   ],
+   "cluster": "019e22ab7e43ba02",
+   "urls": [
+    "https://abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html",
+    "https://bbc.co.uk/news/articles/cj5y12ge4rd3o",
+    "https://bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning",
+    "https://bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
+    "https://businesstimes.com.sg/international/global/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-chinese-intelligence-operative",
+    "https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml",
+    "https://capitalgazette.com/2026/12/01/nvidia-jensen-huang-capitol-hill",
+    "https://corriere.it/economia/finanza/26_dicembre_01/nvidia-huang-si-difende-al-congresso-e-trump-valuta-l-acquisto-di-una-quota-a7b6584b-623c-4be8-b8d0-09a32078cxlk.shtml",
+    "https://dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-01/jensen-huang-llega-al-congreso-entre-criticas-democratas-por-su-ausencia-frente-al-comite-de-inteligencia.html",
+    "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html",
+    "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+    "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5",
+    "https://straitstimes.com/world/united-states/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
+   ]
+  },
   {
    "id": "2026-12-01-alerte-01",
    "date": "2026-12-01",

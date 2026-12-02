@@ -1,0 +1,1158 @@
+{
+ "date": "2026-12-03",
+ "genere_a": "2026-12-02T22:27:09Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-03-monde-001",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Gadi Eisenkot conclut un accord de coalition pour gouverner en Israel",
+   "chapeau": "Le centriste Gadi Eisenkot a annoncé la conclusion d'accords de coalition avec ses partenaires le mardi 1er décembre 2026 en Israel. Il prévoit de soumettre son gouvernement au Parlement dans les plus brefs delais.",
+   "corps": "Gadi Eisenkot a conclu un accord de coalition avec le parti Beyachad, dirige par Naftali Bennett et Yair Lapid, selon un communique publie le mardi 1er decembre 2026 par sa formation Yashar [2]. Le bloc dirige par le chef centriste dispose de 48 sieges sur 120 a la Knesset, le Parlement israelien, selon le quotidien Liberation du 1er decembre 2026 [8]. Apres l'echec de ses pourparlers avec le Premier ministre sortant Benjamin Netanyahu le dimanche 29 novembre 2026 a Tel-Aviv, Gadi Eisenkot tente de former un autre gouvernement.\n\n## Ce que disent les sources\n\nLe journal NRC indique le 1er decembre 2026 que Gadi Eisenkot s'apprete a diriger un cabinet minoritaire compose de quatre partis avec un soutien sans participation de trois autres formations [6]. Le journal The Straits Times rapporte le 3 decembre 2026 qu'un partenaire de coalition ecarte un gouvernement minoritaire soutenu par les principales factions arabes d'Israel [12].\n\nCertaines informations detaillees sur la composition exacte de la majorite parlementaire manquent dans l'ensemble des sources consultees.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/01/israel-gadi-eisenkot-conclut-un-accord-de-coalition_6817206_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/elections-legislatives-en-israel/en-israel-gadi-eisenkot-conclut-un-accord-de-coalition-avec-un-partenaire-de-son-bloc-et-promet-un-gouvernement-rapidement_8309562.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/israel-eisenkot-parle-a-trump-pendant-que-netanyahu-rallie-ses-soutiens-20261201"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-anuncia-acordo-e-diz-que-esta-proximo-de-formar-novo-governo-em-israel.shtml"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/01/eisenkot-heeft-zijn-coalitie-rond-en-staat-op-het-punt-netanyahu-op-te-volgen-als-premier-wat-gaat-hij-doen-en-met-welke-partners-a4942770"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/how-eisenkot-becomes-prime-minister-a-step-by-step-guide/000001a2-324b-df92-a1ff-73ef6c930000"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/en-israel-gadi-eisenkot-de-plus-en-plus-proche-de-tourner-la-page-netanyahou-20261201_LIZ3I7SLTFDWJGBKHFCZROO3HU"
+    }
+   ],
+   "premiere_parution": "2026-11-30T06:25:59Z",
+   "suite_de": "2026-12-01-monde-004",
+   "mots": 201,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le Congrès américain adopte une loi pour publier les archives Epstein",
+   "chapeau": "Le Congrès des États-Unis a voté à l'unanimité le 2 décembre 2026 une proposition de loi contraignant le ministère de la Justice à diffuser l'intégralité des documents concernant l'enquête sur Jeffrey Epstein. Le texte a été transmis au président américain pour promulgation.",
+   "corps": "La Chambre des représentants et le Sénat ont approuvé la loi intitulée Loi de Transparence des Archives Epstein II.\n\nLe texte permet aux membres du Congrès, aux procureurs généraux des États ainsi qu'aux victimes du délinquant sexuel d'engager des poursuites judiciaires contre le ministère de la Justice.\n\nLes initiateurs du projet reprochent à cette administration de ne pas avoir respecté l'obligation légale de déclassification totale des pièces du dossier.\n\nLe Sénat a voté le texte à l'unanimité le mercredi 2 décembre 2026, selon Bloomberg.\n\nLe texte arrive sur le bureau du président Donald Trump, qui dispose du pouvoir de promulguer ou non la législation.\n\nDes critiques ciblent le ministère de la Justice et son ministre Todd Blanche en raison de supposées dissimulations d'informations lors des précédentes diffusions de documents, selon France 24 et La Croix du 3 décembre 2026.\n\nCe nouvel acte législatif vient renforcer un précédent texte voté en 2025 qui ordonnait déjà une transparence totale sur le dossier d'enquête du criminel sexuel mort en prison en 2019, d'après franceinfo du 2 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/camara-representantes-aprueba-denunciar-departamento-justicia-eeuu-20261202101917-nt.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-02/new-epstein-disclosure-bill-passes-senate-heads-to-trump-s-desk"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261202-affaire-epstein"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/affaire-epstein-le-congres-vote-une-loi-pour-forcer-la-publication-de-nouveaux-documents-trump-sous-pression-20261202_3YGC4LOFVBAG7BXYEUZRXHMT2I"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/congresso-dos-eua-aprova-projeto-que-preve-liberacao-de-mais-documentos-do-caso-epstein.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk"
+    }
+   ],
+   "premiere_parution": "2026-12-01T12:00:00Z",
+   "suite_de": null,
+   "mots": 217,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La Chine et la Coree du Nord annoncent des accords importants a Pekin",
+   "chapeau": "Le president chinois Xi Jinping et le dirigeant nord-coreen Kim Jong-un ont conclu des accords importants a Pekin le mercredi 2 decembre 2026. Cette rencontre officialise le renforcement des liens strategiques entre les deux pays.",
+   "corps": "Le dirigeant nord-coreen Kim Jong-un est arrive a Pekin le mardi 1 decembre 2026 pour une visite officielle. Le president chinois Xi Jinping a declare le mercredi 2 decembre 2026, selon la chaine CCTV (ABC, 02/12/2026), que les deux dirigeants ont atteint des accords importants et des consensus sur les echanges.\n\nLe ministere chinois des Affaires etrangeres a indique le mercredi 2 decembre 2026 que le soutien de Pekin a la direction nord-coreenne demeure inchange (The Hindu, 02/12/2026). Kim Jong-un a qualifie les relations avec la Chine de premiere tache strategique le mercredi 2 decembre 2026 (The Hindu, 02/12/2026).\n\nCertaines analyses soulignent que cette visite intervient alors que des tensions persistent concernant les relations avec la Russie et les etats-Unis (The Straits Times, 02/12/2026).\n\nCertains elements manquent pour connaitre le detail exact des clauses de ces accords.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/china-corea-norte-alcanzan-acuerdos-importantes-historica-20261202075332-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/beijings-warm-welcome-for-kim-jong-un-belies-tensions-over-russia-and-trump"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-arrives-in-beijing-on-state-visit"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/kim-jong-un-arrive-en-chine-narguant-donald-trump-20261201"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/china-xi-jinping-empfaengt-kim-jong-un-zu-staatsbesuch-in-peking-a-87e98288-e4c5-40af-9993-c50a38fe1983"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6j9myvpx1xvo"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/asie-pacifique/20261202-xi-jinping-dit-%C3%AAtre-parvenu-%C3%A0-d-importants-accords-avec-kim-jong-un-lors-de-sa-visite-%C3%A0-p%C3%A9kin"
+    }
+   ],
+   "premiere_parution": "2026-11-30T00:00:00Z",
+   "suite_de": "2026-12-01-monde-001",
+   "mots": 180,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La population des Etats-Unis pourrait baisser en deux mille vingt-six",
+   "chapeau": "La population des Etats-Unis risque de diminuer cette année selon un rapport. Cette évolution fait suite aux mesures prises en matière d'immigration par le président Donald Trump.",
+   "corps": "Un rapport publié par la Brookings Institution indique que le nombre d'habitants aux Etats-Unis pourrait baisser en deux mille vingt-six. Le centre de réflexion américain s'appuie sur des chiffres officiels et des estimations pour avancer ces projections. Ce recul démographique découle de la politique menée par l'administration du président Donald Trump concernant l'entrée des étrangers.\n\nLe solde migratoire du pays pourrait accuser une baisse comprise entre trois cent quarante mille et huit cent quatre-vingt-dix mille personnes sur une période de douze mois, d'après les données rapportées par Le Monde le 2 décembre 2026 à 08:30. El País mentionne de son côté, dans un article publié le 2 décembre 2026 à 23:23, une immigration nette négative qui pourrait se poursuivre jusqu'en deux mille vingt-vingt-huit et réduire les résidents de sept cent mille personnes.\n\nLes sources ne précisent pas l'ensemble des données démographiques démographiques détaillées pour chaque Etat américain.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/02/la-population-des-etats-unis-pourrait-connaitre-un-recul-historique-en-2026-sous-l-effet-de-la-politique-migratoire-de-donald-trump_6817482_3210.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/migracion/2026-12-02/las-politicas-migratorias-de-trump-aceleraran-la-primera-caida-poblacional-en-la-historia-de-ee-uu-segun-un-estudio.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-population-poised-for-historic-decline-under-trumps-immigration-crackdown"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/populacao-dos-eua-deve-cair-pela-1a-vez-em-1-seculo-gracas-a-repressao-a-imigracao.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/pourquoi-la-population-des-etats-unis-risque-de-baisser-de-maniere-exceptionnelle-en-2026_8311353.html"
+    }
+   ],
+   "premiere_parution": "2026-12-01T11:00:00Z",
+   "suite_de": null,
+   "mots": 176,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Jensen Huang participe à une conférence Nvidia à Washington",
+   "chapeau": "Le dirigeant de l'entreprise Nvidia, Jensen Huang, est intervenu de manière imprévue lors d'un salon technologique à Washington le mercredi 2 décembre 2026. Cette apparition s'est déroulée pendant que le conseiller juridique principal de la société répondait à des questions au Capitole.",
+   "corps": "Jensen Huang a pris la parole lors de la conférence GTC le mercredi 2 décembre 2026, selon Bloomberg. Le dirigeant a participé à un débat sur la sécurité de l'intelligence artificielle, qui consiste à sécuriser les programmes informatiques intelligents, d'après Bloomberg du 2 décembre 2026. Son intervention a surpris le public réuni dans la capitale américaine, selon Al Jazeera le 3 décembre 2026.\n\nAu même moment, le principal avocat de l'entreprise subissait un interrogatoire de plusieurs heures mené par des parlementaires au Capitole le mercredi 2 décembre 2026, d'après Bloomberg. Les sources ne précisent pas les motifs exacts de cette audition parlementaire.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "zerohedge.com",
+     "url": "https://zerohedge.com/ai/jensen-huang-makes-surprise-appearance-nvidia-conference-teases-opportunity-unlike-any-time"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/nvidia-affaere-jensen-huang-ist-wieder-da-und-kaempft-mit-den-folgen-seiner-affaeren-a-08e560f9-58a2-48fb-b8d9-41d7461b7ce0"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-event-video"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-makes-surprise-appearance-at-nvidia-conference-in-dc"
+    }
+   ],
+   "premiere_parution": "2026-12-02T00:00:00Z",
+   "suite_de": null,
+   "mots": 144,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-006",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Chuck Schumer conserve la direction des democrates au Senat americain",
+   "chapeau": "Les senateurs democrates ont reconduit Chuck Schumer a leur tete a Washington le mardi 1 decembre 2026. Le senateur de New York a remporte le scrutin interne face a son rilal Chris Van Hollen.",
+   "corps": "Les senateurs democrates ont choisi de maintenir Chuck Schumer a la direction de leur groupe au Senat americain le mardi 1 decembre 2026 a Washington. Les membres du parti ont ainsi ecarte la candidature de Chris Van Hollen. Selon Folha de S.Paulo du 1 decembre 2026 a 22h34, le vote s est solde par 38 voix pour le vainqueur contre 12 pour son adversaire.\n\nCette election interne met en evidence des divisions au sein du Parti democrate. La candidature de Chris Van Hollen portait des appels au changement et a une ligne plus offensive face a Donald Trump, d apres Bloomberg du 1 decembre 2026 a 19h49. Chuck Schumer dirige les democrates au Senat depuis une decennie.\n\nLe nombre exact de votants varie selon les developpements journalistiques de certains medias sans toutefois contredire le resultat principal du scrutin.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/schumer-e-reeleito-lider-dos-democratas-no-senado-dos-eua-apesar-de-pressao-por-renovacao.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-01/schumer-reelected-senate-democratic-leader-beating-progressive"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-01/los-democratas-del-senado-reeligen-a-chuck-schumer-como-su-lider-en-el-nuevo-congreso.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/au-sommet-du-parti-democrate-le-senateur-chuck-schumer-resiste-a-l-assaut-des-progressistes-20261201"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-chuck-schumer-r%C3%A9%C3%A9lu-chef-des-s%C3%A9nateurs-d%C3%A9mocrates-malgr%C3%A9-les-divisions-internes"
+    }
+   ],
+   "premiere_parution": "2026-12-01T00:15:00Z",
+   "suite_de": "2026-12-01-monde-005",
+   "mots": 173,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-007",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Quatorze coureurs français libérés au Chili après une intrusion sur un site",
+   "chapeau": "Quatorze sportifs français ont été remis en liberté le mercredi 2 décembre 2026 au Chili après avoir pénétré sans autorisation dans le désert d'Atacama. La justice chilienne leur ordonne de verser une amende et de quitter le territoire.",
+   "corps": "Un tribunal chilien a ordonné la libération de quatorze coureurs français le mercredi 2 décembre 2026, selon les informations de Reuters et de plusieurs médias français. Les athlètes avaient été arrêtés pour avoir pénétré sur une colline sacrée du désert d'Atacama, où se trouve le Géant de Tarapacá, un géoglyphe précolombien de quatre-vingt-six mètres de haut, qui est une figure géométrique tracée sur le sol.\n\nLe ministre de la culture chilien a annoncé le mardi 1er décembre 2026 qu'une inspection du site avait révélé des traces de passage humain dans des zones interdites. Selon franceinfo du 2 décembre 2026, les sportifs tournaient une publicité sur place.\n\nLe juge a assorti la remise en liberté de conditions. Les quatorze Français doivent présenter des excuses publiques, selon franceinfo du 2 décembre 2026. Ils ont admis leur erreur, d'après L'Équipe du 2 décembre 2026. Ils ont l'interdiction de revenir dans le pays pendant trois ans, rapporte Reuters le 2 décembre 2026.\n\n## Ce que disent les sources\n\nLes sources divergent concernant le montant exact de la pénalité financière et la devise mentionnée. Reuters indique le 2 décembre 2026 une somme de cinquante millions de pesos, soit quarante-huit mille cinq cent soixante dollars américains. Franceinfo mentionne le même jour la somme de cinquante millions de pesos, soit environ quarante-cinq mille euros. Libération évoque pour sa part le 2 décembre 2026 un versement d'environ cinq cent soixante-cinq mille euros au Service national du patrimoine.\n\nCertains détails sur le tournage publicitaire manquent dans plusieurs sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/justice/les-14-sportifs-francais-qui-avaient-ete-arretes-au-chili-apres-etre-entres-illegalement-sur-un-site-archeologique-ont-ete-liberes_8311260.html"
+    },
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Tous-sports/Actualites/-ils-ont-admis-leur-erreur-les-14-traileurs-francais-arretes-au-chili-ont-ete-liberes/1747986"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/chili-le-site-profane-par-des-sportifs-francais-a-ete-altere-selon-le-ministre-de-la-culture-20261202_FOTUIURFCJDSFFHTADGXTNSVYM"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/francais-arretes-au-chili-qu-est-ce-que-le-geant-de-tarapaca-20261130"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqkg7dpwe4dgo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/chile-fines-french-runners-over-damage-to-ancient-hillside-site"
+    }
+   ],
+   "premiere_parution": "2026-11-30T06:32:22Z",
+   "suite_de": null,
+   "mots": 286,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Arrestation de l'ancienne première dame du Paraguay pour blanchiment d'argent",
+   "chapeau": "La police paraguayenne a arrêté l'ancienne première dame Leticia Ocampos mardi 1er décembre 2026 à Asuncion. Cette interpellation intervient dans le cadre d'une enquête sur la faillite de la banque Ueno.",
+   "corps": "Les procureurs paraguayens ont inculpé Leticia Ocampos mercredi 2 décembre 2026, selon The Straits Times du 2 décembre 2026. Elle fait face à des accusations d'enrichissement illicite en tant que complice et de blanchiment d'argent comme coauteur. Son époux, l'ancien président Santiago Peña, avait déjà été destitué et incarcéré à la suite de cette crise financière. Ueno Bank, quatrième établissement du pays et principale société émettrice de cartes de crédit, s'était effondrée après avoir été jugée insolvable par la banque centrale, selon ABC du 2 décembre 2026. L'institution détenait des centaines de millions de dollars de fonds publics, incluant des économies de retraite, d'après The Hindu du 2 décembre 2026. La chute de cette banque numérique a provoqué une crise politique majeure au Paraguay, entraînant de nombreuses arrestations, des saisies de biens et des gels de comptes depuis le mois de novembre 2026, rapporte ABC le 2 décembre 2026. Al Jazeera indique le 2 décembre 2026 que les procureurs accusent le couple d'avoir détourné 350 000 dollars pour l'achat d'une résidence secondaire.\n\n## Ce que disent les sources\n\nBBC News rapporte le 2 décembre 2026 que Leticia Ocampos nie toute implication dans le rôle de coauteur de la faillite bancaire. Les autres sources ne mentionnent pas cette déclaration de défense.\n\nCertains détails sur la chronologie exacte des transactions financières manquent dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/world/americas/paraguay-orders-arrest-former-first-lady-leticia-ocampos-money-laundering-probe-2026-12-01"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/esposa-de-ex-presidente-do-paraguai-e-detida-por-suposta-lavagem-de-dinheiro.shtml"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/en/international-news/20261201-paraguayan-former-first-lady-held-over-banking-scandal"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/paraguay-arrests-former-first-lady-in-probe-of-bank-collapse-that-toppled-her-husband/article71766954.ece"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/detenida-primera-dama-paraguay-escandalo-ueno-bank-20261202105048-nt.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/paraguay-ex-first-lady-charged-with-illicit-enrichment-money-laundering"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c62058qv7nx9o"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme"
+    }
+   ],
+   "premiere_parution": "2026-12-01T12:00:00Z",
+   "suite_de": null,
+   "mots": 254,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-009",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Naufrage d une embarcation de migrants au large de la Mauritanie",
+   "chapeau": "Une embarcation transportant des migrants a fait naufrage au large de la Mauritanie le 1er décembre 2026. Le navire était parti du Sénégal vers l Espagne.",
+   "corps": "Un bateau transportant des migrants a chaviré près des côtes mauritaniennes. Selon Al Jazeera le 1er décembre 2026 à 17:41, plus de 100 personnes sont mortes.\n\nDeutsche Welle indique le 1er décembre 2026 à 19:52 qu environ 300 personnes se trouvaient à bord. The Hindu rapporte le 1er décembre 2026 à 23:24 que la migration irrégulière depuis le Sénégal augmente en raison d une crise économique, d un chômage élevé des jeunes et de la diminution des stocks de poissons.\n\n## Ce que disent les sources\n\nAl Jazeera avance un bilan de plus de 100 morts le 1er décembre 2026 à 17:41, tout comme The Straits Times à la même date. La BBC mentionne plus de 220 morts le 1er décembre 2026 à 21:24. El País évoque 224 morts le 2 décembre 2026 à 15:48. L Organisation internationale pour les migrations craint plus de 100 morts selon l AFP du 2 décembre 2026 à 16:00.\n\nCertaines informations précises sur le nombre exact de passagers manquent.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/over-100-dead-in-sinking-of-migrant-boat-off-mauritanias-coast-sources-say"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/spain/2026-12-02/senegal-fears-224-dead-after-migrant-boat-bound-for-spains-canary-islands-sinks.html"
+    },
+    {
+     "nom": "AFP",
+     "url": "https://afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
+    }
+   ],
+   "premiere_parution": "2026-12-01T13:41:44Z",
+   "suite_de": null,
+   "mots": 197,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Gadi Eisenkot négocie avec les ultraorthodoxes pour former un gouvernement israélien",
+   "chapeau": "Le centriste Gadi Eisenkot tente d'élargir sa coalition gouvernementale en Israël avant l'expiration de son délai dimanche. Il cherche à obtenir le soutien de partis ultraorthodoxes pour succéder au Premier ministre Benjamin Netanyahu.",
+   "corps": "Gadi Eisenkot a officialisé un accord de coalition avec le parti Beyachad le 1er décembre 2026, marquant une étape vers la fin de l'ère Netanyahu. Le bloc constitué par le responsable centriste ne totalise actuellement que 48 sièges sur les 120 que compte la Knesset, le parlement israélien. Pour atteindre une majorité, le futur Premier ministre potentiel doit impérativement trouver des alliés supplémentaires.\n\nLes discussions se concentrent désormais sur le parti Judaïsme unifié de la Torah. Le dirigeant centriste mène des pourparlers avec cette formation politique pour intégrer ses élus à sa coalition. Cette alliance potentielle se heurte à un obstacle majeur : les exigences de ce parti concernant l'exemption du service militaire pour les ultraorthodoxes. Ces demandes entrent en conflit direct avec les contraintes juridiques imposées par la Cour suprême israélienne.\n\nLe délai imparti à Gadi Eisenkot pour présenter son gouvernement expire ce dimanche 6 décembre 2026. L'ancien chef d'état-major a exprimé son souhait de ne pas solliciter de prolongation, bien que la législation israélienne autorise une extension de deux semaines. De son côté, Benjamin Netanyahu multiplie les manœuvres pour empêcher la formation de ce nouvel exécutif, selon les informations rapportées par ABC le 2 décembre 2026.\n\n## Ce que disent les sources\n\nLes sources divergent sur la composition exacte de la future coalition. El País (01/12/2026) évoque un gouvernement minoritaire soutenu par une formation ultraorthodoxe et au moins une formation arabe. Le Corriere della Sera (01/12/2026) mentionne des hypothèses de répartition ministérielle, citant Lieberman à la Défense et Lapid aux Affaires étrangères.\n\nLa composition finale du gouvernement et l'identité précise des partis qui accepteront de rejoindre la coalition restent inconnues à ce jour.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_01/eisenkot-formazione-governo-firmato-accordo-bennett-trump-chiama-con-iran-piu-duro-netanyahu-25d32487-6c6c-4e5a-8209-be17baf71xlk.shtml"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eisenkot-alcanza-acuerdo-coalicion-bennett-lapid-gobernar-20261201140217-nt.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/en-israel-la-question-du-service-militaire-des-ultraorthodoxes-complique-la-quete-de-majorite-deisenkot-20261202_AAT5J3W2VREQBD62GMYQRICQSA"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/questions-directes/20261202-isra%C3%ABl-vers-la-fin-de-l-%C3%A8re-netanyahu"
+    }
+   ],
+   "premiere_parution": "2026-12-01T16:31:00Z",
+   "suite_de": "2026-12-01-monde-006",
+   "mots": 310,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Les autorités du comté d'Orange retirent le nom de John Wayne de l'aéroport",
+   "chapeau": "Les responsables du comté d'Orange, en Californie, ont voté mardi 1er décembre 2026 en faveur du changement de nom de l'aéroport John Wayne. Cette décision fait suite à des critiques concernant les propos tenus par l'acteur décédé par le passé.",
+   "corps": "Le conseil des superviseurs du comté d'Orange a acté le retrait du nom de l'acteur de l'infrastructure aéroportuaire. L'aéroport sera désormais désigné sous le nom d'Aéroport du comté d'Orange. Ce vote intervient après un débat public ayant suscité des milliers de commentaires, selon ABC (02/12/2026).\n\nLe président des États-Unis, Donald Trump, a exprimé son opposition à cette mesure. Il a qualifié le vote des responsables locaux d'injuste, d'après la BBC (02/12/2026). Le chef de l'État a également affirmé que le gouvernement fédéral s'opposait totalement à ce changement de dénomination, selon The Straits Times (02/12/2026).\n\n## Ce que disent les sources\n\nABC (02/12/2026) justifie le changement de nom par les opinions qualifiées de suprémacistes blanches, anti-LGBT et anti-indigènes de l'acteur. La BBC (02/12/2026) mentionne pour sa part des remarques racistes passées tenues par la vedette de cinéma.\n\nCertains détails sur le processus de mise en œuvre du changement de nom et sur la date effective de ce changement ne sont pas précisés dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/california-renombrara-aeropuerto-john-wayne-declaraciones-supremacistas-20261202121245-nt.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqe85ngn8g7mo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-government-100-against-renaming-john-wayne-airport-in-california-says-trump"
+    }
+   ],
+   "premiere_parution": "2026-12-02T11:12:46Z",
+   "suite_de": null,
+   "mots": 213,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-monde-012",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le pape Léon XIV condamne des attaques contre des églises en Cisjordanie",
+   "chapeau": "Le pape Léon XIV a dénoncé des actes racistes et antichrétiens visant des lieux de culte en Cisjordanie. Ces violences, attribuées à des colons israéliens, ont eu lieu dans la nuit du 30 novembre au 1er décembre 2026.",
+   "corps": "Le souverain pontife a qualifié de racistes et d'antichrétiennes les récentes attaques perpétrées contre des sanctuaires chrétiens dans le territoire palestinien. Il a exprimé sa proximité avec les communautés chrétiennes locales et a appelé à garantir leur droit à vivre dignement sur leurs terres.\n\nLes faits se sont déroulés durant la nuit du lundi 30 novembre au mardi 1er décembre 2026. Des assaillants ont incendié une église ainsi que le véhicule d'un prêtre. Ils ont également tenté de mettre le feu à un second lieu de culte catholique et ont vandalisé un monastère, selon les informations rapportées par Franceinfo le 2 décembre 2026.\n\nLe patriarche Pizzaballa a qualifié ces événements de terrorisme, d'après le Corriere della Sera du 2 décembre 2026. Parallèlement, le gouvernement israélien a procédé au démantèlement de plusieurs implantations de colons, comme l'indique El País le 2 décembre 2026.\n\n## Ce que disent les sources\n\nLes sources divergent sur la nature des lieux visés. ABC (2 décembre 2026) mentionne l'attaque de trois églises, dont deux catholiques et une orthodoxe, tandis que Le Monde (2 décembre 2026) et Franceinfo (2 décembre 2026) évoquent l'incendie d'une église, une tentative d'incendie sur un autre lieu de culte catholique et le vandalisme d'un monastère.\n\nLe nombre exact de personnes impliquées dans ces attaques n'est pas précisé dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://roma.corriere.it/notizie/vaticano-news/26_dicembre_02/leone-xiv-sugli-attentati-alle-chiese-in-cisgiordania-attacchi-di-matrice-razzista-e-anticristiana-8239d817-4468-4117-9780-7de6a17e1xlk.shtml"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-condena-ataques-de-colonos-de-israel-contra-igrejas-na-cisjordania-e-diz-que-acoes-sao-racistas.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/leon-xiv-condena-racistas-anticristianos-ataques-colonos-20261202143350-nt.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/eglises-attaquees-en-cisjordanie-le-pape-denonce-des-actes-a-caractere-raciste-et-antichretien-20261202"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html"
+    }
+   ],
+   "premiere_parution": "2026-12-02T11:05:44Z",
+   "suite_de": null,
+   "mots": 256,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-france-001",
+   "rubrique": "france",
+   "format": "standard",
+   "titre": "La cour d'appel confirme la condamnation de Nicolas Sarkozy dans l'affaire libyenne",
+   "chapeau": "La cour d'appel de Paris a confirmé lundi 30 novembre 2026 la condamnation de l'ancien président Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs. Cette décision s'accompagne de sanctions financières et d'une privation des droits civiques pour l'ancien chef de l'État.",
+   "corps": "L'ancien président Nicolas Sarkozy a été condamné en appel lundi 30 novembre 2026 à cinq ans de prison ferme pour association de malfaiteurs dans le dossier du financement libyen de sa campagne électorale de 2007. Il échappe à une incarcération immédiate grâce à un pourvoi en cassation (Libération, 01/12/2026). Cette condamnation confirme la peine prononcée en première instance en septembre 2025 (El País, 30/11/2026).\n\nLa cour d'appel de Paris a rendu son arrêt le 30 novembre 2026 (Libération, 01/12/2026). Les juges ont examiné les soupçons de financement illégal de la campagne présidentielle de 2007 par le régime libyen de Mouammar Kadhafi (Folha de S.Paulo, 30/11/2026). La cour a prononcé une relaxe pour le chef de corruption, en invoquant l'immunité présidentielle de l'ancien chef de l'État (NRC, 30/11/2026 ; La Croix, 01/12/2026).\n\nL'ancien président doit s'acquitter d'une amende de 100 000 euros (Libération, 01/12/2026). La cour a également condamné Nicolas Sarkozy, Claude Guéant et Brice Hortefeux à verser 5 millions d'euros à l'État libyen (franceinfo, 01/12/2026). Les juges ont estimé que le régime libyen succédant à Mouammar Kadhafi était en droit de demander des comptes (franceinfo, 01/12/2026). Les condamnés doivent indemniser les proches des victimes de l'attentat du DC-10 à hauteur de 7 000 euros par personne (franceinfo, 01/12/2026).\n\nLa condamnation entraîne une privation des droits civiques pour Nicolas Sarkozy (RFI, 02/12/2026). Il ne pourra pas voter pendant cinq ans (RFI, 02/12/2026). Cette mesure s'applique immédiatement, malgré le pourvoi en cassation déposé par ses avocats (RFI, 02/12/2026). Le Figaro indique que la cour a infligé des pénalités civiles tout en écartant la condamnation pénale pour corruption (Le Figaro, 01/12/2026). L'arrêt de la cour d'appel de Paris compte 578 pages (La Croix, 01/12/2026). Il manque des précisions sur le contenu détaillé des arguments juridiques contenus dans les 578 pages de l'arrêt.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/tribunal-apelacion-paris-declara-culpable-conspiracion-criminal-20261130140937-nt.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_novembre_30/francia-ex-presidente-sarkozy-condannato-appello-fondi-libia-no-carcere-5a3165b3-84ab-4967-b03b-40b6203d7xlk.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/nicolas-sarkozy-frankreich-berufungsgericht-spricht-altpraesident-schuldig-a-fb33eaf4-2d21-4b09-b33f-aee49b8a97a5"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/11/30/oud-president-nicolas-sarkozy-veroordeeld-tot-vijf-jaar-onvoorwaardelijke-gevangenisstraf-wegens-criminele-samenwerking-a4942586"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html"
+    }
+   ],
+   "premiere_parution": "2026-11-30T00:09:04Z",
+   "suite_de": "2026-12-01-france-001",
+   "mots": 374,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Marine Tondelier et Jean-Luc Mélenchon scellent leur accord pour 2027",
+   "chapeau": "Marine Tondelier, secrétaire nationale des Écologistes, a officialisé un accord de coalition avec La France insoumise pour la présidentielle de 2027. Ce texte prévoit le soutien du parti écologiste à la candidature de Jean-Luc Mélenchon.",
+   "corps": "L'accord, annoncé le 30 novembre 2026, comprend des modifications sur les positions internationales (Source 7). Jean-Luc Mélenchon a affirmé le 1er décembre 2026 être personnellement engagé par le texte (Source 7, 12). Marine Tondelier a déclaré le 2 décembre 2026 souscrire à chaque terme de l'accord, concernant l'Otan, l'Ukraine et l'Europe (Source 10).\n\nCette alliance provoque des réactions opposées. Jean-Luc Mélenchon a salué le ralliement (Source 2). Yannick Jadot et Raphaël Glucksmann ont exprimé leur désaccord (Source 2). Sacha Houlié, porte-parole de Raphaël Glucksmann, a qualifié l'alliance de déshonorante le 1er décembre 2026 (Source 3). Il a reproché aux écologistes un renoncement sur la construction européenne (Source 3).\n\nMarine Tondelier a critiqué Yannick Jadot le 1er décembre 2026 (Source 5). Elle a justifié ce choix, bien qu'elle ait par le passé exprimé des désaccords avec le candidat insoumis (Source 4, 11).\n\nLe contenu détaillé du texte de l'accord n'est pas précisé dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/podcasts/invit%C3%A9-politique/20261201-coalition-%C3%A9cologistes-lfi-une-alliance-d%C3%A9shonorante-pour-les-%C3%A9cologistes-fustige-sacha-houli%C3%A9"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/podcast/playbook-paris-podcast/tondelier-se-range-derriere-melenchon"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-des-ecologistes-adoube-la-methode-jean-luc-melenchon_8287394.html"
+    }
+   ],
+   "premiere_parution": "2026-11-30T20:12:07Z",
+   "suite_de": "2026-12-01-france-004",
+   "mots": 189,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-france-003",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Robert Ménard fait appel de sa condamnation pour refus de mariage",
+   "chapeau": "Le maire de Béziers, Robert Ménard, a annoncé faire appel de sa condamnation prononcée le 1er décembre 2026 par le tribunal correctionnel de Montpellier. L'élu conteste la peine de 10 000 euros d'amende et d'un an d'inéligibilité reçue pour avoir refusé d'unir un ressortissant algérien sous obligation de quitter le territoire.",
+   "corps": "Le tribunal avait sanctionné l'édile mardi 1er décembre 2026 pour avoir bloqué le mariage d'un homme faisant l'objet d'une OQTF, une mesure administrative ordonnant le départ du pays.\n\nL'appel déposé par Robert Ménard suspend l'inéligibilité décidée par les juges. L'élu a réaffirmé sa position, déclarant qu'il agirait de la même manière s'il devait renouveler ce choix.\n\nPlusieurs personnalités politiques, dont Bruno Retailleau, David Lisnard et Gérard Larcher, ont exprimé leur soutien à l'édile. Le président du Sénat, Gérard Larcher, a plaidé pour une modification législative visant à proscrire les unions matrimoniales lorsqu'un conjoint est sans titre de séjour valide. La date de l'audience en appel n'est pas précisée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/actualite-france/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf-20261201"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/robert-menard/robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8309619.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/societe/refus-de-mariage-a-beziers-robert-menard-condamne-a-une-amende-et-un-an-d-ineligibilite-20261201"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/robert-menard-condamne-a-10-000-euros-damende-et-un-an-dineligibilite-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf-20261201_EGWXFTN4I5AJ5CCOQYXEYXXYJU"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261201-france-le-maire-de-b%C3%A9ziers-robert-m%C3%A9nard-condamn%C3%A9-pour-avoir-refus%C3%A9-de-marier-une-personne-sous-oqtf"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-02/la-justicia-francesa-condena-a-un-ano-de-inhabilitacion-a-un-alcalde-por-negarse-a-casar-a-un-argelino-en-situacion-irregular.html"
+    }
+   ],
+   "premiere_parution": "2026-12-01T13:01:30Z",
+   "suite_de": "2026-12-01-france-005",
+   "mots": 159,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-france-004",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "David Lisnard devance Édouard Philippe dans les intentions de vote présidentielles",
+   "chapeau": "Le maire de Cannes David Lisnard progresse dans les sondages pour l'élection présidentielle de 2027. Il dépasse désormais Édouard Philippe dans les intentions de vote selon plusieurs études publiées début décembre 2026.",
+   "corps": "Le maire de Cannes David Lisnard progresse dans les intentions de vote pour l'élection présidentielle de 2027, modifiant la stratégie des partis de droite et d'extrême droite fin novembre 2026.\n\nUn sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publié le 2 décembre 2026, place David Lisnard au second tour de scrutin s'il devient l'unique candidat de la droite et du centre. Dans ce scénario, il recueillerait 47 % des voix contre 53 % pour Marine Le Pen (source : Le Figaro, 02/12/2026). Une autre étude de Cluster 17 pour Politico, parue le 30 novembre 2026, indique également que le maire de Cannes surpasse Édouard Philippe dans les intentions de vote.\n\nAu sein du parti Horizons, le porte-parole Arnaud Péricard qualifie la situation de moment de fragilité (source : RFI, 02/12/2026). La vice-présidente du parti, Christelle Morançais, demande à Édouard Philippe de réévaluer sa position (source : franceinfo, 02/12/2026). Le Figaro rapporte le 2 décembre 2026 que le score de David Lisnard a progressé de 17 points en deux mois.\n\nLes sources ne précisent pas la date exacte du scrutin présidentiel de 2027.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/un-premier-sondage-donne-david-lisnard-au-second-tour-de-l-election-presidentielle-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_8310714.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/podcasts/invit%C3%A9-politique/20261202-campagne-d-%C3%A9douard-philippe-juste-un-moment-de-fragilit%C3%A9-relativise-arnaud-p%C3%A9ricard-porte-parole-d-horizons"
+    }
+   ],
+   "premiere_parution": "2026-11-30T04:40:08Z",
+   "suite_de": "2026-11-30-france-001",
+   "mots": 217,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-france-005",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Emmanuel Macron évoque une possible candidature présidentielle après son mandat actuel",
+   "chapeau": "Le président de la République Emmanuel Macron a abordé la perspective d'une nouvelle candidature à l'élection présidentielle lors d'entretiens récents. Ces déclarations interviennent alors que la Constitution interdit au chef de l'État d'exercer trois mandats consécutifs.",
+   "corps": "Dans une interview accordée au magazine Time publiée le mercredi 2 décembre 2026, Emmanuel Macron a affirmé qu'il aurait probablement battu Marine Le Pen s'il avait pu se présenter à l'élection de 2027. Le président français a ajouté qu'il aurait envisagé de briguer un nouveau mandat afin de poursuivre son action politique, s'il en avait eu la possibilité légale.\n\nPar ailleurs, le chef de l'État n'a pas exclu l'idée de se représenter à une élection présidentielle à partir de 2032. Lors d'un échange avec le média Politico le mardi 1er décembre 2026, il a toutefois précisé qu'il était trop tôt pour déterminer s'il constituerait la personne adéquate au moment opportun.\n\n## Ce que disent les sources\n\nLe Monde et Libération rapportent que le président n'écarte pas une candidature pour 2032. Le Figaro et Franceinfo soulignent ses propos sur sa capacité supposée à battre Marine Le Pen en 2027, une hypothèse qui suscite des réactions au sein de sa propre majorité selon Franceinfo.\n\nCertains détails sur les réactions précises des membres de la majorité présidentielle manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/emmanuel-macron-ne-ferme-pas-la-porte-a-un-retour-a-lelysee-20261202_HRLZWDV33ZALNL2KIPNBQLCNMI"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-second-tour-edouard-philippe-teddy-riner-20261202"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html"
+    }
+   ],
+   "premiere_parution": "2026-12-02T05:00:12Z",
+   "suite_de": null,
+   "mots": 214,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-france-006",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Les candidats de la droite et du centre échouent à s'accorder",
+   "chapeau": "Gabriel Attal, Bruno Retailleau, David Lisnard et Édouard Philippe ont participé à un dîner organisé par Gérard Larcher lundi 30 novembre 2026 au Palais du Luxembourg. Les quatre prétendants à l'élection présidentielle n'ont pas trouvé de méthode commune pour désigner un candidat unique.",
+   "corps": "Le président du Sénat a réuni les quatre candidats pour tenter de définir un mode de départage. À l'issue de cette rencontre, Gérard Larcher a constaté que les divergences persistaient, notamment sur l'organisation d'une primaire. Il a reconnu, le 2 décembre 2026, que cette option ne faisait pas l'unanimité parmi les participants. Le président du Sénat a toutefois évoqué la possibilité d'organiser des débats pour désigner un candidat commun.\n\nPar ailleurs, le Rassemblement national a annoncé saisir la justice, accusant Gérard Larcher de détournement de moyens publics pour l'organisation de ce dîner. Le président du Sénat a affirmé, le 2 décembre 2026, avoir financé le repas avec ses fonds personnels.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/un-diner-autour-de-gerard-larcher-pourra-t-il-departager-les-candidats-de-la-droite_8307063.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/elections/primaire-a-droite-arrives-au-fromage-cest-toujours-le-blocage-20261201_BB7ZCBCR55ETJIDTXB3QD6AKSU"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/je-n-ai-pas-apprecie-apres-la-tribune-en-soutien-a-lisnard-retailleau-rappelle-aux-deputes-lr-l-importance-de-la-fidelite-en-politique-20261201"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-l-impossible-compromis-entre-les-candidats-de-la-droite-et-du-centre"
+    }
+   ],
+   "premiere_parution": "2026-11-30T08:11:15Z",
+   "suite_de": "2026-12-01-france-006",
+   "mots": 153,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Nouvelles frappes russes contre des infrastructures ukrainiennes à Kharkiv",
+   "chapeau": "Une attaque russe a touché une gare routière à Kharkiv le 2 décembre 2026, faisant six morts. Cette offensive intervient au lendemain d'une autre série de bombardements à Kiev.",
+   "corps": "Une frappe de missile de croisière russe a touché une gare routière à Kharkiv le 2 décembre 2026. Selon les autorités locales citées par Reuters le 2 décembre 2026, cette attaque a fait six morts et treize blessés. Deutsche Welle a également rapporté le 2 décembre 2026 un bilan de six morts et douze blessés. The Hindu a confirmé ce bilan de six morts le 2 décembre 2026 d'après les responsables ukrainiens.\n\nLa ville de Tchernihiv a subi une coupure totale d'électricité après une frappe russe visant une infrastructure énergétique, selon franceinfo le 2 décembre 2026. L'épisode précédent avait fait au moins cinq morts à Kiev le 1 décembre 2026 lors d'une attaque russe sur les infrastructures de transport.\n\n## Ce que disent les sources\n\nConcernant le nombre de blessés lors de l'attaque de Kharkiv, Reuters indique le 2 décembre 2026 que treize personnes ont été blessées, tandis que Deutsche Welle mentionne le 2 décembre 2026 un total de douze blessés.\n\nIl manque des précisions sur l'identité de l'ensemble des victimes.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-sur-une-gare-routiere-a-kharkiv-dans-l-est-de-l-ukraine-fait-au-moins-six-morts-selon-les-autorites-locales_8310813.html"
+    },
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-several-killed-at-kharkiv-bus-station-after-russian-strike/a-80116890?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-01/russia-launches-daytime-missile-attack-with-kyiv-bridges-at-risk"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+    },
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"
+    }
+   ],
+   "premiere_parution": "2026-12-01T08:27:31Z",
+   "suite_de": "2026-12-01-geopolitique-001",
+   "mots": 199,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "La Cour supreme des Etats-Unis examine les interdictions d'armes semi-automatiques",
+   "chapeau": "La Cour supreme examine mercredi 2 decembre 2026 la legalite des interdictions de fusils semi-automatiques de type AR-15. Les juges debattent de la conformite de ces mesures locales avec le Second Amendement de la Constitution.",
+   "corps": "La Cour supreme des Etats-Unis entend des arguments concernant le pouvoir des Etats de reglementer les armes semi-automatiques selon NPR le 30 novembre 2026. L'affaire concerne des interdictions en vigueur dans le comte de Cook dans l'Illinois et dans l'Etat du Connecticut d'apres The Hindu le 2 decembre 2026. Douze Etats pourraient subir des consequences selon weau.com le 2 decembre 2026. La juridiction compte une majorite de six juges conservateurs contre trois d'apres The Straits Times le 2 decembre 2026.\n\n## Ce que disent les sources\n\nCertaines sources indiquent que la juridiction semble divisee sur la question de savoir si les interdictions violent le Second Amendement d'apres wusa9.com le 2 decembre 2026 et Financial Times le 3 decembre 2026. D'autres sources rapportent que les membres conservateurs de l'institution montrent du scepticisme envers ces interdictions d'apres The Straits Times le 2 decembre 2026.\n\nCertains elements manquent pour connaitre la decision finale de la Cour.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
+    },
+    {
+     "nom": "wusa9.com",
+     "url": "https://wusa9.com/article/news/nation-world/supreme-court-appears-split-on-assault-weapons-bans/507-bbd7fcd3-67d5-434e-ad8d-682fd9045cc6"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-supreme-court-to-hear-challenge-to-ar-15-bans/article71767895.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/newsletters/2026-12-02/supreme-court-case-on-state-ar-15-bans-reopens-emotional-gun-debate"
+    },
+    {
+     "nom": "weau.com",
+     "url": "https://weau.com/2026/12/02/dozen-states-could-be-affected-by-this-supreme-court-gun-case"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-supreme-court-conservatives-sceptical-of-bans-on-assault-rifles"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1"
+    }
+   ],
+   "premiere_parution": "2026-11-30T13:38:52Z",
+   "suite_de": null,
+   "mots": 189,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Des attaques russes de drones tuent des personnes et touchent l'ambassade d'allemagne",
+   "chapeau": "Des frappes russes ont atteint plusieurs villes ukrainiennes et endommagé l'ambassade d'Allemagne à Kiev les 2 et 3 décembre 2026. Ces attaques ont fait plusieurs dizaines de morts selon les bilans officiels.",
+   "corps": "Un bombardement de drones mené par la Russie a touché le centre de Kiev le 2 décembre 2026 et endommagé l'ambassade d'Allemagne. Le président ukrainien Volodymyr Zelenskyy a déclaré le 2 décembre 2026 que cette frappe avait tué au moins huit personnes dans la capitale. Le ministre allemand des Affaires étrangères Johann Wadephul a affirmé le 2 décembre 2026 que cette action ne découragerait pas son pays de soutenir l'Ukraine.\n\nParallèlement, une frappe russe a visé une gare routière à Kharkiv le 2 décembre 2026. Cette attaque a tué six personnes et blessé au moins treize autres selon un bilan publié le même jour. Les assauts nocturnes précédents avaient déjà tué au moins six personnes à Kharkiv selon l'annonce du président ukrainien le 2 décembre 2026.\n\nLe bilan total des attaques à travers le pays s'élève à 19 morts selon The Straits Times le 2 décembre 2026, à 25 morts selon les fonctionnaires cités par la BBC le 3 décembre 2026, et à 17 morts selon la même source. Le président ukrainien Volodymyr Zelenskyy a qualifié ces frappes de terreur le 3 décembre 2026.\n\n## Ce que disent les sources\n\nLe nombre total de victimes varie selon les médias. The Straits Times indique 19 morts le 2 décembre 2026. La BBC mentionne 25 morts le 3 décembre 2026 en se basant sur des fonctionnaires, tout en citant également un bilan de 17 morts.\n\nCertains éléments chiffrés manquent concernant l'ensemble des dégâts matériels précis causés à l'ambassade d'Allemagne.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-02/zelenskyy-visits-frontline-troops-as-moscow-targets-kyiv"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/at-least-17-dead-as-russia-pounds-ukraine-with-waves-of-drones"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/russian-strike-damages-german-embassy-kyiv"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cx7v2m90p87qo"
+    }
+   ],
+   "premiere_parution": "2026-12-02T15:14:00Z",
+   "suite_de": null,
+   "mots": 278,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "L'Estonie bloque physiquement ses points de passage frontaliers avec la Russie",
+   "chapeau": "Le gouvernement estonien a fermé ses cinq points de passage frontaliers avec la Russie le 1er décembre 2026. Cette mesure de sécurité fait suite à des soupçons de sabotage visant des entreprises de défense nationales.",
+   "corps": "Les autorités estoniennes ont déployé des blocs de béton et du fil barbelé pour sceller la frontière terrestre avec la Russie. Cette opération, débutée le mardi 1er décembre 2026, vise à empêcher tout passage, selon The Straits Times (01/12/2026). Le gouvernement justifie cette décision par la nécessité de contrer des tentatives de sabotage imputées aux services de renseignement russes, notamment contre une usine de drones près de Tallinn début novembre 2026, d'après France 24 (02/12/2026) et Associated Press (01/12/2026).\n\nCette fermeture complète, prévue pour une durée initiale de six mois, s'inscrit dans un contexte de tensions accrues entre les pays baltes et Moscou. Le passage de Narva, situé à environ 130 kilomètres de Saint-Pétersbourg, fait partie des points désormais inaccessibles, rapporte ABC (02/12/2026). Environ 700 000 personnes ont emprunté cette frontière au cours de l'année 2026, selon El País (01/12/2026).\n\n## Ce que disent les sources\n\nLe gouvernement estonien qualifie cette fermeture de mesure de protection asymétrique face à une guerre hybride, c'est-à-dire des actions déstabilisatrices non militaires, selon Al Jazeera (01/12/2026) et Libération (01/12/2026). Le porte-parole du Kremlin, Dmitri Peskov, qualifie cette décision de nouveau rideau de fer et annonce des mesures de riposte diplomatiques et politiques, d'après France 24 (02/12/2026).\n\nLa durée exacte des mesures de maintien de ces obstacles physiques n'est pas précisée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/l-estonie-ferme-sa-frontiere-avec-la-russie-en-reponse-a-une-succession-d-actes-hostiles-20261201"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/lestonie-ferme-sa-frontiere-avec-la-russie-sur-fond-de-tensions-croissantes-20261201_5FYAQEKHR5CDRHN4GBU673KBEE"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears"
+    },
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/01/les-premieres-images-de-la-frontiere-estonienne-fermee-face-a-la-russie_6817195_3210.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-01/estonia-sella-su-frontera-con-rusia-con-bloques-de-hormigon-y-alambradas-ante-el-temor-a-sabotajes.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/l-estonia-chiude-il-confine-terrestre-con-la-russia-il-video-racconto-dell-inviato/ce45f7fa-4377-4ba4-92df-5c82cbd3dxlk"
+    }
+   ],
+   "premiere_parution": "2026-11-29T23:31:25Z",
+   "suite_de": "2026-12-01-geopolitique-002",
+   "mots": 266,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-geopolitique-005",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Le Pentagone confirme un essai chinois d'arme spatiale en octobre",
+   "chapeau": "Le ministère américain de la Défense a confirmé mercredi 2 décembre qu'une arme spatiale chinoise a été testée en orbite fin octobre. Cette expérimentation suscite des inquiétudes à Washington concernant la sécurité nationale des États-Unis.",
+   "corps": "Le Pentagone a officialisé, le mercredi 2 décembre 2026, la réalisation d'un essai d'arme spatiale par la Chine. Selon des informations relayées par plusieurs médias, cet événement s'est déroulé à la fin du mois d'octobre 2026. Le ministère américain de la Défense a indiqué être au courant de cette opération.\n\nL'engin testé posséderait la capacité de frapper des satellites en orbite, selon Franceinfo (03/12/2026). Le test n'a pas généré de champ de débris, c'est-à-dire des fragments d'objets flottant dans l'espace, d'après The Hindu (02/12/2026).\n\nLe Pentagone qualifie cet essai de menace pour la sécurité nationale des États-Unis (France 24, 02/12/2026). Le président américain Donald Trump a rappelé que les États-Unis procèdent également à des tests d'armes dans l'espace (Deutsche Welle, 02/12/2026). Washington a d'ailleurs annoncé en septembre 2026 le déploiement de ses propres armes de contrôle spatial en orbite (Le Monde, 02/12/2026).\n\nLa Chine affirme, de son côté, rester attachée à une utilisation pacifique de l'espace extra-atmosphérique (Deutsche Welle, 02/12/2026).\n\nLes détails techniques précis sur la nature de l'arme utilisée lors de cet essai ne sont pas connus.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/china-tested-new-space-weapon-in-orbit-in-october-sources-say"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/asie-pacifique/20261202-le-pentagone-affirme-que-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqzjr0mk9g1do"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/la-chine-a-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-20261202"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261202-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace-selon-un-responsable-du-pentagone"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/pentagon-usa-werfen-china-test-von-neuer-waffe-im-weltraum-vor-a-466fe3e3-086f-4045-b288-cbd019ebf1f7"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-01T16:07:36Z",
+   "suite_de": null,
+   "mots": 225,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-economie-001",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Le patron de Nvidia défend sa gestion devant le Congrès américain",
+   "chapeau": "Le directeur général de Nvidia, Jensen Huang, a répondu aux questions de deux commissions parlementaires à Washington le 1 décembre 2026. Il a nié toute transmission d'informations confidentielles à une ressortissante étrangère soupçonnée d'espionnage.",
+   "corps": "Jensen Huang a comparu le 1 décembre 2026 devant le Congrès américain pour une audition de près de douze heures selon El País (02/12/2026 à 12:21). Le dirigeant a affirmé ne pas avoir fourni de données sensibles à Alice Huang, une femme d'affaires avec qui il a entretenu une liaison et qui fait l'objet de soupçons d'espionnage pour le gouvernement chinois, d'après le Financial Times (02/12/2026 à 04:40) et La Croix (02/12/2026 à 15:05).\n\nLes élus américains ont jugé ces explications insuffisantes. Plusieurs parlementaires ont qualifié le dirigeant de peu transparent et ont estimé qu'il avait manqué de vigilance face aux autorités de Pékin, selon France 24 (02/12/2026 à 13:07). Les membres des commissions ont également relevé des réponses évasives de la part du chef d'entreprise concernant ses obligations de déclaration de relations avec des ressortissants étrangers, d'après The Straits Times (02/12/2026 à 07:37).\n\n## Ce que disent les sources\n\nCertaines sources, comme La Croix (02/12/2026 à 15:05) et franceinfo (02/12/2026 à 19:18), indiquent que Jensen Huang a reconnu sous serment le détournement de puces électroniques vers la Chine. D'autres médias, tels que Le Monde (02/12/2026 à 08:33) et Libération (02/12/2026 à 14:35), soulignent qu'il a contesté avoir violé la réglementation américaine en matière d'exportation.\n\nCertains détails concernant les déclarations exactes faites à huis clos divergent selon les comptes rendus de presse.\n\nIl manque un rapport officiel complet de l'audition parlementaire pour corroborer l'intégralité des échanges tenus à huis clos.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-lawmakers-say-nvidias-huang-was-evasive-after-denying-sharing-secrets"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/ceo-da-nvidia-diz-ter-conhecido-amante-por-time-de-vendas-e-nao-convence-congresso-dos-eua.shtml"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cj5y12ge4rd3o"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-02/jensen-huangs-willful-blindness-us-congress-grills-nvidia-founder-for-more-than-11-hours.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261202-jensen-huang-jug%C3%A9-tr%C3%A8s-na%C3%AFf-et-peu-transparent-par-des-poids-lourds-du-congr%C3%A8s"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/affaire-nvidia-jenson-huang-se-defend-devant-les-representants-le-new-york-times-sort-des-informations-accablantes-20261202_GU6T3PYUGFAWFKDMHPTABTXUB4"
+    }
+   ],
+   "premiere_parution": "2026-11-30T07:00:00Z",
+   "suite_de": "2026-12-01-monde-002",
+   "mots": 300,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-03-economie-002",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Le célèbre investisseur américain Warren Buffett s éteint à quatre-vingt-seize ans",
+   "chapeau": "L homme d affaires américain Warren Buffett est décédé mardi 1er décembre 2026 à l âge de quatre-vingt-seize ans. Sa société Berkshire Hathaway a annoncé sa disparition sans préciser de cause.",
+   "corps": "La société Berkshire Hathaway a officialisé la mort de son dirigeant le mardi 2 décembre 2026 selon Bloomberg. L investisseur a dirigé un conglomérat dont la capitalisation atteint environ 1250 milliards de dollars selon Le Figaro le 2 décembre 2026.\n\nSa fortune personnelle est estimée entre 157,5 et 160 milliards de dollars selon Forbes le 2 décembre 2026 et Al Jazeera le même jour. L homme d affaires avait promis de distribuer plus de quatre-vingt-dix-neuf pour cent de son patrimoine à des fondations philanthropiques d ici 2034 par l intermédiaire de ses trois enfants selon Al Jazeera le 2 décembre 2026.\n\nCertaines informations sur le montant exact de la fortune diffèrent selon les publications financières.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/societes/performance-capitalisation-les-chiffres-vertigineux-du-conglomerat-berkshire-hathaway-veritable-mine-d-or-de-warren-buffett-20261202"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/02/wat-gebeurt-er-met-de-erfenis-van-warren-buffett-het-zal-nog-lastig-worden-zijn-miljarden-voor-2035-uit-te-geven-a4942854"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/finanza/26_dicembre_02/e-morto-warren-buffett-il-miliardario-filantropo-f17d5aeb-5ef3-4c13-9822-513957d63xlk.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6vg2r1k37k4o"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/warren-buffett-ist-tot-ein-macher-mit-herz-und-humor-a-69eb7358-3baf-4c77-abfc-6773d79e7499"
+    }
+   ],
+   "premiere_parution": "2026-12-01T23:16:53Z",
+   "suite_de": null,
+   "mots": 147,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-03-monde-001",
+  "2026-12-03-monde-002",
+  "2026-12-03-economie-001",
+  "2026-12-03-monde-003",
+  "2026-12-03-geopolitique-001",
+  "2026-12-03-geopolitique-002",
+  "2026-12-03-economie-002",
+  "2026-12-03-geopolitique-003"
+ ]
+}

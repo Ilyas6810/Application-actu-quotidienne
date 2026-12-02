@@ -1,6 +1,195 @@
 {
- "maj": "2026-12-01T16:14:52Z",
+ "maj": "2026-12-02T15:22:39Z",
  "alertes": [
+  {
+   "id": "2026-12-02-alerte-01",
+   "date": "2026-12-02",
+   "publiee_a": "2026-12-02T15:14:46Z",
+   "titre": "Le pape Léon XIV qualifie les attaques d'églises en Cisjordanie de racistes",
+   "texte": "Le pape Léon XIV a qualifié le mercredi 2 décembre 2026 de racistes et d'antichrétiennes les attaques contre des églises en Cisjordanie. Il a réagi le même jour après des incendies et des dégradations visant des lieux de culte chrétiens.",
+   "sources": [
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://roma.corriere.it/notizie/vaticano-news/26_dicembre_02/leone-xiv-sugli-attentati-alle-chiese-in-cisgiordania-attacchi-di-matrice-razzista-e-anticristiana-8239d817-4468-4117-9780-7de6a17e1xlk.shtml"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-condena-ataques-de-colonos-de-israel-contra-igrejas-na-cisjordania-e-diz-que-acoes-sao-racistas.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/leon-xiv-condena-racistas-anticristianos-ataques-colonos-20261202143350-nt.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/eglises-attaquees-en-cisjordanie-le-pape-denonce-des-actes-a-caractere-raciste-et-antichretien-20261202"
+    }
+   ],
+   "cluster": "0edd696272d56318",
+   "urls": [
+    "https://abc.es/internacional/leon-xiv-condena-racistas-anticristianos-ataques-colonos-20261202143350-nt.html",
+    "https://aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches",
+    "https://dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html",
+    "https://france24.com/fr/moyen-orient/20261202-en-direct-moyen-orient-yemen-houthis-frappes-arabie-saoudite-iran-liban",
+    "https://franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html",
+    "https://la-croix.com/international/eglises-attaquees-en-cisjordanie-le-pape-denonce-des-actes-a-caractere-raciste-et-antichretien-20261202",
+    "https://lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
+    "https://roma.corriere.it/notizie/vaticano-news/26_dicembre_02/leone-xiv-sugli-attentati-alle-chiese-in-cisgiordania-attacchi-di-matrice-razzista-e-anticristiana-8239d817-4468-4117-9780-7de6a17e1xlk.shtml",
+    "https://straitstimes.com/world/europe/pope-leo-decries-racist-attacks-on-palestinian-churches",
+    "https://thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+    "https://www1.folha.uol.com.br/mundo/2026/12/papa-condena-ataques-de-colonos-de-israel-contra-igrejas-na-cisjordania-e-diz-que-acoes-sao-racistas.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-02-alerte-02",
+   "date": "2026-12-02",
+   "publiee_a": "2026-12-02T15:17:25Z",
+   "titre": "Le milliardaire américain Warren Buffett meurt à l'âge de 96 ans",
+   "texte": "L'investisseur américain Warren Buffett est mort à l'âge de 96 ans mardi 1er décembre 2026, selon son entreprise Berkshire Hathaway. Sa fortune évaluée à 160 milliards de dollars par Al Jazeera le 2 décembre 2026 sera distribuée à des fondations familiales.",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-radio/histoire-du-jour/a-6-ans-il-revendait-ses-chewing-gums-a-l-unite-le-milliardaire-warren-buffett-legende-de-la-bourse-est-mort-a-96-ans_8295884.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/02/wat-gebeurt-er-met-de-erfenis-van-warren-buffett-het-zal-nog-lastig-worden-zijn-miljarden-voor-2035-uit-te-geven-a4942854"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://madame.lefigaro.fr/societe/actu/pourquoi-les-3-enfants-de-warren-buffett-n-heriteront-pas-de-sa-fortune-20261202"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/warren-buffett-ist-tot-ein-macher-mit-herz-und-humor-a-69eb7358-3baf-4c77-abfc-6773d79e7499"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-96"
+    }
+   ],
+   "cluster": "017c8bdd7303a605",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death",
+    "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-96",
+    "https://bbc.co.uk/news/articles/cm1dvznyq7eko",
+    "https://bbc.co.uk/news/videos/cj1dvzqxqqr0o",
+    "https://bbc.co.uk/news/videos/cj20qgwxv429o",
+    "https://bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video",
+    "https://bourse.lefigaro.fr/expertise/warren-buffett-part-a-la-retraite-les-regles-d-or-d-un-genie-de-l-investissement-20260107",
+    "https://dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-rdf",
+    "https://elpais.com/america/2026-12-02/la-vida-de-warren-buffet-en-imagenes.html",
+    "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
+    "https://english.elpais.com/economy-and-business/2026-12-02/warren-buffett-the-oracle-of-omaha-dies-at-96.html",
+    "https://france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant",
+    "https://franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html",
+    "https://franceinfo.fr/replay-radio/histoire-du-jour/a-6-ans-il-revendait-ses-chewing-gums-a-l-unite-le-milliardaire-warren-buffett-legende-de-la-bourse-est-mort-a-96-ans_8295884.html",
+    "https://ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+    "https://ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
+    "https://haaretz.com/us-news/2026-12-02/ty-article/.premium/warren-buffett-who-invested-billions-in-israel-and-inspired-jewish-giving-dies/000001a2-33ec-d763-a5aa-7bfcae570000",
+    "https://la-croix.com/economie/mort-de-warren-buffett-le-milliardaire-qui-voulait-faire-payer-plus-d-impots-aux-riches-20261202",
+    "https://lefigaro.fr/entrepreneur/les-meilleurs-conseils-de-warren-buffett-pour-investir-intelligemment-en-bourse-et-gagner-beaucoup-d-argent-20250518",
+    "https://lefigaro.fr/finances-perso/dans-le-portefeuille-d-actions-des-geants-de-la-bourse-warren-buffett-l-art-de-batir-une-fortune-avec-une-methode-sans-faille-20260706",
+    "https://lefigaro.fr/flash-eco/l-investisseur-americain-warren-buffett-est-mort-a-l-age-de-96-ans-20261202",
+    "https://lefigaro.fr/flash-eco/le-plus-grand-investisseur-de-tous-les-temps-unique-en-son-genre-les-hommages-affluent-apres-la-mort-de-warren-buffett-20261202",
+    "https://liberation.fr/economie/mort-a-96-ans-du-milliardaire-warren-buffett-immense-fortune-bon-coeur-20261202_IALKEQIWSVCI5H7PKF75YQLAKY",
+    "https://madame.lefigaro.fr/societe/actu/pourquoi-les-3-enfants-de-warren-buffett-n-heriteront-pas-de-sa-fortune-20261202",
+    "https://npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+    "https://nrc.nl/nieuws/2026/12/02/wat-gebeurt-er-met-de-erfenis-van-warren-buffett-het-zal-nog-lastig-worden-zijn-miljarden-voor-2035-uit-te-geven-a4942854",
+    "https://rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-mort-de-l-investisseur-warren-buffett-l-un-des-hommes-les-plus-riches-du-monde",
+    "https://spiegel.de/ausland/warren-buffett-ist-tot-ein-macher-mit-herz-und-humor-a-69eb7358-3baf-4c77-abfc-6773d79e7499",
+    "https://spiegel.de/wirtschaft/warren-buffett-ist-tot-das-orakel-von-omaha-ist-verstummt-a-62555f6f-4aec-42ee-96b2-ec2a204582ff",
+    "https://straitstimes.com/asia/even-oracles-are-mortal-investors-celebrate-buffetts-legacy",
+    "https://thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
+    "https://thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece"
+   ]
+  },
+  {
+   "id": "2026-12-02-alerte-03",
+   "date": "2026-12-02",
+   "publiee_a": "2026-12-02T15:22:39Z",
+   "titre": "Naufrage d une embarcation de migrants au large de la Mauritanie",
+   "texte": "Une embarcation transportant des personnes migrantes a fait naufrage au large de la Mauritanie mardi 1 décembre 2026. L embarcation provenait du Sénégal et se dirigeait vers les îles Canaries en Espagne.",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/spain/2026-12-02/senegal-fears-224-dead-after-migrant-boat-bound-for-spains-canary-islands-sinks.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261202-mauritanie-au-moins-100-morts-dans-un-naufrage-de-bateaux-de-migrants"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/02/plus-de-100-morts-redoutees-dans-un-nouveau-drame-migratoire-en-mauritanie-sur-une-embarcation-provenant-du-senegal_6817549_3210.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/migrants-plus-de-100-morts-redoutes-dans-une-embarcation-arrivee-en-mauritanie-20261202"
+    }
+   ],
+   "cluster": "2c71ef0b5998f90a",
+   "urls": [
+    "https://abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html",
+    "https://aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania",
+    "https://bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+    "https://dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/espana/2026-12-02/al-menos-200-personas-desaparecidas-en-el-naufragio-el-lunes-de-un-cayuco-que-se-dirigia-a-canarias.html",
+    "https://english.elpais.com/spain/2026-12-02/senegal-fears-224-dead-after-migrant-boat-bound-for-spains-canary-islands-sinks.html",
+    "https://france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261201-plus-de-100-morts-dans-le-naufrage-de-bateaux-de-migrants-au-large-de-la-mauritanie",
+    "https://france24.com/fr/vid%C3%A9o/20261202-mauritanie-au-moins-100-morts-dans-un-naufrage-de-bateaux-de-migrants",
+    "https://la-croix.com/international/migrants-plus-de-100-morts-redoutes-dans-une-embarcation-arrivee-en-mauritanie-20261202",
+    "https://lemonde.fr/international/article/2026/12/02/plus-de-100-morts-redoutees-dans-un-nouveau-drame-migratoire-en-mauritanie-sur-une-embarcation-provenant-du-senegal_6817549_3210.html",
+    "https://straitstimes.com/world/over-100-dead-in-sinking-of-migrant-boat-off-mauritanias-coast-sources-say",
+    "https://thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
+   ]
+  },
   {
    "id": "2026-12-01-alerte-03",
    "date": "2026-12-01",
@@ -1155,210 +1344,6 @@
     "https://lequipe.fr/Football/Actualites/Avec-un-bijou-de-jude-bellingham-et-un-double-de-kylian-mbappe-le-real-madrid-fait-exploser-le-psv-en-seconde-periode-pour-poursuivre-son-sans-faute-en-ligue-des-champions/1745941",
     "https://rfi.fr/fr/sports/20261124-ligue-des-champions-le-real-renversant-lens-encore-%C3%A0-terre",
     "https://spiegel.de/sport/fussball/champions-league-rb-leipzig-besiegt-rc-lens-real-madrid-bezwingt-psv-eindhoven-a-3c7f16ab-4fc8-4707-9228-16e41ebf9a22"
-   ]
-  },
-  {
-   "id": "2026-11-24-alerte-02",
-   "date": "2026-11-24",
-   "publiee_a": "2026-11-24T13:48:39Z",
-   "titre": "L'armée israélienne tue le chef de la sécurité du Hamas",
-   "texte": "L'armée israélienne a tué le responsable de la sécurité intérieure du Hamas mardi 24 novembre 2026 à Gaza. Les bombardements menés dans l'ouest de la ville ont fait plusieurs morts selon les autorités locales.",
-   "sources": [
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/gaza-des-frappes-israeliennes-font-six-morts-dont-un-adolescent-selon-les-secours-20261124"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/hamas-security-official-killed-in-israel-strikes-in-gaza/article71738279.ece"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/moyen-orient/gaza-une-frappe-israelienne-fait-6-morts-le-responsable-de-la-securite-interieure-du-hamas-tue-20261124_EQIECSE2WNDRRAR52APIQFL34Q"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c6rrg7ggq190o"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/moyen-orient/20261124-chef-s%C3%A9curit%C3%A9-int%C3%A9rieure-hamas-tu%C3%A9-gaza-frappe-israel-netanyahu"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/middle-east/israeli-strikes-in-gaza-kill-7-including-senior-hamas-security-official"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/11/24/gaza-le-responsable-de-la-securite-interieure-du-hamas-naeem-abou-nahal-tue-dans-un-bombardement-israelien_6814764_3210.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/a-gaza-le-responsable-de-la-securite-interieure-du-hamas-tue-par-une-frappe-israelienne_8297706.html"
-    }
-   ],
-   "cluster": "378aeb0c4c84d8c8",
-   "urls": [
-    "https://bbc.co.uk/news/articles/c6rrg7ggq190o",
-    "https://france24.com/fr/moyen-orient/20261124-chef-s%C3%A9curit%C3%A9-int%C3%A9rieure-hamas-tu%C3%A9-gaza-frappe-israel-netanyahu",
-    "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/a-gaza-le-responsable-de-la-securite-interieure-du-hamas-tue-par-une-frappe-israelienne_8297706.html",
-    "https://franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-a-gaza-font-six-morts-dont-un-adolescent-selon-les-secours_8297418.html",
-    "https://lefigaro.fr/international/gaza-des-frappes-israeliennes-font-six-morts-dont-un-adolescent-selon-les-secours-20261124",
-    "https://lemonde.fr/international/article/2026/11/24/gaza-le-responsable-de-la-securite-interieure-du-hamas-naeem-abou-nahal-tue-dans-un-bombardement-israelien_6814764_3210.html",
-    "https://lemonde.fr/international/article/2026/11/24/gaza-six-personnes-tuees-par-des-frappes-israeliennes-selon-les-services-de-secours-palestiniens_6814740_3210.html",
-    "https://liberation.fr/international/moyen-orient/gaza-une-frappe-israelienne-fait-6-morts-le-responsable-de-la-securite-interieure-du-hamas-tue-20261124_EQIECSE2WNDRRAR52APIQFL34Q",
-    "https://straitstimes.com/world/middle-east/israeli-strikes-in-gaza-kill-7-including-senior-hamas-security-official",
-    "https://thehindu.com/news/international/hamas-security-official-killed-in-israel-strikes-in-gaza/article71738279.ece"
-   ]
-  },
-  {
-   "id": "2026-11-24-alerte-03",
-   "date": "2026-11-24",
-   "publiee_a": "2026-11-24T13:48:44Z",
-   "titre": "Sanofi rachète l'entreprise américaine Insmed pour 37,6 milliards d'euros",
-   "texte": "Le groupe pharmaceutique français Sanofi a conclu un accord ce mardi 24 novembre 2026 pour acquérir la société de biotechnologie américaine Insmed. Cette transaction atteint un montant de 37,6 milliards d'euros, soit 41 milliards de dollars.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/economie/article/2026/11/24/sanofi-groupe-pharmaceutique-francais-va-racheter-l-americain-insmed-pour-37-6-milliards-d-euros_6814719_3234.html"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-11-24/sanofi-agrees-to-buy-us-biotech-insmed-for-41-billion-video"
-    },
-    {
-     "nom": "El País",
-     "url": "https://cincodias.elpais.com/companias/2026-11-24/sanofi-cierra-un-acuerdo-para-comprar-insmed-por-37600-millones-en-la-mayor-operacion-del-sector-farmaceutico-en-tres-anos.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/sante/medicament/le-groupe-pharmaceutique-francais-sanofi-va-racheter-l-americain-insmed-pour-37-6-milliards-d-euros_8297424.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/sanofi-debourse-376-milliards-d-euros-pour-acquerir-l-americain-insmed-et-preparer-son-avenir-20261124"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/economie/laboratoires-pharmaceutiques-avec-le-rachat-de-lamericain-insmed-sanofi-realise-la-plus-grosse-acquisition-de-son-histoire-20261124_JZ6D6TECL5AXPP7EY3F3BRMZSI"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/societes/avec-le-rachat-a-41-milliards-de-dollars-de-l-americain-insmed-sanofi-trouve-enfin-l-operation-qui-assure-son-avenir-20261124"
-    }
-   ],
-   "cluster": "094ac562e2f24f2b",
-   "urls": [
-    "https://bloomberg.com/news/videos/2026-11-24/sanofi-agrees-to-buy-us-biotech-insmed-for-41-billion-video",
-    "https://cincodias.elpais.com/companias/2026-11-24/sanofi-cierra-un-acuerdo-para-comprar-insmed-por-37600-millones-en-la-mayor-operacion-del-sector-farmaceutico-en-tres-anos.html",
-    "https://franceinfo.fr/sante/medicament/le-groupe-pharmaceutique-francais-sanofi-va-racheter-l-americain-insmed-pour-37-6-milliards-d-euros_8297424.html",
-    "https://la-croix.com/sanofi-debourse-376-milliards-d-euros-pour-acquerir-l-americain-insmed-et-preparer-son-avenir-20261124",
-    "https://lefigaro.fr/societes/avec-le-rachat-a-41-milliards-de-dollars-de-l-americain-insmed-sanofi-trouve-enfin-l-operation-qui-assure-son-avenir-20261124",
-    "https://lemonde.fr/economie/article/2026/11/24/sanofi-groupe-pharmaceutique-francais-va-racheter-l-americain-insmed-pour-37-6-milliards-d-euros_6814719_3234.html",
-    "https://lemonde.fr/economie/article/2026/11/24/sanofi-pret-a-debourser-37-6-milliards-d-euros-pour-l-americain-insmed-un-specialiste-du-traitement-des-maladies-respiratoires_6814758_3234.html",
-    "https://liberation.fr/economie/laboratoires-pharmaceutiques-avec-le-rachat-de-lamericain-insmed-sanofi-realise-la-plus-grosse-acquisition-de-son-histoire-20261124_JZ6D6TECL5AXPP7EY3F3BRMZSI"
-   ]
-  },
-  {
-   "id": "2026-11-24-alerte-01",
-   "date": "2026-11-24",
-   "publiee_a": "2026-11-24T02:16:24Z",
-   "titre": "Nvidia réintègre Jensen Huang à sa direction générale lundi",
-   "texte": "Le conseil d'administration de Nvidia a réintégré Jensen Huang aux postes de directeur général et de président lundi aux États-Unis. Cette décision survient après son départ lié à une affaire touchant l'entreprise.",
-   "sources": [
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-11-23/stunning-reversal-jensen-s-second-act-video"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/colunas/joel-pinheiro-da-fonseca/2026/11/jensen-huang-comprova-o-trumpismo-nao-morreu.shtml"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/11/24/en-direct-jensen-huang-reintegre-chez-nvidia-a-la-surprise-generale-le-dirigeant-accueilli-sous-les-applaudissements-de-centaines-de-salaries-wall-street-cloture-en-tres-forte-hausse_6814407_3210.html"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-feiert-comeback-und-gelobt-besserung-a-aff2ebf3-e78a-40d4-9770-9f19439197f8"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/secteur/high-tech/en-direct-nvidia-jensen-huang-presse-de-reprendre-le-travail-apres-sa-reintegration-surprise-a-la-tete-de-l-entreprise-20261123"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/videos/ckedq2edqegzo"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/what-are-the-various-us-federal-and-state-probes-faced-by-nvidia-and-jensen-huang"
-    },
-    {
-     "nom": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-reinstates-jensen-huang-as-ceo"
-    }
-   ],
-   "cluster": "3f2123effdcede1b",
-   "urls": [
-    "https://aljazeera.com/video/newsfeed/2026/11/23/jensen-huang-reinstated-as-nvidia-chief-how-did-we-get-here",
-    "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair",
-    "https://asia.nikkei.com/business/tech/semiconductors/nvidia-reinstates-jensen-huang-as-ceo",
-    "https://bbc.co.uk/news/articles/cmze750zg0jeo",
-    "https://bbc.co.uk/news/articles/cq5y1k8ez407o",
-    "https://bbc.co.uk/news/videos/ckedq2edqegzo",
-    "https://bbc.co.uk/news/videos/cq8r7e35mkzlo",
-    "https://bbc.co.uk/news/videos/cqze7lwdglngo",
-    "https://bloomberg.com/news/newsletters/2026-11-23/jensen-huang-s-return-to-nvidia-ramps-up-congressional-probes",
-    "https://bloomberg.com/news/videos/2026-11-23/bloomberg-businessweek-daily-11-23-2026-video",
-    "https://bloomberg.com/news/videos/2026-11-23/emily-kilcrease-on-jensen-huang-s-return-to-nvidia-video",
-    "https://bloomberg.com/news/videos/2026-11-23/jensen-huang-returns-to-nvidia-offices-video",
-    "https://bloomberg.com/news/videos/2026-11-23/stunning-reversal-jensen-s-second-act-video",
-    "https://c-level.folha.uol.com.br/negocios/2026/11/huang-e-recebido-com-aplausos-ao-retornar-a-sede-da-nvidia-veja-video.shtml",
-    "https://c-level.folha.uol.com.br/negocios/2026/11/secretario-do-tesouro-dos-eua-se-recusa-a-descartar-retorno-de-jensen-huang-a-nvidia.shtml",
-    "https://c-level.folha.uol.com.br/negocios/2026/11/trump-teria-articulado-retorno-de-jensen-huang-ao-comando-da-nvidia.shtml",
-    "https://capitalgazette.com/2026/11/23/nvidia-jensen-huang-11-days",
-    "https://dw.com/en/nvidia-reinstates-former-ceo-jensen-huang-despite-china-espionage-scandal/a-80021926?maca=en-rss-en-all-1573-xml-mrss",
-    "https://dw.com/en/nvidia-reinstates-former-ceo-jensen-huang-despite-china-espionage-scandal/a-80021926?maca=en-rss-en-bus-2091-rdf",
-    "https://elpais.com/economia/2026-11-23/nvidia-recupera-a-jensen-huang-como-consejero-delegado.html",
-    "https://elpais.com/us/2026-11-23/jensen-huang-vuelve-a-las-oficinas-de-nvidia-entre-ovaciones-de-los-empleados.html",
-    "https://elpais.com/us/economia/2026-11-23/trump-celebra-el-regreso-de-jensen-huang-a-nvidia-no-representa-algun-riesgo-a-la-seguridad-nacional.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_23?evenement=002ec3d06e",
-    "https://english.elpais.com/economy-and-business/2026-11-23/nvidia-reinstates-jensen-huang-as-ceo.html",
-    "https://france24.com/fr/%C3%A9co-tech/20261123-jensen-huang-r%C3%A9tabli-son-poste-directeur-g%C3%A9n%C3%A9ral-nvidia",
-    "https://france24.com/fr/vid%C3%A9o/20261123-jensen-huang-de-retour-%C3%A0-la-t%C3%AAte-de-nvidia-dans-un-volte-face-inattendu",
-    "https://france24.com/fr/vid%C3%A9o/20261123-nvidia-jensen-huang-retrouve-ses-fonctions-de-directeur-g%C3%A9n%C3%A9ral",
-    "https://franceinfo.fr/internet/nvidia-reintegre-jensen-huang-comme-pdg-apres-son-depart-lie-a-une-affaire-d-espionnage_8296410.html",
-    "https://franceinfo.fr/internet/nvidia/coup-de-theatre-a-nvidia-l-ombre-de-donald-trump_8296782.html",
-    "https://franceinfo.fr/internet/nvidia/nvidia-annonce-la-reintegration-de-jensen-huang-comme-pdg-onze-jours-apres-son-depart-lie-a-une-affaire-d-adultere-et-d-espionnage_8296160.html",
-    "https://franceinfo.fr/internet/nvidia/recit-des-premieres-revelations-a-la-chute-du-pdg-de-nvidia-comment-une-affaire-d-adultere-provoque-un-seisme-dans-le-secteur-de-l-ia_8280752.html",
-    "https://franceinfo.fr/monde/usa/presidentielle/donald-trump/nvidia-jensen-huang-redevient-pdg-donald-trump-aux-commandes-de-l-operation_8296710.html",
-    "https://haaretz.com/israel-news/tech-news/2026-11-23/ty-article/jensen-huang-reinstated-as-nvidia-ceo-following-brief-resignation-over-scandal/000001a2-08cd-d7ca-abf6-6edda57b0000",
-    "https://la-croix.com/economie/scandale-nvidia-jensen-huang-reintegre-a-la-tete-du-geant-americain-des-puces-electroniques-20261123",
-    "https://lefigaro.fr/secteur/high-tech/avant-jensen-huang-ces-pdg-boomerang-qui-ont-regagne-la-tete-de-leur-entreprise-apres-en-avoir-ete-ejectes-20261123",
-    "https://lefigaro.fr/secteur/high-tech/en-direct-nvidia-jensen-huang-presse-de-reprendre-le-travail-apres-sa-reintegration-surprise-a-la-tete-de-l-entreprise-20261123",
-    "https://lefigaro.fr/secteur/high-tech/j-ai-hate-de-me-remettre-au-travail-les-coulisses-de-l-invraisemblable-retour-de-jensen-huang-chez-nvidia-20261123",
-    "https://lefigaro.fr/secteur/high-tech/qui-est-jensen-huang-le-puissant-patron-de-nvidia-englue-dans-une-affaire-d-espionnage-presume-et-d-adultere-20261109",
-    "https://lefigaro.fr/secteur/high-tech/remercie-apres-ses-frasques-extraconjugales-jensen-huang-fait-son-retour-a-la-tete-de-nvidia-20261123",
-    "https://lefigaro.fr/secteur/high-tech/retour-de-jensen-huang-a-la-tete-de-nvidia-l-action-du-geant-americain-s-envole-de-pres-de-30-a-wall-street-20261123",
-    "https://lemonde.fr/economie/article/2026/11/23/jensen-huang-reintegre-comme-directeur-general-et-president-de-nvidia-par-le-conseil-d-administration-deux-semaines-apres-avoir-demissionne-suite-a-des-suspicions-d-espionnage-chinois_6814392_3234.html",
-    "https://lemonde.fr/international/live/2026/11/24/en-direct-jensen-huang-reintegre-chez-nvidia-a-la-surprise-generale-le-dirigeant-accueilli-sous-les-applaudissements-de-centaines-de-salaries-wall-street-cloture-en-tres-forte-hausse_6814407_3210.html",
-    "https://liberation.fr/economie/economie-numerique/jensen-huang-rappele-par-nvidia-le-retour-dun-infidele-au-poste-20261123_JSTDI2H2BZCN5CNCX3VPHGWYQY",
-    "https://liberation.fr/economie/economie-numerique/onze-jours-apres-sa-demission-nvidia-reintegre-jensen-huang-a-son-poste-de-directeur-general-20261123_OQ3UFJGVAZER5JTIPRRTKF7W7Q",
-    "https://liberation.fr/international/amerique/le-sexe-fait-vendre-comment-donald-trump-a-pilote-le-retour-de-jensen-huang-a-la-tete-de-nvidia-20261123_HSZPXB34VFEGNE6IU5GN2OEZ4Y",
-    "https://nrc.nl/nieuws/2026/11/23/de-onverwachte-terugkeer-van-jensen-huang-bij-nvidia-in-het-nieuws-a4942117",
-    "https://rfi.fr/fr/am%C3%A9riques/20261123-nvidia-annonce-la-r%C3%A9int%C3%A9gration-de-jensen-huang-comme-pdg-deux-semaines-apr%C3%A8s-son-d%C3%A9part",
-    "https://sandiegouniontribune.com/2026/11/23/nvidia-jensen-huang-11-days",
-    "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-spionage-affaere-aktieneinbruch-rueckkehr-der-nvidia-skandal-um-seien-firmenchef-a-1a743c65-aff8-4c40-bb80-a0e2398f1863",
-    "https://spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-feiert-comeback-und-gelobt-besserung-a-aff2ebf3-e78a-40d4-9770-9f19439197f8",
-    "https://straitstimes.com/world/united-states/ai-spies-and-jensen-huang-a-timeline-of-the-nvidia-scandal",
-    "https://straitstimes.com/world/united-states/nvidias-jensen-huang-the-indispensable-godfather-of-ai",
-    "https://straitstimes.com/world/united-states/us-lawmakers-criticise-nvidia-decision-to-reinstate-huang-as-ceo",
-    "https://straitstimes.com/world/united-states/what-are-the-various-us-federal-and-state-probes-faced-by-nvidia-and-jensen-huang",
-    "https://thehindu.com/sci-tech/technology/nvidia-reinstates-jensen-huang-as-ceo-after-us-government-input/article71735341.ece",
-    "https://times-standard.com/2026/11/23/nvidia-jensen-huang-11-days",
-    "https://timesherald.com/2026/11/23/nvidia-jensen-huang-11-days",
-    "https://www1.folha.uol.com.br/colunas/joel-pinheiro-da-fonseca/2026/11/jensen-huang-comprova-o-trumpismo-nao-morreu.shtml"
    ]
   }
  ]

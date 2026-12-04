@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-04",
+ "genere_a": "2026-12-04T01:45:11Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-04-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Kim Jong-un achève sa visite d'État en Chine par une étape industrielle à Tianjin",
+   "chapeau": "Le dirigeant nord-coréen Kim Jong-un est rentré dans son pays après avoir achevé sa visite d'État en Chine le jeudi 3 décembre 2026. Cette dernière étape s'est déroulée dans la métropole portuaire de Tianjin au lendemain des entretiens conduits à Pékin avec le président Xi Jinping.",
+   "corps": "Après l'annonce d'accords bilatéraux le mercredi 2 décembre 2026 à Pékin, le dirigeant nord-coréen a conclu son déplacement sur le territoire chinois par une série de visites techniques.\n\nKim Jong-un a terminé son séjour officiel dans la cité de Tianjin. Cette agglomération constitue le principal débouché maritime du nord du territoire chinois. Sur place, la délégation nord-coréenne a parcouru le musée de planification urbaine. Le dirigeant s'est également rendu sur les installations portuaires locales afin d'observer les infrastructures de transport et les méthodes de modernisation industrielle déployées par les autorités chinoises.\n\nÀ l'issue de ces étapes, Kim Jong-un a pris le chemin du retour vers la Corée du Nord. L'agence sud-coréenne Yonhap a signalé ce départ le jeudi 3 décembre 2026. Selon le quotidien The Straits Times le 4 décembre 2026 à 02 h 02, Kim Jong-un a déclaré que ce séjour a permis de hisser les liens mutuels vers une étape nouvelle. Ce voyage constituait la première visite d'État menée par un dirigeant nord-coréen en Chine depuis plus de quatre décennies, d'après les précisions apportées par The Straits Times.\n\nLors des discussions antérieures tenues dans la capitale chinoise, la diplomatie de Pékin a réaffirmé son soutien politique. Une note du ministère chinois des Affaires étrangères, citée par The Hindu le 2 décembre 2026 à 11 h 05, indique que le président Xi Jinping a affirmé que l'appui envers la direction socialiste nord-coréenne reste constant. De son côté, Kim Jong-un a qualifié l'alliance avec Pékin de priorité stratégique de premier ordre pour son gouvernement.\n\nLes autorités des deux pays n'ont toutefois publié aucun détail sur la teneur des accords conclus à Pékin. Le contenu exact des protocoles économiques ou de sécurité reste non précisé par les canaux officiels.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-03/kim-jong-un-finaliza-su-viaje-de-estado-a-china-en-tianjin-escaparate-de-la-modernizacion-industrial-del-gigante-asiatico.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-03/kim-jong-un-heads-home-after-state-visit-to-china-yonhap-says"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/north-koreas-kim-says-china-visit-advanced-ties-to-new-stage-returns-home"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261203-chine%E2%80%93cor%C3%A9e-du-nord-que-cachent-les-accords-entre-xi-et-kim"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/kim-jong-un-arrive-en-chine-narguant-donald-trump-20261201"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/china-xi-jinping-empfaengt-kim-jong-un-zu-staatsbesuch-in-peking-a-87e98288-e4c5-40af-9993-c50a38fe1983"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6j9myvpx1xvo"
+    }
+   ],
+   "premiere_parution": "2026-12-01T01:25:30Z",
+   "suite_de": "2026-12-03-monde-003",
+   "mots": 334,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-04-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le PDG de Nvidia Jensen Huang est auditionné par le Sénat américain",
+   "chapeau": "Le président-directeur général de Nvidia, Jensen Huang, a témoigné le jeudi 3 décembre 2026 devant le Sénat des États-Unis à Washington. Le responsable d'entreprise a répondu aux questions des parlementaires sur des affaires d'espionnage et le transfert de composants électroniques.",
+   "corps": "Le dirigeant du fabricant de puces électroniques Nvidia a comparu publiquement le 3 décembre 2026 devant une commission du Sénat des États-Unis. L'audition publique a duré trois heures. Les sénateurs ont interrogé Jensen Huang sur la conformité de son entreprise avec les règles de contrôle des exportations de matériel informatique.\n\nLors de ce témoignage, le responsable a admis pour la première fois que des puces d'intelligence artificielle avancées de son entreprise avaient fait l'objet d'un trafic vers la Chine. Jensen Huang a déclaré aux élus qu'il pensait que des composants soumis à des restrictions avaient atteint le territoire chinois. Le dirigeant a expliqué ces transferts par des fuites au sein de la chaîne d'approvisionnement complexe de la société. Jensen Huang a affirmé qu'il n'était pas informé de ces agissements illégaux au moment des faits.\n\nLes membres du Sénat issus du Parti démocrate et du Parti républicain ont questionné le dirigeant sur sa crédibilité et sur sa naïveté supposée face à ces fuites. Les parlementaires ont exprimé leurs inquiétudes concernant les risques induits pour la sécurité nationale des États-Unis.\n\nLes élus ont également interrogé Jensen Huang sur sa relation personnelle avec une femme nommée Alice Huang. Cette personne est présentée par des responsables comme liée aux services de renseignement chinois. Les sénateurs ont souligné que le patron de Nvidia n'avait pas signalé cette relation intime avec une agente chinoise présumée. Cette absence de déclaration s'est faite en violation des règles d'obligation d'information qui lui imposaient de rapporter ce type de contact.\n\nLe dirigeant a reconnu publiquement devant la commission l'existence de cette liaison avec Alice Huang. Jensen Huang a également confirmé lors de son audition une seconde relation extracouple. Les membres de la commission ont cherché à établir si ces relations personnelles avaient pu compromettre la sécurité nationale des États-Unis.\n\nLes parlementaires des deux partis ont vivement interpellé le dirigeant au sujet de sa proximité avec le président Donald Trump. Les membres du Sénat ont questionné le rôle et les interventions éventuelles du président américain dans ce dossier industriel et politique.\n\nÀ la suite de cette intervention de trois heures au Capitole, l'entreprise Nvidia et son dirigeant restent soumis à la surveillance des autorités américaines. Un examen approfondi des registres internes et des documents comptables de la société Nvidia est envisagé par les enquêteurs à la suite des déclarations tenues lors de l'audience.\n\nLes sources ne précisent pas les sanctions juridiques exactes encourues par Jensen Huang ou par l'entreprise Nvidia.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-03/jensen-huang-admits-nvidia-chips-were-smuggled-into-china.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-nvidia-admite-no-senado-dos-eua-que-chips-da-empresa-podem-ser-contrabandeados-para-a-china.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-senators-take-shots-at-nvidia-ceo-huang"
+    }
+   ],
+   "premiere_parution": "2026-12-02T03:57:49Z",
+   "suite_de": null,
+   "mots": 449,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-04-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le patron de Nvidia auditionné par le Sénat des États-Unis",
+   "chapeau": "Le dirigeant de l'entreprise Nvidia, Jensen Huang, a témoigné le 3 décembre 2026 devant la commission bancaire du Sénat américain à Washington. Les sénateurs ont interrogé le responsable patronal sur ses liaisons amoureuses et les risques associés pour la sécurité nationale.",
+   "corps": "La commission bancaire du Sénat des États-Unis a convoqué Jensen Huang pour une audience publique programmée à 10 heures du matin le 3 décembre 2026. Le chef d'entreprise a prononcé une déclaration d'ouverture avant de répondre aux questions des élus durant trois heures.\n\nLes membres démocrates et républicains de la commission ont questionné le dirigeant de la société de semi-conducteurs sur des détails relatifs à sa vie privée. Les sénateurs cherchent à évaluer les conséquences de ses relations sentimentales sur la protection de la défense américaine et les implications pour les entreprises du secteur technologique.\n\nAu cours de son audition, Jensen Huang a donné des précisions sur des personnes et des sociétés impliquées dans ce dossier de sécurité nationale. Les parlementaires des deux partis ont indiqué que cette session d'interrogatoires constitue une première étape dans leurs investigations.\n\nLes sources ne précisent pas l'identité des personnes citées par Jensen Huang ni les mesures retenues par les sénateurs à l'issue de l'audience.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-03/nvidia-s-huang-delivers-senate-hearing-remarks-full-video"
+    },
+    {
+     "nom": "victorygirlsblog.com",
+     "url": "https://victorygirlsblog.com/jensen-huang-deserves-the-mockery-and-the-senate-grilling"
+    },
+    {
+     "nom": "nbcnews.com",
+     "url": "https://nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/jensen-huang-at-us-senate-hearing-a-humbling-moment-for-silicon-valleys-most-powerful-man"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-s-senate-testimony-key-takeaways-and-what-s-next"
+    }
+   ],
+   "premiere_parution": "2026-12-03T06:13:42Z",
+   "suite_de": null,
+   "mots": 201,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-04-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Jensen Huang auditionné par le Congrès américain sur la Chine",
+   "chapeau": "Le dirigeant de la société informatique Nvidia Jensen Huang a été auditionné par le Congrès américain au début du mois de décembre 2026 à Washington. Les parlementaires de la Chambre des représentants et du Sénat ont interrogé le responsable d'entreprise sur la présence de puces électroniques en Chine et sur ses liens avec l'administration américaine.",
+   "corps": "Le patron du fabricant de puces électroniques, ces microcomposants essentiels aux calculs informatiques, a fait face à une série d'interrogations au Capitole. Les membres du Congrès ont mené des auditions afin d'éclaircir les conditions dans lesquelles des produits technologiques américains ont été envoyés vers la Chine. Lors de son passage devant les sénateurs, Jensen Huang a admis pour la première fois la possibilité d'un détournement de puces de dernière génération vers le territoire chinois.\n\nLes élus ont concentré une part importante de leurs questions sur la sécurité nationale des États-Unis. Les parlementaires ont interrogé le dirigeant sur sa vie personnelle et sur l'impact potentiel d'une relation amoureuse sur ses activités professionnelles. Plusieurs membres de la Chambre des représentants ont exprimé leur mécontentement face aux réponses du responsable. Les élus ont reproché à Jensen Huang de soutenir qu'il ne savait pas ou ne se souvenait pas d'éléments clés concernant ces événements.\n\nLes auditions au Sénat ont révélé des divergences d'attitudes entre les élus républicains et le président des États-Unis Donald Trump. Des sénateurs des deux grands partis américains ont adressé des reproches au dirigeant. Les membres de la commission parlementaire ont estimé que Jensen Huang n'apportait pas de justifications valables à la présence des microcomposants en Chine. Les sénateurs ont également mis en cause la surveillance exercée par le ministère du Commerce des États-Unis.\n\nLes parlementaires ont examiné la période de onze jours durant laquelle Jensen Huang avait quitté ses fonctions au sein de l'entreprise Nvidia. Le responsable a reconnu devant les sénateurs qu'il avait entretenu des échanges téléphoniques avec le président Donald Trump et avec le vice-président JD Vance pendant cette interruption de son mandat. Le sénateur démocrate Mark Warner a questionné le chef d'entreprise sur la nature exacte de ses liaisons avec Donald Trump et avec les membres de la famille présidentielle.\n\nLe dirigeant de Nvidia a rejeté les accusations concernant d'éventuels conflits d'intérêts financiers au sommet de l'État. Jensen Huang a déclaré aux sénateurs qu'il n'avait pas connaissance d'investissements personnels réalisés par Donald Trump dans le capital de Nvidia. Le chef d'entreprise a ajouté qu'il ignorait si d'autres hauts responsables de l'administration américaine possédaient des actions de sa société. Il a affirmé qu'il ne savait pas si ces personnalités pouvaient obtenir un gain financier grâce à son retour au poste de directeur général.\n\nLa direction de la société avait réintégré Jensen Huang après une intervention du président américain. Donald Trump a convaincu le conseil d'administration de rétablir le responsable dans ses fonctions. Le président a qualifié le patron de Nvidia de personne brillante qu'il fallait protéger. Le chef de l'État a comparé le dirigeant au joueur de baseball Babe Ruth pour souligner son importance dans l'industrie des semi-conducteurs.\n\n## Ce que disent les sources\n\nLes publications présentent des différences sur la durée des interrogatoires et sur la fermeté de l'appui présidentiel. Le quotidien espagnol ABC a rapporté le 3 décembre 2026 à 11 h 55 que l'audition devant la Chambre des représentants a duré douze heures mardi. Le journal espagnol El País a affirmé le 3 décembre 2026 à 21 h 12 que ce premier entretien avait duré onze heures. Sur le soutien apporté au dirigeant, El País a indiqué le 3 décembre 2026 à 21 h 12 que Donald Trump exigeait l'arrêt de l'enquête parlementaire. Les journaux The Straits Times le 4 décembre 2026 à 2 h 50 et Folha de S.Paulo le 4 décembre 2026 à 3 h 20 ont précisé que le président américain continue de soutenir le chef d'entreprise mais qu'il fixe des limites à cette aide en se disant prêt à accepter les résultats des investigations du Congrès.\n\nDes informations précises sur le nombre total de puces retrouvées en Chine et sur l'identité des intermédiaires commerciaux manquent dans les rapports disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/tras-doce-horas-testimonio-huang-enfurece-congreso-20261203081607-nt.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-03/la-comparecencia-de-jensen-huang-en-el-congreso-de-ee-uu-en-vivo.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/finanza/26_dicembre_03/nvidia-huang-in-aula-per-l-audizione-il-caso-spionaggio-investe-l-amministrazione-trump-213886cb-b9f7-421d-b97a-897fa1ce5xlk.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-signals-that-his-support-for-nvidias-jensen-huang-has-its-limits"
+    },
+    {
+     "nom": "newyorker.com",
+     "url": "https://newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/trump-sinaliza-que-apoio-a-jensen-huang-ceo-da-nvidia-tem-limites.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-03T07:55:45Z",
+   "suite_de": null,
+   "mots": 683,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-04-monde-005",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Jensen Huang nie l'espionnage devant le Congrès des États-Unis",
+   "chapeau": "Le directeur général de Nvidia a nié avoir transmis des secrets industriels à une femme suspectée d'espionnage lors de son audition au Congrès américain le premier décembre 2026 à Washington. Jensen Huang a présenté ses excuses aux élus des deux commissions parlementaires pour cette relation hors mariage tout en contestant l'existence d'une fuite d'informations.",
+   "corps": "Après avoir contesté les accusations de transmission de secrets le premier décembre 2026 devant deux commissions du Congrès américain à Washington, Jensen Huang a apporté des explications détaillées sur ses liens avec Alice Huang. Le responsable d'entreprise a affirmé aux parlementaires qu'il ignorait la fonction présumée d'agente de renseignement chinois attribuée à sa partenaire. Lors des séances organisées à huis clos, le dirigeant a reconnu l'existence d'une relation extraconjugale avec cette ressortissante étrangère. Il a présenté des excuses officielles devant les représentants américains tout en maintenant qu'aucun document stratégique n'avait été partagé.\n\nLes débats au sein des commissions de la Chambre des représentants et du Sénat ont porté sur le respect des règles de sécurité nationale par le fabricant de puces électroniques. Jensen Huang a soutenu qu'il n'avait jamais identifié son interlocutrice comme une menace pour la sécurité publique. Le dirigeant a également abordé les règles d'habilitation de sécurité applicables aux cadres dirigeants de l'industrie technologique. Selon ses déclarations faites aux parlementaires, il ne savait pas que l'habilitation de sécurité exigeait la déclaration d'une liaison avec une citoyenne étrangère.\n\nÀ l'issue des auditions, certains parlementaires américains ont qualifié les réponses du responsable d'évasives. Les membres des commissions spécialisées étudient l'application des restrictions administratives régissant la commercialisation de semi-conducteurs destinés à l'intelligence artificielle vers le marché chinois. La présence de Jensen Huang au Capitole fait suite à un examen approfondi de la gouvernance interne de la société Nvidia et de son respect du cadre réglementaire américain imposé au commerce extérieur.\n\nAu cours de ses interventions préparées pour les membres du Congrès, le président de Nvidia a abordé la compétition mondiale dans le secteur de l'intelligence artificielle. Le dirigeant s'est prononcé contre le durcissement des limitations d'exportation décidées par l'administration américaine sur les puces technologiques. Selon sa position exposée devant les commissions, l'imposition de barrières réglementaires trop strictes nuit à la position des entreprises américaines face à la concurrence internationale.\n\nLes autorités parlementaires poursuivent l'évaluation des déclarations fournies par le dirigeant de l'entreprise américaine. Les rapports finaux des deux commissions parlementaires n'ont pas encore été rendus publics à cette date.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece"
+    },
+    {
+     "nom": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
+    }
+   ],
+   "premiere_parution": "2026-12-01T12:09:23Z",
+   "suite_de": "2026-12-03-economie-001",
+   "mots": 402,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-04-monde-006",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Israël : rupture entre Naftali Bennett et les députés de sa formation politique",
+   "chapeau": "Les six députés du parti Ensemble ont rompu avec leur chef Naftali Bennett le 3 décembre 2026 en Israël. Ils ont décidé de poursuivre séparément les négociations avec Gadi Eisenkot pour former un nouveau gouvernement.",
+   "corps": "La crise a débuté après la conclusion d'un accord de coalition entre Naftali Bennett et Gadi Eisenkot. L'ancien premier ministre Naftali Bennett a posé une condition supplémentaire en refusant de participer à un gouvernement minoritaire appuyé par la Liste unifiée, une alliance de partis arabes. Son parti Ensemble compte 12 sièges, ce qui représente un quart de la coalition menée par Gadi Eisenkot selon The Hindu le 3 décembre 2026.\n\nAprès cette prise de position, les six parlementaires du parti ont rencontré directement Gadi Eisenkot pour continuer les discussions d'alliance sans leur dirigeant. Naftali Bennett a réagi en déclarant qu'il restait à son poste. Les alliés de Gadi Eisenkot ont accueilli favorablement cette initiative des six députés.\n\nEn parallèle, Avigdor Lieberman a demandé au Likoud d'écarter Benjamin Netanyahu afin de constituer un gouvernement d'union nationale. Les ministres et députés du Likoud ont rejeté cette proposition d'après Haaretz le 3 décembre 2026.\n\n## Ce que disent les sources\n\nLes responsables du bloc de Gadi Eisenkot ont affirmé que des progrès importants avaient été réalisés avec les partis ultra-orthodoxes avant que Naftali Bennett ne les sabote. De leur côté, Naftali Bennett et Bezalel Smotrich ont démenti s'être rencontrés secrètement après la signature de l'accord initial.\n\nLe nombre exact de membres composant la majorité nécessaire au Parlement n'est pas précisé dans les documents.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/bennett-couldnt-count-on-his-own-party-so-he-struck-a-deal-with-eisenkot/000001a2-326d-d41a-abaf-327d8cf70000"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/fractura-oposicion-complica-planes-eisenkot-desbancar-netanyahu-20261203190504-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-01T18:14:41Z",
+   "suite_de": null,
+   "mots": 254,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-04-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Le Haut-Commissariat de l'ONU détaille des crimes de guerre présumés au Liban",
+   "chapeau": "Le Haut-Commissariat des Nations unies aux droits de l'homme a publié un rapport d'enquête sur les violences au Liban et dans le nord d'Israël le mardi 1er décembre 2026 à Genève. Ce document accuse les forces israéliennes et les combattants du Hezbollah d'avoir commis des infractions graves au droit international depuis le mois de mars 2026.",
+   "corps": "Un rapport précédent publié le 1er décembre 2026 faisait déjà état de violations attribuées aux deux parties. Les Nations unies indiquent disposer d'éléments suffisants pour conclure à des violations majeures survenues au cours des affrontements.\n\nLe document des Nations unies du 1er décembre 2026 met en cause l'armée israélienne pour ses manœuvres militaires menées sur le sol libanais. Les enquêteurs de l'ONU affirment qu'Israël a commis des crimes de guerre, c'est-à-dire des violations graves des lois de la guerre. L'organisation internationale ajoute que ces actes peuvent constituer des crimes contre l'humanité, qui désignent des attaques systématiques lancées contre des populations civiles.\n\nLe rapport détaille plusieurs pratiques attribuées aux forces israéliennes dans les régions rurales et urbaines du Liban. Les enquêteurs dénoncent le rasage méthodique de communes entières situées dans la zone méridionale du pays. L'ONU mentionne également le déplacement forcé d'habitants par centaines de milliers depuis le mois de mars 2026. L'organisation pointe des frappes de drones mortelles visant de manière délibérée des secouristes en uniforme et des membres du Croissant-Rouge. Le texte recense aussi des attaques dirigées spécifiquement contre des véhicules d'urgence médicalisée et contre des journalistes en intervention.\n\nLes enquêteurs de l'ONU mettent simultanément en cause le mouvement armé Hezbollah pour ses opérations militaires. Le rapport impute à ce groupe pro-iranien des frappes d'artillerie et des tirs de roquettes non guidées vers le territoire israélien. L'ONU qualifie ces attaques de ciblées et d'indiscriminées contre des zones habitées par des non-combattants dans le nord d'Israël. Selon le Haut-Commissariat aux droits de l'homme le 1er décembre 2026, ces agissements sont susceptibles de recevoir la qualification juridique de crimes de guerre.\n\nLe Haut-Commissariat des Nations unies réclame l'ouverture d'enquêtes judiciaires indépendantes sur l'ensemble des faits recensés. L'institution onusienne demande aux gouvernements étrangers d'adopter des mesures coercitives pour mettre un terme à l'absence de sanctions légales. Le rapport souligne l'importance d'établir les responsabilités individuelles pour les ordres donnés sur le terrain.\n\n## Ce que disent les sources\n\nLe gouvernement d'Israël conteste l'intégralité des accusations formulées dans le document des Nations unies. Le ministère israélien des Affaires étrangères a qualifié le texte de mensonger et de partial le 1er décembre 2026 selon la chaîne Deutsche Welle. La diplomatie israélienne affirme que la communication de l'ONU donne le sentiment de récompenser les actions terroristes. Le mouvement Hezbollah n'a pas transmis de réponse officielle dans les comptes rendus publiés entre le 1er et le 3 décembre 2026.\n\nLe rapport ne précise pas les instances juridiques qui seront chargées de juger ces faits ni le calendrier des procédures ultérieures.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "ONU Info",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1159925"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqj6l9z18rn5o"
+    }
+   ],
+   "premiere_parution": "2026-12-01T09:07:57Z",
+   "suite_de": "2026-12-01-geopolitique-003",
+   "mots": 478,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-04-monde-001",
+  "2026-12-04-monde-002",
+  "2026-12-04-monde-003",
+  "2026-12-04-monde-004",
+  "2026-12-04-geopolitique-001",
+  "2026-12-04-monde-005",
+  "2026-12-04-monde-006"
+ ]
+}

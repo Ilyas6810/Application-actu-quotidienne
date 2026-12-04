@@ -1,6 +1,206 @@
 {
- "maj": "2026-12-04T09:52:35Z",
+ "maj": "2026-12-04T21:10:06Z",
  "alertes": [
+  {
+   "id": "2026-12-05-alerte-01",
+   "date": "2026-12-05",
+   "publiee_a": "2026-12-04T20:56:46Z",
+   "titre": "John Bolton écope de six mois de prison aux États-Unis",
+   "texte": "Un tribunal fédéral a condamné vendredi 4 décembre John Bolton à six mois de prison à Greenbelt, près de Washington. L'ancien conseiller à la sécurité nationale de Donald Trump répondait de rétention illégale de documents classifiés.",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ex-conselheiro-de-trump-e-condenado-a-6-meses-de-prisao-por-ter-retido-informacoes-sigilosas.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/etats-unis-john-bolton-ex-conseiller-de-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwvg2ryy4np3o"
+    }
+   ],
+   "cluster": "6078d9fbc6c51065",
+   "urls": [
+    "https://abc.es/internacional/condenado-seis-meses-carcel-john-bolton-exasesor-20261204194157-nt.html",
+    "https://aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison",
+    "https://aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+    "https://applevalleynewsnow.com/news/ex-trump-national-security-adviser-bolton-gets-6-months-in-prison-for-mishandling-classified-info/article_30a3d961-f5ef-56bd-8ddf-ee3338959d6b.html",
+    "https://bbc.co.uk/news/articles/cwvg2ryy4np3o",
+    "https://bloomberg.com/news/articles/2026-12-04/john-bolton-gets-six-months-for-mishandling-classified-material",
+    "https://corriere.it/esteri/26_dicembre_04/john-bolton-l-ex-consigliere-alla-sicurezza-di-trump-condannato-a-6-mesi-di-carcere-40f57cbd-0619-4837-8295-6962c26bexlk.shtml",
+    "https://dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4?evenement=abc19fce16",
+    "https://fox43.com/article/news/nation-world/john-bolton-sentenced-sending-classified-material/507-3939d58c-811d-456a-a169-29f5f7d08e49",
+    "https://france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
+    "https://franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html",
+    "https://ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+    "https://la-croix.com/international/etats-unis-john-bolton-ex-conseiller-de-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204",
+    "https://lefigaro.fr/international/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204",
+    "https://lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
+    "https://npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+    "https://spiegel.de/ausland/john-bolton-sechs-monate-haft-fuer-trumps-ex-berater-a-0abf0801-cbd4-47b2-9566-80bc1d7433d1",
+    "https://straitstimes.com/world/united-states/trump-adviser-turned-critic-john-bolton-faces-possible-prison-sentence-in-classified-documents-case",
+    "https://wokv.com/news/politics/ex-trump-adviser/6GDI2USJSY6YVDABQB2GNG7TPU",
+    "https://wqad.com/article/news/nation-world/john-bolton-sentenced-sending-classified-material/507-3939d58c-811d-456a-a169-29f5f7d08e49",
+    "https://www1.folha.uol.com.br/mundo/2026/12/ex-conselheiro-de-trump-e-condenado-a-6-meses-de-prisao-por-ter-retido-informacoes-sigilosas.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-05-alerte-02",
+   "date": "2026-12-05",
+   "publiee_a": "2026-12-04T21:03:43Z",
+   "titre": "La Cour suprême américaine autorise l'exécution de Nidal Hasan",
+   "texte": "La Cour suprême des États-Unis a rejeté l'ultime recours de l'ancien militaire Nidal Hasan le 4 décembre 2026. L'homme reconnu coupable de treize meurtres commis en 2009 à Fort Hood doit être fusillé ce samedi.",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/etats-unis-la-cour-supreme-autorise-l-execution-de-lauteur-dun-attentat-contre-des-soldats-20261204"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/fort-hood-attentaeter-supreme-court-erlaubt-hinrichtung-von-nidal-hasan-a-b68b74e6-b28d-4544-bc01-77178176a312"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/ckr5g7840j06o"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE"
+    }
+   ],
+   "cluster": "06039b36c1903c5b",
+   "urls": [
+    "https://abc.es/internacional/ejecucion-fusilamiento-nidal-hasan-reprograma-sabado-20261203073834-nt.html",
+    "https://aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal",
+    "https://bbc.co.uk/news/articles/ckr5g7840j06o",
+    "https://bloomberg.com/news/articles/2026-12-04/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution",
+    "https://corriere.it/esteri/26_dicembre_04/nidal-hasan-esecuzione-riprogrammata-sabato-e4e44266-e968-475d-9e33-8597ebaf3xlk.shtml",
+    "https://dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-02/una-corte-de-apelaciones-da-luz-verde-a-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+    "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+    "https://english.elpais.com/usa/2026-12-03/fort-hood-shooter-is-set-to-be-executed-saturday-after-court-greenlights-death-by-firing-squad.html",
+    "https://gazetteherald.co.uk/news/national/26787899.army-prepares-fort-hood-shooters-execution-makes-final-court-appeal",
+    "https://herefordtimes.com/news/national/26787899.army-prepares-fort-hood-shooters-execution-makes-final-court-appeal",
+    "https://kcbd.com/2026/12/04/supreme-court-allows-firing-squad-execution-fort-hood-shooter-nidal-hasan-continue",
+    "https://la-croix.com/etats-unis-l-auteur-d-une-tuerie-sur-une-base-militaire-sera-fusille-samedi-20261202",
+    "https://la-croix.com/international/etats-unis-la-cour-supreme-autorise-l-execution-de-lauteur-dun-attentat-contre-des-soldats-20261204",
+    "https://latimes.com/world-nation/story/2026-12-04/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood",
+    "https://lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
+    "https://liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE",
+    "https://npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+    "https://rfi.fr/fr/am%C3%A9riques/20261203-%C3%A9tats-unis-l-ex%C3%A9cution-militaire-de-l-auteur-de-la-tuerie-de-la-base-de-fort-hood-confirm%C3%A9e",
+    "https://romfordrecorder.co.uk/news/national/26791350.us-supreme-court-refuses-halt-execution-fort-hood-gunman",
+    "https://spiegel.de/ausland/fort-hood-attentaeter-nidal-hasan-experte-ueber-erschiessungskommando-einsatz-auf-befehl-von-pete-hegseth-a-ffadee46-9fb0-4404-9348-2f868d97159d",
+    "https://spiegel.de/ausland/fort-hood-attentaeter-supreme-court-erlaubt-hinrichtung-von-nidal-hasan-a-b68b74e6-b28d-4544-bc01-77178176a312",
+    "https://spiegel.de/ausland/fort-hood-gericht-erlaubt-hinrichtung-von-attentaeter-nidal-hasan-a-c45a0445-ea7c-4232-b92c-3d6aae849b47",
+    "https://straitstimes.com/world/explainer-what-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us",
+    "https://straitstimes.com/world/united-states/us-supreme-court-wont-halt-fort-hood-shooters-execution",
+    "https://thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
+    "https://union-bulletin.com/news/national/army-prepares-for-firing-squad-execution-of-nidal-hasan-as-he-makes-a-final-supreme/article_6ee46c37-5853-5132-ad21-67c951233611.html",
+    "https://weau.com/2026/12/02/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+    "https://www1.folha.uol.com.br/mundo/2026/12/tribunal-autoriza-fuzilamento-de-militar-cuja-execucao-governo-trump-sugeriu-transmitir-ao-vivo.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-05-alerte-03",
+   "date": "2026-12-05",
+   "publiee_a": "2026-12-04T21:10:06Z",
+   "titre": "Christine Lagarde élue présidente du Forum économique mondial de Davos",
+   "texte": "Le conseil d'administration du Forum économique mondial a élu vendredi 4 décembre 2026 Christine Lagarde à sa présidence. La dirigeante de la Banque centrale européenne succèdera à cette fonction au fondateur de l'organisation basée à Davos.",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-20261204"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/christine-lagarde-vai-assumir-a-presidencia-do-forum-economico-mundial.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/outgoing-ecb-head-christine-lagarde-named-world-economic-forum-chief"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/04/ecb-president-christine-lagarde-benoemd-tot-nieuwe-voorzitter-world-economic-forum-a4943079"
+    }
+   ],
+   "cluster": "90594d3bb1ea87c2",
+   "urls": [
+    "https://aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum",
+    "https://ansa.it/sito/notizie/economia/2026/12/04/christine-lagarde-nominata-per-la-guida-del-forum-di-davos_429a008e-6c31-4571-a7f2-4b8aa53f435a.html",
+    "https://bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+    "https://dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf",
+    "https://franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html",
+    "https://la-croix.com/economie/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-20261204",
+    "https://lefigaro.fr/conjoncture/christine-lagarde-a-la-tete-du-forum-de-davos-les-coulisses-d-une-lutte-d-influence-pour-un-poste-tres-convoite-20261203",
+    "https://lefigaro.fr/conjoncture/christine-lagarde-elue-presidente-du-forum-economique-mondial-20261204",
+    "https://lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
+    "https://liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA",
+    "https://nrc.nl/nieuws/2026/12/04/ecb-president-christine-lagarde-benoemd-tot-nieuwe-voorzitter-world-economic-forum-a4943079",
+    "https://politico.eu/article/ecb-christine-lagarde-is-heading-to-davos",
+    "https://spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768",
+    "https://straitstimes.com/world/europe/outgoing-ecb-head-christine-lagarde-named-world-economic-forum-chief",
+    "https://www1.folha.uol.com.br/mercado/2026/12/christine-lagarde-vai-assumir-a-presidencia-do-forum-economico-mundial.shtml"
+   ]
+  },
   {
    "id": "2026-12-04-alerte-01",
    "date": "2026-12-04",
@@ -1026,175 +1226,6 @@
     "https://franceinfo.fr/politique/la-france-insoumise/mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-contre-plusieurs-deputes-de-la-france-insoumise_8303808.html",
     "https://lemonde.fr/societe/article/2026/11/27/mathilde-panot-et-trois-autres-deputes-insoumis-vises-par-des-menaces-de-mort-provenant-d-une-adresse-e-mail-reprenant-le-nom-de-l-auteur-de-l-attentat-raciste-de-trappes_6815932_3224.html",
     "https://liberation.fr/politique/lfi-mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-envoyees-a-des-deputes-avec-une-adresse-au-nom-de-lassaillant-de-trappes-20261127_OUKDM3ITY5BRDHIYR77OUH4KXI"
-   ]
-  },
-  {
-   "id": "2026-11-27-alerte-01",
-   "date": "2026-11-27",
-   "publiee_a": "2026-11-27T12:26:17Z",
-   "titre": "Marc Marquez annonce sa retraite avant le Grand Prix de Valence",
-   "texte": "Le pilote Marc Marquez a annoncé son départ de la compétition ce vendredi 27 novembre 2026 à Valence. L'octuple champion du monde de MotoGP disputera son dernier Grand Prix ce week-end sur le circuit espagnol.",
-   "sources": [
-    {
-     "nom": "L'Équipe",
-     "url": "https://lequipe.fr/Moto/Actualites/Une-semaine-apres-son-8e-titre-en-motogp-marc-marquez-annonce-la-fin-de-sa-carriere-a-valence/1746553"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/sports/auto-moto/moto/marc-marquez-octuple-champion-du-monde-de-motogp-mettra-fin-a-sa-carriere-dimanche-a-valence_8302812.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/sports/moto/motogp-la-legende-marc-marquez-annonce-sa-retraite-a-la-fin-de-la-saison-20261127"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/sport/motogp-weltmeister-marc-marquez-verkuendet-karriereende-im-stil-von-tatsaechlich-liebe-a-d0d37d33-133f-4175-a6a3-51c10a84384f"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/deportes/motos/marc-marquez-anuncia-retirada-motociclismo-20261127105554-nt.html"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/sport/motorsport/articles/c539gd3r3mk2o"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/deportes/2026-11-27/marc-marquez-anuncia-su-retirada-de-la-competicion.html"
-    }
-   ],
-   "cluster": "b02493942d2f51b7",
-   "urls": [
-    "https://abc.es/deportes/motos/marc-marquez-anuncia-retirada-motociclismo-20261127105554-nt.html",
-    "https://abc.es/gente/imperio-marc-marquez-motogp-casa-finca-negocios-20261125024527-nt.html",
-    "https://bbc.co.uk/sport/motorsport/articles/c539gd3r3mk2o",
-    "https://bbc.co.uk/sport/motorsport/videos/c5n4e3pxnengo",
-    "https://elpais.com/deportes/2026-11-27/marc-marquez-anuncia-su-retirada-de-la-competicion.html",
-    "https://franceinfo.fr/sports/auto-moto/moto/marc-marquez-octuple-champion-du-monde-de-motogp-mettra-fin-a-sa-carriere-dimanche-a-valence_8302812.html",
-    "https://lefigaro.fr/sports/moto/motogp-la-legende-marc-marquez-annonce-sa-retraite-a-la-fin-de-la-saison-20261127",
-    "https://lequipe.fr/Moto/Actualites/Une-semaine-apres-son-8e-titre-en-motogp-marc-marquez-annonce-la-fin-de-sa-carriere-a-valence/1746553",
-    "https://spiegel.de/sport/motogp-weltmeister-marc-marquez-verkuendet-karriereende-im-stil-von-tatsaechlich-liebe-a-d0d37d33-133f-4175-a6a3-51c10a84384f",
-    "https://video.lefigaro.fr/figaro/sports/moto/l-octuple-champion-du-monde-de-motogp-marc-marquez-annonce-mettre-fin-a-sa-carriere-20261127"
-   ]
-  },
-  {
-   "id": "2026-11-27-alerte-02",
-   "date": "2026-11-27",
-   "publiee_a": "2026-11-27T12:26:41Z",
-   "titre": "L'Insee révise à la baisse le produit intérieur brut français",
-   "texte": "L'Institut national de la statistique et des études économiques a révisé ses chiffres vendredi 27 novembre 2026 en France. Le produit intérieur brut du pays a reculé de 0,2 % au troisième trimestre.",
-   "sources": [
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-11-27/france-s-economy-slows-more-than-previously-estimated"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/france-le-pib-recule-de-02-au-troisieme-trimestre-apres-revision-a-la-baisse-20261127"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/economie/article/2026/11/27/la-france-entre-en-recession-apres-deux-trimestres-de-recul-du-pib_6815824_3234.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/conjoncture/visualisez-la-croissance-francaise-en-2025-20261030"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/france/20261127-la-france-entre-en-r%C3%A9cession-le-pib-continue-de-reculer"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/economie/la-croissance-patine-plus-que-prevu-la-france-techniquement-en-recession-20261127_LD37KX77AVFLBO65UP6QJDPNLY"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/5325ace3-d69a-4686-acb6-2f06de6afd11?syn-25a6b1a6=1"
-    }
-   ],
-   "cluster": "1165b5b98e3ab7e8",
-   "urls": [
-    "https://bloomberg.com/news/articles/2026-11-27/france-s-economy-slows-more-than-previously-estimated",
-    "https://france24.com/fr/france/20261127-la-france-entre-en-r%C3%A9cession-le-pib-continue-de-reculer",
-    "https://franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html",
-    "https://ft.com/content/5325ace3-d69a-4686-acb6-2f06de6afd11?syn-25a6b1a6=1",
-    "https://la-croix.com/france-le-pib-recule-de-02-au-troisieme-trimestre-apres-revision-a-la-baisse-20261127",
-    "https://lefigaro.fr/conjoncture/la-france-est-en-legere-recession-depuis-le-deuxieme-trimestre-selon-l-insee-20261127",
-    "https://lefigaro.fr/conjoncture/visualisez-la-croissance-francaise-en-2025-20261030",
-    "https://lemonde.fr/economie/article/2026/11/27/la-france-entre-en-recession-apres-deux-trimestres-de-recul-du-pib_6815824_3234.html",
-    "https://liberation.fr/economie/la-croissance-patine-plus-que-prevu-la-france-techniquement-en-recession-20261127_LD37KX77AVFLBO65UP6QJDPNLY"
-   ]
-  },
-  {
-   "id": "2026-11-27-alerte-03",
-   "date": "2026-11-27",
-   "publiee_a": "2026-11-27T12:29:35Z",
-   "titre": "Des affrontements entre supporters font plusieurs blessés au stade Vélodrome",
-   "texte": "Des heurts et des jets de projectiles entre supporters de l'Olympique de Marseille et du Levski Sofia ont eu lieu le jeudi 26 novembre 2026 au stade Vélodrome de Marseille. Ces événements survenus en marge de la rencontre de Ligue Europa ont fait au moins 11 blessés du côté bulgare selon France 24 le 27 novembre 2026 et ont entraîné l'ouverture de deux enquêtes judiciaires.",
-   "sources": [
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/foot-incidents-et-blesses-a-marseille-la-bulgarie-exprime-son-indignation-20261126"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/sports/football/des-supporters-du-levski-sofia-blesses-a-marseille-la-bulgarie-exprime-son-indignation-20261127_FTGUG53OWVB6VIS24O563ZPKKI"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/football/video/2026/11/27/football-les-images-des-affrontements-entre-les-supporteurs-de-l-om-et-du-levski-sofia_6815844_1616938.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261127-incidents-et-bless%C3%A9s-%C3%A0-marseille-lors-d-om-levski-sofia-ce-que-l-on-sait"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/sports/foot/ligue-europa/deux-enquetes-ouvertes-apres-les-violences-entre-supporters-lors-du-match-om-levski-sofia_8303013.html"
-    },
-    {
-     "nom": "L'Équipe",
-     "url": "https://lequipe.fr/Football/Actualites/Violences-et-saluts-nazis-deux-enquetes-judiciaires-ouvertes-a-marseille-apres-les-incidents-face-au-levski-sofia/1746589"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/marseille/om-levski-sofia-le-parquet-de-marseille-annonce-l-ouverture-d-une-enquete-pour-violences-volontaires-aggravees-20261127"
-    }
-   ],
-   "cluster": "070a75cdb94d3999",
-   "urls": [
-    "https://france24.com/fr/france/20261127-football-des-supporters-du-levski-sofia-bless%C3%A9s-%C3%A0-marseille-la-bulgarie-exprime-son-indignation",
-    "https://france24.com/fr/vid%C3%A9o/20261127-%C3%A9changes-coups-jets-projectiles-saluts-nazis-soir%C3%A9e-chaotique-marseille-contre-levski-sofia-om-football-sport",
-    "https://france24.com/fr/vid%C3%A9o/20261127-incidents-et-bless%C3%A9s-%C3%A0-marseille-lors-d-om-levski-sofia-ce-que-l-on-sait",
-    "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/saluts-nazis-supporters-hospitalises-reaction-de-macron-ce-que-l-on-sait-des-graves-violences-lors-du-match-om-levski-sofia-3456848.html",
-    "https://franceinfo.fr/replay-radio/histoire-du-jour/ligue-europa-incidents-et-blesses-a-marseille-la-bulgarie-exprime-son-indignation_8295893.html",
-    "https://franceinfo.fr/sports/foot/les-images-en-provenance-de-marseille-sont-choquantes-les-presidents-francais-et-bulgare-expriment-leur-indignation-apres-les-affrontements-entre-supporters-de-l-om-et-du-levski-sofia_8302602.html",
-    "https://franceinfo.fr/sports/foot/ligue-europa/deux-enquetes-ouvertes-apres-les-violences-entre-supporters-lors-du-match-om-levski-sofia_8303013.html",
-    "https://franceinfo.fr/sports/foot/ligue-europa/l-association-nationale-des-supporters-condamne-fermement-les-violences-en-marge-de-la-rencontre-entre-marseille-et-le-levski-sofia_8302902.html",
-    "https://franceinfo.fr/sports/foot/ligue-europa/violents-incidents-entre-supporters-de-l-om-et-du-levski-sofia-juste-avant-la-rencontre-de-ligue-europa_8301924.html",
-    "https://franceinfo.fr/sports/foot/om/une-crise-diplomatique-apres-la-bagarre-entre-marseillais-et-bulgares_8302767.html",
-    "https://la-croix.com/foot-incidents-et-blesses-a-marseille-la-bulgarie-exprime-son-indignation-20261126",
-    "https://lefigaro.fr/marseille/om-levski-sofia-le-parquet-de-marseille-annonce-l-ouverture-d-une-enquete-pour-violences-volontaires-aggravees-20261127",
-    "https://lefigaro.fr/sports/football/ligue-europa/incidents-a-marseille-emmanuel-macron-condamne-avec-la-plus-grande-fermete-les-violences-contre-des-supporters-bulgares-au-stade-velodrome-20261127",
-    "https://lefigaro.fr/sports/football/ligue-europa/ligue-europa-incidents-entre-les-supporters-de-l-olympique-de-marseille-et-du-levski-sofia-20261126",
-    "https://lefigaro.fr/sports/football/ligue-europa/ligue-europa-la-presidente-de-la-bulgarie-denonce-une-violence-inadmissible-apres-les-affrontements-a-marseille-20261126",
-    "https://lefigaro.fr/sports/football/ligue-europa/ligue-europa-le-coach-du-levski-sofia-deplore-les-incidents-a-marseille-inacceptables-20261126",
-    "https://lefigaro.fr/sports/football/ligue-europa/ligue-europa-plusieurs-supporters-bulgares-blesses-et-evacues-a-l-hopital-soiree-chaotique-a-marseille-20261126",
-    "https://lefigaro.fr/sports/football/ligue-europa/tension-en-amont-saluts-nazis-visages-ensanglantes-ce-qu-on-sait-des-affrontements-lors-d-om-levski-sofia-20261127",
-    "https://lemonde.fr/football/video/2026/11/27/football-les-images-des-affrontements-entre-les-supporteurs-de-l-om-et-du-levski-sofia_6815844_1616938.html",
-    "https://lemonde.fr/sport/article/2026/11/27/football-emmanuel-macron-condamne-fermement-les-violences-contre-des-supporteurs-bulgares-a-marseille-sofia-reclame-une-enquete_6815725_3242.html",
-    "https://lequipe.fr/Football/Actualites/-les-autorites-ont-cree-un-risque-evident-l-association-nationale-des-supporters-reagit-aux-incidents-au-velodrome/1746566",
-    "https://lequipe.fr/Football/Actualites/Incidents-et-blesses-a-marseille-lors-d-om-levski-sofia-la-bulgarie-et-la-france-condamnent-avec-la-plus-grande-fermete/1746532",
-    "https://lequipe.fr/Football/Actualites/Quels-sont-les-acteurs-impliques-dans-les-violences-du-velodrome-lors-de-la-rencontre-entre-l-om-et-le-levski-sofia/1746571",
-    "https://lequipe.fr/Football/Actualites/Violences-et-saluts-nazis-deux-enquetes-judiciaires-ouvertes-a-marseille-apres-les-incidents-face-au-levski-sofia/1746589",
-    "https://liberation.fr/sports/football/des-supporters-du-levski-sofia-blesses-a-marseille-la-bulgarie-exprime-son-indignation-20261127_FTGUG53OWVB6VIS24O563ZPKKI",
-    "https://video.lefigaro.fr/figaro/sports/la-presidente-bulgare-denonce-une-violence-inadmissible-apres-les-agressions-dont-ont-ete-victimes-des-supporters-du-levski-sofia-a-marseille-20261127"
    ]
   }
  ]

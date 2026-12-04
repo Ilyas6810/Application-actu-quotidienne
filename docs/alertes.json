@@ -1,6 +1,122 @@
 {
- "maj": "2026-12-03T17:29:55Z",
+ "maj": "2026-12-04T09:52:35Z",
  "alertes": [
+  {
+   "id": "2026-12-04-alerte-01",
+   "date": "2026-12-04",
+   "publiee_a": "2026-12-04T09:50:30Z",
+   "titre": "Cinq personnes sont mortes dans un centre nucléaire russe",
+   "texte": "Un incendie s'est déclaré sur le site d'un centre de recherche nucléaire à Sarov en Russie. Selon les services de secours régionaux, cinq employés sont morts le 4 décembre 2026.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/fire-at-russian-nuclear-research-centre-kills-five-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/russie-incident-sur-un-site-militaire-nucleaire-au-moins-cinq-personnes-sont-mortes-20261204"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c8zx9325q13eo"
+    }
+   ],
+   "cluster": "3f4c7d6d7c5a1940",
+   "urls": [
+    "https://abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+    "https://aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+    "https://bbc.co.uk/news/articles/c8zx9325q13eo",
+    "https://dw.com/en/fire-at-russian-nuclear-research-centre-kills-five-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+    "https://franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html",
+    "https://lefigaro.fr/international/russie-incident-sur-un-site-militaire-nucleaire-au-moins-cinq-personnes-sont-mortes-20261204",
+    "https://liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI",
+    "https://straitstimes.com/world/europe/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public"
+   ]
+  },
+  {
+   "id": "2026-12-04-alerte-02",
+   "date": "2026-12-04",
+   "publiee_a": "2026-12-04T09:52:35Z",
+   "titre": "La France convoque le diplomate russe après un faux échange présumé",
+   "texte": "Le ministre des Affaires étrangères français Jean-Noël Barrot convoque le chargé d'affaires de Russie vendredi 4 décembre 2026. Cette décision fait suite à la diffusion d'une prétendue transcription entre Emmanuel Macron et Andy Burnham, qualifiée de document mensonger par Paris et Londres.",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261204-ukraine-en-direct-russie-frappe-postes-%C3%A9lectriques-r%C3%A9gions-kiev-dnipro-guerre"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-les-convocations-de-diplomates-s-enchainent-a-moscou-suite-a-la-diffusion-d-un-enregistrement-qualifie-de-faux-par-paris-et-londres_6816226_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/ukraine-russie-jour-1745-point-conflit-ukrainien-poutine-aujourdhui-20261204"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_04/kaliningrad-la-falsa-telefonata-macron-burnham-diventa-un-caso-diplomatico-70a9a12f-1d22-4607-908f-1268fd9b7xlk.shtml"
+    }
+   ],
+   "cluster": "d7d9ed88b58674f5",
+   "urls": [
+    "https://abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html",
+    "https://abc.es/internacional/rusia-utiliza-conversacion-falsa-macron-burnham-amenazar-20261203193726-nt.html",
+    "https://bbc.co.uk/news/articles/c6kgvyl8405jo",
+    "https://corriere.it/esteri/26_dicembre_04/kaliningrad-la-falsa-telefonata-macron-burnham-diventa-un-caso-diplomatico-70a9a12f-1d22-4607-908f-1268fd9b7xlk.shtml",
+    "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+    "https://france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
+    "https://france24.com/fr/europe/20261204-ukraine-en-direct-russie-frappe-postes-%C3%A9lectriques-r%C3%A9gions-kiev-dnipro-guerre",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html",
+    "https://franceinfo.fr/replay-radio/histoire-du-jour/une-pretendue-conversation-entre-emmanuel-macron-et-andy-burnham-sur-l-ukraine-seme-la-zizanie-entre-paris-londres-et-moscou_8295878.html",
+    "https://la-croix.com/international/ukraine-russie-jour-1745-point-conflit-ukrainien-poutine-aujourdhui-20261204",
+    "https://lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203",
+    "https://lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html",
+    "https://lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-paris-denonce-un-faux-grossier-a-l-origine-de-la-convocation-par-la-russie-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
+    "https://lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-les-convocations-de-diplomates-s-enchainent-a-moscou-suite-a-la-diffusion-d-un-enregistrement-qualifie-de-faux-par-paris-et-londres_6816226_3210.html",
+    "https://liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY",
+    "https://politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine",
+    "https://rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris",
+    "https://straitstimes.com/world/europe/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call",
+    "https://thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece"
+   ]
+  },
   {
    "id": "2026-12-03-alerte-01",
    "date": "2026-12-03",
@@ -1079,176 +1195,6 @@
     "https://lequipe.fr/Football/Actualites/Violences-et-saluts-nazis-deux-enquetes-judiciaires-ouvertes-a-marseille-apres-les-incidents-face-au-levski-sofia/1746589",
     "https://liberation.fr/sports/football/des-supporters-du-levski-sofia-blesses-a-marseille-la-bulgarie-exprime-son-indignation-20261127_FTGUG53OWVB6VIS24O563ZPKKI",
     "https://video.lefigaro.fr/figaro/sports/la-presidente-bulgare-denonce-une-violence-inadmissible-apres-les-agressions-dont-ont-ete-victimes-des-supporters-du-levski-sofia-a-marseille-20261127"
-   ]
-  },
-  {
-   "id": "2026-11-26-alerte-01",
-   "date": "2026-11-26",
-   "publiee_a": "2026-11-26T17:02:57Z",
-   "titre": "Deux techniciens italiens meurent dans une frappe de drones au Koweït",
-   "texte": "Deux employés de l'entreprise d'armement allemande Rheinmetall ont perdu la vie le jeudi 26 novembre 2026 lors d'une attaque de drones au Koweït. Le ministère italien des Affaires étrangères a confirmé l'information le même jour.",
-   "sources": [
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/iranian-drone-attack-kills-2-italians-in-kuwait/a-80064974?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/11/26/deux-italiens-tues-par-des-drones-iraniens-au-koweit_6815554_3210.html"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/middle-east/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/wirtschaft/unternehmen/rheinmetall-mitarbeiter-in-kuwait-durch-drohnenangriff-getoetet-a-c745dda3-d0ef-41cf-825e-3ee0e047e575"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/moyen-orient/deux-italiens-tues-dans-une-attaque-de-drones-iraniens-contre-le-koweit-20261126_W2OFNHTAKRHL5NOAECKGSCYYVA"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c39w9y5dx4k5o"
-    }
-   ],
-   "cluster": "033e083956f4990f",
-   "urls": [
-    "https://aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
-    "https://aljazeera.com/video/newsfeed/2026/11/26/two-dead-after-iranian-drone-attack-on-kuwait",
-    "https://bbc.co.uk/news/articles/c39w9y5dx4k5o",
-    "https://dw.com/en/iranian-drone-attack-kills-2-italians-in-kuwait/a-80064974?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-11-26/mueren-dos-tecnicos-italianos-en-kuwait-por-los-restos-de-drones-iranies-derribados.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_26?evenement=3fd7b65868",
-    "https://ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1",
-    "https://haaretz.com/middle-east-news/2026-11-26/ty-article/.premium/kuwait-army-says-four-hurt-in-iranian-attack-on-vital-site/000001a2-17f8-dfd9-a5b7-1ffc56950000",
-    "https://lemonde.fr/international/article/2026/11/26/deux-italiens-tues-par-des-drones-iraniens-au-koweit_6815554_3210.html",
-    "https://liberation.fr/international/moyen-orient/deux-italiens-tues-dans-une-attaque-de-drones-iraniens-contre-le-koweit-20261126_W2OFNHTAKRHL5NOAECKGSCYYVA",
-    "https://spiegel.de/wirtschaft/unternehmen/rheinmetall-mitarbeiter-in-kuwait-durch-drohnenangriff-getoetet-a-c745dda3-d0ef-41cf-825e-3ee0e047e575",
-    "https://straitstimes.com/world/middle-east/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says"
-   ]
-  },
-  {
-   "id": "2026-11-26-alerte-02",
-   "date": "2026-11-26",
-   "publiee_a": "2026-11-26T17:05:38Z",
-   "titre": "La justice confirme le renvoi de Gerard Depardieu en proces pour viol",
-   "texte": "La cour d'appel de Paris a valide jeudi 26 novembre 2026 le renvoi de l'acteur Gerard Depardieu devant une juridiction criminelle. Il sera juge pour des faits de viol denonces par la comedienne Charlotte Arnould.",
-   "sources": [
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/societe/gerard-depardieu-le-renvoi-en-proces-pour-viol-de-l-acteur-confirme-en-appel-20261126"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/11/26/gerard-depardieu-renvoye-en-proces-pour-une-partie-des-viols-dont-l-accuse-charlotte-arnould_6815543_3224.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/faits-divers/gerard-depardieu-renvoye-devant-la-cour-criminelle-pour-viols-sur-la-comedienne-charlotte-arnould-20261126"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cmlyd76kyx44o"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/gente/actor-gerard-depardieu-nuevo-juzgado-violacion-20261126153914-nt.html"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/26_novembre_26/gerard-depardieu-rinviato-a-giudizio-per-lo-stupro-dell-attrice-charlotte-arnould-c1924995-51a0-46ce-b167-40d7578abxlk.shtml"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/kultur/kino/depardieu-scheitert-offenbar-mit-einspruch-gegen-vergewaltigungsprozess-a-ad47007f-3d8f-4cc5-afec-373f6aba3d01"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/culture/cinema/depardieu/apres-sa-condamnation-dans-l-affaire-des-volets-verts-on-fait-le-point-sur-les-plaintes-et-accusations-de-violences-sexistes-et-sexuelles-qui-visent-gerard-depardieu_8284541.html"
-    }
-   ],
-   "cluster": "6314c9004f1d9aa3",
-   "urls": [
-    "https://abc.es/gente/actor-gerard-depardieu-nuevo-juzgado-violacion-20261126153914-nt.html",
-    "https://bbc.co.uk/news/articles/cmlyd76kyx44o",
-    "https://corriere.it/esteri/26_novembre_26/gerard-depardieu-rinviato-a-giudizio-per-lo-stupro-dell-attrice-charlotte-arnould-c1924995-51a0-46ce-b167-40d7578abxlk.shtml",
-    "https://elpais.com/sociedad/2026-11-26/la-justicia-francesa-confirma-que-gerard-depardieu-se-sentara-de-nuevo-en-el-banquillo-por-violacion.html",
-    "https://france24.com/fr/france/20261126-gerard-depardieu-renvoy%C3%A9-en-appel-pour-une-partie-des-viols-dont-il-est-accuse-par-charlotte-arnould",
-    "https://franceinfo.fr/culture/cinema/depardieu/apres-sa-condamnation-dans-l-affaire-des-volets-verts-on-fait-le-point-sur-les-plaintes-et-accusations-de-violences-sexistes-et-sexuelles-qui-visent-gerard-depardieu_8284541.html",
-    "https://franceinfo.fr/culture/cinema/depardieu/gerard-depardieu-est-renvoye-devant-la-justice-pour-viol-commis-sur-la-comedienne-charlotte-arnould_8301426.html",
-    "https://franceinfo.fr/culture/cinema/depardieu/gerard-depardieu-sera-t-il-juge-pour-viols-une-decision-attendue-ce-jeudi_8300982.html",
-    "https://franceinfo.fr/faits-divers/justice-proces/la-justice-se-prononce-sur-le-renvoi-de-gerard-depardieu-en-proces-pour-des-viols-sur-l-actrice-charlotte-arnould_8300862.html",
-    "https://la-croix.com/societe/gerard-depardieu-le-renvoi-en-proces-pour-viol-de-l-acteur-confirme-en-appel-20261126",
-    "https://lefigaro.fr/faits-divers/gerard-depardieu-renvoye-devant-la-cour-criminelle-pour-viols-sur-la-comedienne-charlotte-arnould-20261126",
-    "https://lemonde.fr/societe/article/2026/11/26/gerard-depardieu-renvoye-en-proces-pour-une-partie-des-viols-dont-l-accuse-charlotte-arnould_6815543_3224.html",
-    "https://liberation.fr/societe/police-justice/gerard-depardieu-renvoye-devant-la-justice-pour-viols-sur-la-comedienne-charlotte-arnould-20261126_7HVNVDOGHZCM3E62PH4IS2T2FA",
-    "https://rfi.fr/fr/france/20261126-le-renvoi-en-proc%C3%A8s-de-g%C3%A9rard-depardieu-pour-une-partie-des-viols-dont-il-est-accus%C3%A9-confirm%C3%A9-en-appel",
-    "https://spiegel.de/kultur/kino/depardieu-scheitert-offenbar-mit-einspruch-gegen-vergewaltigungsprozess-a-ad47007f-3d8f-4cc5-afec-373f6aba3d01"
-   ]
-  },
-  {
-   "id": "2026-11-26-alerte-03",
-   "date": "2026-11-26",
-   "publiee_a": "2026-11-26T17:11:19Z",
-   "titre": "Donald Trump et Mark Rutte demandent à la Russie d'éviter l'escalade",
-   "texte": "Le président américain Donald Trump et le dirigeant de l'Otan Mark Rutte ont incité Moscou à ne pas élargir le conflit ukrainien, mercredi 25 novembre en Floride. Les deux responsables ont réclamé une résolution diplomatique rapide lors d'un entretien au domaine de Mar-a-Lago.",
-   "sources": [
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/amerique/donald-trump-et-lotan-exhortent-la-russie-a-eviter-toute-action-susceptible-daggraver-la-guerre-en-ukraine-20261126_R7D7NLQYHNC7ZJQ7CPTTRQDPJ4"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-et-le-secretaire-general-de-l-otan-mark-rutte-exhortent-la-russie-a-ne-pas-etendre-la-guerre-avec-l-ukraine_8300721.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/europe/20261126-donald-trump-et-mark-rutte-exhortent-la-russie-%C3%A0-ne-pas-%C3%A9tendre-la-guerre-avec-l-ukraine"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/donald-trump-souhaite-que-vladimir-poutine-mette-fin-a-toute-agression-militaire-en-europe-20261126"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/ukraine-russie-jour-1737-point-conflit-ukrainien-poutine-aujourdhui-20261126"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-11-26/trump-y-rutte-reclaman-a-rusia-y-ucrania-que-eviten-acciones-que-amplien-la-guerra.html"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/trump-says-hed-like-to-see-putin-pull-back-military-aggression-in-europe"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/11/trump-agora-pede-para-putin-recuar-de-agressoes-na-europa.shtml"
-    }
-   ],
-   "cluster": "792de0fe22a33a25",
-   "urls": [
-    "https://elpais.com/internacional/2026-11-26/trump-y-rutte-reclaman-a-rusia-y-ucrania-que-eviten-acciones-que-amplien-la-guerra.html",
-    "https://france24.com/fr/europe/20261126-donald-trump-et-mark-rutte-exhortent-la-russie-%C3%A0-ne-pas-%C3%A9tendre-la-guerre-avec-l-ukraine",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-et-le-secretaire-general-de-l-otan-mark-rutte-exhortent-la-russie-a-ne-pas-etendre-la-guerre-avec-l-ukraine_8300721.html",
-    "https://la-croix.com/international/ukraine-russie-jour-1737-point-conflit-ukrainien-poutine-aujourdhui-20261126",
-    "https://lefigaro.fr/international/donald-trump-souhaite-que-vladimir-poutine-mette-fin-a-toute-agression-militaire-en-europe-20261126",
-    "https://lefigaro.fr/international/guerre-en-ukraine-trump-et-le-secretaire-general-de-l-otan-exhortent-la-russie-a-ne-pas-etendre-la-guerre-avec-kiev-20261126",
-    "https://lemonde.fr/international/live/2026/11/26/en-direct-guerre-en-ukraine-donald-trump-et-le-secretaire-general-de-l-otan-mark-rutte-exhortent-moscou-a-ne-pas-etendre-la-guerre-avec-kiev_6814183_3210.html",
-    "https://liberation.fr/international/amerique/donald-trump-et-lotan-exhortent-la-russie-a-eviter-toute-action-susceptible-daggraver-la-guerre-en-ukraine-20261126_R7D7NLQYHNC7ZJQ7CPTTRQDPJ4",
-    "https://straitstimes.com/world/europe/trump-says-hed-like-to-see-putin-pull-back-military-aggression-in-europe",
-    "https://straitstimes.com/world/united-states/trump-and-nato-chief-urge-russia-to-avoid-actions-that-widen-ukraine-war",
-    "https://www1.folha.uol.com.br/mundo/2026/11/trump-agora-pede-para-putin-recuar-de-agressoes-na-europa.shtml"
    ]
   }
  ]

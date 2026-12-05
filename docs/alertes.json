@@ -1,6 +1,74 @@
 {
- "maj": "2026-12-04T21:10:06Z",
+ "maj": "2026-12-05T20:35:01Z",
  "alertes": [
+  {
+   "id": "2026-12-06-alerte-01",
+   "date": "2026-12-06",
+   "publiee_a": "2026-12-05T20:35:01Z",
+   "titre": "Attaque armée meurtrière contre un projet minier au Baloutchistan pakistanais",
+   "texte": "Des hommes armés ont pris d'assaut un complexe minier samedi 5 décembre 2026 au Baloutchistan, dans l'ouest du Pakistan. L'opération a causé la mort de plusieurs personnes et déclenché une prise d'otages sur le site de Reko Diq.",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261205-pakistan-la-prise-d-otages-est-toujours-en-cours"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm782xw1dw56o"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "cluster": "22a94a863aad6ae9",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+    "https://aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq",
+    "https://aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine",
+    "https://bbc.co.uk/news/articles/cm782xw1dw56o",
+    "https://bbc.com/news/articles/cm782xw1dw56o",
+    "https://dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5?evenement=b3e0d1cadc",
+    "https://france24.com/fr/asie-pacifique/20261205-pakistan-30-personnes-dont-des-%C3%A9trangers-prises-en-otage-par-des-s%C3%A9p%C3%A9ratistes-au-baloutchistan",
+    "https://france24.com/fr/vid%C3%A9o/20261205-pakistan-au-moins-cinq-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages",
+    "https://france24.com/fr/vid%C3%A9o/20261205-pakistan-la-prise-d-otages-est-toujours-en-cours",
+    "https://ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+    "https://la-croix.com/international/au-pakistan-au-moins-cinq-morts-dans-l-attaque-dune-mine-suivie-dune-prise-dotages-20261205",
+    "https://lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
+    "https://lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
+    "https://northernpublicradio.org/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "https://npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "https://rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan",
+    "https://spiegel.de/ausland/pakistan-geiselnahme-an-kupfer-und-goldmine-a-8f516311-7e56-4d7e-8fcb-4a7adf21184d",
+    "https://straitstimes.com/asia/militants-take-hostages-at-barrick-mining-project-in-pakistan",
+    "https://straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage",
+    "https://thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+    "https://thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
+    "https://wnyc.org/npr/g-s1-157664",
+    "https://wuft.org/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+   ]
+  },
   {
    "id": "2026-12-05-alerte-01",
    "date": "2026-12-05",
@@ -1117,115 +1185,6 @@
     "https://thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
     "https://video.corriere.it/esteri/terremoto-a-los-angeles-gli-aerei-sono-costretti-a-rimandare-l-atterraggio/260da635-2c71-40a7-9da0-9df10d8f8xlk",
     "https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml"
-   ]
-  },
-  {
-   "id": "2026-11-28-alerte-03",
-   "date": "2026-11-28",
-   "publiee_a": "2026-11-28T07:57:01Z",
-   "titre": "La Russie affirme avoir détruit 1 246 drones ukrainiens sur son sol",
-   "texte": "Le ministère de la Défense russe a annoncé l'interception de 1 246 drones ukrainiens sur le territoire de la Russie dans la nuit du 27 au 28 novembre 2026. Ces neutralisations ont eu lieu au-dessus de quinze régions russes et de la Crimée selon les autorités russes.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-des-centaines-de-drones-ukrainiens-lances-vers-moscou_6814183_3210.html"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/europe/20261128-ukraine-une-acad%C3%A9mie-forme-des-femmes-au-pilotage-de-drones"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/europe/20261128-en-direct-la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/russia-says-it-downed-1246-ukrainian-drones-overnight"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/la-russie-annonce-linterception-de-plus-de-1-200-drones-ukrainiens-20261128_QBLRYXCAGJBU7LMMNEUYS3LMI4"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens-sur-son-territoire_8304321.html"
-    }
-   ],
-   "cluster": "2e87a74340b1913d",
-   "urls": [
-    "https://france24.com/fr/europe/20261128-en-direct-la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens-sur-son-territoire_8304321.html",
-    "https://lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-des-centaines-de-drones-ukrainiens-lances-vers-moscou_6814183_3210.html",
-    "https://liberation.fr/international/europe/la-russie-annonce-linterception-de-plus-de-1-200-drones-ukrainiens-20261128_QBLRYXCAGJBU7LMMNEUYS3LMI4",
-    "https://rfi.fr/fr/europe/20261128-ukraine-une-acad%C3%A9mie-forme-des-femmes-au-pilotage-de-drones",
-    "https://straitstimes.com/world/europe/russia-says-it-downed-1246-ukrainian-drones-overnight"
-   ]
-  },
-  {
-   "id": "2026-11-28-alerte-01",
-   "date": "2026-11-28",
-   "publiee_a": "2026-11-27T23:32:56Z",
-   "titre": "Standard and Poor's place la dette de la France sous perspective négative",
-   "texte": "L'agence Standard and Poor's a révisé la perspective de la dette souveraine française à négative le vendredi 27 novembre 2026. La société de notation financière maintient néanmoins l'évaluation globale du pays au niveau A+.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/conjoncture/dette-standard-poor-s-abaisse-la-perspective-de-la-note-francaise-a-negative-20261127"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/economie/budget/l-agende-de-notation-standard-poor-s-menace-de-degrader-prochainement-la-note-de-la-france_8302788.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine"
-    }
-   ],
-   "cluster": "635b363132a6d669",
-   "urls": [
-    "https://france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine",
-    "https://franceinfo.fr/economie/budget/l-agende-de-notation-standard-poor-s-menace-de-degrader-prochainement-la-note-de-la-france_8302788.html",
-    "https://franceinfo.fr/replay-radio/le-decryptage-eco/l-agence-de-notation-standard-poor-s-va-rendre-son-avis-sur-la-note-francaise_8280260.html",
-    "https://lefigaro.fr/conjoncture/dette-pourquoi-les-agences-s-p-fitch-et-moody-s-sont-si-complaisantes-envers-la-france-20261127",
-    "https://lefigaro.fr/conjoncture/dette-standard-poor-s-abaisse-la-perspective-de-la-note-francaise-a-negative-20261127",
-    "https://lefigaro.fr/conjoncture/quelle-est-la-note-s-p-des-voisins-de-la-france-20261127",
-    "https://lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html",
-    "https://liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q"
-   ]
-  },
-  {
-   "id": "2026-11-28-alerte-02",
-   "date": "2026-11-28",
-   "publiee_a": "2026-11-27T23:33:19Z",
-   "titre": "Quatre députés La France insoumise ciblés par des menaces de mort",
-   "texte": "Mathilde Panot a saisi la procureure de Paris après la réception de courriels menaçants le 27 novembre 2026. Ces messages visaient quatre élus de La France insoumise et provenaient d'une adresse utilisant le nom de l'auteur de l'attentat de Trappes.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/11/27/mathilde-panot-et-trois-autres-deputes-insoumis-vises-par-des-menaces-de-mort-provenant-d-une-adresse-e-mail-reprenant-le-nom-de-l-auteur-de-l-attentat-raciste-de-trappes_6815932_3224.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/lfi-mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-envoyees-a-des-deputes-avec-une-adresse-au-nom-de-lassaillant-de-trappes-20261127_OUKDM3ITY5BRDHIYR77OUH4KXI"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/politique/la-france-insoumise/mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-contre-plusieurs-deputes-de-la-france-insoumise_8303808.html"
-    }
-   ],
-   "cluster": "7beaafbb06bbcce2",
-   "urls": [
-    "https://franceinfo.fr/politique/la-france-insoumise/mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-contre-plusieurs-deputes-de-la-france-insoumise_8303808.html",
-    "https://lemonde.fr/societe/article/2026/11/27/mathilde-panot-et-trois-autres-deputes-insoumis-vises-par-des-menaces-de-mort-provenant-d-une-adresse-e-mail-reprenant-le-nom-de-l-auteur-de-l-attentat-raciste-de-trappes_6815932_3224.html",
-    "https://liberation.fr/politique/lfi-mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-envoyees-a-des-deputes-avec-une-adresse-au-nom-de-lassaillant-de-trappes-20261127_OUKDM3ITY5BRDHIYR77OUH4KXI"
    ]
   }
  ]

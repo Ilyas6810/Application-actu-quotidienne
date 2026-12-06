@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-05T20:35:01Z",
+ "maj": "2026-12-06T02:28:44Z",
  "alertes": [
+  {
+   "id": "2026-12-06-alerte-02",
+   "date": "2026-12-06",
+   "publiee_a": "2026-12-06T02:28:44Z",
+   "titre": "Un surfeur meurt après une attaque de requin en Australie",
+   "texte": "Les secours ont retrouvé le corps d'un homme d'une vingtaine d'années dimanche 6 décembre sur une plage de l'est de l'Australie après une attaque de requin. Les autorités locales ont fermé tous les accès au littoral de cette zone jusqu'à nouvel ordre.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/australianz/shark-attack-in-eastern-australia-leaves-person-missing"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqg7le3xp31eo"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "cluster": "0c5bb7df91124c1b",
+   "urls": [
+    "https://bbc.co.uk/news/articles/cqg7le3xp31eo",
+    "https://dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-xml-mrss",
+    "https://straitstimes.com/asia/australianz/shark-attack-in-eastern-australia-leaves-person-missing"
+   ]
+  },
   {
    "id": "2026-12-06-alerte-01",
    "date": "2026-12-06",

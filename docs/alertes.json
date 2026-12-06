@@ -1,6 +1,217 @@
 {
- "maj": "2026-12-06T11:59:26Z",
+ "maj": "2026-12-06T20:44:35Z",
  "alertes": [
+  {
+   "id": "2026-12-07-alerte-01",
+   "date": "2026-12-07",
+   "publiee_a": "2026-12-06T20:37:58Z",
+   "titre": "En Israël, Gadi Eisenkot affirme pouvoir former un nouveau gouvernement",
+   "texte": "Le centriste Gadi Eisenkot a affirmé au président israélien avoir réuni les soutiens nécessaires pour bâtir un cabinet ministériel en Israël le 6 décembre 2026. L'ancien chef de l'armée prévoit de soumettre cette équipe au vote des parlementaires afin de succéder à Benyamin Nétanyahou.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/06/eisenkot-zegt-tegen-israelische-president-dat-hij-eruit-is-en-een-nieuwe-regering-kan-vormen-a4943150"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/gadi-eisenkot-le-general-sous-estime-bientot-premier-ministre-d-israel-20261206"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks"
+    }
+   ],
+   "cluster": "78df71ef157024aa",
+   "urls": [
+    "https://2news.com/news/national/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/article_9a4ee4be-d39d-5d62-91be-4e565c825337.html",
+    "https://abc.es/internacional/eisenkot-anuncia-formara-gobierno-israel-desalojar-netanyahu-20261206203241-nt.html",
+    "https://aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+    "https://aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+    "https://aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government",
+    "https://aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader",
+    "https://aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government",
+    "https://bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government",
+    "https://dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6?evenement=f2e02178d6",
+    "https://france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
+    "https://france24.com/fr/vid%C3%A9o/20261205-isra%C3%ABl-va-t-il-tourner-la-page-netanyahu",
+    "https://franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html",
+    "https://ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-tells-president-herzog-he-succeeded-in-forming-a-government/000001a2-3b62-d445-a3ab-fffb48a30000",
+    "https://la-croix.com/international/israel-gadi-eisenkot-parvient-a-former-un-gouvernement-d-urgence-20261206",
+    "https://lefigaro.fr/international/gadi-eisenkot-le-general-sous-estime-bientot-premier-ministre-d-israel-20261206",
+    "https://lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
+    "https://lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+    "https://liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y",
+    "https://liberation.fr/international/moyen-orient/israel-gadi-eisenkot-sattend-a-presenter-son-gouvernement-ce-dimanche-20261206_NJIJX4MICVEILGWCLVYYK6AH4E",
+    "https://nrc.nl/nieuws/2026/12/06/eisenkot-zegt-tegen-israelische-president-dat-hij-eruit-is-en-een-nieuwe-regering-kan-vormen-a4943150",
+    "https://rfi.fr/fr/moyen-orient/20261204-isra%C3%ABl-eisenkot-esp%C3%A8re-pr%C3%A9senter-un-gouvernement-dans-les-prochains-jours-netanyahu-joue-ses-derni%C3%A8res-cartes",
+    "https://rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
+    "https://spiegel.de/ausland/eisenkot-will-israel-mit-minderheitsregierung-fuehren-a-b1750150-7372-4e23-8e8c-f378ec6cf0ac",
+    "https://straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks",
+    "https://thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+    "https://thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+    "https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-anuncia-novo-governo-em-israel-e-sinaliza-fim-da-era-netanyahu.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-07-alerte-02",
+   "date": "2026-12-07",
+   "publiee_a": "2026-12-06T20:39:34Z",
+   "titre": "Marine Le Pen s'est entretenue avec Giorgia Meloni à Rome",
+   "texte": "La candidate du Rassemblement national Marine Le Pen a rencontré la cheffe du gouvernement italien Giorgia Meloni dimanche 6 décembre 2026 à Rome. Les deux responsables politiques ont abordé la constitution d'alliances au sein de la droite européenne lors du rassemblement du parti Fratelli d'Italia.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/06/op-het-partijfeest-van-premier-meloni-pleit-marine-le-pen-voor-een-europese-wedergeboorte-en-droomt-ze-van-de-macht-a4943064"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/a-rome-marine-le-pen-appelle-a-une-alliance-france-italie-espagne-20261206"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/elections/entre-marine-le-pen-et-giorgia-meloni-je-textreme-moi-non-plus-20261206_LUWV4UEKOFDUZFLNMTWPRGS6FU"
+    }
+   ],
+   "cluster": "6249a98e7e1265b5",
+   "urls": [
+    "https://france24.com/fr/europe/20261206-en-qu%C3%AAte-de-nouveaux-alli%C3%A9s-europ%C3%A9ens-marine-le-pen-%C3%A0-rome-pour-rencontrer-giorgia-meloni",
+    "https://france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
+    "https://france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
+    "https://franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html",
+    "https://franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html",
+    "https://franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
+    "https://franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html",
+    "https://franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html",
+    "https://la-croix.com/international/a-rome-marine-le-pen-appelle-a-une-alliance-france-italie-espagne-20261206",
+    "https://la-croix.com/politique/le-pen-et-meloni-vers-un-rapprochement-de-deux-figures-de-l-extreme-droite-europeenne-20261204",
+    "https://lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206",
+    "https://lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
+    "https://lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+    "https://lemonde.fr/politique/article/2026/12/05/marion-marechal-artisane-de-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-cherche-sa-place-dans-la-campagne-presidentielle_6818564_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html",
+    "https://liberation.fr/politique/elections/entre-marine-le-pen-et-giorgia-meloni-je-textreme-moi-non-plus-20261206_LUWV4UEKOFDUZFLNMTWPRGS6FU",
+    "https://liberation.fr/politique/elections/marine-le-pen-un-week-end-a-rome-et-un-rapprochement-de-raison-avec-giorgia-meloni-20261205_AS5EWV2UZVE5VGHQNXKEURNJYQ",
+    "https://nrc.nl/nieuws/2026/12/06/op-het-partijfeest-van-premier-meloni-pleit-marine-le-pen-voor-een-europese-wedergeboorte-en-droomt-ze-van-de-macht-a4943064",
+    "https://politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome"
+   ]
+  },
+  {
+   "id": "2026-12-07-alerte-03",
+   "date": "2026-12-07",
+   "publiee_a": "2026-12-06T20:44:35Z",
+   "titre": "Le président sortant Adama Barrow remporte l'élection présidentielle en Gambie",
+   "texte": "La commission électorale a proclamé dimanche 6 décembre 2026 la victoire d'Adama Barrow à la présidence en Gambie. Le chef de l'État sortant décroche un troisième mandat face à une opposition divisée.",
+   "sources": [
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cxq6ejrddn1vo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html"
+    }
+   ],
+   "cluster": "cb8835b0863367db",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+    "https://aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
+    "https://aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise",
+    "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+    "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306",
+    "https://bbc.co.uk/news/articles/cxq6ejrddn1vo",
+    "https://bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition",
+    "https://dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5?evenement=7bda26d286",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5?evenement=be46a1d0af",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6?evenement=139285ef3e",
+    "https://france24.com/fr/%C3%A9missions/focus/20261204-gambie-l-interdiction-de-l-excision-au-c%C5%93ur-de-la-bataille-pr%C3%A9sidentielle",
+    "https://france24.com/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-1-1-million-d-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-barrow-brigue-un-3e-mandat",
+    "https://france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
+    "https://france24.com/fr/vid%C3%A9o/20261204-gambie-quel-bilan-pour-les-10-ans-de-pouvoir-d-adama-barrow",
+    "https://france24.com/fr/vid%C3%A9o/20261204-pr%C3%A9sidentielle-en-gambie-le-bilan-mitig%C3%A9-d-adama-barrow",
+    "https://france24.com/fr/vid%C3%A9o/20261205-les-gambiens-%C3%A9lisent-leur-pr%C3%A9sident-trois-candidats-dont-le-sortant-se-d%C3%A9tachent",
+    "https://lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
+    "https://liberation.fr/international/afrique/en-gambie-le-president-adama-barrow-frappe-a-la-porte-dun-troisieme-mandat-20261204_37MNW267LBFL7OEEQ2DLO4VBK4",
+    "https://rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie",
+    "https://rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte",
+    "https://rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
+    "https://straitstimes.com/world/europe/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president",
+    "https://straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
+    "https://thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece"
+   ]
+  },
   {
    "id": "2026-12-06-alerte-03",
    "date": "2026-12-06",
@@ -1086,169 +1297,6 @@
     "https://straitstimes.com/world/europe/spains-right-appears-on-course-for-majority-in-election-survey-shows",
     "https://straitstimes.com/world/europe/vote-in-spain-may-oust-a-hero-of-the-global-left",
     "https://yahoo.com/news/politics/articles/spaniards-vote-election-dominated-housing-204022382.html"
-   ]
-  },
-  {
-   "id": "2026-11-29-alerte-03",
-   "date": "2026-11-29",
-   "publiee_a": "2026-11-29T07:33:17Z",
-   "titre": "Mike Love, le cofondateur du groupe Beach Boys, est mort",
-   "texte": "Le chanteur américain Mike Love est décédé à l'âge de 85 ans, a déclaré son attachée de presse samedi 28 novembre 2026. Ce cofondateur de la formation musicale des Beach Boys s'est fait connaître avec des chansons célèbres comme California Girls.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/spettacoli/26_novembre_29/e-morto-mike-love-il-cofondatore-dei-beach-boys-aveva-85-anni-9572c6af-e475-438c-bc44-c969cd579xlk.shtml"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/culture/mike-love-cofondateur-du-mythique-groupe-des-beach-boys-est-decede-20261129"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cw0k6n23453jo"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans"
-    },
-    {
-     "nom": "NPR",
-     "url": "https://npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
-    }
-   ],
-   "cluster": "30fb1cefa6ca39bb",
-   "urls": [
-    "https://bbc.co.uk/news/articles/cw0k6n23453jo",
-    "https://borehamwoodtimes.co.uk/news/national/26772112.beach-boys-frontman-mike-love-dies-aged-85-representative-says",
-    "https://corriere.it/spettacoli/26_novembre_29/e-morto-mike-love-il-cofondatore-dei-beach-boys-aveva-85-anni-9572c6af-e475-438c-bc44-c969cd579xlk.shtml",
-    "https://dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss",
-    "https://france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
-    "https://franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html",
-    "https://impartialreporter.com/news/national/26772112.beach-boys-frontman-mike-love-dies-aged-85-representative-says",
-    "https://lefigaro.fr/culture/mike-love-cofondateur-du-mythique-groupe-des-beach-boys-est-decede-20261129",
-    "https://lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
-    "https://npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-    "https://rfi.fr/fr/musique/20261129-%C3%A9tats-unis-mike-love-cofondateur-du-groupe-the-beach-boys-est-mort-%C3%A0-l-%C3%A2ge-de-85-ans",
-    "https://spiegel.de/kultur/musik/beach-boys-saenger-mike-love-ist-tot-a-0737721a-1fa1-4070-8f01-71359fcfd010",
-    "https://stratford-herald.com/national/beach-boys-frontman-mike-love-dies-aged-85-representative-says-174897",
-    "https://www1.folha.uol.com.br/ilustrada/2026/11/mike-love-cantor-dos-beach-boys-que-dividiu-opinioes-e-levou-colegas-a-justica-morre-aos-85-anos.shtml"
-   ]
-  },
-  {
-   "id": "2026-11-29-alerte-01",
-   "date": "2026-11-29",
-   "publiee_a": "2026-11-28T23:54:32Z",
-   "titre": "Benyamin Netanyahu propose à Gadi Eisenkot de diriger un gouvernement rotatif",
-   "texte": "Le premier ministre israélien sortant Benyamin Netanyahu a offert samedi 28 novembre à son rival centriste Gadi Eisenkot le premier mandat de chef du gouvernement dans le cadre d'un pouvoir partagé. En réponse à cette proposition d'alliance en Israël, les deux hommes politiques se rencontrent ce dimanche 29 novembre pour entamer des négociations.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cmd7122nrnygo"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/diretta-live/26_novembre_28/iran-usa-news-diretta.shtml"
-    }
-   ],
-   "cluster": "fadfefe71ee45309",
-   "urls": [
-    "https://aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
-    "https://bbc.co.uk/news/articles/cmd7122nrnygo",
-    "https://bloomberg.com/news/articles/2026-11-28/netanyahu-willing-to-let-eisenkot-serve-as-pm-first-in-rotation",
-    "https://chicagotribune.com/2026/11/28/netanyahu-to-step-aside-unity-deal-eisenkot",
-    "https://corriere.it/esteri/diretta-live/26_novembre_28/iran-usa-news-diretta.shtml",
-    "https://dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
-    "https://france24.com/fr/moyen-orient/20261128-isra%C3%ABl-benjamin-netanyahu-propose-rival-gadi-eisenkot-occupe-poste-premier-ministre-alternance",
-    "https://franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html",
-    "https://ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-    "https://haaretz.com/israel-news/2026-11-28/ty-article/.premium/netanyahu-proposes-rotational-agreement-with-eisenkot-serving-first-as-pm/000001a2-22ef-d809-adef-6befad4f0000",
-    "https://lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
-    "https://news.webindia123.com/news/Articles/World/20261129/4525853.html",
-    "https://rfi.fr/fr/moyen-orient/20261127-isra%C3%ABl-gadi-eisenkot-poursuit-ses-tractations-pour-former-le-prochain-gouvernement",
-    "https://rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
-    "https://straitstimes.com/world/middle-east/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
-    "https://thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece",
-    "https://thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
-    "https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml"
-   ]
-  },
-  {
-   "id": "2026-11-29-alerte-02",
-   "date": "2026-11-29",
-   "publiee_a": "2026-11-28T23:58:17Z",
-   "titre": "Un séisme de magnitude 5 frappe la côte de Los Angeles",
-   "texte": "Un tremblement de terre de magnitude 5 a secoué la côte de Los Angeles le samedi 28 novembre 2026 à 9 h 30. Les pompiers locaux n'ont signalé aucun blessé ni dégât matériel important.",
-   "sources": [
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/terremoto-magnitud-sacude-angeles-mayor-temblor-ciudad-20261128204614-nt.html"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://video.corriere.it/esteri/terremoto-a-los-angeles-gli-aerei-sono-costretti-a-rimandare-l-atterraggio/260da635-2c71-40a7-9da0-9df10d8f8xlk"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/panorama/kalifornien-staerkstes-erdbeben-seit-einem-jahrzehnt-erschuettert-los-angeles-a-439163be-9144-4754-8292-f2ec7e4896a6"
-    }
-   ],
-   "cluster": "080e8cd7bddafaa6",
-   "urls": [
-    "https://abc.es/internacional/terremoto-magnitud-sacude-angeles-mayor-temblor-ciudad-20261128204614-nt.html",
-    "https://lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
-    "https://spiegel.de/panorama/kalifornien-staerkstes-erdbeben-seit-einem-jahrzehnt-erschuettert-los-angeles-a-439163be-9144-4754-8292-f2ec7e4896a6",
-    "https://thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
-    "https://video.corriere.it/esteri/terremoto-a-los-angeles-gli-aerei-sono-costretti-a-rimandare-l-atterraggio/260da635-2c71-40a7-9da0-9df10d8f8xlk",
-    "https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml"
    ]
   }
  ]

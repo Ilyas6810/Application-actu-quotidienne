@@ -1,0 +1,1578 @@
+{
+ "date": "2026-12-06",
+ "genere_a": "2026-12-06T08:20:34Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-06-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Jensen Huang auditionné par le Sénat américain sur la sécurité de Nvidia",
+   "chapeau": "Le directeur général de Nvidia, Jensen Huang, a répondu aux questions du Sénat américain le 3 décembre 2026 à Washington. Les parlementaires ont interrogé le dirigeant sur ses liaisons privées et sur le contrôle des exportations de composants.",
+   "corps": "Jensen Huang a reconnu le 3 décembre 2026 devant le Sénat des fuites de puces vers la Chine. Lors de cette même audition, les élus ont interrogé le dirigeant d'entreprise sur ses relations personnelles avec une femme soupçonnée de liens avec le renseignement chinois. Les membres de la commission ont cherché à établir si ces événements avaient mis en péril la sécurité nationale des États-Unis.\n\nLe patron de Nvidia a confirmé devant les sénateurs n'avoir pas signalé cette relation intime malgré les consignes en vigueur. Jensen Huang a également admis une seconde aventure extraconjugale au cours de son audition. Les parlementaires ont examiné la gestion interne de la société technologique, les pratiques comptables et les interventions du président Donald Trump dans ce dossier.\n\nL'audition publique a duré trois heures, selon les informations diffusées par l'agence Bloomberg le 4 décembre 2026 à 11 h 47. Durant cette séance menée par la commission bancaire du Sénat, les élus démocrates et républicains ont qualifié le dirigeant de naïf et d'arrogant. Ils lui ont reproché de ne pas avoir empêché le détournement de matériels informatiques vers le marché chinois.\n\nCes échanges ont succédé à trois journées de présence de Jensen Huang au Capitole. Les parlementaires ont mis en doute la crédibilité du chef d'entreprise après avoir relevé des contradictions dans ses déclarations devant le Congrès et le Sénat. Les questions ont porté sur la gouvernance de Nvidia et sur sa capacité à surveiller sa chaîne d'approvisionnement.\n\nDes analystes financiers, interrogés par Bloomberg le 4 décembre 2026 à 11 h 47, ont fait part des réactions des investisseurs face aux explications du dirigeant sur les défaillances de sécurité. Le fabricant de semi-conducteurs conçoit des puces avancées destinées au calcul de l'intelligence artificielle, un secteur central pour les marchés financiers mondiaux.\n\nLes sources ne précisent pas les mesures judiciaires ou parlementaires qui pourraient suivre cette audition.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-senators-take-shots-at-nvidia-ceo-huang"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/sexo-espia-mentiras-diez-claves-paso-volcanico-20261204024112-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-04/huang-s-knowledge-of-chip-diversion-concerning-video"
+    }
+   ],
+   "premiere_parution": "2026-12-03T10:00:00Z",
+   "suite_de": "2026-12-05-monde-002",
+   "mots": 348,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La cheffe du renseignement britannique alerte sur l'intelligence artificielle",
+   "chapeau": "La dirigeante du renseignement extérieur britannique a présenté samedi 5 décembre 2026 à Doha les périls liés à l'intelligence artificielle et aux tensions internationales. Blaise Metreweli s'exprimait au Qatar devant les participants d'une conférence diplomatique.",
+   "corps": "La directrice du MI6, Blaise Metreweli, est intervenue lors du Forum de Doha au Qatar. Elle a affirmé que ses services surveillent des risques graves causés par les développements de l'intelligence artificielle. Selon ses propos, l'accélération technologique intensifie les tensions internationales actuelles.\n\nLa responsable britannique a proposé la création de lignes directes d'urgence. Ces canaux de communication doivent relier les pays occidentaux et la Chine pour gérer les incidents technologiques. Selon elle, une action collective et mondiale reste nécessaire pour maîtriser les risques associés aux armes autonomes et aux logiciels avancés.\n\nBlaise Metreweli a prévenu qu'une période de perturbations informatiques étendues se profile. Elle a mentionné les menaces pesant sur les infrastructures civiles, les communications chiffrées et la fabrication d'armes chimiques grâce à l'assistance informatique. Elle a également conseillé aux populations de constituer des réserves matérielles face à ces éventuels blocages techniques.\n\nLa directrice a dénoncé les agissements des services russes sur le sol européen. Elle accuse Moscou de mener des cyberattaques, des assassinats ciblés et des sabotages matériels. Elle a qualifié le contexte mondial prévu pour l'année 2027 d'état d'absence de paix durable, marqué par des rivalités accrues et une trajectoire d'escalade continue.\n\nLa cheffe du MI6 a toutefois précisé qu'une confrontation directe avec la Russie ne constitue pas une fatalité. Les dirigeants internationaux doivent intervenir immédiatement pour fixer des limites au déploiement militaire des nouveaux outils informatiques.\n\nLes détails opérationnels des projets de communication de crise entre l'Occident et la Chine ne figurent pas dans les déclarations transmises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "glasgowtimes.co.uk",
+     "url": "https://glasgowtimes.co.uk/news/national/26792212.mi6-tracking-potentially-catastrophic-risks-linked-ai---spy-chief"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c63rgz4d957qo"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/kuenstliche-intelligenz-britische-geheimdienstchefin-sieht-katastrophale-risiken-a-6e7e62b7-b69e-4109-a7a8-8afdd47aca2b"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-05T00:15:00Z",
+   "suite_de": null,
+   "mots": 285,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Un agent de l'immigration blesse un homme par balle à San Antonio",
+   "chapeau": "Un membre de la police fédérale de l'immigration a blessé un individu par balle à San Antonio le 4 décembre 2026. L'opération a suscité des réactions de la municipalité et ouvert une enquête fédérale.",
+   "corps": "Cet événement fait suite au tir d'un agent de la police fédérale de l'immigration contre un individu vendredi 4 décembre 2026 à San Antonio. Les secours ont immédiatement conduit le blessé dans un centre hospitalier pour qu'il y subisse une opération.\n\nLa police municipale précise que la balle a atteint l'homme au buste près d'une zone commerciale alors qu'un représentant des forces fédérales le poursuivait. Selon les déclarations de l'organisme fédéral d'immigration rapportées par franceinfo le 5 décembre 2026 à 17h31, l'individu visé a trente-sept ans, se trouve en situation irrégulière et fuyait les agents au moment des faits.\n\nLe service fédéral Homeland Security Investigations conduit les investigations internes sur cet usage de l'arme à feu. Cette branche spécialisée dépend directement de la police fédérale de l'immigration, appelée ICE en anglais. Ce terme désigne l'agence d'application des lois migratoires.\n\nLa maire démocrate de San Antonio réclame l'arrêt de l'usage des armes à feu par cette brigade. L'élue dénonce le fait que ces fonctionnaires interviennent au milieu des habitants avec des méthodes qu'elle qualifie d'impunies et de violentes. Elle affirme publiquement que le pays mérite mieux que ce type de comportement sur son territoire.\n\nCe fait s'ajoute à une suite d'interventions armées dans le cadre de la politique d'expulsions collectives sous la présidence de Donald Trump. Le journal The Hindu comptabilisait le 5 décembre 2026 à 03h51 au moins cinq décès causés par des tirs d'agents de l'immigration depuis le durcissement de cette politique de contrôle des frontières.\n\n## Ce que disent les sources\n\nLes avis divergent quant à la santé actuelle de la victime. Le chef de la police de San Antonio et plusieurs agences indiquent que le blessé se trouve dans un état critique et en danger de mort. À l'inverse, l'agence fédérale d'immigration affirme pour sa part que l'homme est dans un état stable après avoir reçu des soins.\n\nL'identité de la victime n'a pas été communiquée par les autorités.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "wmtw.com",
+     "url": "https://wmtw.com/article/san-antonio-texas-ice-shooting/74617000"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/migracion/2026-12-04/agentes-del-ice-disparan-e-hieren-a-una-persona-en-san-antonio-texas.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/ice-agent-shoots-man-in-texas-leaving-him-hospitalised"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/usa-mann-bei-ice-einsatz-in-san-antonio-angeschossen-a-ac2f5479-784b-4e86-94ef-3b4c43a23f5c"
+    }
+   ],
+   "premiere_parution": "2026-12-04T22:25:00Z",
+   "suite_de": "2026-12-05-monde-004",
+   "mots": 355,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un surfeur meurt après une attaque de requin en Australie",
+   "chapeau": "Un requin a tué un surfeur dimanche 6 décembre 2026 sur la côte est de l'Australie. Les équipes de secours ont découvert des restes humains dans l'État de Nouvelle-Galles du Sud.",
+   "corps": "L'attaque s'est produite alors que la victime pratiquait le surf sur une plage isolée de l'État de Nouvelle-Galles du Sud. La police australienne a confirmé le décès de cet homme survenu dimanche.\n\nLes autorités ont déclenché une opération de recherche et de sauvetage dès le signalement de l'incident. Les secours ont repéré des débris d'une planche de surf dans l'eau au cours de leur intervention. Les équipes de recherche ont ensuite localisé des restes corporels pendant les opérations.\n\nLes autorités locales ont ordonné la fermeture de l'ensemble des plages du secteur jusqu'à nouvel ordre. La police de Nouvelle-Galles du Sud a relié cet événement à une série récente d'agressions similaires dans le pays.\n\n## Ce que disent les sources\n\nBBC News a rapporté le 6 décembre 2026 que la victime avait une vingtaine d'années et que les faits s'étaient déroulés sur la plage de Handkerchief. Le média local hepburnadvocate.com.au a identifié le surfeur sous le nom de Phillip Davies et a précisé que des personnes avaient assisté à l'assaut. De son côté, Der Spiegel a situé l'événement au large de la localité de Narooma et a indiqué que les secouristes avaient retrouvé des fragments de planche ainsi que des morceaux d'une jambe.\n\nL'espèce du requin impliqué dans cette attaque n'a pas été communiquée par les autorités.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/australianz/shark-attack-in-eastern-australia-leaves-person-missing"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqg7le3xp31eo"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/surfista-e-atacado-por-tubarao-no-leste-da-australia-restos-mortais-sao-encontrados.shtml"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481"
+    },
+    {
+     "nom": "hepburnadvocate.com.au",
+     "url": "https://hepburnadvocate.com.au/story/9403824/young-surfer-identified-as-beach-shark-attack-victim"
+    }
+   ],
+   "premiere_parution": "2026-12-06T00:13:00Z",
+   "suite_de": null,
+   "mots": 248,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump renomme deux sites naturels californiens en hommage à John Wayne",
+   "chapeau": "Le président Donald Trump a signé un décret pour attribuer le nom de l'acteur John Wayne à une forêt et à un sommet en Californie. Cette décision intervient après le vote des élus locaux retirant le nom de la célébrité de l'aéroport du comté d'Orange.",
+   "corps": "Le président américain a signé les décrets le vendredi 4 décembre 2026. La forêt nationale de San Bernardino prend ainsi le nom de forêt nationale John Wayne. Le texte ordonne également au département de l'Intérieur de rebaptiser le pic Santiago, le point culminant du comté d'Orange.\n\nCette initiative présidentielle répond directement au vote des autorités du comté d'Orange. Plus tôt dans la semaine, ces élus locaux ont décidé de retirer le nom de John Wayne de leur aéroport international. Le chef de l'État a contesté publiquement cette décision municipale, qu'il a qualifiée de terrible.\n\nDonald Trump a exprimé son admiration pour l'acteur disparu, célèbre pour ses rôles dans des films de westerns. Il a réagi à la décision locale en choisissant ces deux repères géographiques californiens pour y apposer le nom de l'artiste. Le gouvernement fédéral a donc mobilisé ses compétences sur les terres publiques pour instaurer ces nouvelles désignations officielles.\n\n## Ce que disent les sources\n\nSelon abc10.com, The Straits Times, wtxl.com, BBC News et fox23maine.com, le décret porte sur le changement de nom d'une forêt nationale. De leur côté, Bloomberg, The Hindu et NPR précisent que la décision concerne deux sites naturels distincts, à savoir la forêt nationale de San Bernardino ainsi que le sommet nommé pic Santiago.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "abc10.com",
+     "url": "https://abc10.com/article/syndication/associatedpress/president-trump-renames-california-national-forest-after-john-wayne/616-4ac73feb-4df8-4398-8459-c968537c7294"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-05/trump-renames-forest-mountain-for-john-wayne-after-airport-snub"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-renames-california-forest-after-john-wayne-days-after-removal-of-actors-name-from-airport"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece"
+    },
+    {
+     "nom": "wtxl.com",
+     "url": "https://wtxl.com/politics/the-president/trump-signs-order-naming-california-national-forest-after-john-wayne"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c67423j09vwzo"
+    },
+    {
+     "nom": "fox23maine.com",
+     "url": "https://fox23maine.com/news/nation-world/i-like-john-wayne-trump-renames-california-national-forest-in-honor-of-late-movie-star-actor-country-western-films-orange-county-airport-san-bernardino-national-forest"
+    }
+   ],
+   "premiere_parution": "2026-12-05T00:00:00Z",
+   "suite_de": null,
+   "mots": 257,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-006",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump accorde une grâce posthume à Billie Holiday",
+   "chapeau": "Le président Donald Trump a accordé une grâce posthume à la chanteuse de jazz Billie Holiday aux États-Unis le 5 décembre 2026. Cette décision concerne une condamnation fédérale pour possession de stupéfiants prononcée contre l'artiste en 1947.",
+   "corps": "Le département de la Justice des États-Unis a communiqué cette mesure présidentielle. L'interprète des titres Strange Fruit, All of Me et The Man I Love avait reçu une sentence d'un an et un jour d'emprisonnement en Pennsylvanie pour détention de produits stupéfiants. Cette condamnation remonte à près de quatre-vingts ans.\n\nL'artiste américaine luttait contre une dépendance aux drogues durant sa carrière musicale. Billie Holiday a perdu la vie en 1959 à l'âge de quarante-quatre ans, près de soixante-dix ans avant la signature de ce pardon officiel.\n\nCette initiative s'insère dans un ensemble plus large d'actes de clémence signés par le chef de l'exécutif. Selon Al Jazeera le 5 décembre 2026 à 17 h 24, Donald Trump a validé un ensemble de plus de soixante grâces présidentielles. Le boxeur Joe Louis fait également partie des personnalités bénéficiaires de cette série de réhabilitations posthumes.\n\nEn parallèle de ces mesures judiciaires, le président a attribué l'identité de l'acteur John Wayne à un espace forestier national. Des prises de position antérieures de cet acteur au sujet de propos racistes et sectaires avaient suscité des contestations publiques.\n\nLe texte officiel du décret présidentiel n'a pas été rendu public dans les déclarations transmises par les autorités judiciaires.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cje39g12rprwo"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/jazz-legend-billie-holiday-receives-posthumous-pardon"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/musique/donald-trump-accorde-une-grace-posthume-a-la-chanteuse-de-jazz-billie-holiday-morte-en-1959-et-donne-le-nom-de-l-acteur-john-wayne-decede-en-1979-a-une-foret_8315952.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/donald-trump-da-perdao-postumo-a-cantora-billie-holiday-grande-voz-do-jazz.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/gente/trump-indulta-billie-holiday-anos-despues-condena-20261205181055-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-04T21:55:57Z",
+   "suite_de": null,
+   "mots": 238,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-007",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Gadi Eisenkot poursuit ses pourparlers pour former un gouvernement en Israël",
+   "chapeau": "Le dirigeant politique Gadi Eisenkot a intensifié ses négociations du 3 au 6 décembre 2026 à Jérusalem pour bâtir une coalition gouvernementale. Il cherche à réunir les soutiens nécessaires au Parlement pour remplacer le Premier ministre Benjamin Netanyahu.",
+   "corps": "Cette initiative fait suite à la rupture survenue le 3 décembre 2026 entre Naftali Bennett et les six députés du parti Ensemble.\n\nLes alliés de Gadi Eisenkot ont accueilli favorablement le ralliement de ces six parlementaires. Ce pas permet au chef du parti Yashar de reprendre sa marche vers la constitution d'une équipe ministérielle minoritaire. Gadi Eisenkot a déclaré le 4 décembre 2026 qu'il annoncerait de bonnes nouvelles sous quelques jours. Le dirigeant projette de soumettre son cabinet à un vote de confiance des parlementaires.\n\nEn parallèle, Avigdor Lieberman a exhorté les élus du Likoud à écarter Benjamin Netanyahu dans le but de créer une alliance d'union. Les ministres et députés du Likoud ont rejeté cet appel le 3 décembre 2026. Benjamin Netanyahu a présenté des concessions pour tenter de bloquer les démarches de son rival. Selon Haaretz le 6 décembre 2026, le Premier ministre a proposé de geler sa réorganisation judiciaire et d'accepter une commission d'enquête officielle sur le 7 octobre. Le parti de Gadi Eisenkot a maintenu son refus de composer avec le chef du gouvernement sortant.\n\nLe mandat de Gadi Eisenkot arrive bientôt à son terme. L'ancien chef de l'armée doit trancher entre des compromis avec les rabbins ultraorthodoxes sur la conscription militaire ou l'appui extérieur des formations arabes. Plusieurs élus de son propre camp expriment également des réticences face à ces scénarios.\n\n## Ce que disent les sources\n\nLes médias divergent sur l'effet provoqué par les exigences initiales de Naftali Bennett. Al Jazeera et ABC affirment le 3 décembre 2026 que le refus de Naftali Bennett de s'allier aux partis arabes et ses conditions envers les ultraorthodoxes réduisent les options de Gadi Eisenkot et compliquent son accession au pouvoir. À l'inverse, Bloomberg, The Hindu et Haaretz soutiennent entre le 3 et le 4 décembre 2026 que la scission des six députés d'Ensemble isole Naftali Bennett, résout l'obstacle politique et rapproche Gadi Eisenkot d'un succès gouvernemental.\n\nLa composition définitive de la coalition et la date exacte du vote de confiance au Parlement ne sont pas précisées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-03/ty-article/.premium/lieberman-urges-likud-to-oust-netanyahu-for-unity-after-bennett-party-collapse/000001a2-3b1d-d82c-a7ab-fffd8c4c0000"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/fractura-oposicion-complica-planes-eisenkot-desbancar-netanyahu-20261203190504-nt.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-04/eisenkot-close-to-securing-change-of-power-in-israel-video"
+    }
+   ],
+   "premiere_parution": "2026-12-03T10:38:00Z",
+   "suite_de": "2026-12-04-monde-006",
+   "mots": 376,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Survol de La Havane : le pilote identifié comme un citoyen canadien",
+   "chapeau": "Les autorités américaines ont identifié le pilote qui a largué des tracts politiques au-dessus de La Havane le vendredi 4 décembre 2026. L'homme est un citoyen canadien âgé de 37 ans ayant décollé depuis l'État de Floride.",
+   "corps": "Cette identification intervient après le largage d'imprimés hostiles au pouvoir cubain survenu vendredi au-dessus de la capitale cubaine.\n\nSelon des représentants des États-Unis cités le 5 décembre 2026 à 06:32 par Le Monde, le pilote a agi dans le cadre d'une démarche individuelle. Cet homme de 37 ans a piloté son appareil depuis le sud des États-Unis jusqu'au territoire cubain. Une vidéo enregistrée par le pilote durant l'opération a ensuite circulé sur les réseaux numériques. L'appareil employé pour ce vol est un avion léger de couleur blanche portant un cœur rouge dessiné sur une aile.\n\nLes tracts dispersés portaient le titre de Déclaration d'indépendance du peuple cubain. Les textes réclamaient la tenue d'élections libres. Ils revendiquaient également la liberté d'expression, la liberté de culte ainsi que la liberté de la presse. Certains documents contenaient des appels directs à la fin du système politique actuel et des demandes de transformations démocratiques sur l'île.\n\nLe gouvernement cubain a déployé des avions de chasse militaires en réaction à cette incursion. Le président Miguel Díaz-Canel a qualifié l'événement d'escalade agressive et d'acte hostile dirigé contre le pouvoir en place. Cet événement survient dans une période de relations diplomatiques difficiles entre La Havane et l'administration américaine.\n\n## Ce que disent les sources\n\nNPR affirme le 4 décembre 2026 à 21:45 que deux petits aéronefs ont participé à la dispersion des tracts au-dessus de la ville. Les onze autres médias, dont Associated Press, Le Monde et Reuters via The Straits Times, décrivent la présence d'un seul appareil en vol.\n\nL'identité précise du pilote et le type exact d'avion utilisé ne figurent pas dans les éléments communiqués.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/low-flying-jet-seen-speeding-over-cuban-capital"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-04/cuban-leader-denounces-plane-dropping-leaflets-over-havana"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/il-video-dell-aereo-in-volo-sopra-l-avana-lancia-volantini-a-favore-dell-indipendenza/d3162a48-3123-44d8-bfe7-2b1fbcdf8xlk"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-04/plane-drops-leaflets-over-havana-calling-for-end-of-the-communist-regime.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/avioneta-sobrevuela-capitolio-habana-lanza-octavillas-regimen-20261204162752-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-04T12:00:00Z",
+   "suite_de": "2026-12-05-monde-003",
+   "mots": 308,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-009",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Les électeurs gambiens votent pour élire leur président de la République",
+   "chapeau": "Les citoyens de Gambie se sont rendus aux urnes le samedi 5 décembre 2026 afin de désigner leur chef d'État. Le président en exercice Adama Barrow y sollicite un troisième mandat face à six opposants.",
+   "corps": "Le dépouillement des bulletins a débuté après la clôture du vote, selon France 24 le 5 décembre 2026 à 11 h 14. La commission électorale prévoit de communiquer les résultats provisoires à partir du dimanche 6 décembre 2026. L'instance a enregistré 1,1 million d'inscrits sur les listes électorales, d'après les chiffres rapportés le 5 décembre 2026 par France 24 et The Hindu. Les opérations de vote se sont déroulées dans le calme avec une participation notable, d'après RFI le 6 décembre 2026 à 1 h 28.\n\nSept prétendants participent à ce scrutin présidentiel. Le dirigeant en exercice Adama Barrow, âgé de 61 ans, dirige le pays depuis dix ans et brigue une nouvelle période de cinq ans. Deux adversaires principaux se détachent face à lui : Ousainou Darboe, âgé de 78 ans, qui concourt pour la sixième fois, et Talib Ahmed Bensouda, âgé de 40 ans, ancien maire et plus jeune candidat en lice. Les enquêtes d'opinion plaçaient Adama Barrow en tête avant le scrutin, selon Libération, Al Jazeera et Deutsche Welle.\n\nLes électeurs ont exprimé des inquiétudes liées à la situation économique intérieure. Les citoyens relèvent l'augmentation des prix de détail, un manque récurrent d'emplois, des coupures d'électricité régulières et la corruption gouvernementale. Ces contraintes économiques incitent une partie de la jeunesse à émigrer clandestinement vers l'Europe, d'après The Straits Times et France 24. Sur le plan institutionnel, Adama Barrow a déclaré qu'il relancerait le projet visant à fixer une limitation du nombre de mandats présidentiels en cas de succès, selon Al Jazeera le 5 décembre 2026.\n\nCe vote constitue une étape institutionnelle pour cet État d'Afrique de l'Ouest, indépendant du Royaume-Uni depuis 1965. Le pays a connu trois présidents au cours de son histoire moderne, après avoir traversé les 22 années du régime de Yahya Jammeh entre 1994 et 2017.\n\n## Ce que disent les sources\n\nFrance 24 annonçait le 4 décembre 2026 à 20 h 59 un vote prévu pour le dimanche, tandis que l'ensemble des autres médias rapporte la tenue du scrutin le samedi 5 décembre 2026. Par ailleurs, Libération affirme le 4 décembre 2026 que les trois figures principales proviennent du parti PDI, qui s'opposait à Yahya Jammeh. À l'opposé, Associated Press rapporte le 5 décembre 2026 qu'Adama Barrow conduit le NPP, qu'Ousainou Darboe mène l'UDP et que Talib Ahmed Bensouda dirige la formation UNITE.\n\nLes résultats définitifs de l'élection présidentielle et le taux de participation officiel ne sont pas encore communiqués.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/afrique/en-gambie-le-president-adama-barrow-frappe-a-la-porte-dun-troisieme-mandat-20261204_37MNW267LBFL7OEEQ2DLO4VBK4"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261204-gambie-quel-bilan-pour-les-10-ans-de-pouvoir-d-adama-barrow"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+    },
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-04T06:47:39Z",
+   "suite_de": null,
+   "mots": 441,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Luigi Mangione présente ses excuses pour le meurtre de Brian Thompson",
+   "chapeau": "Luigi Mangione a adressé une lettre d'excuses au juge fédéral avant le prononcé de sa peine à New York. L'auteur des tirs contre le dirigeant de l'assureur UnitedHealthcare a transmis ce document le samedi 5 décembre 2026.",
+   "corps": "Luigi Mangione a présenté ses excuses à la famille de Brian Thompson ainsi qu'aux membres de sa propre famille. Brian Thompson dirigeait le groupe d'assurance santé UnitedHealthcare. Luigi Mangione a transmis ses regrets par écrit au magistrat chargé de fixer sa sanction pénale.\n\nL'accusé a déclaré dans ce document judiciaire qu'il ne se considère pas comme un héros. Il a qualifié l'admiration du public à son égard d'injustifiée et d'inappropriée. Ses avocats ont déposé cette lettre avant l'audience fédérale qui doit déterminer sa peine plus tard dans le mois.\n\nLes avocats de la défense ont décrit le parcours de Luigi Mangione, depuis ses études dans une université de l'Ivy League jusqu'à un état de dépression. L'Ivy League désigne un groupe d'universités réputées. Durant l'été 2026, l'accusé a reconnu devant le tribunal son déplacement vers New York avec l'objectif de tuer Brian Thompson. Il a admis avoir tiré dans le dos du dirigeant dans une rue de Manhattan le 4 décembre 2024.\n\n## Ce que disent les sources\n\nSelon NPR le 5 décembre 2026 à 23 h 27, la défense réclame une peine de prison inférieure à 25 ans. Selon Al Jazeera le 5 décembre 2026 à 23 h 35, Luigi Mangione demande une condamnation à 25 années d'emprisonnement.\n\nLes sources ne précisent pas la date exacte de l'audience de condamnation ni la décision finale du juge.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "kagstv.com",
+     "url": "https://kagstv.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence"
+    },
+    {
+     "nom": "durangoherald.com",
+     "url": "https://durangoherald.com/articles/associated-press/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-05T01:00:00Z",
+   "suite_de": null,
+   "mots": 262,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Vingt-six personnes meurent dans l'incendie d'un tunnel en Chine",
+   "chapeau": "Un feu de semi-remorque survenu dans un tunnel autoroutier a causé la mort de 26 personnes le vendredi 4 décembre 2026. Le sinistre s'est produit dans la province du Fujian, située dans l'est de la Chine.",
+   "corps": "Le brasier a démarré à l'intérieur d'un ouvrage souterrain situé sur l'autoroute G15 Shenyang-Haikou, sur le territoire de la ville de Ningde. Un poids lourd a pris feu sur les voies de circulation. Les flammes se sont ensuite propagées à plusieurs véhicules situés à proximité.\n\nL'accident a bloqué les usagers qui roulaient derrière le camion en feu. Une grande part des victimes occupait les sièges d'un autocar coincé dans la fumée. Les secours ont pris en charge les blessés après la maîtrise du sinistre par les pompiers.\n\nLes services de police ont appréhendé cinq personnes dans le cadre des premières investigations, dont le chauffeur du poids lourd d'après l'Agence France-Presse le 4 décembre 2026 à 16 h 00. Les pouvoirs publics mènent une enquête pour déterminer l'origine précise de l'embrasement de la semi-remorque d'après l'hebdomadaire Der Spiegel le 5 décembre 2026 à 12 h 27.\n\n## Ce que disent les sources\n\nLes bilans sur les personnes prises en charge à l'hôpital divergent selon les informations publiées par la presse. L'Agence France-Presse rapporte dix hospitalisations le 4 décembre 2026 à 16 h 00. Le journal The Hindu mentionne le 5 décembre 2026 à 20 h 15 un premier rapport qui signalait quatre personnes transportées vers des structures de soins, tandis que 22 victimes parmi les 26 piégées ne présentaient aucun signe de vie.\n\nLes sources ne précisent pas la cause du départ de feu ni l'identité des quatre autres personnes retenues par la police.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "AFP",
+     "url": "https://afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmg46g5657e6o"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/china-26-menschen-sterben-bei-brand-in-autobahntunnel-a-e1fe027d-78e3-4400-9661-1f7687c7b5df"
+    },
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51"
+    }
+   ],
+   "premiere_parution": "2026-12-04T12:00:00Z",
+   "suite_de": null,
+   "mots": 278,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-france-001",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon appelle à élargir la base de LFI",
+   "chapeau": "Le candidat de La France insoumise a réuni environ 5 000 personnes au Havre le samedi 5 décembre 2026. Jean-Luc Mélenchon a profité de ce rassemblement pour cibler ses adversaires de droite et demander l'extension de son rassemblement politique.",
+   "corps": "Le leader de La France insoumise a tenu son deuxième meeting de campagne en Seine-Maritime. Lors de ce discours, le candidat a affirmé la nécessité pour son mouvement d'étendre son assise électorale pour atteindre le second tour. Il devance Raphaël Glucksmann dans les enquêtes d'opinion à gauche.\n\nLe fondateur du mouvement s'est opposé aux orientations économiques libérales sur les retraites, l'éducation et l'environnement. Jean-Luc Mélenchon a qualifié les positions du maire de Cannes David Lisnard d'ultralibérales. Il a affirmé l'existence d'une proximité politique entre cet édile et Marine Le Pen. Le tribun a également visé Édouard Philippe, maire de la ville hôte du rassemblement.\n\nSur le plan des alliances, La France insoumise a signé un accord avec Les Écolos. Le parti a aussi obtenu le soutien de parlementaires communistes et de la formation Génération.s. De leur côté, Raphaël Glucksmann à Paris et Fabien Roussel à Avion organisent leurs propres rassemblements ce dimanche 6 décembre 2026.\n\nSelon Le Monde du 5 décembre 2026 à 22:09, l'événement a rassemblé environ 5 000 participants.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261205-m%C3%A9lenchon-au-havre-glucksmann-%C3%A0-paris-un-duel-%C3%A0-distance-entre-les-deux-figures-de-la-gauche"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/jean-luc-melenchon-right-wing-david-lisnard-france-presidential-race-2027"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard"
+    }
+   ],
+   "premiere_parution": "2026-12-03T22:20:16Z",
+   "suite_de": null,
+   "mots": 212,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Marine Le Pen rencontre Giorgia Meloni ce dimanche à Rome",
+   "chapeau": "Marine Le Pen se rend à Rome ce dimanche 6 décembre 2026 pour y rencontrer la présidente du Conseil italien Giorgia Meloni. La candidate du Rassemblement national doit également s'exprimer lors d'un rassemblement organisé par le parti Fratelli d'Italia.",
+   "corps": "Ce déplacement marque un rapprochement après plusieurs années de distance entre les deux dirigeantes politiques. Marine Le Pen participe à la fête de la jeunesse de Fratelli d'Italia et partage un déjeuner avec la Première ministre italienne. Les échanges visent à renforcer la recherche d'alliances au sein de la droite nationaliste européenne et à prôner une Europe des nations.\n\nLes deux femmes politiques partagent des positions communes sur la sécurité et la politique migratoire. Toutefois, des divergences subsistent sur les relations avec l'Union européenne et la politique étrangère, notamment le soutien à l'Ukraine.\n\nSur le plan national, Marine Le Pen a déclaré le samedi 5 décembre 2026 sur la chaîne LCI qu'elle menait sa quatrième et dernière campagne présidentielle. Elle a affirmé qu'elle ne poserait plus sa candidature en cas de défaite à l'élection de 2027. Selon une enquête d'opinion de l'institut Ifop publiée le 5 décembre 2026, David Lisnard affronterait Marine Le Pen au second tour, tandis que Jean-Luc Mélenchon arriverait en troisième position.\n\nL'heure exacte des réunions prévues à Rome entre les deux dirigeantes n'a pas été précisée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/elections/marine-le-pen-un-week-end-a-rome-et-un-rapprochement-de-raison-avec-giorgia-meloni-20261205_AS5EWV2UZVE5VGHQNXKEURNJYQ"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206"
+    }
+   ],
+   "premiere_parution": "2026-12-05T06:43:00Z",
+   "suite_de": null,
+   "mots": 219,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-france-003",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Un banquet du Canon français s'est tenu à Vannes sous forte présence policière",
+   "chapeau": "Le banquet de l'entreprise Le Canon français s'est déroulé le samedi 5 décembre 2026 au parc des expositions de Vannes. Quelque 650 policiers et gendarmes ont encadré l'événement face à des manifestations d'opposants, une semaine après des violences survenues à Biarritz.",
+   "corps": "Environ 3 000 convives ont participé à ce banquet au parc des expositions de la ville du Morbihan. L'événement est organisé par une entreprise dans laquelle le milliardaire Pierre-Édouard Stérin est actionnaire. Une coalition de 26 organisations syndicales, politiques et associatives avait appelé à protester contre ce rassemblement, qu'elles qualifient de politique.\n\nEn marge du repas, plusieurs centaines de personnes se sont réunies lors d'une manifestation statique autorisée. Dès la fin de la matinée, les forces de l'ordre ont employé des grenades lacrymogènes, un canon à eau et procédé à des charges pour repousser un groupe d'opposants. Le préfet du Morbihan a indiqué que 250 personnes avaient commis des violences en jetant des pierres, des excréments et de la peinture sur les forces de sécurité. Le représentant de l'État a toutefois souligné que les organisateurs du rassemblement avaient respecté son format statique avant une dispersion dans le calme.\n\nLes unités de police et de gendarmerie ont réalisé plus de 1 000 contrôles au cours de la journée. Selon franceinfo et Libération le 5 décembre 2026 à 22h15, les forces de l'ordre ont placé trois personnes en garde à vue. Aucun blessé grave n'a été signalé lors des interventions.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/canon-francais-samedi-a-vannes-le-prefet-annonce-un-dispositif-de-securite-extremement-important-20261204_Y3SWEB63JVBDBI3DK4I5762GPY"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261205-manifestation-et-banquet-du-canon-fran%C3%A7ais-vannes-sous-haute-s%C3%A9curit%C3%A9"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/actualite-france/en-direct-banquet-du-canon-francais-a-vannes-ce-samedi-un-important-dispositif-de-securite-deploye-deja-plusieurs-interpellations-20261205"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes-20261204"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-03T20:55:35Z",
+   "suite_de": null,
+   "mots": 239,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-france-004",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Des responsables politiques réclament la démission du député Raphaël Arnault",
+   "chapeau": "Plusieurs personnalités politiques demandent la démission du député La France insoumise Raphaël Arnault début décembre 2026. Cette mise en cause fait suite à la publication de messages privés envoyés après l'agression mortelle d'un militant à Lyon en février 2026.",
+   "corps": "Le journal Le Figaro a diffusé le 4 décembre 2026 des messages tirés de boucles de discussion. Raphaël Arnault a écrit ces textes à des militants antifascistes trois heures après les faits. Quentin Deranque est décédé le 14 février 2026 à Lyon après un affrontement avec ces militants.\n\nCes éléments montrent que le député connaissait le déroulement des événements plus tôt qu'il ne l'affirmait. Le 3 décembre 2026, le parlementaire avait publié un message sur le réseau social X pour critiquer les médias et la justice. Les avocats de la partie civile dénonçaient un accès entravé à l'instruction.\n\nÀ la suite de ces informations, Bruno Retailleau, David Lisnard et Éric Zemmour ont contesté la présence du député à l'Assemblée nationale entre le 4 et le 5 décembre 2026. Bruno Retailleau et David Lisnard réclament la démission du parlementaire.\n\nLes sources ne précisent pas si des poursuites visent directement l'élu.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/groupuscule-neonazi-arme-jusqu-aux-dents-apres-jean-luc-melenchon-raphael-arnault-reecrit-le-meurtre-de-quentin-deranque-20261203"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-03T15:27:50Z",
+   "suite_de": null,
+   "mots": 188,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-france-005",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Présidentielle 2027 : 187 parlementaires réclament un débat de la droite et du centre",
+   "chapeau": "Cent quatre-vingt-sept députés et sénateurs ont publié une tribune dimanche 6 décembre 2026 pour réclamer l'organisation d'une rencontre entre quatre personnalités politiques. L'initiative vise à réunir les prétendants de la droite et du centre en vue de l'élection présidentielle de 2027.",
+   "corps": "Les signataires demandent la tenue de cette confrontation au mois de janvier 2027. Ils souhaitent y convier Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau. Selon les parlementaires, des représentants de chaque groupe politique interrogeront les quatre hommes politiques au cours d'une soirée. Les règles de temps de parole seront identiques pour l'ensemble des intervenants.\n\nCette démarche survient après l'échec d'un dîner politique organisé par le président du Sénat Gérard Larcher, selon Le Figaro le 6 décembre 2026 à 01h37. Les élus déclarent vouloir éviter une affiche au second tour de l'élection présidentielle entre Jean-Luc Mélenchon et Marine Le Pen, d'après Le Monde le 6 décembre 2026 à 11h51. Les candidats invités pourront présenter et défendre leurs propositions devant les parlementaires.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-20261205"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/06/presidentielle-2027-un-debat-entre-les-candidats-de-la-droite-et-du-centre-demande-par-187-parlementaires-dans-une-tribune_6818790_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-05T21:37:07Z",
+   "suite_de": null,
+   "mots": 163,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-france-006",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "La France a expulsé le militant suédois Andreas Malm vers Stockholm",
+   "chapeau": "Les autorités françaises ont interpellé et expulsé l'universitaire suédois Andreas Malm vers Stockholm le vendredi 4 décembre 2026. La police l'a arrêté la veille à Paris, où il devait animer une conférence à l'université Paris 1 Panthéon-Sorbonne.",
+   "corps": "Le ministre de l'Intérieur, Laurent Nuñez, a justifié cette décision en invoquant des propos de l'activiste sur les attaques du 7 octobre 2023 en Israël. Le gouvernement a délivré une interdiction de séjour contre l'enseignant de 49 ans pour menace à l'ordre public et aux intérêts de la nation. La justice a rejeté une demande de réintégration d'Andreas Malm, qui souhaitait revenir en France le 6 décembre 2026 pour des rendez-vous éditoriaux et universitaires.\n\nDes députés de La France insoumise ont dénoncé cette mesure. Sophia Chikirou a visité le chercheur durant son placement en retenue, tandis que Thomas Portes a critiqué une décision politique. La décision ministérielle s'appuie également sur les liens attribués au militant avec le Front populaire de libération de la Palestine.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-avant-une-conference-la-france-insoumise-denonce-un-scandale-politique_8313840.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261204-le-militant-pro-palestinien-su%C3%A9dois-andreas-malm-expuls%C3%A9-de-france-vers-stockholm"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205"
+    }
+   ],
+   "premiere_parution": "2026-12-04T00:51:08Z",
+   "suite_de": null,
+   "mots": 161,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "L'armée américaine a fusillé l'ancien commandant Nidal Hasan au Texas",
+   "chapeau": "L'armée de terre des États-Unis a exécuté Nidal Hasan samedi 5 décembre 2026 sur la base de Fort Hood, au Texas. Un peloton d'exécution militaire a mis à mort l'ancien psychiatre reconnu coupable d'une attaque commise en 2009 sur ce même site.",
+   "corps": "La Cour suprême des États-Unis avait rejeté la veille un ultime recours de l'ancien commandant.\n\nSelon le quotidien indien The Hindu le 6 décembre 2026 à 06h49, les juges suprêmes ont écarté une requête finale environ dix minutes avant l'heure fixée pour la procédure. D'après le journal allemand Der Spiegel le 6 décembre 2026 à 00h50, quatorze militaires se sont portés volontaires pour composer le groupe de tir. Le responsable militaire a d'abord énoncé les chefs d'accusation retenus contre le condamné. Ce responsable a ensuite ordonné aux soldats de faire feu. L'armée américaine a affirmé que l'opération a respecté les règlements en vigueur.\n\nLe journal français Le Monde a rapporté le 6 décembre 2026 à 05h18 que des rescapés de l'attaque de 2009 ainsi que des proches des personnes décédées ont assisté à la procédure. Un journaliste a également témoigné de l'événement, selon la chaîne britannique BBC News le 6 décembre 2026 à 06h39.\n\nLe ministre américain de la Défense avait recommandé une diffusion télévisée en direct de cette mise à mort, a indiqué la chaîne française franceinfo le 5 décembre 2026 à 23h55. Le président américain Donald Trump a d'abord soutenu cette initiative. Donald Trump a ensuite abandonné cette option devant les critiques formulées contre ce projet.\n\nCette mise à mort constitue la première exécution réalisée par l'institution militaire des États-Unis depuis l'année 1961, ont souligné les médias The Straits Times, franceinfo et Le Figaro. Le quotidien Le Figaro a précisé le 6 décembre 2026 à 01h57 que l'armée américaine n'avait plus employé d'escouade de tir pour appliquer une condamnation à mort depuis 1945. L'arme à feu sert de moyen légal pour exécuter un condamné.\n\nUn tribunal militaire avait prononcé la peine capitale contre l'ancien praticien pour l'attaque menée le 5 novembre 2009. Nidal Hasan exerçait alors la fonction de psychiatre pour les soldats. L'homme avait ouvert le feu sur des membres de l'armée stationnés dans le centre texan. Les tirs avaient provoqué la mort de treize personnes, ont indiqué les quotidiens Libération, ABC et Financial Times.\n\n## Ce que disent les sources\n\nLes bilans sur le nombre de personnes blessées lors de l'attaque de 2009 présentent une légère variation. Le journal espagnol ABC a affirmé le 5 décembre 2026 à 23h54 que l'attaque avait blessé plus de 30 personnes. Le quotidien britannique Financial Times a recensé précisément 32 personnes blessées, selon son article paru le 6 décembre 2026 à 01h07.\n\nPar ailleurs, le journal français Libération a rapporté le 5 décembre 2026 à 23h34 que Nidal Hasan contestait par son geste les interventions militaires conduites par Washington en Afghanistan et en Irak. De son côté, le quotidien espagnol ABC a attribué cet acte à des motifs islamistes dans son édition du 5 décembre 2026 à 23h54.\n\nL'identité exacte des membres du peloton de tir et l'heure précise du décès n'ont pas été communiquées par les autorités militaires.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eeuu-fusila-comandante-mato-personas-base-militar-20261204202258-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/auteur-d-un-attentat-mortel-contre-des-soldats-americains-en-2009-nidal-hasan-a-ete-fusille-au-texas-par-l-armee-americaine_8316528.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/usa-hinrichtung-von-fort-hood-attentaeter-nidal-hasan-der-kommandant-habe-die-anklagepunkte-verlesen-heisst-es-dann-gab-er-den-befehl-zum-schiessen-a-347ce6d9-fab9-4151-bfae-7b3dfb35d692"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204"
+    }
+   ],
+   "premiere_parution": "2026-12-03T15:24:15Z",
+   "suite_de": "2026-12-05-geopolitique-001",
+   "mots": 520,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Donald Trump confie le porte-parolat de la Maison-Blanche à Mike Waltz",
+   "chapeau": "Donald Trump a choisi l'ambassadeur américain auprès de l'ONU Mike Waltz pour devenir le porte-parole officiel de la présidence américaine. Le président des États-Unis a officialisé cette décision à Washington le vendredi 4 décembre 2026.",
+   "corps": "Mike Waltz prendra officiellement la direction de la communication de l'exécutif américain le 1er janvier. L'homme est âgé de 52 ans selon Folha de S.Paulo le 5 décembre 2026. Cet ancien militaire a servi comme officier au sein des Bérets verts, les forces spéciales de l'armée de terre américaine. Il a aussi siégé au Congrès américain avant ses fonctions diplomatiques.\n\nDonald Trump a déclaré que Mike Waltz s'est montré remarquable à chaque poste. Le chef de l'État a affirmé son entière confiance envers le futur porte-parole. Selon le président, Mike Waltz prendra la suite de Karoline Leavitt et d'autres prédécesseurs qui ont effectué ce travail. Mike Waltz a affirmé pour sa part qu'il combattra pour Donald Trump. Il a estimé que ses mandats au Congrès et son travail aux Nations unies l'ont préparé à cette mission.\n\nLe parcours de Mike Waltz au sein du gouvernement de Donald Trump a connu une rupture en mai 2025. Mike Waltz occupait alors le poste de conseiller à la sécurité nationale, un poste stratégique de politique extérieure. Il a dû démissionner de cette fonction après seulement quatre mois d'exercice selon franceinfo le 5 décembre 2026. Une controverse publique, appelée affaire Signalgate, a provoqué son départ. Mike Waltz avait alors ajouté par mégarde un journaliste dans un groupe de discussion sur l'application Signal. Ce groupe d'échange traitait de frappes militaires menées par les forces armées américaines au Yémen. Après cet épisode, Donald Trump l'a nommé ambassadeur des États-Unis auprès des Nations unies.\n\nÀ l'ONU, Mike Waltz a reçu le soutien de certains diplomates en poste. L'ambassadeur d'Israël auprès des Nations unies, Danny Danon, a qualifié Mike Waltz de véritable partenaire dans le combat contre l'antisémitisme au sein de l'organisation internationale.\n\nLa fonction de porte-parole de la présidence américaine a connu une forte instabilité au cours des derniers mois. Le poste était vacant depuis plusieurs semaines d'après Folha de S.Paulo. Karoline Leavitt a quitté la fonction près de quatre mois avant la désignation de Mike Waltz, selon une estimation donnée par France 24 le 5 décembre 2026. NPR a rapporté le 6 décembre 2026 que la charge est restée largement inoccupée depuis la saison estivale. Katie Zacharia a succédé brièvement à Karoline Leavitt. Katie Zacharia a exercé la mission de porte-parole durant cinq jours seulement en octobre selon la BBC et El País le 5 décembre 2026.\n\n## Ce que disent les sources\n\nFrance 24 mentionne le 5 décembre 2026 que le départ de Karoline Leavitt a eu lieu près de quatre mois avant la nomination de Mike Waltz. Pour sa part, la radio américaine NPR affirme le 6 décembre 2026 que le rôle de porte-parole était largement vacant depuis l'été. Par ailleurs, la BBC et le journal espagnol El País indiquent le 5 décembre 2026 que Katie Zacharia a assuré la fonction pendant une durée de cinq jours au mois d'octobre.\n\nL'identité du successeur de Mike Waltz au poste d'ambassadeur américain auprès des Nations unies n'est pas précisée par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-05/ty-article/.premium/trump-taps-un-envoy-mike-waltz-as-new-white-house-press-secretary/000001a2-44f4-d919-afbb-d4ffd5780000"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwvg2vqem094o"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261205-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/donald-trump-nomme-son-ex-conseiller-a-la-securite-gaffeur-mike-waltz-porte-parole-de-la-maison-blanche-20261205_E4GEEX6QW5FCNNOJBPNQ7EYWDY"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/ancien-officier-des-berets-verts-a-l-origine-du-signalgate-qui-est-mike-waltz-le-nouveau-porte-parole-de-la-maison-blanche-20261205"
+    }
+   ],
+   "premiere_parution": "2026-12-05T00:00:00Z",
+   "suite_de": "2026-12-05-geopolitique-002",
+   "mots": 532,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Attaque armée et prise d'otages sur une mine au Pakistan",
+   "chapeau": "Des combattants séparatistes baloutches ont attaqué le camp minier de Reko Diq, dans la province du Baloutchistan, le vendredi 4 décembre 2026. L'assaut a fait plusieurs victimes civiles et militaires, et les assaillants ont retenu de nombreux employés sur le site.",
+   "corps": "Des hommes armés ont fait irruption dans les installations du complexe de cuivre et d'or de Reko Diq. L'entreprise canadienne Barrick gère ce projet industriel situé dans le sud-ouest du territoire pakistanais. Les assaillants ont ouvert le feu sur les travailleurs puis ont capturé des résidents du campement. Les forces de l'ordre pakistanaises ont ensuite engagé un combat armé contre le groupe pour reprendre le contrôle des lieux.\n\nLe Front de libération du Baloutchistan, un groupe armé local, a revendiqué cette opération contre le site minier. Les autorités de la province ont mobilisé des unités militaires pour sécuriser la zone et neutraliser les assaillants. Le chef du gouvernement pakistanais a adressé des messages de condoléances diplomatiques aux représentants de l'Australie et de l'Afrique du Sud après les décès d'expatriés.\n\n## Ce que disent les sources\n\nLe décompte précis des victimes et la nationalité des étrangers tués diffèrent selon les publications. D'après un bilan communiqué le 5 décembre 2026 à 20h14 par France 24, l'incursion a causé au moins 5 morts et 14 blessés. La chaîne NPR indiquait le 5 décembre 2026 à 14h43 la mort de quatre civils et d'un agent de sécurité, tandis qu'environ 24 individus demeuraient retenus. Selon Al Jazeera le 5 décembre 2026 à 23h17, le total s'élève à 9 personnes tuées. Le journal The Hindu, citant le ministère des Affaires étrangères pakistanais le 6 décembre 2026 à 05h49, recense 8 otages morts, dont un Australien, deux Sud-Africains et cinq Pakistanais, et annonce la mort de tous les assaillants. En revanche, Deutsche Welle rapportait le 6 décembre 2026 à 00h01 la mort de deux Australiens, d'un Sud-Africain, de cinq civils pakistanais, d'un soldat et de sept assaillants tués par l'armée.\n\nLe sort exact et le nombre des éventuels otages survivants demeurent non précisés à cette heure.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/pakistan-geiselnahme-an-kupfer-und-goldmine-a-8f516311-7e56-4d7e-8fcb-4a7adf21184d"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/au-pakistan-au-moins-cinq-morts-dans-l-attaque-dune-mine-suivie-dune-prise-dotages-20261205"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261205-pakistan-la-prise-d-otages-est-toujours-en-cours"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine"
+    }
+   ],
+   "premiere_parution": "2026-12-04T22:12:28Z",
+   "suite_de": null,
+   "mots": 339,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Enquête ouverte après la chute d'un avion militaire américain",
+   "chapeau": "L'armée américaine examine les causes de la chute d'un F-16 survenue le 4 décembre près du détroit d'Ormuz. L'incident intervient alors que le conflit armé avec l'Iran est entré dans son dixième mois.",
+   "corps": "Cet événement fait suite à la chute en mer d'un appareil américain lors d'une mission opérationnelle le 4 décembre. Le pilote s'est éjecté d'urgence. Un drone naval américain, bateau sans équipage à bord, a ensuite récupéré le militaire.\n\n## Ce que disent les sources\n\nLe président Donald Trump a affirmé que l'état de santé du pilote est bon. Il a précisé que personne ne sait précisément ce qui est arrivé à l'aéronef. Les autorités américaines ne déterminent pas si l'avion a subi un tir adverse ou une panne mécanique.\n\nL'agence de presse iranienne Mehr avait d'abord affirmé que la défense antiaérienne de l'Iran avait abattu l'appareil. L'agence a retiré cette version par la suite.\n\nL'état-major militaire iranien a déclaré le 5 décembre que le F-16 a été détruit par erreur par un tir ami provenant d'un autre F-16 américain.\n\nSelon un décompte publié par Al Jazeera le 6 décembre 2026 à 02 h 16, au moins 82 appareils américains ont subi des dommages ou ont été perdus depuis le déclenchement des hostilités en février, la plupart étant des engins sans pilote.\n\nLes conclusions officielles de l'enquête américaine sur l'origine du crash ne sont pas encore connues.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_05/iran-wsj-f-16-precipitato-vicino-allo-stretto-di-hormuz-c7dbe1aa-2525-4f70-ab77-4bafa0f47xlk.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/caca-americano-cai-no-estreito-de-hormuz-piloto-esta-bem-diz-trump.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/middle-east-news/iran/2026-12-05/ty-article/iranian-army-says-u-s-f-16-was-shot-down-by-another-u-s-f-16-over-hormuz/000001a2-4505-df29-afbb-7fcdcd710000"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-04T12:00:00Z",
+   "suite_de": "2026-12-05-geopolitique-003",
+   "mots": 228,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-geopolitique-005",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+   "chapeau": "Le gouvernement israélien a annoncé la mort du chef militaire du Hamas lors d'une frappe aérienne dans la bande de Gaza. L'opération a ciblé un appartement situé dans un immeuble de la ville de Gaza dans la nuit du samedi au dimanche 6 décembre 2026.",
+   "corps": "Le cabinet du Premier ministre israélien Benyamin Nétanyahou ainsi que le ministère de la Défense ont communiqué sur la mort de Nafaz Sabih. Le responsable dirigeait les brigades Al-Qassam, la branche armée du Hamas dans le territoire palestinien. L'aviation israélienne a mené ce raid contre un logement situé dans une tour de Gaza-Ville.\n\nSelon le gouvernement israélien, Nafaz Sabih constitue le cinquième chef de la branche militaire du mouvement tué par l'armée israélienne depuis l'attaque du 7 Octobre. Un parent de Nafaz Sabih a confirmé le décès du commandant militaire auprès du média Al Jazeera le 6 décembre 2026 à 10 heures 17. Ce membre de la famille a indiqué l'organisation future d'un cortège funéraire.\n\nLe raid aérien est survenu dans le cadre d'un cessez-le-feu en cours dans l'enclave palestinienne. Trois jours avant cette frappe, le quartier général américain responsable de la surveillance de la trêve à Gaza a communiqué sur le sujet. L'organisme a annoncé la venue de troupes d'une force de maintien de la paix. Ce contingent est soutenu par le Conseil de la paix des États-Unis et compte jusqu'à 500 soldats. Le quotidien Haaretz a rapporté le 6 décembre 2026 à 9 heures 39 un bilan global de quatre personnes tuées lors de cette opération aérienne dans la bande de Gaza.\n\n## Ce que disent les sources\n\nLe gouvernement d'Israël, l'armée israélienne et des médias comme France 24, Le Monde, Le Figaro et Der Spiegel affirment que Nafaz Sabih a été tué pendant la nuit. Un membre de la famille du responsable a également confirmé cette mort auprès d'Al Jazeera. En revanche, le média BBC News indique le 6 décembre 2026 à 11 heures 26 qu'il n'est pas clairement établi si le chef militaire a succombé ou s'il a seulement été visé par la frappe.\n\nL'identité et le statut des trois autres personnes mortes dans le bombardement ne sont pas précisés.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/gaza/2026-12-06/ty-article/.premium/netanyahu-katz-say-israel-struck-hamas-chief-in-gaza-amid-shaky-cease-fire/000001a2-49d1-deb1-adee-ffdf096f0000"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmkgk17zkgqeo"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza-20261206"
+    }
+   ],
+   "premiere_parution": "2026-12-06T05:39:15Z",
+   "suite_de": null,
+   "mots": 358,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-geopolitique-006",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "L'ancien psychiatre militaire Nidal Hasan a été exécuté au Texas",
+   "chapeau": "L'armée américaine a exécuté le samedi 5 décembre 2026 l'ancien commandant Nidal Hasan dans la base de Fort Hood, au Texas. Cet américain âgé de 56 ans avait tué treize personnes dans ce camp en 2009.",
+   "corps": "L'exécution a été réalisée par un peloton d'exécution en présence de deux témoins issus des médias et de plus de cinquante proches de victimes et survivants. Le journaliste Phil Stewart de l'agence Reuters a rapporté que le condamné était attaché avec les yeux ouverts et une cible placée sur le cœur. À la suite de la procédure, des membres des familles touchées et des rescapés ont exprimé de l'angoisse et du soulagement.\n\n## Ce que disent les sources\n\nLe quotidien The Hindu affirme le 6 décembre 2026 à 07h34 qu'il s'agit de la première exécution militaire aux États-Unis depuis 1961. De leur côté, The Straits Times le 6 décembre 2026 à 08h41 et le Corriere della Sera le 6 décembre 2026 à 10h00 indiquent qu'il s'agit de la première exécution par fusillade de l'armée américaine depuis la Seconde Guerre mondiale.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "nbcsandiego.com",
+     "url": "https://nbcsandiego.com/news/national-international/army-execution-fort-hood-shooter-nidel-hasan-what-to-know/4110159"
+    },
+    {
+     "nom": "cbs19.tv",
+     "url": "https://cbs19.tv/article/news/nation-world/media-witnesses-execution-by-firing-squad-fort-hood-nidal-hasan/507-f9bdefc2-fedc-4458-ace2-baf7c60e31d2"
+    },
+    {
+     "nom": "weny.com",
+     "url": "https://weny.com/wires/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article_fb1afdee-a448-5f34-b6fb-d1b6e672461d.html"
+    },
+    {
+     "nom": "10tv.com",
+     "url": "https://10tv.com/article/news/nation-world/fort-hood-survivors-families-reflect-after-nidal-hasan-execution/507-5b7c3b4c-b0d1-418f-8a8a-b1604194d843"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/fort-hood-families-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article71783002.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/the-execution-of-nidal-hasan-a-reuters-eyewitness-account"
+    },
+    {
+     "nom": "westernadvocate.com.au",
+     "url": "https://westernadvocate.com.au/story/9404036/the-execution-of-nidal-hasan-an-eyewitness-account"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_06/nidal-hasan-esecuzione-testimonianza-b4d8e9cd-08db-421e-bdf7-c7993d8b2xlk.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-04T20:00:00Z",
+   "suite_de": null,
+   "mots": 175,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-economie-001",
+   "rubrique": "economie",
+   "format": "standard",
+   "titre": "Le bitcoin chute sous 42 000 dollars après des craintes liées à l'IA",
+   "chapeau": "Le cours de la cryptomonnaie bitcoin est tombé sous le seuil des 42 000 dollars entre le 3 et le 5 décembre 2026 sur les marchés financiers mondiaux. Cette baisse survient après les avertissements des autorités américaines concernant les risques d'attaques informatiques fondées sur l'intelligence artificielle.",
+   "corps": "Les autorités des États-Unis ont recommandé le mercredi 3 décembre 2026 une modernisation rapide des systèmes de chiffrement, les technologies de protection des données. L'intelligence artificielle pourrait permettre à des pirates de casser ces serrures informatiques. Des entreprises technologiques et des dirigeants du secteur des cryptoactifs ont également réclamé une mise à jour accélérée de ces outils de sécurité.\n\nLe marché des monnaies numériques a réagi par une vague de ventes de la part des investisseurs. Plusieurs détenteurs ont vendu l'ensemble de leurs titres par crainte pour la sécurité de leurs placements. Les acteurs du secteur redoutent le détournement durable des fonds hébergés sur ces réseaux.\n\nLa valeur de la monnaie a diminué dès le jeudi 3 décembre 2026. Le Figaro indique qu'un bitcoin s'échangeait à 49 851 dollars le 4 décembre 2026 à 18 heures 10 GMT, soit un recul de 7,12 %. The Hindu précise que la devise est descendue à 48 234 dollars le vendredi 5 décembre 2026 au soir à New York. Bloomberg, le Financial Times, la Folha de S.Paulo et Der Spiegel rapportent que le cours a ensuite franchi le seuil des 42 000 dollars à la baisse entre le 4 et le 5 décembre 2026. Ce montant représente la valeur la plus basse enregistrée depuis le mois d'août 2024 d'après franceinfo, Le Figaro et la Folha de S.Paulo. Selon Der Spiegel le 5 décembre 2026, la cryptomonnaie a perdu environ deux tiers de sa valeur en une année.\n\nPlusieurs observateurs du secteur attribuent cette vulnérabilité au fonctionnement du bitcoin. La monnaie fonctionne de façon décentralisée, sans administration centrale. Aucune personne ni aucun groupe ne dispose de l'autorité nécessaire pour imposer seul une révision du protocole de sécurité. Face à ce mouvement de baisse, la plateforme Binance a affirmé son intention de prendre des mesures pour intervenir sur le marché.\n\n## Ce que disent les sources\n\nLes publications présentent des chiffres distincts pour la journée du jeudi 3 décembre 2026. Der Spiegel et Libération mesurent une baisse de 11 %, alors que Le Monde signale une chute supérieure à 14 % au cours de l'après-midi.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/bitcoin-kurs-bricht-ein-weil-ki-die-verschluesselung-knacken-koennte-a-1eefff8c-17b2-47b7-95ba-a3720c149033"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/intelligence-artificielle/le-bitcoin-plonge-a-son-plus-bas-niveau-depuis-aout-2024-sur-fond-de-craintes-liees-a-des-attaques-informatiques-par-ia_8312949.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/03/le-bitcoin-plonge-affaibli-par-les-craintes-autour-de-piratages-alimentes-par-l-ia_6817932_3234.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/detournement-definitif-et-durable-face-aux-risques-de-hacking-le-bitcoin-devisse-20261204_BHPDUOVFHJGR3MZ2JKKWNRXCDQ"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/j-ai-tout-vendu-les-progres-de-l-ia-et-les-craintes-sur-la-securite-sement-la-panique-chez-les-detenteurs-de-cryptos-20261204"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen/article71779912.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html"
+    }
+   ],
+   "premiere_parution": "2026-12-03T12:13:00Z",
+   "suite_de": null,
+   "mots": 395,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-economie-002",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "L'investisseur et philanthrope américain Warren Buffett est mort à 96 ans",
+   "chapeau": "L'homme d'affaires américain Warren Buffett est décédé à l'âge de 96 ans. Cet investisseur reconnu avait promis de céder la majeure partie de son patrimoine à des œuvres philanthropiques.",
+   "corps": "Warren Buffett a réalisé ses premiers achats d'actions boursières à l'âge de 11 ans. Il a dirigé la société Berkshire Hathaway pendant plusieurs décennies. Entre 1964 et 2025, la valeur de cette entreprise a progressé d'environ 20 % par an en termes nominaux, selon le journal ABC le 5 décembre 2026. L'indice boursier S&P 500 a progressé de 10,5 % par an sur cette même période.\n\nUn investissement de 10 000 dollars placé dans le S&P 500 en 1964 représentait un peu moins de 500 000 dollars aujourd'hui après déduction de l'inflation, d'après ABC le 5 décembre 2026. La même somme confiée à la gestion de Warren Buffett atteignait 64 millions de dollars.\n\nL'investisseur a incité les autres personnes fortunées à faire don d'au moins la moitié de leurs biens. Il a transféré la quasi-totalité de ses ressources financières à des fondations familiales. L'une de ces structures finance le plan familial à l'échelle mondiale, selon NPR le 5 décembre 2026.\n\nLes sources ne précisent pas la date exacte ni le lieu du décès de Warren Buffett.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/economia/mejor-inversor-historia-20261205012146-nt.html"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-03T16:00:02Z",
+   "suite_de": null,
+   "mots": 206,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-economie-003",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Christine Lagarde prendra la tête du Forum économique mondial",
+   "chapeau": "Le conseil d'administration du Forum économique mondial a élu Christine Lagarde à sa présidence, vendredi 4 décembre 2026. L'actuelle dirigeante de la Banque centrale européenne succédera à l'organisation suisse.",
+   "corps": "Christine Lagarde a été désignée à l'unanimité par les membres du conseil d'administration, selon Le Monde et La Croix du 4 décembre 2026. Elle était seule en lice pour ce poste d'après Libération du 4 décembre 2026.\n\nLa dirigeante française quittera ses fonctions à la tête de la Banque centrale européenne le 7 février 2027, d'après Le Monde du 4 décembre 2026. Elle a indiqué sur le réseau interne de l'institution monétaire son intention d'accepter cette nouvelle fonction, selon Politico Europe du 4 décembre 2026.\n\n## Ce que disent les sources\n\nCertaines sources indiquent que l'organisation a proposé le poste à Christine Lagarde (Bloomberg, 4 décembre 2026 ; Deutsche Welle, 5 décembre 2026), tandis que d'autres affirment qu'elle a déjà été élue (Le Monde, 4 décembre 2026 ; La Croix, 4 décembre 2026).\n\nCertains détails concernant la date exacte de sa prise de fonction restent à préciser.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/ecb-christine-lagarde-is-heading-to-davos"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-20261204"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/christine-lagarde-vai-assumir-a-presidencia-do-forum-economico-mundial.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-04T17:35:00Z",
+   "suite_de": null,
+   "mots": 173,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-economie-004",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Le grand magasin parisien BHV Marais rouvre ses portes samedi",
+   "chapeau": "La direction du BHV Marais a rouvert le grand magasin parisien samedi 5 décembre 2026 après une fermeture d'un mois. L'établissement se trouve actuellement en redressement judiciaire.",
+   "corps": "Le Bazar de l'Hôtel de Ville a accueilli à nouveau les clients samedi 5 décembre 2026 à partir de 10 heures, selon Libération du 5 décembre 2026. La direction a prévenu les salariés par un courrier vendredi 4 décembre 2026, d'après Le Figaro du 5 décembre 2026.\n\nLe magasin avait cessé ses activités le 9 novembre 2026, comme l'indique Le Monde du 4 décembre 2026. Cette interruption résultait de motifs liés aux assurances et à des chantiers de mise en conformité, selon la même source.\n\nCertains clients se sont présentés lors de cette réouverture matinale du samedi 5 décembre 2026, relève Le Figaro du 5 décembre 2026.\n\nCertaines informations précises manquent concernant le nombre exact de visiteurs présents lors de cette journée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/ferme-depuis-pres-d-un-mois-le-bhv-marais-rouvrira-samedi-matin-direction-20261204"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/04/le-bhv-marais-ferme-depuis-le-9-novembre-rouvrira-samedi_6818234_3234.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/societes/ferme-depuis-pres-d-un-mois-le-bhv-marais-rouvrira-samedi-matin-annonce-la-direction-aux-salaries-20261204"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/apres-un-mois-de-fermeture-du-bhv-la-direction-du-grand-magasin-annonce-une-date-de-reouverture-20261204_Y3OWZWFFKFE2PL7NKBZJJ6KKVM"
+    }
+   ],
+   "premiere_parution": "2026-12-04T12:09:27Z",
+   "suite_de": null,
+   "mots": 149,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-tech-001",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Nvidia reporte la publication de son rapport financier trimestral",
+   "chapeau": "L'entreprise Nvidia a repoussé la remise de son rapport financier trimestral à la SEC le 5 décembre 2026 aux États-Unis. La direction explique ce retard par la découverte de défaillances dans ses contrôles internes et par des enquêtes visant son PDG Jensen Huang.",
+   "corps": "La société Nvidia a manqué la date limite de dépôt de son document trimestriel auprès du gendarme boursier américain, la SEC. L'entreprise indique avoir besoin de temps supplémentaire pour finaliser ses états financiers.\n\nCette décision découle d'une évaluation interne. Nvidia a repéré une défaillance importante dans les mécanismes de contrôle de ses rapports financiers, c'est-à-dire une faiblesse dans les processus garantissant l'exactitude des comptes. La direction remet en cause le comportement des dirigeants, désigné sous le terme de ton au sommet, ce qui suscite des doutes sur la fiabilité des données transmises.\n\nEn parallèle, le conseil d'administration a élargi des investigations sur les affaires personnelles et les agissements de son PDG, Jensen Huang. Ces enquêtes surviennent après des auditions devant le Congrès des États-Unis. Les vérifications portent sur l'impact de ses liaisons extraconjugales ainsi que sur le respect des réglementations américaines concernant les livraisons de puces vers Taïwan.\n\nÀ la suite de cette annonce, la valeur des actions de l'entreprise a poursuivi sa baisse sur les marchés boursiers.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/nvidia-identifica-deficiencia-relevante-em-controles-sobre-relatorios-financeiros.shtml"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html"
+    }
+   ],
+   "premiere_parution": "2026-12-04T21:54:49Z",
+   "suite_de": null,
+   "mots": 211,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-tech-002",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Des pirates informatiques liés à la Chine ciblent des agences américaines",
+   "chapeau": "Des pirates informatiques associés à la Chine ont infiltré des réseaux informatiques d'agences gouvernementales américaines grâce à des outils d'intelligence artificielle. Ces intrusions, révélées le 5 décembre 2026, touchent des structures comme la CIA et le FBI.",
+   "corps": "Des pirates liés à la Chine ont utilisé une intelligence artificielle pour pénétrer dans les systèmes informatiques de plusieurs agences du gouvernement américain, selon des autorités américaines citées le 5 décembre 2026 par Folha de S.Paulo. Les réseaux de la CIA et du FBI figurent parmi les cibles de ces cyberattaques.\n\nDes audits ont également montré que les entreprises Anthropic et OpenAI manquent de protection suffisante contre les cyberattaques visant à dérober des poids de modèles, qui constituent les paramètres numériques essentiels des intelligences artificiales, selon le Financial Times le 5 décembre 2026.\n\n## Ce que disent les sources\n\nLe gouvernement chinois a nié par le passé les accusations d'activités de cyber espionnage, d'après The Hindu le 5 décembre 2026.\n\nCertains détails sur les méthodes précises employées manquent dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/tec/2026/12/china-e-apontada-como-responsavel-por-invadir-com-ajuda-de-ia-sistemas-de-varias-agencias-dos-eua.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-report/article71779909.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
+    }
+   ],
+   "premiere_parution": "2026-12-04T21:53:10Z",
+   "suite_de": null,
+   "mots": 168,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-tech-003",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "L'entreprise Meta supprime des millions de comptes pour chantage sexuel",
+   "chapeau": "L'entreprise Meta a éliminé des millions de faux profils en Afrique de l'Ouest vendredi 4 décembre 2026. Cette action vise à stopper le chantage sexuel en ligne.",
+   "corps": "L'entreprise américaine Meta a effacé 1,8 million de profils sur ses réseaux sociaux au Nigeria et en Côte d'Ivoire, selon franceinfo le 5 décembre 2026. Ces comptes servaient à pratiquer la sextorsion, qui consiste à extorquer de l'argent sous la menace de diffuser des images intimes. Les réseaux visés ont piégé des milliers de personnes, incluant des adolescents aux États-Unis, au Canada et en Europe, d'après Deutsche Welle le 5 décembre 2026.\n\nL'entreprise a aussi effacé 59 000 autres comptes Facebook et Instagram reliés à trois groupes criminels locaux, lors d'une action menée avec la police, d'après franceinfo le 5 décembre 2026. Des dizaines de citoyens de ces nations d'Afrique de l'Ouest ont subit des arrestations ou des jugements récents, car des adolescents américains ciblés se sont suicidés, selon RFI le 5 décembre 2026.\n\nCertaines informations précises manquent concernant l'identité exacte de toutes les personnes interpellées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/meta-supprime-1-8-million-de-comptes-de-sextorsion-au-nigeria-et-en-cote-d-ivoire_8315433.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/afrique/20261205-sextorsion-en-ligne-meta-supprime-pr%C3%A8s-de-deux-millions-de-comptes-au-nigeria-et-en-c%C3%B4te-d-ivoire"
+    }
+   ],
+   "premiere_parution": "2026-12-04T22:05:10Z",
+   "suite_de": null,
+   "mots": 174,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-tech-004",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Des entreprises d'intelligence artificielle signalent des failles dans les systèmes de chiffrement",
+   "chapeau": "Les sociétés OpenAI et Anthropic ont identifié des vulnérabilités dans les outils de sécurité informatique. L'Agence nationale de sécurité américaine a émis une alerte à la suite de ces révélations.",
+   "corps": "Les laboratoires d'intelligence artificielle OpenAI et Anthropic ont repéré des failles menaçant le chiffrement informatique. Selon le Financial Times du 4 décembre 2026, ces découvertes montrent que cette technologie subit des menaces plus tôt que prévu. La National Security Agency a indiqué le 4 décembre 2026 que les entreprises ont ciblé les bases mathématiques assurant la sécurité de l'ensemble du réseau Internet.\n\nLes deux firmes ont transmis leurs conclusions à l'agence gouvernementale américaine, d'après la BBC News du 6 décembre 2026. Cette démarche a provoqué la diffusion d'un avertissement officiel aux États-Unis concernant la protection des données.\n\nCertains détails techniques font défaut dans les rapports fournis.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/ckreg03197ygo"
+    }
+   ],
+   "premiere_parution": "2026-12-04T00:15:31Z",
+   "suite_de": null,
+   "mots": 136,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-sciences-001",
+   "rubrique": "sciences",
+   "format": "breve",
+   "titre": "L intelligence artificielle menace la securite des echanges sur internet",
+   "chapeau": "Des agences de securite americaines ont averti le 3 decembre 2026 que l intelligence artificielle risque de compromettre les systemes de cryptage des donnees. Cet avertissement a entraine des appels a modifier rapidement les standards de protection en ligne.",
+   "corps": "L Agence nationale de securite americaine, connue sous le sigle NSA, a emis une alerte concernant les risques de l intelligence artificielle sur la cryptographie, qui sert de fondement a la securite des communications numeriques. Selon Le Monde le 3 decembre 2026, cette annonce montre que la menace devient de plus en plus concrete. Des modeles avances d intelligence artificielle pourraient resoudre des problemes mathematiques complexes et casser les codes de chiffrement plus tot que prevu, d apres franceinfo le 4 decembre 2026.\n\nFace a ces risques, des entreprises du secteur technologique ont relaie ces mises en garde. D apres franceinfo le 4 decembre 2026, des geants de la tech comme Apple, Google, OpenAI et Anthropic ont publie un communique commun. L Agence de cibersecurite et de securite des infrastructures americaine, nommee CISA, s est associee a ces appels. Les autorites recommandent de remplacer immediatement les systemes actuels par des standards de protection nommes postquantiques, d apres ABC le 5 decembre 2026.\n\n## Ce que disent les sources\n\nCertaines sources attribuent l alerte uniquement a la NSA et aux agences americaines, tandis que d autres mentionnent egalement une implication d agences europeennes. Libération indique le 5 decembre 2026 que l Anssi en France appelle egalement a securiser les donnees sans tarder, ce que les autres articles ne precisent pas.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/pixels/article/2026/12/03/ia-une-annonce-des-etats-unis-seme-a-nouveau-le-trouble-sur-la-securite-des-echanges-en-ligne_6817882_4408996.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-modeles-d-ia-avances-pourraient-craquer-le-cryptage-de-nos-donnees-bien-plus-tot-que-prevu-alertent-des-agences-americaines_8313852.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/tecnologia/robos-bancarios-mensajes-descubierto-efectos-ia-capaz-20261205012254-nt.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/toute-la-securite-d-internet-est-elle-en-jeu-une-alerte-de-la-nsa-seme-un-vent-de-panique-chez-les-entreprises-20261203"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/03/geheime-dienst-vs-versleuteling-informatie-op-internet-loopt-gevaar-a4942952"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75"
+    }
+   ],
+   "premiere_parution": "2026-12-03T09:11:16Z",
+   "suite_de": null,
+   "mots": 257,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-sciences-002",
+   "rubrique": "sciences",
+   "format": "breve",
+   "titre": "L'organisation météorologique mondiale annonce un pic pour le phénomène El Niño",
+   "chapeau": "L'Organisation météorologique mondiale a annoncé le 3 décembre 2026 que le phénomène climatique El Niño en cours est le plus puissant jamais observé. Cet événement météorologique naturel provoquera des vagues de chaleur et des modifications des précipitations.",
+   "corps": "L'Organisation météorologique mondiale (OMM) a indiqué le 3 décembre 2026 que le phénomène El Niño atteindra son intensité maximale entre décembre 2026 et janvier 2027. L'agence onusienne précise que cet épisode persistera au moins jusqu'en mars et très probablement jusqu'en mai 2027.\n\nLe secrétaire général des Nations unies, Antonio Guterres, a souligné le 3 décembre 2026 que les conséquences de cet épisode persisteront bien après son pic. Selon l'OMM, ce phénomène pousse l'humanité en territoire inconnu en raison de températures mondiales élevées.\n\nLes sources convergent globalement sur l'intensité record de l'épisode et sa durée. Deutsche Welle mentionne une persistance jusqu'en mars 2027 (03/12/2026), tandis que l'OMM et RFI évoquent une prolongation jusqu'en mai 2027 (03/12/2026).\n\nCertains éléments manquent pour évaluer l'impact financier précis de cet épisode sur l'économie mondiale.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/climate/2026-12-03/the-strongest-el-nino-on-record-will-last-until-may-extending-its-devastating-path.html"
+    },
+    {
+     "nom": "ONU Info",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168922"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/l-episode-en-cours-d-el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_8312643.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/environnement/20261203-le-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-en-cours-est-le-plus-puissant-jamais-observ%C3%A9-et-devrait-perdurer-jusqu-en-mai"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/crz6qygx4n65o"
+    },
+    {
+     "nom": "Nature",
+     "url": "https://nature.com/articles/d41586-026-03976-2"
+    }
+   ],
+   "premiere_parution": "2026-12-03T09:18:37Z",
+   "suite_de": null,
+   "mots": 170,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-sport-001",
+   "rubrique": "sport",
+   "format": "breve",
+   "titre": "Des supporters de Manchester United bloquent le bus de l'equipe",
+   "chapeau": "Le coup d'envoi du match opposant Manchester United a Coventry a ete decale samedi 5 decembre 2026. Des supporters ont bloque le bus des joueurs au centre d'entrainement de Carrington.",
+   "corps": "Samedi 5 decembre 2026, des supporters de Manchester United ont bloque la route du car transportant les joueurs au centre d'entrainement de Carrington, selon ABC (05/12/2026). Cette manifestation visait a contester la gestion du club et les proprietaires, d'apres Le Monde (05/12/2026).\n\nLe debut de la rencontre de la quatorzieme journee de Premier League entre Manchester United et Coventry a subi un decalage important, d'apres L'Equipe (05/12/2026). Les joueurs ont du emprunter des minivans pour se rendre au stade Old Trafford, selon Der Spiegel (05/12/2026).\n\nMalgre cette perturbation, Manchester United a remporte le match sur le score de trois buts a un, d'apres L'Equipe (05/12/2026). Le club occupe la dix-huitieme place du championnat anglais, selon L'Equipe (05/12/2026).\n\nUn homme a ete intercepte par les forces de l'ordre pour une agression presumees sur un agent, et deux policiers ont subi des blessures, d'apres Folha de S.Paulo (06/12/2026).\n\n## Ce que disent les sources\n\nLe journal Le Monde indique que la rencontre a ete reportee, tandis que L'Equipe, El Pais et Folha de S.Paulo mentionnent un retard du coup d'envoi.\n\nCertaines sources mentionnent un retard d'une heure et demie, d'autres de deux heures ou de quatre-vingt-quinze minutes.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/sport/fussball/manchester-united-in-der-krise-fans-blockieren-mannschaftsbus-vor-trainingsgelaende-a-46cb97c2-50b7-487a-b9ce-177257215cef"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/sport/article/2026/12/05/football-des-supporteurs-de-manchester-united-bloquent-le-car-des-joueurs-le-match-contre-coventry-est-reporte_6818567_3242.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/sports/20261205-football-les-joueurs-de-manchester-united-bloqu%C3%A9s-au-centre-d-entra%C3%AEnement-par-leurs-supporters-la-rencontre-face-%C3%A0-coventry-retard%C3%A9"
+    },
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Football/Actualites/Malgre-la-fronde-de-ses-supporters-et-le-coup-d-envoi-retarde-manchester-united-bat-coventry-mais-reste-relegable/1748696"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/deportes/futbol/bronca-asedio-jugadores-manchester-united-encerrados-ciudad-20261205155720-nt.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/deportes/futbol/2026-12-05/los-hinchas-del-manchester-united-intentan-boicotear-el-partido-de-premier-league.html"
+    }
+   ],
+   "premiere_parution": "2026-12-05T14:00:29Z",
+   "suite_de": null,
+   "mots": 240,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-sport-002",
+   "rubrique": "sport",
+   "format": "breve",
+   "titre": "Isack Hadjar décroche la première pole position de sa carrière à Abu Dhabi",
+   "chapeau": "Le pilote français Isack Hadjar a réalisé le meilleur temps des qualifications du Grand Prix d'Abu Dhabi, samedi 5 décembre 2026. Il s'élancera en tête de la course pour la dernière épreuve de la saison de Formule 1.",
+   "corps": "Le pilote de l'écurie Red Bull a devancé ses rivaux lors de la séance qualificative organisée aux Émirats arabes unis. Selon les informations publiées par L'Équipe le 5 décembre 2026, il devient le onzième Français de l'histoire à réussir pareille performance dans la discipline reine du sport automobile, à l'âge de 22 ans.\n\nIl partira devant Kimi Antonelli, le champion en titre, qui occupera la deuxième place sur la grille de départ selon le quotidien ABC le 5 décembre 2026. George Russell s'est classé troisième, tandis que Max Verstappen prendra le départ depuis la quatrième position. Du côté des autres engagés, Carlos Sainz s'est qualifié pour la quinzième place et Fernando Alonso s'est positionné au dix-neuvième rang.\n\nIsack Hadjar a exprimé son ambition de transformer cet avantage initial en première victoire lors de la course prévue dimanche. Il s'attend toutefois à une opposition serrée de la part des monoplaces Mercedes et McLaren.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5?evenement=751927b7cc"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/sports/auto-moto/formule-1/le-francais-isack-hadjar-signe-a-abu-dhabi-la-premiere-pole-position-de-sa-carriere-en-formule-1_8316282.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/deportes/formula-1/hadjar-lleva-utima-pole-ano-sainz-supera-20261205162235-nt.html"
+    },
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Formule-1/Actualites/Isack-hadjar-en-pole-a-abu-dhabi-pour-la-premiere-fois-de-sa-carriere-j-ai-franchi-un-nouveau-palier/1748658"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o"
+    }
+   ],
+   "premiere_parution": "2026-12-05T12:00:00Z",
+   "suite_de": null,
+   "mots": 190,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-06-sport-003",
+   "rubrique": "sport",
+   "format": "breve",
+   "titre": "Léon Marchand remporte un nouveau titre mondial avec un record",
+   "chapeau": "Le nageur français Léon Marchand a remporté le 400 mètres quatre nages aux Championnats du monde en petit bassin samedi 5 décembre 2026 à Pékin. Il a établi un nouveau record du monde lors de cette dernière course individuelle de la compétition.",
+   "corps": "Le sportif français a bouclé la distance en 3'52\"23 selon RFI le 5 décembre 2026 (ou 3 minutes 52 secondes d'après La Croix le 5 décembre 2026). Il a ainsi effacé le précédent temps de référence détenu par le Japonais Tomoyuki Matsushita d'après RFI le 5 décembre 2026.\n\nCette victoire s'ajoute à deux autres titres obtenus plus tôt dans la semaine sur 200 mètres quatre nages et 200 mètres papillon selon Le Monde le 5 décembre 2026. Le nageur a également décroché une médaille d'argent avec le relais 4 × 200 mètres français, tout en battant le record du monde de la distance en 1'38\"42 d'après L'Équipe le 4 décembre 2026.\n\n## Ce que disent les sources\n\nConcernant le chronographe exact de la finale du 400 mètres quatre nages, La Croix évoque un temps de 3 minutes 52 secondes le 5 décembre 2026, tandis que RFI précise le temps exact de 3'52\"23 le 5 décembre 2026.\n\nL'article ne mentionne pas les réactions des autres concurrents à l'issue de la course.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Natation/Article/Une-medaille-d-argent-sur-le-relais-mais-un-nouveau-record-du-monde-mais-ou-leon-marchand-va-t-il-s-arreter/1748518"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/mondiaux-petit-bassin-marchand-en-or-sur-400-m-quatre-nages-avec-un-nouveau-record-du-monde-pulverise-20261205"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/sports/20261205-mondiaux-petit-bassin-l%C3%A9on-marchand-rafle-l-or-sur-le-400m-4-nages-avec-un-nouveau-record-du-monde"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-radio/portraits-d-actu/leon-marchand-le-champion-qui-a-le-gout-du-voyage-le-gout-de-l-aventure-et-de-la-musique_8293166.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-je-vais-me-donner-a-fond-leon-marchand-qualifie-pour-la-finale-du-400m-4-nages-20261205"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/sports/mondiaux-de-natation-leon-marchand-decroche-lor-et-le-record-du-monde-en-400-m-quatre-nages-20261205_D6P4C7LECBC7FE56ABL6PBSBG4"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes"
+    }
+   ],
+   "premiere_parution": "2026-12-03T09:30:57Z",
+   "suite_de": null,
+   "mots": 213,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-06-geopolitique-001",
+  "2026-12-06-monde-001",
+  "2026-12-06-geopolitique-002",
+  "2026-12-06-monde-002",
+  "2026-12-06-monde-003",
+  "2026-12-06-geopolitique-003",
+  "2026-12-06-monde-004",
+  "2026-12-06-geopolitique-004"
+ ]
+}

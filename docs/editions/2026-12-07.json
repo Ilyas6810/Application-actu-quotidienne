@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-07",
+ "genere_a": "2026-12-07T09:13:52Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-07-monde-001",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Gadi Eisenkot annonce la formation d'un gouvernement d'urgence en Israël",
+   "chapeau": "L'ancien chef d'état-major israélien Gadi Eisenkot a informé le président Isaac Herzog de la constitution d'une coalition gouvernementale le dimanche 6 décembre 2026 à Jérusalem. Ce rassemblement vise à remplacer le Premier ministre Benyamin Nétanyahou lors d'un vote de confiance prévu à la Knesset.",
+   "corps": "Le chef du parti centriste Yashar, âgé de 66 ans, a officialisé la composition de son équipe avant l'échéance fixée, en renonçant à demander un délai supplémentaire de deux semaines. S'il remporte le vote devant le Parlement mercredi 9 décembre 2026, l'ancien général deviendra le quinzième Premier ministre de l'État d'Israël. Le premier dirigeant du pays d'origine non européenne prendrait ainsi la tête d'un gouvernement d'urgence minoritaire.\n\nLa formation présentée ne dispose pas d'une majorité absolue et s'appuie sur une alliance hétérogène. L'absence d'accord avec les partis ultraorthodoxes concernant les règles de la conscription militaire contraint la coalition à dépendre du soutien d'élus arabes pour valider son investiture à la Knesset. L'alliance regroupe des formations aux orientations politiques divergentes dont le principal point d'accord reste l'éviction de Benyamin Nétanyahou.\n\nLe futur chef du gouvernement a indiqué former cette équipe restreinte dans un premier temps afin de poursuivre les négociations ultérieures pour élargir sa coalition. Le cabinet dispose d'un délai de sept jours à compter de son annonce pour se présenter devant les députés et solliciter leur confiance.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-reune-frente-heterogenea-e-tera-de-fazer-renuncias-para-liderar-israel.shtml"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/israel-gadi-eisenkot-plant-minderheitsregierung-kann-das-gutgehen-a-e145b38a-bd4d-47a4-8df7-89d5e3f56bb4"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-l-exploit-politique-de-gadi-eisenkot-qui-est-parvenu-a-former-un-gouvernement-d-urgence-minoritaire_8295317.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/en-israel-pour-tourner-la-page-netanyahou-eisenkot-fait-le-pari-dun-gouvernement-durgence-20261207_7JK6QYHFU5B53JQEYQJ4M5YNH4"
+    }
+   ],
+   "premiere_parution": "2026-12-06T04:10:00Z",
+   "suite_de": null,
+   "mots": 221,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-07-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La reprise des recherches sous-marines pour retrouver le vol MH370",
+   "chapeau": "Les autorités de la Malaisie ont confirmé le lundi 7 décembre 2026 la reprise des opérations pour localiser l'appareil du vol MH370 de Malaysia Airlines. Cet avion avait disparu des écrans radars le 8 mars 2014 alors qu'il transportait 239 personnes entre Kuala Lumpur et Pékin.",
+   "corps": "Le ministère des Transports de la Malaisie a annoncé que les recherches sous-marines se dérouleraient par intermittence sur une période cumulative de 60 jours, selon Al Jazeera le 7 décembre 2026. La société américaine d'exploration en eaux profondes Ocean Infinity pilote les opérations dans l'océan Indien sud, d'après La Croix le 7 décembre 2026.\n\nLe navire de recherche en eaux profondes Armada 86-05 explore une zone de l'océan Indien sud, rapporte The Straits Times le 7 décembre 2026. L'appareil transportait 227 passagers et 12 membres d'équipage lors de sa disparition en 2014, selon The Hindu le 6 décembre 2026.\n\n## Ce que disent les sources\n\nCertaines sources indiquent que l'avion reliait Kuala Lumpur à Pékin au moment de sa disparition, comme The Hindu le 6 décembre 2026 et franceinfo le 7 décembre 2026. Libération mentionne pour sa part le 7 décembre 2026 que le Boeing 777 avait disparu au-dessus de la mer de Chine méridionale.\n\nLe nombre total de personnes à bord s'élève à 239 selon franceinfo le 7 décembre 2026, tandis que The Hindu détaille le 6 décembre 2026 qu'il y avait 227 passagers et 12 membres d'équipage.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/search-for-missing-mh370-plane-resumes-families-say/article71783266.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart-a-fd4f62bf-a286-45c9-a637-47b6596702a9"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/asie-pacifique/20261207-les-recherches-pour-retrouver-l-appareil-du-vol-mh370-disparu-ont-repris"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/asie/boeing-disparu/les-recherches-pour-retrouver-le-vol-mh370-disparu-ont-repris-dans-l-ocean-indien_8317785.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/mh370-les-recherches-pour-retrouver-l-avion-disparu-ont-repris-confirme-la-malaisie-20261207"
+    }
+   ],
+   "premiere_parution": "2026-12-05T12:13:00Z",
+   "suite_de": null,
+   "mots": 234,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-07-monde-001",
+  "2026-12-07-monde-002"
+ ]
+}

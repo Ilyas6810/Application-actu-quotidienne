@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-08",
+ "genere_a": "2026-12-08T11:33:25Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-08-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Gadi Eisenkot cherche à élargir le soutien à son gouvernement",
+   "chapeau": "À Jérusalem, le dirigeant du parti centriste Yashar, Gadi Eisenkot, multiplie les négociations le lundi 7 décembre 2026 pour consolider sa coalition gouvernementale. L'ancien chef d'état-major israélien cherche à réunir les voix nécessaires avant le vote de confiance à la Knesset prévu dans les prochains jours.",
+   "corps": "Gadi Eisenkot a officiellement informé le président Isaac Herzog de la formation d'une coalition gouvernementale le dimanche 6 décembre 2026.\n\nCette annonce intervient cinq semaines après les élections législatives du 27 octobre 2026. Ce scrutin a privé le Premier ministre Benyamin Nétanyahou de sa majorité parlementaire. Âgé de 66 ans, Gadi Eisenkot dirige le parti centriste Yashar. Cet ancien chef d'état-major des forces armées israéliennes tente d'évincer Benyamin Nétanyahou. En cas de succès lors du vote de confiance à la Knesset, la chambre haute du Parlement, Gadi Eisenkot deviendrait le quinzième Premier ministre d'Israël.\n\nLe chef du parti Yashar a fait le choix de bâtir une coalition minoritaire. Il a justifié cette démarche par l'urgence politique d'écarter Benyamin Nétanyahou du pouvoir. Pour l'heure, les soutiens du nouveau gouvernement reposent sur un équilibre fragile. L'alliance rassemble des généraux rivaux, des responsables centristes, des dirigeants arabes et des chefs religieux haredim, la communauté ultra-orthodoxe. Gadi Eisenkot compte remporter une première victoire à la Knesset avant d'élargir ultérieurement sa base parlementaire.\n\nLes obstacles politiques restent toutefois nombreux avant le vote de confiance. L'administration dirigée par Benyamin Nétanyahou exerce des pressions directes sur l'équipe de Gadi Eisenkot. De son côté, l'extrême droite manifeste une opposition ferme au projet de coalition. Ses dirigeants refusent un gouvernement qui s'appuie sur les suffrages des députés arabes. En parallèle, un parti politique a déclaré qu'il apporterait son soutien dans l'éventualité d'une nouvelle frappe militaire contre l'Iran.\n\nFace à ces contraintes, Gadi Eisenkot cherche à obtenir des ralliements supplémentaires. Le chef centriste se montre disposé à abandonner certains de ses engagements politiques initiaux pour convaincre de nouveaux parlementaires. La marge de manœuvre de la coalition reste très étroite pour garantir le succès de l'élection face aux députés.\n\nDes informations précises sur la date exacte du vote de confiance à la Knesset manquent à ce jour.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/israel-le-pari-audacieux-de-gadi-eizenkot-pour-detroner-netanyahou-20261207"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-07/eisenkot-says-coalition-has-support-to-oust-netanyahu-video"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-amplia-articulacao-para-formar-governo-em-israel-e-partido-diz-que-apoiaria-novo-ataque-ao-ira.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/gouvernement-durgence-en-israel-le-delicat-numero-dequilibriste-de-gadi-eisenkot-20261207_NN76XYV6KRCH5B3DPMT4DZPIHU"
+    }
+   ],
+   "premiere_parution": "2026-12-05T16:14:06Z",
+   "suite_de": "2026-12-07-monde-001",
+   "mots": 352,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-08-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le chef démocrate du Sénat américain Chuck Schumer annonce sa retraite en 2028",
+   "chapeau": "Le chef du groupe démocrate au Sénat des États-Unis, Chuck Schumer, a annoncé son départ de la vie politique à l'expiration de son mandat fin 2028. L'élu new-yorkais a prononcé un discours le dimanche 6 décembre 2026 pour officialiser sa décision de ne pas solliciter de nouveau mandat.",
+   "corps": "Âgé de 76 ans, le chef des démocrates au Sénat a déclaré qu'il souhaitait passer le relais à une nouvelle génération d'élus. Cette décision mettra un terme à une carrière parlementaire de plusieurs décennies à Washington.\n\nChuck Schumer s'est engagé à occuper ses fonctions jusqu'à l'échéance de son mandat actuel. Il dirigera le groupe démocrate durant les deux dernières années de la présidence de Donald Trump. L'élu de l'État de New York entend consacrer les mois à venir à l'avancement des projets économiques de son parti. Il a également affirmé sa volonté d'opposer une résistance politique au président américain.\n\nCette annonce survient peu après une victoire lors des élections législatives. Chuck Schumer a récemment renouvelé son mandat à la tête des démocrates du Sénat malgré des contestations internes et un défi lancé à sa direction. Les militants démocrates réclamaient un renouvellement des instances dirigeantes du parti.\n\nLe départ programmé du parlementaire ouvre deux successions distinctes. La première concerne le siège de sénateur représentant l'État de New York. La seconde concerne la direction du groupe démocrate au Sénat.\n\nCe passage de témoin intervient alors que les instances politiques américaines font l'objet de débats sur le vieillissement de leurs dirigeants. Les démocrates doivent désormais organiser le renouvellement de leurs cadres face à l'exécutif républicain.\n\n## Ce que disent les sources\n\nLes médias rapportent différemment l'historique électoral du sénateur. La BBC indique le 6 décembre 2026 que Chuck Schumer a obtenu son premier mandat politique en 1974. Le Financial Times mentionne à la même date que l'élu compte quarante-cinq années de présence au Congrès américain. Par ailleurs, Deutsche Welle situe le départ du sénateur en 2029 le 6 décembre 2026, tandis que les autres médias mentionnent l'année 2028.\n\nLes sources ne précisent pas l'identité des candidats déclarés à sa succession au Sénat ou à la tête du groupe démocrate.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-surviving-leadership-challenge"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c804w3w6el56o"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-06/schumer-vows-to-fight-trump-before-2028-exit-video"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/07/le-chef-des-democrates-au-senat-chuck-schumer-annonce-qu-il-passera-le-flambeau-en-2028_6818959_3210.html"
+    }
+   ],
+   "premiere_parution": "2026-12-06T00:00:00Z",
+   "suite_de": null,
+   "mots": 353,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-08-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Une détenue s'évade d'une prison bruxelloise en remplaçant sa fille",
+   "chapeau": "Une femme purgeant une peine de réclusion criminelle s'est enfuie de la prison de Haren à Bruxelles. La fugitive a profité d'un parloir familial pour prendre l'apparence de son enfant mineure et quitter le bâtiment.",
+   "corps": "Jessica Lancini, âgée de 44 ans, a quitté son établissement pénitentiaire au cours d'une visite. Cette ancienne psychiatre purgeait une peine de trente ans de prison pour l'assassinat de son ancien conjoint survenu en 2019. Sa condamnation avait été prononcée en mars 2026.\n\nLa détenue a échangé ses vêtements avec sa fille de 15 ans lors d'une rencontre sans surveillance. La fugitive présentait une corpulence analogue à celle de l'adolescente. L'Administration pénitentiaire a indiqué que l'alerte est intervenue alors que la porte extérieure était déjà franchie.\n\nLes forces de l'ordre recherchent la fugitive. L'adolescente de 15 ans a été conduite auprès des enquêteurs pour être interrogée. Les services de police ont inscrit la fuyarde sur la liste des personnes les plus recherchées du pays.\n\n## Ce que disent les sources\n\nLes médias divergent sur la date précise de l'évasion et la composition du groupe venu au parloir. Libération, BBC News, franceinfo et Deutsche Welle indiquent que la fuite a eu lieu le dimanche 6 décembre 2026. Le Corriere della Sera mentionne pour sa part un départ survenu le samedi 5 décembre 2026. Concernant les visiteurs présents, The Straits Times fait état de la présence du compagnon de la détenue et de ses deux filles. Le Corriere della Sera confirme la présence du nouveau compagnon et d'une seconde fille âgée de 13 ans. Les autres sources mentionnent uniquement la présence de la fille de 15 ans.\n\nLe lieu exact où se trouve la fugitive reste inconnu.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/belgique-une-detenue-sevade-de-prison-en-se-faisant-passer-pour-sa-fille-de-15-ans-20261207_JNK2C2INTVBC3PD5OIPFMK7FL4"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw23j99l87y8o"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/convicted-murderer-swaps-places-with-teenage-daughter-to-escape-belgian-prison"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "localmemphis.com",
+     "url": "https://localmemphis.com/article/news/nation-world/jessica-lancini-belgium-prison-escape-daughter/507-6fe9c028-4528-425f-bfcb-bdf1fc7d0e5e"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/cronache/26_dicembre_08/belgio-scambia-i-vestiti-con-la-figlia-15enne-ed-esce-indisturbata-dal-carcere-99d1aded-05f0-4771-8cae-864ed998cxlk.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-07T13:46:08Z",
+   "suite_de": null,
+   "mots": 279,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-08-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Donald Trump menace de réduire l'aide militaire en cas de blocage budgétaire",
+   "chapeau": "Le président américain Donald Trump a affirmé le 7 décembre 2026 qu'il réduirait l'aide étrangère et déplacerait des troupes basées à l'étranger si le Congrès ne vote pas le budget. Les élus démocrates et républicains doivent trouver un accord avant le vendredi 11 décembre 2026 pour éviter la fermeture des services fédéraux.",
+   "corps": "La tension monte à Washington avant la date limite du 11 décembre 2026 fixée au Congrès pour approuver les lois de financement de l'administration américaine. Sans texte validé d'ici la fin de la semaine, le gouvernement fédéral sera confronté à une suspension de ses activités, communément appelée shutdown.\n\nDans des messages publiés le 7 décembre 2026 sur son réseau Truth Social, Donald Trump a prévenu qu'une paralysie budgétaire forcerait l'exécutif à déplacer les soldats américains stationnés en Europe, en Asie et en Afrique. Le chef de l'État vise explicitement les forces déployées dans le cadre de l'Organisation du traité de l'Atlantique nord et celles présentes en Ukraine. Il ajoute que les États-Unis ne pourront plus fournir d'assistance financière ou militaire supplémentaire aux pays tiers, incluant le gouvernement ukrainien.\n\nL'administration fédérale cherche à obtenir un accroissement des crédits destinés au département de la Défense. De leur côté, les parlementaires démocrates s'opposent à ces mesures et suggèrent de bloquer les fonds alloués aux opérations militaires liées au conflit contre l'Iran lors des négociations budgétaires actuelles.\n\nCette contestation sur les crédits militaires intervient alors que le président ukrainien Volodymyr Zelensky participe le 8 décembre 2026 à un sommet sur la défense civile organisé à Helsinki.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/donald-trump-droht-demokraten-im-haushaltsstreit-mit-truppenabzug-aus-europa-a-9fcce520-1220-4b6c-b74b-c2b87bb7ec0e"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-07T18:52:58Z",
+   "suite_de": null,
+   "mots": 254,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-08-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "Le Royaume-Uni interdirat l'accès aux réseaux sociaux aux moins de 16 ans en mai 2027",
+   "chapeau": "Le gouvernement britannique a fixé au 26 mai 2027 l'entrée en vigueur de l'interdiction des réseaux sociaux pour les mineurs de moins de 16 ans sur son territoire. Cette décision fait suite à une consultation nationale organisée par les autorités du pays.",
+   "corps": "Le gouvernement britannique a formalisé la date d'application d'une interdiction d'accès aux services de réseaux sociaux pour les personnes âgées de moins de 16 ans. La mesure prendra effet le 26 mai 2027 sur l'ensemble du territoire du Royaume-Uni.\n\nLes entreprises technologiques devront bloquer l'accès à ces plateformes pour la tranche d'âge concernée. Les services visés incluent YouTube, TikTok, Instagram, Snapchat, X, Twitch, Discord et Pinterest. L'encadrement concerne les plateformes proposant des fonctionnalités comme le fil d'actualité infini ou des mécanismes incitant au maintien de la connexion. Il s'applique également aux services permettant la consultation des publications diffusées par d'autres utilisateurs.\n\nLes règles prévoient que les entreprises gérant ces réseaux mettent en place des mécanismes d'authentification de l'âge sous leur propre responsabilité. Les adultes utilisant ces plateformes devront aussi se soumettre à des vérifications d'âge. Le texte indique que la protection de l'enfance prime sur les revenus de l'industrie numérique.\n\nLes autorités prévoient des sanctions financières en cas de non-respect de la réglementation. Le gouvernement britannique a fixé des peines pouvant atteindre 10 % du chiffre d'affaires mondial des entreprises concernées, selon des informations transmises le 8 décembre 2026 par Al Jazeera et La Croix.\n\nLe projet avait été présenté initialement en juin par Keir Starmer, alors chef du gouvernement britannique, à la suite d'une consultation publique. Selon les chiffres publiés par Downing Street et rapportés le 8 décembre 2026 par Le Monde, près de 90 % des parents ayant répondu à ce sondage s'étaient prononcés en faveur de cette mesure. L'exécution du projet est désormais assurée par l'exécutif dirigé par Andy Burnham.\n\nLe dispositif britannique s'inspire du cadre légal mis en place en Australie. D'autres administrations nationales ont adopté ou étudient des restrictions similaires visant la fréquentation des plateformes numériques par les mineurs.\n\nDes précisions sur les modalités techniques détaillées du contrôle de l'âge n'ont pas été fournies.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/britains-social-media-ban-for-under-16s-set-for-may-2027"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-a-ce512cbd-1500-4b98-9a22-3876829ceb9a"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/le-royaume-uni-va-bientot-interdire-a-son-tour-les-reseaux-sociaux-pour-les-moins-de-16-ans-20261208_D7YCPF2S4ZC6FFDOYM4EX7QQ4Q"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/reseaux-sociaux-le-royaume-uni-va-interdire-l-acces-aux-moins-de-16-ans-en-2027-20261208"
+    }
+   ],
+   "premiere_parution": "2026-12-07T22:27:46Z",
+   "suite_de": null,
+   "mots": 349,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-08-sciences-001",
+   "rubrique": "sciences",
+   "format": "breve",
+   "titre": "La Nasa dévoile les premières images du télescope Nancy Grace Roman",
+   "chapeau": "L'agence spatiale américaine a publié le lundi 7 décembre 2026 les premières images capturées par le télescope spatial Nancy Grace Roman. Cet observatoire envoyé dans l'espace en août 2026 étudie le cosmos depuis le point d'équilibre gravitationnel L2.",
+   "corps": "L'administrateur de l'agence spatiale américaine, Jared Isaacman, a présenté l'un des premiers clichés lors d'un rassemblement de l'Union américaine de géophysique le 7 décembre 2026. Cette photographie de un milliard de pixels montre la nébuleuse de la Carène. Elle illustre la capacité de l'instrument à fournir des vues étendues et détaillées d'objets célestes.\n\nL'Agence spatiale européenne a indiqué le 8 décembre 2026 que sept nouvelles vues ont été rendues publiques. Ces images montrent le centre de la Voie lactée, des galaxies éloignées, des nuages sombres ainsi que des zones de formation d'étoiles. Elles ont été obtenues pendant la phase d'étalonnage de l'observatoire placé au point L2.\n\nLe télescope spatial Nancy Grace Roman possède un champ d'observation plus de cent fois supérieur à celui du télescope Hubble. Les images produites conservent une finesse de détail équivalente à celles de Hubble. L'appareil réalise des relevés rapides de l'Univers en haute définition.\n\nL'observatoire a été lancé le 30 août 2026. La mission vise à cartographier plus d'un milliard de galaxies. Les données recueillies doivent servir à analyser la structure de la matière noire et l'accélération de l'expansion du cosmos provoquée par l'énergie noire. Le télescope permettra également de recenser plusieurs dizaines de milliers d'objets célestes. Les technologies testées sur cet instrument doivent préparer l'observation directe de planètes situées en dehors du système solaire.\n\nLes détails sur la durée totale prévue pour la mission de cet observatoire spatial ne sont pas précisés dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/sciences/en-images-l-univers-comme-vous-ne-l-avez-jamais-vu-grace-au-telescope-spatial-roman-de-la-nasa-20261207"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html"
+    },
+    {
+     "nom": "NASA",
+     "url": "https://nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wissenschaft/nancy-grace-roman-nasa-zeigt-erste-bilder-des-neuen-weltraumteleskops-a-47b70da4-4482-43af-87fe-71d0cc6fd273"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/sciences/video/2026/12/08/nasa-les-premieres-images-du-cosmos-capturees-par-le-nouveau-telescope-roman_6819437_1650684.html"
+    },
+    {
+     "nom": "ESA",
+     "url": "https://esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+    }
+   ],
+   "premiere_parution": "2026-12-07T00:00:00Z",
+   "suite_de": null,
+   "mots": 279,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-08-monde-001",
+  "2026-12-08-sciences-001",
+  "2026-12-08-geopolitique-001",
+  "2026-12-08-tech-001",
+  "2026-12-08-monde-002",
+  "2026-12-08-monde-003"
+ ]
+}

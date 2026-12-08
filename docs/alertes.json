@@ -1,6 +1,204 @@
 {
- "maj": "2026-12-06T20:44:35Z",
+ "maj": "2026-12-08T18:38:41Z",
  "alertes": [
+  {
+   "id": "2026-12-08-alerte-01",
+   "date": "2026-12-08",
+   "publiee_a": "2026-12-08T18:32:54Z",
+   "titre": "L'auteur américain de bandes dessinées Frank Miller est mort à New York",
+   "texte": "L'auteur et dessinateur américain Frank Miller est mort dimanche 6 décembre 2026 à New York à l'âge de 69 ans. Sa famille a annoncé son décès causé par une maladie cardiovasculaire, rapportent ABC et Le Figaro le 8 décembre.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/culture/bd/frank-miller-dessinateur-et-auteur-de-batman-dark-knight-et-sin-city-est-mort-20261208_EQJPI3DINBE6FA3USFNZYPQDJU"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/cultura/muere-frank-miller-genio-comic-anos-20261208175828-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/culture/mort-de-frank-miller-scenariste-et-dessinateur-qui-a-cree-300-batman-dark-knight-et-sin-city-20261208"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/spettacoli/26_dicembre_08/morto-frank-miller-20048802-2ef7-45b9-919c-f85dff1b1xlk.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/crgj3p5z121eo"
+    }
+   ],
+   "cluster": "058e2327d72bfbc3",
+   "urls": [
+    "https://abc.es/cultura/muere-frank-miller-genio-comic-anos-20261208175828-nt.html",
+    "https://bbc.co.uk/news/articles/crgj3p5z121eo",
+    "https://corriere.it/spettacoli/26_dicembre_08/morto-frank-miller-20048802-2ef7-45b9-919c-f85dff1b1xlk.shtml",
+    "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
+    "https://franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html",
+    "https://franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html",
+    "https://lefigaro.fr/culture/mort-de-frank-miller-scenariste-et-dessinateur-qui-a-cree-300-batman-dark-knight-et-sin-city-20261208",
+    "https://lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html",
+    "https://liberation.fr/culture/bd/frank-miller-dessinateur-et-auteur-de-batman-dark-knight-et-sin-city-est-mort-20261208_EQJPI3DINBE6FA3USFNZYPQDJU",
+    "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-frank-miller-autor-de-300-e-sin-city-que-revolucionou-os-quadrinhos-aos-69.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-08-alerte-02",
+   "date": "2026-12-08",
+   "publiee_a": "2026-12-08T18:36:30Z",
+   "titre": "Sébastien Lecornu utilise l'article 49.3 pour le budget de la Sécurité sociale",
+   "texte": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement mardi 8 décembre 2026 à Paris sur le budget de la Sécurité sociale. En réaction immédiate, les partis de gauche ont annoncé le dépôt de deux motions de censure distinctes.",
+   "sources": [
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/budget-de-la-secu-lecornu-declenche-un-premier-493-la-gauche-annonce-une-motion-de-censure-20261208"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/budget-2027-sebastien-lecornu-declenche-son-premier-493-20261208_KQ5HYMKPJFHTRLIW4G4UMTY3L4"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/economie/budget-ces-couteuses-concessions-qui-n-ont-pas-suffi-a-amadouer-le-ps-20261208"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html"
+    }
+   ],
+   "cluster": "20b3e68c948c844b",
+   "urls": [
+    "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+    "https://france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+    "https://france24.com/fr/vid%C3%A9o/20261208-budget-lecornu-engage-la-responsabilit%C3%A9-du-gouvernement-en-recourant-au-49-3",
+    "https://france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale",
+    "https://franceinfo.fr/economie/budget/budget-le-premier-ministre-declenche-l-article-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale_8320365.html",
+    "https://franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html",
+    "https://franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html",
+    "https://franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html",
+    "https://franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html",
+    "https://franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html",
+    "https://franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html",
+    "https://franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure_8295329.html",
+    "https://la-croix.com/economie/budget-2027-le-rn-ne-fera-pas-le-choix-du-desordre-le-compte-n-y-est-pas-pour-les-socialistes-20261208",
+    "https://la-croix.com/economie/budget-de-la-secu-lecornu-declenche-un-premier-493-la-gauche-annonce-une-motion-de-censure-20261208",
+    "https://la-croix.com/politique/budget-2027-sebastien-lecornu-a-l-heure-des-choix-20261208",
+    "https://la-croix.com/politique/budget-sebastien-lecornu-entre-dans-les-moments-decisifs-20261207",
+    "https://lefigaro.fr/economie/budget-ces-couteuses-concessions-qui-n-ont-pas-suffi-a-amadouer-le-ps-20261208",
+    "https://lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208",
+    "https://lefigaro.fr/politique/budget-de-la-secu-le-gouvernement-peut-il-etre-censure-faites-le-test-20261208",
+    "https://lefigaro.fr/politique/sebastien-lecornu-doit-il-recourir-au-49-3-pour-faire-adopter-le-budget-de-2027-20261206",
+    "https://lemonde.fr/les-decodeurs/article/2026/12/08/comment-fonctionne-l-article-49-3-declenche-par-sebastien-lecornu-pour-faire-passer-le-budget-2027-de-la-secu_6663236_4355771.html",
+    "https://lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
+    "https://lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html",
+    "https://lemonde.fr/politique/article/2026/12/08/budget-de-la-secu-le-gouvernement-ajuste-sa-copie-avant-un-possible-49-3_6819441_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/07/en-direct-le-rn-ne-censurera-probablement-pas-le-budget-2027-les-discussions-entre-le-ps-et-le-gouvernement-dans-l-impasse_6819113_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-le-rn-n-a-pas-arrete-sa-position-quant-a-une-eventuelle-censure-du-gouvernement-en-cas-de-recours-au-49-3_6819389_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html",
+    "https://lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html",
+    "https://liberation.fr/economie/budget-2027-le-gouvernement-peaufine-sa-copie-avant-une-probable-serie-de-493-20261207_OSYXJJ7A4BEWLKIZNJE23EPCZM",
+    "https://liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY",
+    "https://liberation.fr/politique/budget-2027-malgre-un-reveil-du-gouvernement-les-socialistes-toujours-sceptiques-20261207_VIAZS655BNBLLHLFUOWTWUCKBI",
+    "https://liberation.fr/politique/budget-2027-sebastien-lecornu-declenche-son-premier-493-20261208_KQ5HYMKPJFHTRLIW4G4UMTY3L4",
+    "https://liberation.fr/politique/on-va-juste-la-fermer-et-accrocher-nos-ceintures-le-gouvernement-se-prepare-a-etre-encore-sauve-par-le-rn-20261208_MXUUS6JTYFE6BJHFDDVIR7WUHI",
+    "https://politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes",
+    "https://rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure"
+   ]
+  },
+  {
+   "id": "2026-12-08-alerte-03",
+   "date": "2026-12-08",
+   "publiee_a": "2026-12-08T18:38:41Z",
+   "titre": "Alexandria Ocasio-Cortez annonce sa candidature au Sénat américain en 2028",
+   "texte": "La représentante démocrate Alexandria Ocasio-Cortez a annoncé ce mardi 8 décembre 2026 sa candidature au Sénat des États-Unis à New York pour 2028. Cette décision écarte sa participation à la prochaine élection présidentielle et vise à succéder au sénateur Chuck Schumer.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_08/alexandria-ocasio-cortez-corsa-senato-f29e5a7e-8d16-4380-827e-9eb44885axlk.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6rmgpnrznwmo"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-08/ty-article/.premium/alexandria-ocasio-cortez-announces-2028-u-s-senate-bid/000001a2-5634-ddd5-afe6-5ff6b1250000"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president"
+    }
+   ],
+   "cluster": "99b7852f883be80e",
+   "urls": [
+    "https://abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html",
+    "https://aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president",
+    "https://bbc.co.uk/news/articles/c6rmgpnrznwmo",
+    "https://bloomberg.com/news/articles/2026-12-08/alexandria-ocasio-cortez-intends-to-run-for-senate-in-2028",
+    "https://boston.com/news/politics/2026/12/08/rep-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer-passing-on-presidential-run",
+    "https://corriere.it/esteri/26_dicembre_08/alexandria-ocasio-cortez-corsa-senato-f29e5a7e-8d16-4380-827e-9eb44885axlk.shtml",
+    "https://corriere.it/esteri/26_dicembre_08/ocasio-cortez-senato-54f71871-a062-4631-9ef5-2a51cade0xlk.shtml",
+    "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+    "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html",
+    "https://france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
+    "https://franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html",
+    "https://ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1",
+    "https://haaretz.com/us-news/2026-12-08/ty-article/.premium/alexandria-ocasio-cortez-announces-2028-u-s-senate-bid/000001a2-5634-ddd5-afe6-5ff6b1250000",
+    "https://ktiv.com/2026/12/08/aoc-announces-2028-us-senate-run-replace-schumer",
+    "https://lancasteronline.com/news/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/article_15c4e9a0-c135-5143-8b7c-725cce4e0108.html",
+    "https://lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
+    "https://liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA",
+    "https://npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+    "https://spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9",
+    "https://straitstimes.com/world/united-states/progressive-alexandria-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate",
+    "https://thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece"
+   ]
+  },
   {
    "id": "2026-12-07-alerte-01",
    "date": "2026-12-07",
@@ -1079,224 +1277,6 @@
     "https://lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
     "https://liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4",
     "https://liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A"
-   ]
-  },
-  {
-   "id": "2026-11-30-alerte-02",
-   "date": "2026-11-30",
-   "publiee_a": "2026-11-30T08:38:31Z",
-   "titre": "Élections législatives en Espagne : la droite gagne la majorité absolue",
-   "texte": "Le Parti populaire et la formation Vox ont remporté la majorité absolue aux élections législatives du dimanche 29 novembre 2026 en Espagne. Le premier ministre socialiste sortant Pedro Sanchez a reconnu sa défaite à la suite du vote.",
-   "sources": [
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261130-victoire-de-la-droite-et-de-l-extr%C3%AAme-droite-en-espagne-alternance-ou-recul"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/espagne-sanchez-dos-au-mur-droite-et-extreme-droite-aux-portes-du-pouvoir-20261128"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/video/2026/11/30/legislatives-en-espagne-le-resume-en-images-de-la-soiree-des-resultats_6816606_3210.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/espagne/espagne-la-droite-et-l-extreme-droite-remportent-les-elections-legislatives_8306544.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/legislatives-en-espagne-trump-salvini-et-bardella-se-rejouissent-de-la-defaite-de-sanchez-macron-salue-son-engagement-europeen-20261129"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/diretta-live/26_novembre_29/elezioni-spagna-2026-risultati.shtml"
-    }
-   ],
-   "cluster": "c6684880c9389d01",
-   "urls": [
-    "https://corriere.it/esteri/26_novembre_29/elezioni-spagna-quando-sondaggi-44698c1a-145f-4b61-9104-78def5d8dxlk.shtml",
-    "https://corriere.it/esteri/26_novembre_29/sanchez-in-bici-feijoo-a-ceuta-alle-urne-spagna-divisa-b380ac0d-c6e6-409e-bd61-4b8f9d714xlk.shtml",
-    "https://corriere.it/esteri/diretta-live/26_novembre_29/elezioni-spagna-2026-risultati.shtml",
-    "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html",
-    "https://france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261129-beno%C3%AEt-pellistrandi-invit%C3%A9-de-l-edition-sp%C3%A9ciale-consacr%C3%A9e-aux-l%C3%A9gislatives-anticip%C3%A9es-en-espagne",
-    "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261130-victoire-de-la-droite-et-de-l-extr%C3%AAme-droite-en-espagne-alternance-ou-recul",
-    "https://france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
-    "https://france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
-    "https://france24.com/fr/europe/20261129-l%C3%A9gislatives-anticip%C3%A9es-en-espagne-alberto-nu%C3%B1ez-feijoo-l-anti-sanchez-qui-devrait-lui-succ%C3%A9der",
-    "https://france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
-    "https://france24.com/fr/vid%C3%A9o/20261128-%C3%A9lections-en-espagne-sous-sanchez-les-salaires-en-hausse-les-prix-aussi",
-    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-en-espagne-un-niveau-de-participation-record-%C3%A0-la-mi-journ%C3%A9e",
-    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-ce-que-les-%C3%A9lecteurs-en-pensent",
-    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-le-pp-en-t%C3%AAte-avec-33-sondage",
-    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-enjeux-du-scrutin",
-    "https://france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-premiers-r%C3%A9sultats-tombent",
-    "https://france24.com/fr/vid%C3%A9o/20261129-en-espagne-pedro-sanchez-joue-son-futur-politique",
-    "https://france24.com/fr/vid%C3%A9o/20261129-espagne-il-semblerait-que-la-mobilisation-ait-%C3%A9t%C3%A9-plus-importante-%C3%A0-droite-qu-%C3%A0-gauche",
-    "https://france24.com/fr/vid%C3%A9o/20261129-espagne-nous-risquons-de-revenir-plusieurs-d%C3%A9cennies-en-arri%C3%A8re",
-    "https://france24.com/fr/vid%C3%A9o/20261130-la-droite-et-l-extr%C3%AAme-droite-en-passe-d-obtenir-la-majorit%C3%A9-absolue-aux-%C3%A9lections-l%C3%A9gislatives",
-    "https://franceinfo.fr/monde/espagne/espagne-la-droite-et-l-extreme-droite-remportent-les-elections-legislatives_8306544.html",
-    "https://franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html",
-    "https://franceinfo.fr/monde/espagne/reportage-vox-est-le-grand-gagnant-en-espagne-les-militants-de-l-extreme-droite-exultent-apres-les-resultats-des-elections-legislatives_8306421.html",
-    "https://franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
-    "https://franceinfo.fr/monde/espagne/victoire-de-la-droite-d-alberto-nunez-feijoo-percee-de-l-extreme-droite-revers-pour-pedro-sanchez-ce-qu-il-faut-retenir-des-elections-legislatives-espagnoles_8306352.html",
-    "https://franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html",
-    "https://la-croix.com/espagne-sanchez-dos-au-mur-droite-et-extreme-droite-aux-portes-du-pouvoir-20261128",
-    "https://la-croix.com/international/elections-en-espagne-vox-le-parti-d-extreme-droite-qui-seduit-de-plus-en-plus-de-jeunes-20261127",
-    "https://la-croix.com/international/espagne-vers-une-mobilisation-record-aux-elections-legislatives-20261129",
-    "https://lefigaro.fr/international/legislatives-en-espagne-le-parti-populaire-legerement-en-tete-devant-la-gauche-de-pedro-sanchez-20261129",
-    "https://lefigaro.fr/international/legislatives-en-espagne-pedro-sanchez-en-mauvaise-posture-face-a-l-alliance-entre-le-parti-populaire-et-l-extreme-droite-20261127",
-    "https://lefigaro.fr/international/legislatives-en-espagne-que-disent-les-tout-derniers-sondages-20261128",
-    "https://lefigaro.fr/international/legislatives-en-espagne-trump-salvini-et-bardella-se-rejouissent-de-la-defaite-de-sanchez-macron-salue-son-engagement-europeen-20261129",
-    "https://lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
-    "https://lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
-    "https://lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
-    "https://lemonde.fr/international/article/2026/11/30/victoire-de-la-droite-et-de-l-extreme-droite-en-espagne-reactions-internationales-apres-les-legislatives_6816484_3210.html",
-    "https://lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
-    "https://lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-victoire-de-la-droite-aux-legislatives-les-dernieres-informations-et-reactions_6816331_3210.html",
-    "https://lemonde.fr/international/video/2026/11/30/legislatives-en-espagne-le-resume-en-images-de-la-soiree-des-resultats_6816606_3210.html",
-    "https://lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
-    "https://liberation.fr/international/europe/elections-en-espagne-devant-un-bureau-de-vote-a-madrid-defense-des-services-publics-contre-louange-envers-lesprit-dentreprise-20261129_T5PNUMTQ2JBG5NKQRV4TRHIDZU",
-    "https://liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A",
-    "https://liberation.fr/international/europe/en-espagne-un-scrutin-serre-ouvre-la-porte-du-pouvoir-a-la-droite-et-lextreme-droite-20261129_4AU2UUEFGVANVG74ONJEABM3IA",
-    "https://liberation.fr/international/europe/lespagne-renoue-avec-lextreme-droite-un-demi-siecle-apres-la-fin-de-la-dictature-franquiste-20261130_LOUQRF4ZM5BTDLCYW3C34ZKDSE",
-    "https://liberation.fr/international/europe/pourquoi-la-droite-espagnole-peut-sattendre-a-un-rebond-lors-des-legislatives-20261128_62EUORF3PVGB7JKRS3TGQGMCYM",
-    "https://rfi.fr/fr/europe/20261128-%C3%A9lections-l%C3%A9gislatives-en-espagne-nous-pouvons-les-qualifier-d-historiques",
-    "https://rfi.fr/fr/europe/20261129-direct-%E2%80%93-%C3%A9lections-l%C3%A9gislatives-en-espagne-participation-record-pour-un-scrutin-d%C3%A9cisif-pour-pedro-sanchez",
-    "https://rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
-    "https://rfi.fr/fr/europe/20261130-l%C3%A9gislatives-en-espagne-la-victoire-des-conservateurs-ouvre-la-porte-%C3%A0-une-alliance-in%C3%A9dite-avec-vox",
-    "https://rfi.fr/fr/podcasts/g%C3%A9opolitique/20261128-l%C3%A9gislatives-anticip%C3%A9es-en-espagne-une-alliance-droite-extr%C3%AAme-droite-peut-elle-arriver-au-pouvoir",
-    "https://rfi.fr/fr/podcasts/invit%C3%A9-international/20261129-l%C3%A9gislatives-en-espagne-le-taux-de-participation-va-d%C3%A9terminer-l-issue-de-ce-scrutin",
-    "https://rfi.fr/fr/podcasts/reportage-international/20261127-l%C3%A9gislatives-en-espagne-le-vote-des-jeunes-de-plus-en-plus-%C3%A0-droite",
-    "https://video.corriere.it/esteri/elezioni-in-spagna-feijoo-vota-a-suo-seggio-a-madrid/924382b6-7cc8-4ea7-bd4e-6d569c98axlk",
-    "https://video.corriere.it/esteri/elezioni-in-spagna-sanchez-vota-a-madrid-ho-buone-sensazioni/0fca2bb3-3a5c-4dbe-af74-c24b11e35xlk"
-   ]
-  },
-  {
-   "id": "2026-11-30-alerte-03",
-   "date": "2026-11-30",
-   "publiee_a": "2026-11-30T08:48:15Z",
-   "titre": "Le dirigeant nord-coréen Kim Jong-un va se rendre en Chine",
-   "texte": "Le chef du pouvoir nord-coréen Kim Jong-un doit voyager prochainement vers le territoire chinois pour y rencontrer le président Xi Jinping. Selon les services de renseignement sud-coréens cités le 30 novembre 2026, ce séjour officiel se déroulera du 1er au 3 décembre 2026.",
-   "sources": [
-    {
-     "nom": "ANSA",
-     "url": "https://ansa.it/sito/notizie/mondo/asia/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_61b929cd-e83c-4291-a99d-c9cde2475c3b.html"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-s-appr%C3%AAte-%C3%A0-effectuer-une-nouvelle-visite-en-chine"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c6zjrp3lk84zo"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/asie-pacifique/le-nord-coreen-kim-jong-un-prend-le-train-pour-une-visite-en-voisin-a-pekin-20261130_HQO5YLDV3VHS3I6R5XLLI6RASM"
-    },
-    {
-     "nom": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi"
-    }
-   ],
-   "cluster": "d4771f3a7eb6755d",
-   "urls": [
-    "https://ansa.it/sito/notizie/mondo/asia/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_61b929cd-e83c-4291-a99d-c9cde2475c3b.html",
-    "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
-    "https://bbc.co.uk/news/articles/c6zjrp3lk84zo",
-    "https://bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
-    "https://france24.com/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-devrait-effectuer-prochainement-une-visite-d-%C3%A9tat-en-chine",
-    "https://franceinfo.fr/monde/coree-du-nord/la-coree-du-sud-surveille-les-signes-d-une-eventuelle-visite-de-kim-jong-un-en-chine_8304330.html",
-    "https://idahopress.com/news/world/china-s-xi-jinping-to-host-north-korea-s-kim-jong-un-in-state-visit/article_bdeb0e90-122d-5d90-a51a-8ba14ca7db4f.html",
-    "https://liberation.fr/international/asie-pacifique/le-nord-coreen-kim-jong-un-prend-le-train-pour-une-visite-en-voisin-a-pekin-20261130_HQO5YLDV3VHS3I6R5XLLI6RASM",
-    "https://rfi.fr/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-s-appr%C3%AAte-%C3%A0-effectuer-une-nouvelle-visite-en-chine",
-    "https://slguardian.org/kim-jong-un-heads-to-china-as-beijing-positions-itself-between-pyongyang-and-washington",
-    "https://straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation",
-    "https://straitstimes.com/asia/east-asia/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china",
-    "https://straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable",
-    "https://thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
-    "https://toronto.citynews.ca/2026/11/29/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping",
-    "https://www1.folha.uol.com.br/mundo/2026/11/espionagem-sul-coreana-monitora-possivel-encontro-de-kim-jong-un-com-xi-jinping-na-china.shtml"
-   ]
-  },
-  {
-   "id": "2026-11-30-alerte-01",
-   "date": "2026-11-30",
-   "publiee_a": "2026-11-30T00:25:28Z",
-   "titre": "Le Parti populaire remporte les élections législatives en Espagne",
-   "texte": "Le Parti populaire de droite a remporté le plus grand nombre de sièges lors des élections législatives en Espagne le 29 novembre 2026. Son dirigeant Alberto Núñez Feijóo et le parti de droite radicale Vox ont obtenu une majorité absolue pour former un gouvernement.",
-   "sources": [
-    {
-     "nom": "Politico Europe",
-     "url": "https://politico.eu/article/spain-swings-right-in-election-early-results-suggest"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/reaction-to-spains-peoples-party-winning-the-election"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "El País",
-     "url": "https://english.elpais.com/spain/2026-11-28/a-left-wing-victory-and-other-possible-surprises-in-spains-election-according-to-the-polls.html"
-    }
-   ],
-   "cluster": "a79ea2bcf4e5863f",
-   "urls": [
-    "https://aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
-    "https://aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
-    "https://aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century",
-    "https://aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years",
-    "https://aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory",
-    "https://bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox",
-    "https://bloomberg.com/news/articles/2026-11-29/spanish-right-wing-bloc-set-to-win-majority-in-general-election",
-    "https://dailyadvance.com/news/world/conservative-and-far-right-parties-win-spain-s-national-election-defeating-s-nchez/article_4bbe2bcb-7522-5a51-a54f-d7fc32b52d3c.html",
-    "https://dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
-    "https://english.elpais.com/spain/2026-11-28/a-left-wing-victory-and-other-possible-surprises-in-spains-election-according-to-the-polls.html",
-    "https://ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-    "https://politico.eu/article/spain-swings-right-in-election-early-results-suggest",
-    "https://politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls",
-    "https://richmondandtwickenhamtimes.co.uk/news/national/26772200.conservative-far-right-parties-poised-victory-spanish-elections",
-    "https://straitstimes.com/world/europe/explainer-what-happens-now-after-spains-general-election",
-    "https://straitstimes.com/world/europe/reaction-to-spains-peoples-party-winning-the-election",
-    "https://straitstimes.com/world/europe/spains-right-appears-on-course-for-majority-in-election-survey-shows",
-    "https://straitstimes.com/world/europe/vote-in-spain-may-oust-a-hero-of-the-global-left",
-    "https://yahoo.com/news/politics/articles/spaniards-vote-election-dominated-housing-204022382.html"
    ]
   }
  ]

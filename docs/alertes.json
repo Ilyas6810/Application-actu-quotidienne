@@ -1,6 +1,120 @@
 {
- "maj": "2026-12-08T18:38:41Z",
+ "maj": "2026-12-09T21:03:22Z",
  "alertes": [
+  {
+   "id": "2026-12-10-alerte-01",
+   "date": "2026-12-10",
+   "publiee_a": "2026-12-09T21:03:18Z",
+   "titre": "La Réserve fédérale relève ses taux directeurs d'un quart de point",
+   "texte": "La Réserve fédérale des États-Unis a augmenté ses taux d'intérêt de 25 points de base le mercredi 9 décembre 2026 à Washington. Les douze membres de l'institution ont voté à l'unanimité pour fixer cette fourchette entre 4,00 % et 4,25 %.",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cr15jxzv4w24o"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/economia/fed-resiste-presiones-directas-trump-vuelve-subir-20261209200612-nt.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/finanza/26_dicembre_09/la-fed-alza-i-tassi-di-interesse-di-25-punti-base-4-4-25-attesi-altri-due-rialzi-nel-2027-a133ebe3-87da-4385-a125-00e5f4fbbxlk.shtml"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/conjoncture/la-fed-va-de-nouveau-a-l-encontre-de-donald-trump-en-augmentant-ses-taux-d-interet-d-un-quart-de-point-20261209"
+    }
+   ],
+   "cluster": "57c713f70b05a4fb",
+   "urls": [
+    "https://abc.es/economia/fed-resiste-presiones-directas-trump-vuelve-subir-20261209200612-nt.html",
+    "https://aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+    "https://bbc.co.uk/news/articles/cr15jxzv4w24o",
+    "https://bbc.co.uk/news/videos/c64gn41vw8k9o",
+    "https://bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027",
+    "https://bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide",
+    "https://bloomberg.com/news/articles/2026-12-09/key-takeaways-from-fed-decision-to-raise-interest-rates",
+    "https://corriere.it/economia/finanza/26_dicembre_09/la-fed-alza-i-tassi-di-interesse-di-25-punti-base-4-4-25-attesi-altri-due-rialzi-nel-2027-a133ebe3-87da-4385-a125-00e5f4fbbxlk.shtml",
+    "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+    "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
+    "https://elpais.com/economia/2026-12-09/trump-escribio-a-los-miembros-de-la-reserva-federal-para-exigir-que-bajen-tipos-en-la-reunion-de-hoy.html",
+    "https://english.elpais.com/economy-and-business/2026-12-08/fed-expected-to-raise-rates-while-trump-insists-on-lowering-them.html",
+    "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
+    "https://ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+    "https://ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+    "https://lefigaro.fr/conjoncture/la-fed-va-de-nouveau-a-l-encontre-de-donald-trump-en-augmentant-ses-taux-d-interet-d-un-quart-de-point-20261209",
+    "https://npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "https://thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+    "https://www1.folha.uol.com.br/mercado/2026/12/fed-e-copom-definem-rumo-da-politica-monetaria-nos-eua-e-no-brasil-nesta-superquarta.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/fed-eleva-juros-nos-eua-para-faixa-entre-4-e-425-e-mantem-atencao-a-inflacao.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/trump-cobra-diretores-do-fed-para-reduzir-juros-mas-previsao-e-de-aumento-nesta-quarta-feira.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-10-alerte-02",
+   "date": "2026-12-10",
+   "publiee_a": "2026-12-09T21:03:22Z",
+   "titre": "La rescapée du camp d'Auschwitz Ginette Kolinka est décédée",
+   "texte": "L'ancienne déportée française Ginette Kolinka est morte le mercredi 9 décembre 2026 à l'âge de 101 ans. Cette survivante du camp d'Auschwitz-Birkenau partageait son témoignage auprès des élèves pour entretenir la mémoire de la Shoah.",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/sciences/histoire/mort-de-ginette-kolinka-inlassable-memoire-des-camps-20261209_7MIYYDGGHNEXRIIBOCU3LYLQWM"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/societe/mort-de-ginette-kolinka-l-une-des-dernieres-survivantes-dauschwitz-birkenau-20261209"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209"
+    }
+   ],
+   "cluster": "41a0d606750849bd",
+   "urls": [
+    "https://france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+    "https://franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
+    "https://la-croix.com/societe/mort-de-ginette-kolinka-l-une-des-dernieres-survivantes-dauschwitz-birkenau-20261209",
+    "https://lefigaro.fr/actualite-france/ginette-kolinka-la-sur-vivante-20230313",
+    "https://lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209",
+    "https://liberation.fr/sciences/histoire/mort-de-ginette-kolinka-inlassable-memoire-des-camps-20261209_7MIYYDGGHNEXRIIBOCU3LYLQWM",
+    "https://rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
+    "https://straitstimes.com/world/europe/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away",
+    "https://tvmag.lefigaro.fr/programme-tv/actu-tele/j-espere-que-la-haine-disparaitra-de-nos-vocabulaires-et-qu-on-pourra-vivre-ensemble-le-message-d-espoir-de-ginette-kolinka-dans-quelle-epoque-20250126"
+   ]
+  },
   {
    "id": "2026-12-08-alerte-01",
    "date": "2026-12-08",
@@ -896,387 +1010,6 @@
     "https://lemonde.fr/societe/article/2026/12/03/hommage-aux-victimes-de-l-attentat-de-trappes-la-presence-de-responsables-du-rassemblement-national-constitue-pour-nous-une-epreuve-supplementaire-et-une-atteinte-a-la-dignite-de-notre-memoire_6817894_3224.html",
     "https://lemonde.fr/societe/article/2026/12/03/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-rn-participera-a-la-ceremonie-aux-invalides-malgre-la-polemique_6817859_3224.html",
     "https://liberation.fr/politique/hommage-aux-victimes-de-lattentat-de-trappes-le-rassemblement-national-sera-bien-present-20261203_L6FHWUTSYNBIZI7JX2GJFAWCVI"
-   ]
-  },
-  {
-   "id": "2026-12-02-alerte-01",
-   "date": "2026-12-02",
-   "publiee_a": "2026-12-02T15:14:46Z",
-   "titre": "Le pape Léon XIV qualifie les attaques d'églises en Cisjordanie de racistes",
-   "texte": "Le pape Léon XIV a qualifié le mercredi 2 décembre 2026 de racistes et d'antichrétiennes les attaques contre des églises en Cisjordanie. Il a réagi le même jour après des incendies et des dégradations visant des lieux de culte chrétiens.",
-   "sources": [
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://roma.corriere.it/notizie/vaticano-news/26_dicembre_02/leone-xiv-sugli-attentati-alle-chiese-in-cisgiordania-attacchi-di-matrice-razzista-e-anticristiana-8239d817-4468-4117-9780-7de6a17e1xlk.shtml"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-condena-ataques-de-colonos-de-israel-contra-igrejas-na-cisjordania-e-diz-que-acoes-sao-racistas.shtml"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/leon-xiv-condena-racistas-anticristianos-ataques-colonos-20261202143350-nt.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/eglises-attaquees-en-cisjordanie-le-pape-denonce-des-actes-a-caractere-raciste-et-antichretien-20261202"
-    }
-   ],
-   "cluster": "0edd696272d56318",
-   "urls": [
-    "https://abc.es/internacional/leon-xiv-condena-racistas-anticristianos-ataques-colonos-20261202143350-nt.html",
-    "https://aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches",
-    "https://dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html",
-    "https://france24.com/fr/moyen-orient/20261202-en-direct-moyen-orient-yemen-houthis-frappes-arabie-saoudite-iran-liban",
-    "https://franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html",
-    "https://la-croix.com/international/eglises-attaquees-en-cisjordanie-le-pape-denonce-des-actes-a-caractere-raciste-et-antichretien-20261202",
-    "https://lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
-    "https://roma.corriere.it/notizie/vaticano-news/26_dicembre_02/leone-xiv-sugli-attentati-alle-chiese-in-cisgiordania-attacchi-di-matrice-razzista-e-anticristiana-8239d817-4468-4117-9780-7de6a17e1xlk.shtml",
-    "https://straitstimes.com/world/europe/pope-leo-decries-racist-attacks-on-palestinian-churches",
-    "https://thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-    "https://www1.folha.uol.com.br/mundo/2026/12/papa-condena-ataques-de-colonos-de-israel-contra-igrejas-na-cisjordania-e-diz-que-acoes-sao-racistas.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-02-alerte-02",
-   "date": "2026-12-02",
-   "publiee_a": "2026-12-02T15:17:25Z",
-   "titre": "Le milliardaire américain Warren Buffett meurt à l'âge de 96 ans",
-   "texte": "L'investisseur américain Warren Buffett est mort à l'âge de 96 ans mardi 1er décembre 2026, selon son entreprise Berkshire Hathaway. Sa fortune évaluée à 160 milliards de dollars par Al Jazeera le 2 décembre 2026 sera distribuée à des fondations familiales.",
-   "sources": [
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/replay-radio/histoire-du-jour/a-6-ans-il-revendait-ses-chewing-gums-a-l-unite-le-milliardaire-warren-buffett-legende-de-la-bourse-est-mort-a-96-ans_8295884.html"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video"
-    },
-    {
-     "nom": "NRC",
-     "url": "https://nrc.nl/nieuws/2026/12/02/wat-gebeurt-er-met-de-erfenis-van-warren-buffett-het-zal-nog-lastig-worden-zijn-miljarden-voor-2035-uit-te-geven-a4942854"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://madame.lefigaro.fr/societe/actu/pourquoi-les-3-enfants-de-warren-buffett-n-heriteront-pas-de-sa-fortune-20261202"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/warren-buffett-ist-tot-ein-macher-mit-herz-und-humor-a-69eb7358-3baf-4c77-abfc-6773d79e7499"
-    },
-    {
-     "nom": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-96"
-    }
-   ],
-   "cluster": "017c8bdd7303a605",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death",
-    "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-96",
-    "https://bbc.co.uk/news/articles/cm1dvznyq7eko",
-    "https://bbc.co.uk/news/videos/cj1dvzqxqqr0o",
-    "https://bbc.co.uk/news/videos/cj20qgwxv429o",
-    "https://bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video",
-    "https://bourse.lefigaro.fr/expertise/warren-buffett-part-a-la-retraite-les-regles-d-or-d-un-genie-de-l-investissement-20260107",
-    "https://dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-xml-mrss",
-    "https://dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-rdf",
-    "https://elpais.com/america/2026-12-02/la-vida-de-warren-buffet-en-imagenes.html",
-    "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
-    "https://english.elpais.com/economy-and-business/2026-12-02/warren-buffett-the-oracle-of-omaha-dies-at-96.html",
-    "https://france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant",
-    "https://franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html",
-    "https://franceinfo.fr/replay-radio/histoire-du-jour/a-6-ans-il-revendait-ses-chewing-gums-a-l-unite-le-milliardaire-warren-buffett-legende-de-la-bourse-est-mort-a-96-ans_8295884.html",
-    "https://ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-    "https://ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
-    "https://haaretz.com/us-news/2026-12-02/ty-article/.premium/warren-buffett-who-invested-billions-in-israel-and-inspired-jewish-giving-dies/000001a2-33ec-d763-a5aa-7bfcae570000",
-    "https://la-croix.com/economie/mort-de-warren-buffett-le-milliardaire-qui-voulait-faire-payer-plus-d-impots-aux-riches-20261202",
-    "https://lefigaro.fr/entrepreneur/les-meilleurs-conseils-de-warren-buffett-pour-investir-intelligemment-en-bourse-et-gagner-beaucoup-d-argent-20250518",
-    "https://lefigaro.fr/finances-perso/dans-le-portefeuille-d-actions-des-geants-de-la-bourse-warren-buffett-l-art-de-batir-une-fortune-avec-une-methode-sans-faille-20260706",
-    "https://lefigaro.fr/flash-eco/l-investisseur-americain-warren-buffett-est-mort-a-l-age-de-96-ans-20261202",
-    "https://lefigaro.fr/flash-eco/le-plus-grand-investisseur-de-tous-les-temps-unique-en-son-genre-les-hommages-affluent-apres-la-mort-de-warren-buffett-20261202",
-    "https://liberation.fr/economie/mort-a-96-ans-du-milliardaire-warren-buffett-immense-fortune-bon-coeur-20261202_IALKEQIWSVCI5H7PKF75YQLAKY",
-    "https://madame.lefigaro.fr/societe/actu/pourquoi-les-3-enfants-de-warren-buffett-n-heriteront-pas-de-sa-fortune-20261202",
-    "https://npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-    "https://nrc.nl/nieuws/2026/12/02/wat-gebeurt-er-met-de-erfenis-van-warren-buffett-het-zal-nog-lastig-worden-zijn-miljarden-voor-2035-uit-te-geven-a4942854",
-    "https://rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-mort-de-l-investisseur-warren-buffett-l-un-des-hommes-les-plus-riches-du-monde",
-    "https://spiegel.de/ausland/warren-buffett-ist-tot-ein-macher-mit-herz-und-humor-a-69eb7358-3baf-4c77-abfc-6773d79e7499",
-    "https://spiegel.de/wirtschaft/warren-buffett-ist-tot-das-orakel-von-omaha-ist-verstummt-a-62555f6f-4aec-42ee-96b2-ec2a204582ff",
-    "https://straitstimes.com/asia/even-oracles-are-mortal-investors-celebrate-buffetts-legacy",
-    "https://thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
-    "https://thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece"
-   ]
-  },
-  {
-   "id": "2026-12-02-alerte-03",
-   "date": "2026-12-02",
-   "publiee_a": "2026-12-02T15:22:39Z",
-   "titre": "Naufrage d une embarcation de migrants au large de la Mauritanie",
-   "texte": "Une embarcation transportant des personnes migrantes a fait naufrage au large de la Mauritanie mardi 1 décembre 2026. L embarcation provenait du Sénégal et se dirigeait vers les îles Canaries en Espagne.",
-   "sources": [
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cqkg7d1z4yv1o"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
-    },
-    {
-     "nom": "El País",
-     "url": "https://english.elpais.com/spain/2026-12-02/senegal-fears-224-dead-after-migrant-boat-bound-for-spains-canary-islands-sinks.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261202-mauritanie-au-moins-100-morts-dans-un-naufrage-de-bateaux-de-migrants"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/02/plus-de-100-morts-redoutees-dans-un-nouveau-drame-migratoire-en-mauritanie-sur-une-embarcation-provenant-du-senegal_6817549_3210.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/migrants-plus-de-100-morts-redoutes-dans-une-embarcation-arrivee-en-mauritanie-20261202"
-    }
-   ],
-   "cluster": "2c71ef0b5998f90a",
-   "urls": [
-    "https://abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html",
-    "https://aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania",
-    "https://bbc.co.uk/news/articles/cqkg7d1z4yv1o",
-    "https://dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/espana/2026-12-02/al-menos-200-personas-desaparecidas-en-el-naufragio-el-lunes-de-un-cayuco-que-se-dirigia-a-canarias.html",
-    "https://english.elpais.com/spain/2026-12-02/senegal-fears-224-dead-after-migrant-boat-bound-for-spains-canary-islands-sinks.html",
-    "https://france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261201-plus-de-100-morts-dans-le-naufrage-de-bateaux-de-migrants-au-large-de-la-mauritanie",
-    "https://france24.com/fr/vid%C3%A9o/20261202-mauritanie-au-moins-100-morts-dans-un-naufrage-de-bateaux-de-migrants",
-    "https://la-croix.com/international/migrants-plus-de-100-morts-redoutes-dans-une-embarcation-arrivee-en-mauritanie-20261202",
-    "https://lemonde.fr/international/article/2026/12/02/plus-de-100-morts-redoutees-dans-un-nouveau-drame-migratoire-en-mauritanie-sur-une-embarcation-provenant-du-senegal_6817549_3210.html",
-    "https://straitstimes.com/world/over-100-dead-in-sinking-of-migrant-boat-off-mauritanias-coast-sources-say",
-    "https://thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece"
-   ]
-  },
-  {
-   "id": "2026-12-01-alerte-03",
-   "date": "2026-12-01",
-   "publiee_a": "2026-12-01T16:14:52Z",
-   "titre": "Jensen Huang nie toute transmission de secrets au Congrès américain",
-   "texte": "Le dirigeant de Nvidia, Jensen Huang, a déclaré le mardi 1 décembre 2026 devant le Congrès américain qu'il n'avait transmis aucune information sensible à Alice Huang. Il a affirmé qu'il ignorait les activités d'espionnage présumées de cette dernière pendant leur liaison.",
-   "sources": [
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cj5y12ge4rd3o"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/economia/finanza/26_dicembre_01/nvidia-huang-si-difende-al-congresso-e-trump-valuta-l-acquisto-di-una-quota-a7b6584b-623c-4be8-b8d0-09a32078cxlk.shtml"
-    }
-   ],
-   "cluster": "019e22ab7e43ba02",
-   "urls": [
-    "https://abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html",
-    "https://bbc.co.uk/news/articles/cj5y12ge4rd3o",
-    "https://bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning",
-    "https://bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
-    "https://businesstimes.com.sg/international/global/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-chinese-intelligence-operative",
-    "https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml",
-    "https://capitalgazette.com/2026/12/01/nvidia-jensen-huang-capitol-hill",
-    "https://corriere.it/economia/finanza/26_dicembre_01/nvidia-huang-si-difende-al-congresso-e-trump-valuta-l-acquisto-di-una-quota-a7b6584b-623c-4be8-b8d0-09a32078cxlk.shtml",
-    "https://dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/us/2026-12-01/jensen-huang-llega-al-congreso-entre-criticas-democratas-por-su-ausencia-frente-al-comite-de-inteligencia.html",
-    "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html",
-    "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-    "https://spiegel.de/wirtschaft/unternehmen/jensen-huang-bestreitet-weitergabe-von-sensiblen-nvidia-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5",
-    "https://straitstimes.com/world/united-states/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
-   ]
-  },
-  {
-   "id": "2026-12-01-alerte-01",
-   "date": "2026-12-01",
-   "publiee_a": "2026-11-30T22:41:22Z",
-   "titre": "La cour d'appel confirme la peine de prison de Nicolas Sarkozy",
-   "texte": "La cour d'appel de Paris a confirmé lundi 30 novembre 2026 la condamnation de l'ancien président Nicolas Sarkozy à cinq années de détention ferme pour association de malfaiteurs dans l'affaire du financement libyen. L'ex-chef de l'État ne sera pas immédiatement incarcéré en raison de son pourvoi formé devant la Cour de cassation.",
-   "sources": [
-    {
-     "nom": "NRC",
-     "url": "https://nrc.nl/nieuws/2026/11/30/oud-president-nicolas-sarkozy-veroordeeld-tot-vijf-jaar-onvoorwaardelijke-gevangenisstraf-wegens-criminele-samenwerking-a4942586"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/societe/nicolas-sarkozy-de-nouveau-condamne-a-cinq-ans-de-prison-ferme-dans-l-affaire-libyenne-20261130"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi"
-    }
-   ],
-   "cluster": "3908753685f6ac5a",
-   "urls": [
-    "https://abc.es/internacional/tribunal-apelacion-paris-declara-culpable-conspiracion-criminal-20261130140937-nt.html",
-    "https://corriere.it/esteri/26_novembre_30/francia-ex-presidente-sarkozy-condannato-appello-fondi-libia-no-carcere-5a3165b3-84ab-4967-b03b-40b6203d7xlk.shtml",
-    "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
-    "https://france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
-    "https://france24.com/fr/%C3%A9missions/questions-directes/20261130-n-sarkozy-un-verdict-historique",
-    "https://france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
-    "https://france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
-    "https://france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
-    "https://france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-reconnu-coupable-en-appel-du-seul-chef-d-association-de-malfaiteurs",
-    "https://france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-condamn%C3%A9-%C3%A0-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-en-appel",
-    "https://france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-se-pourvoit-en-cassation-dans-le-dossier-libyen",
-    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-ira-t-il-en-prison_8307534.html",
-    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme_8307489.html",
-    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/nicolas-sarkozy-va-t-il-retourner-en-prison_8306517.html",
-    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html",
-    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html",
-    "https://franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html",
-    "https://franceinfo.fr/politique/nicolas-sarkozy/direct-nicolas-sarkozy-va-t-il-retourner-en-prison-la-cour-d-appel-de-paris-rend-sa-decision-tres-attendue-dans-l-affaire-des-soupcons-de-financement-libyen_8301552.html",
-    "https://franceinfo.fr/replay-radio/les-informes-de-france-info/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-quelles-affaires-guettent-encore-l-ancien-president-les-informes-du-lundi-30-novembre-2026_8296551.html",
-    "https://franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html",
-    "https://la-croix.com/politique/bygmalion-bismuth-libye-ou-en-sont-les-affaires-judiciaires-de-nicolas-sarkozy-20251125",
-    "https://la-croix.com/politique/financement-libyen-sarkozy-reconnu-coupable-d-association-de-malfaiteurs-20261130",
-    "https://la-croix.com/societe/nicolas-sarkozy-de-nouveau-condamne-a-cinq-ans-de-prison-ferme-dans-l-affaire-libyenne-20261130",
-    "https://la-croix.com/societe/nicolas-sarkozy-peut-il-retourner-en-prison-la-decision-du-proces-en-appel-du-financement-libyen-rendue-lundi-20261129",
-    "https://lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
-    "https://lefigaro.fr/actualite-france/financement-libyen-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
-    "https://lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130",
-    "https://lefigaro.fr/actualite-france/operation-sauver-sarko-en-2027-l-autre-perilleux-proces-qui-attend-l-ancien-president-de-la-republique-dans-l-affaire-libyenne-20261130",
-    "https://lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
-    "https://lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130",
-    "https://lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
-    "https://lemonde.fr/les-decodeurs/article/2026/11/30/ou-en-sont-les-affaires-concernant-nicolas-sarkozy_6071603_4355771.html",
-    "https://lemonde.fr/politique/video/2026/11/30/financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-souhaite-se-pourvoir-en-cassation_6816661_823448.html",
-    "https://lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html",
-    "https://lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html",
-    "https://lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html",
-    "https://lemonde.fr/videos/video/2026/11/29/sarkozy-kadhafi-ou-en-est-on-dans-l-affaire-du-financement-libyen_6694236_1669089.html",
-    "https://lemonde.fr/videos/video/2026/11/30/visualisez-en-un-coup-d-il-toutes-les-affaires-de-nicolas-sarkozy_6816649_1669088.html",
-    "https://liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-une-condamnation-qui-ecorne-la-fonction-presidentielle-et-limage-de-la-politique-20261130_IIGSWSV4OJANZO22GPU5MUVDNQ",
-    "https://liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U",
-    "https://liberation.fr/societe/police-justice/nicolas-sarkozy-condamne-dans-le-dossier-libyen-la-cour-dappel-reste-ferme-20261130_ON2OUKP3WJDWFMA6FIO23DH2BQ",
-    "https://liberation.fr/societe/police-justice/pour-nicolas-sarkozy-un-casier-judiciaire-de-plus-en-plus-garni-20261130_42ZGKGNR3NCNVLWMG42PD3GAAA",
-    "https://liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4",
-    "https://liberation.fr/societe/police-justice/proces-libyen-en-appel-nicolas-sarkozy-pourrait-repartir-en-prison-20261129_IUDUGAHHDFBNNLXC5MFLTCVF7M",
-    "https://madame.lefigaro.fr/celebrites/actu-people/carla-bruni-ses-fils-louis-et-jean-sarkozy-aurelien-enthoven-le-clan-de-nicolas-sarkozy-presque-au-complet-au-palais-de-justice-de-paris-20261130",
-    "https://nrc.nl/nieuws/2026/11/30/oud-president-nicolas-sarkozy-veroordeeld-tot-vijf-jaar-onvoorwaardelijke-gevangenisstraf-wegens-criminele-samenwerking-a4942586",
-    "https://rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
-    "https://rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
-    "https://rfi.fr/fr/france/20261130-france-nicolas-sarkozy-fix%C3%A9-sur-son-sort-ce-30-novembre-en-appel-du-proc%C3%A8s-libyen",
-    "https://spiegel.de/ausland/nicolas-sarkozy-frankreich-berufungsgericht-spricht-altpraesident-schuldig-a-fb33eaf4-2d21-4b09-b33f-aee49b8a97a5",
-    "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-01-alerte-02",
-   "date": "2026-12-01",
-   "publiee_a": "2026-11-30T22:41:31Z",
-   "titre": "Les Écologistes et La France insoumise concluent un accord de coalition",
-   "texte": "Marine Tondelier a annoncé lundi 30 novembre 2026 la conclusion d'un accord de coalition entre Les Écologistes et La France insoumise. Les adhérents écologistes voteront du 10 au 13 décembre 2026 pour valider ce soutien à Jean-Luc Mélenchon.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi"
-    }
-   ],
-   "cluster": "25f42bdd28dd5a9b",
-   "urls": [
-    "https://france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
-    "https://franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
-    "https://franceinfo.fr/elections/marine-tondelier-nous-sommes-tombes-d-accord-sur-une-coalition-avec-lfi_8307582.html",
-    "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130",
-    "https://lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
-    "https://liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4",
-    "https://liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A"
    ]
   }
  ]

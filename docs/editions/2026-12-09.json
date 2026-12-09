@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-09",
+ "genere_a": "2026-12-09T12:15:08Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-09-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Gadi Eisenkot présente sa coalition gouvernementale avant le vote du Parlement",
+   "chapeau": "Le chef du parti centriste Yashar présente son gouvernement d'union ce mercredi 9 décembre 2026 en Israël. Gadi Eisenkot soumettra cette équipe au vote d'investiture des députés dès le jeudi 10 décembre.",
+   "corps": "Gadi Eisenkot franchit une étape importante ce mercredi. L'ancien haut gradé dévoile les ministres de son équipe gouvernementale. Le Parlement israélien se réunira jeudi pour voter sur cette formation.\n\nLe scrutin législatif a eu lieu le 27 octobre 2026 selon France 24 le 9 décembre 2026. Le parti centriste Yashar a devancé ses concurrents lors de ce vote. Cette formation n'a toutefois pas conquis la majorité absolue des sièges parlementaires.\n\nBenjamin Netanyahu a perdu sa majorité à la suite de ce vote selon le journal Folha de S.Paulo le 7 décembre 2026. L'actuel chef du gouvernement conteste cette succession. Benjamin Netanyahu demande à ses partisans de descendre dans la rue pour marquer leur désaccord avec son opposant.\n\nGadi Eisenkot a engagé des discussions intenses le lundi 7 décembre 2026 afin de réunir les appuis parlementaires indispensables. Cet ancien général a affirmé dès le 6 décembre 2026 sa capacité à diriger une coalition minoritaire d'après La Croix.\n\nUne coalition minoritaire regroupe des partis qui ne détiennent pas la moitié des sièges. Ce type d'exécutif dépend d'accords ponctuels avec d'autres élus pour faire voter chaque texte. Gadi Eisenkot a justifié cette démarche par la nécessité d'évincer rapidement Benjamin Netanyahu.\n\nLe vote d'approbation à la Knesset s'annonce serré. La Knesset désigne l'assemblée législative israélienne. Gadi Eisenkot pourrait obtenir l'accord des élus avec une avance très réduite selon The Straits Times le 7 décembre 2026.\n\nL'extrême droite conteste vigoureusement la démarche de Gadi Eisenkot. Cette mouvance reproche à l'ancien général de dépendre des voix de formations arabes pour atteindre le pouvoir d'après Folha de S.Paulo. L'équipe du Premier ministre sortant multiplie également les reproches envers ce projet de coalition d'urgence.\n\nGadi Eisenkot a consenti des compromis pour convaincre des partenaires hésitants. L'ancien chef des armées a renoncé à plusieurs de ses propositions de campagne selon Le Figaro le 8 décembre 2026. Ce choix tactique visait à susciter des ralliements supplémentaires avant le vote.\n\nUn parti associé aux pourparlers a évoqué sa position stratégique le 7 décembre 2026 d'après Folha de S.Paulo. Cette formation soutiendrait une nouvelle opération armée contre l'Iran si la situation l'exigeait. La composition précise des ministères et les concessions politiques détaillées ne sont pas divulguées dans les documents transmis.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/israel-le-pari-audacieux-de-gadi-eizenkot-pour-detroner-netanyahou-20261207"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-07/eisenkot-says-coalition-has-support-to-oust-netanyahu-video"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-amplia-articulacao-para-formar-governo-em-israel-e-partido-diz-que-apoiaria-novo-ataque-ao-ira.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/gouvernement-durgence-en-israel-le-delicat-numero-dequilibriste-de-gadi-eisenkot-20261207_NN76XYV6KRCH5B3DPMT4DZPIHU"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmkgv00kdye3o"
+    }
+   ],
+   "premiere_parution": "2026-12-06T12:00:00Z",
+   "suite_de": "2026-12-08-monde-001",
+   "mots": 403,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-09-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Alexandria Ocasio-Cortez annonce sa candidature au Sénat des États-Unis en 2028",
+   "chapeau": "La représentante démocrate Alexandria Ocasio-Cortez a annoncé le mardi 8 décembre 2026 sa candidature au Sénat des États-Unis pour l'État de New York en 2028. Cette décision écarte sa participation à l'élection présidentielle américaine prévue la même année.",
+   "corps": "La démocrate Alexandria Ocasio-Cortez brigue le siège de sénateur actuellement occupé par Chuck Schumer dans l'État de New York. Le chef des démocrates au Sénat a récemment indiqué qu'il ne se représenterait pas au terme de son mandat. Alexandria Ocasio-Cortez tente ainsi de succéder à ce dirigeant parlementaire lors du scrutin de 2028.\n\nCette déclaration modifie la préparation du Parti démocrate pour la course à la Maison Blanche. Alexandria Ocasio-Cortez représentait l'option principale de l'aile progressiste du parti après les élections de mi-mandat. Son choix de se concentrer sur le Sénat prive la gauche interne d'une figure de premier plan pour le scrutin présidentiel.\n\nLe retrait d'Alexandria Ocasio-Cortez de la course présidentielle libère de l'espace pour d'autres personnalités du parti. Les gouverneurs Gavin Newsom et J. B. Pritzker pourraient bénéficier de ce repositionnement. Les premières déclarations de candidature pour les primaires démocrates sont attendues dès le mois de janvier 2027.\n\nDes divergences politiques marquent la succession du siège de New York. Chuck Schumer soutient les positions israéliennes. À l'inverse, Alexandria Ocasio-Cortez accuse Israël de génocide et s'oppose à l'envoi d'aides américaines à ce pays.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-08/ty-article/.premium/alexandria-ocasio-cortez-announces-2028-u-s-senate-bid/000001a2-5634-ddd5-afe6-5ff6b1250000"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/ocasio-cortez-to-run-for-us-senate-reshaping-democrats-2028-presidential-field"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6rmgpnrznwmo"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html"
+    }
+   ],
+   "premiere_parution": "2026-12-08T02:30:00Z",
+   "suite_de": null,
+   "mots": 222,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-09-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La démocrate Nancy Pelosi prononce son discours d'adieu au Congrès américain",
+   "chapeau": "L'élue démocrate Nancy Pelosi a prononcé son discours d'adieu mardi 8 décembre 2026 au sein de la Chambre des représentants, à Washington. Cette intervention marque la fin de sa présence au Congrès après près de quatre décennies d'exercice parlementaire.",
+   "corps": "Âgée de 86 ans, la représentante de Californie quittera ses fonctions au début du mois de janvier 2027. Elle a été la première femme à occuper la présidence de la Chambre des représentants, un poste qui dirige les travaux de la chambre basse du Parlement américain.\n\nDurant son allocution dans l'hémicycle, Nancy Pelosi a encouragé les membres du Congrès à utiliser leurs fonctions administratives pour améliorer le quotidien de la population. Elle s'est adressée en particulier aux classes populaires et a défendu les actions menées en faveur du grand public.\n\nL'élue est entrée pour la première fois à la Chambre des représentants en 1987. Lors de son discours, elle a rappelé qu'à cette date, seulement douze femmes démocrates siégeaient dans cette institution. Elle a souligné la progression du nombre de femmes au Parlement et s'est félicitée des résultats obtenus par les candidates démocrates lors des dernières élections de mi-mandat.\n\nNancy Pelosi a également exprimé son soutien à son successeur à la tête du groupe démocrate, Hakeem Jeffries, pour assurer la relève au sein de la Chambre des représentants. La parlementaire a figuré parmi les principaux opposants politiques à Donald Trump durant ses mandats au Congrès.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "wdsu.com",
+     "url": "https://wdsu.com/article/pelosis-farewell-address-caps-decades-in-congress/74644851"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/primeira-mulher-a-comandar-camara-dos-eua-nancy-pelosi-se-despede-do-congresso.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/nancy-pelosi-delivers-farewell-address-capping-nearly-40-years-in-us-congress"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/09/la-democrate-nancy-pelosi-figure-emblematique-de-la-politique-americaine-depuis-quatre-decennies-fait-ses-adieux-au-congres_6819685_3210.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261209-ex-speaker-fervente-opposante-trump-nancy-pelosi-adieux-congres-americain-etats-unis-elu-democrate"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/nancy-pelosi-primera-mujer-presidir-camara-representantes-20261209063517-nt.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/lunga-standing-ovation-per-nancy-pelosi-al-suo-ultimo-discorso-alla-camera-dopo-quasi-40-anni-il-video/f65e6c2d-5462-464d-b56d-375b9930fxlk"
+    }
+   ],
+   "premiere_parution": "2026-12-09T01:19:00Z",
+   "suite_de": null,
+   "mots": 234,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-09-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un binational irano-britannique inculpé pour espionnage au Royaume-Uni",
+   "chapeau": "La justice britannique a inculpé le 9 décembre 2026 un chauffeur de taxi possédant la double nationalité britannique et iranienne pour espionnage. Les autorités reprochent à cet homme de 45 ans d'avoir surveillé des employés du ministère des Affaires étrangères pour le compte de l'Iran.",
+   "corps": "La police britannique accuse Siavash Rastinifard, un habitant de Borehamwood âgé de 45 ans, d'avoir mené des activités de surveillance entre le 1er mai 2025 et le 31 mars 2026. Selon la justice, ses actions s'inscrivent dans le cadre de la loi sur la sécurité nationale britannique et visaient à aider un service de renseignement étranger.\n\nÀ la suite de cette inculpation, le ministre britannique des Affaires étrangères, Ed Miliband, a convoqué l'ambassadeur d'Iran à Londres. Le chef de la diplomatie a déclaré qu'il était consterné par les faits reprochés au suspect.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "dunfermlinepress.com",
+     "url": "https://dunfermlinepress.com/news/national/26801132.miliband-appalled-man-charged-spying-foreign-office-staff-iran"
+    },
+    {
+     "nom": "aol.co.uk",
+     "url": "https://aol.co.uk/articles/taxi-driver-charged-spying-uk-111321000.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/uk-summons-iranian-ambassador-after-man-charged-with-spying-on-foreign-office-staff"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261209-royaume-uni-citoyen-irano-britannique-accus%C3%A9-espionnage-profit-t%C3%A9h%C3%A9ran"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "theadvocate.com.au",
+     "url": "https://theadvocate.com.au/story/9406394/uk-summons-iranian-ambassador-over-spy-allegations"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+    }
+   ],
+   "premiere_parution": "2026-12-09T08:15:00Z",
+   "suite_de": null,
+   "mots": 137,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-09-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les houthistes touchent la Kingdom Tower à Riyad et blessent treize personnes",
+   "chapeau": "Les forces houthistes ont touché la tour Kingdom Tower au centre de Riyad mercredi 9 décembre 2026. Cette frappe aérienne a blessé au moins treize personnes selon les autorités locales et le propriétaire du gratte-ciel.",
+   "corps": "Un tir de projectile en provenance du Yémen a atteint la Kingdom Tower au cœur de la capitale saoudienne. L'impact a provoqué des dégradations visibles sur la structure de cet édifice appartenant au prince Al-Walid. Selon un bilan communiqué par les autorités saoudiennes et relayé par Reuters le 9 décembre 2026 à 15 heures 53, l'attaque a fait treize blessés parmi les occupants et les passants du secteur.\n\nCette opération fait suite à une mise en garde explicite des insurgés yéménites. Le mouvement armé soutenu par l'Iran avait en effet prévenu qu'il ciblait ce gratte-ciel emblématique avant d'exécuter son tir nocturne. L'immeuble se situe dans le quartier central d'Olaya, une zone commerciale et financière qui regroupe plusieurs sièges administratifs majeurs du pays.\n\nIl s'agit du troisième édifice touché dans ce même district d'Olaya en moins d'une semaine. Les tirs transfrontaliers se succèdent entre les belligérants du conflit régional. Les forces houthistes multiplient les attaques ciblées contre les infrastructures urbaines du royaume saoudien.\n\nCe nouvel assaut intervient après un précédent tir de drone survenu le 6 décembre 2026. L'appareil avait frappé la tour Al Faisaliah, un autre gratte-ciel réputé de Riyad. La coalition militaire sous commandement saoudien avait alors fait savoir que cette première frappe n'avait causé aucune victime selon les rapports initiaux relevés par The Straits Times le 6 décembre 2026 à 19 heures 34.\n\nEn réponse à ces actions contre son territoire, l'aviation saoudienne a mené des bombardements de représailles sur plusieurs provinces yéménites le 7 décembre 2026. L'un de ces raids a visé un marché de la capitale Sanaa à l'aube. Cette frappe a causé la mort de deux employés d'un établissement de restauration. D'autres frappes aériennes ont visé les provinces de Taëz et de Dhaleh au cours de la même journée.\n\n## Ce que disent les sources\n\nLe bilan humain exact des frappes saoudiennes menées au Yémen fait l'objet de chiffres divergents selon les médias officiels houthistes cités par la presse internationale. The Hindu rapporte le 7 décembre 2026 à 21 heures 53 un bilan total de huit morts, dont deux dans le marché de Sanaa et six autres répartis entre Taëz et Dhaleh. De son côté, France 24 fait état le 8 décembre 2026 à 1 heure 27 d'un bilan de neuf morts pour ces mêmes opérations de représailles conduites lundi.\n\nLes sources ne précisent pas la nature exacte du projectile tiré le 9 décembre contre la Kingdom Tower, évoquant tantôt un missile, tantôt un projectile aérien indéterminé.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/middle-east-news/2026-12-09/ty-article/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack-on-a-riyadh-landmark/000001a2-5946-d619-adb3-7d5e70ec0000"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/houthis-atingem-torre-iconica-na-capital-da-arabia-saudita-ataque-deixa-13-feridos.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+    }
+   ],
+   "premiere_parution": "2026-12-06T15:34:20Z",
+   "suite_de": null,
+   "mots": 446,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-09-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "Le Royaume-Uni précise les modalités d'interdiction des réseaux sociaux aux mineurs",
+   "chapeau": "Le gouvernement britannique a présenté au Parlement les règles encadrant l'interdiction des réseaux sociaux pour les moins de 16 ans au Royaume-Uni. Cette mesure annoncée le 7 décembre doit entrer en vigueur le 26 mai 2027.",
+   "corps": "Cette décision fait suite à une première annonce fixant l'interdiction au 26 mai 2027 pour les jeunes résidant sur le territoire britannique.\n\nLe texte cible un large ensemble de services en ligne. Les autorités visent les plateformes qui intègrent des mécanismes d'affichage continu des publications. Les algorithmes conçus pour retenir l'attention des utilisateurs tombent également sous le coup de la loi. Un algorithme désigne ici un programme informatique qui classe des contenus. Environ 200 services numériques pourraient être concernés selon les estimations publiées par Le Monde le 8 décembre 2026 à 20h50. La mesure vise notamment YouTube, TikTok, Instagram, Snapchat, Facebook, Reddit, Discord, Twitch, Pinterest, Threads et le réseau X. Les services permettant de contourner ces règles d'accès sont également visés.\n\nLes entreprises technologiques devront gérer elles-mêmes les dispositifs de contrôle de l'âge de leur public. Les adultes devront aussi se soumettre à ces vérifications d'âge pour continuer d'accéder aux plateformes. Les compagnies disposent d'un délai jusqu'au 26 mai pour exclure les usagers de moins de 16 ans. Les applications pourront toutefois échapper à cette obligation si elles modifient leur fonctionnement interne.\n\nLe gouvernement prévoit des sanctions financières pour assurer l'application du texte. Les entreprises en infraction risquent une pénalité financière égale à 10 % de leur chiffre d'affaires mondial, d'après les chiffres rapportés par La Croix le 8 décembre 2026 à 12h51.\n\nLe pouvoir exécutif justifie cette loi par la volonté de placer la protection de la jeunesse avant les gains financiers des entreprises du secteur technologique. Les autorités présentent ce dispositif comme un mécanisme d'arrêt d'urgence face aux préjudices subis en ligne par les mineurs. L'objectif déclaré par le pouvoir est de redonner leur enfance aux plus jeunes.\n\nCe projet s'inspire de la législation adoptée par l'Australie. Ce pays a appliqué une interdiction identique pour les moins de 16 ans un an plus tôt. La législation britannique couvrira un périmètre plus étendu que le modèle australien.\n\n## Ce que disent les sources\n\nLes sources divergent sur l'identité du chef de gouvernement et la date de présentation de la mesure. ABC indique le 8 décembre 2026 à 21h37 que le gouvernement travailliste a présenté les détails du texte le mardi 8 décembre 2026 devant le Parlement, après une première annonce faite en juin. À l'inverse, La Croix indique le 8 décembre 2026 à 12h51 et Folha de S.Paulo le 8 décembre 2026 à 17h31 que le gouvernement britannique a formulé cette annonce le lundi 7 décembre 2026. Enfin, Libération attribue l'annonce le 8 décembre 2026 à 11h13 au gouvernement d'Andy Burnham, tandis que les autres médias mentionnent le gouvernement britannique ou travailliste sans nommer ce responsable.\n\nL'évaluation de l'efficacité du modèle australien fait également l'objet de présentations différentes selon les publications. RFI affirme le 9 décembre 2026 à 13h20 que l'interdiction australienne reste théorique et contestable dans les faits. Les autres publications relèvent simplement qu'il s'agit du modèle de référence suivi par le Royaume-Uni et par plusieurs autres pays, sans qualifier ses résultats pratiques.\n\nLa liste définitive des deux cents plateformes soumises à la loi n'est pas encore arrêtée par les autorités.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-a-ce512cbd-1500-4b98-9a22-3876829ceb9a"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/le-royaume-uni-va-bientot-interdire-a-son-tour-les-reseaux-sociaux-pour-les-moins-de-16-ans-20261208_D7YCPF2S4ZC6FFDOYM4EX7QQ4Q"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/reseaux-sociaux-le-royaume-uni-va-interdire-l-acces-aux-moins-de-16-ans-en-2027-20261208"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/health/britains-sweeping-social-media-ban-for-under-16s-to-begin-in-may-2027/article71790370.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/reseaux-sociaux/youtube-instagram-twitch-au-royaume-uni-des-dizaines-de-reseaux-sociaux-seront-interdits-aux-moins-de-16-ans-des-mai-prochain_8319675.html"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/tec/2026/12/reino-unido-comecara-a-proibir-redes-sociais-para-menores-de-16-anos-em-maio.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-07T11:51:28Z",
+   "suite_de": "2026-12-08-tech-001",
+   "mots": 548,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-09-culture-001",
+   "rubrique": "culture",
+   "format": "standard",
+   "titre": "L'auteur américain de bandes dessinées Frank Miller est mort à New York",
+   "chapeau": "L'auteur et dessinateur américain Frank Miller est décédé dimanche 6 décembre 2026 à New York. L'artiste avait 69 ans selon les déclarations transmises par ses proches le 8 décembre 2026.",
+   "corps": "La famille du créateur a annoncé sa disparition par un communiqué diffusé le 8 décembre 2026. Son frère Steve Miller a expliqué que l'artiste a succombé à une maladie. Selon les informations communiquées par ses proches et relayées par la BBC le 8 décembre 2026 à 23h15, le décès est lié à un problème cardiovasculaire. Le journal Le Figaro a également rapporté cette cause médicale le 9 décembre 2026 à 10h40. Les proches de Frank Miller demandent au public de ne pas envoyer de fleurs. Ils invitent les personnes qui le souhaitent à adresser des dons à deux structures. Ces dons peuvent aller à l'association Hero Initiative ou à l'organisme Central Park Conservancy.\n\nFrank Miller exerçait les métiers de scénariste et de dessinateur aux États-Unis. Il a conçu des récits majeurs dans le secteur des illustrés américains. Son travail a concerné des héros établis ainsi que des séries originales. Parmi ses créations les plus mentionnées figurent The Dark Knight Returns, Sin City et 300. Il a également collaboré à des aventures du personnage Daredevil, notamment avec Daredevil: Born Again. Selon les éléments indiqués par la chaîne Al Jazeera le 9 décembre 2026 à 4h54, son style graphique associe des procédés du roman noir à des influences issues du manga, terme qui désigne la bande dessinée japonaise.\n\nSon travail sur la bande dessinée a modifié la représentation habituelle des super-héros. L'auteur a introduit des approches plus sombres dans ces récits. Dans The Dark Knight Returns, il a mis en scène un personnage de Batman vieillissant et confronté à un contexte violent. Les récits de Frank Miller ont été adaptés au cinéma à plusieurs reprises par les studios de Hollywood. Selon les informations publiées par le Corriere della Sera le 8 décembre 2026 à 23h24, le dessinateur travaillait sur un nouvel album de Sin City avant sa mort.\n\nLes textes consacrés à sa carrière rappellent également des prises de position publiques. La radio RFI mentionne ainsi le 8 décembre 2026 à 22h30 que l'auteur avait exprimé des opinions provocatrices et néoconservatrices au cours de sa vie publique.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/cultura/muere-frank-miller-genio-comic-anos-20261208175828-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/culture/mort-de-frank-miller-le-geant-de-la-bd-americaine-pere-de-sin-city-et-dark-knight-20261208"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/crgj3p5z121eo"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/spettacoli/26_dicembre_08/morto-frank-miller-20048802-2ef7-45b9-919c-f85dff1b1xlk.shtml"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/comic-ikone-frank-miller-ist-tot-a-a1b29a03-b84e-49ab-8b63-e33a407bee40"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/08/frank-miller-amerikaanse-striptekenaar-bekend-van-batman-en-sin-city-overleden-a4943365"
+    }
+   ],
+   "premiere_parution": "2026-12-08T16:26:00Z",
+   "suite_de": null,
+   "mots": 375,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-09-monde-001",
+  "2026-12-09-geopolitique-001",
+  "2026-12-09-tech-001",
+  "2026-12-09-monde-002",
+  "2026-12-09-culture-001",
+  "2026-12-09-monde-003",
+  "2026-12-09-monde-004"
+ ]
+}

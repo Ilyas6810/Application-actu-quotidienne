@@ -1,6 +1,64 @@
 {
- "maj": "2026-12-09T21:03:22Z",
+ "maj": "2026-12-10T09:42:37Z",
  "alertes": [
+  {
+   "id": "2026-12-10-alerte-03",
+   "date": "2026-12-10",
+   "publiee_a": "2026-12-10T09:42:37Z",
+   "titre": "L'Union européenne valide le lancement de l'euro numérique pour 2029",
+   "texte": "Les États membres et le Parlement européen ont conclu un accord le jeudi 10 décembre 2026 pour encadrer la création de l'euro numérique. La Banque centrale européenne prévoit la mise en service de cette monnaie électronique alternative en 2029.",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/eu-strikes-deal-on-digital-euro"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/%C3%A9conomie/20261210-l-ue-donne-son-feu-vert-%C3%A0-la-cr%C3%A9ation-de-l-euro-num%C3%A9rique-alternative-europ%C3%A9enne-%C3%A0-visa-et-mastercard"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/euro-numerique-feu-vert-pour-sa-creation-alternative-europeenne-a-visa-et-mastercard-20261210"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/10/euro-numerique-l-union-europeenne-ouvre-la-voie-au-lancement-du-concurrent-europeen-de-visa-et-mastercard_6820285_3234.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/economie-numerique/gratuit-utilisable-en-ligne-et-sur-telephone-decrie-par-les-banques-tout-comprendre-a-leuro-numerique-20261210_OQWS4NW47FFHFGU7PUJJY2GBK4"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/union-europeenne/feu-vert-a-la-creation-de-l-euro-numerique-en-2029-une-alternative-europeenne-a-visa-et-mastercard_8323017.html"
+    }
+   ],
+   "cluster": "09233386cc9349db",
+   "urls": [
+    "https://bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+    "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
+    "https://europarl.europa.eu/news/en/press-room/20261116IPR48916",
+    "https://franceinfo.fr/monde/europe/union-europeenne/feu-vert-a-la-creation-de-l-euro-numerique-en-2029-une-alternative-europeenne-a-visa-et-mastercard_8323017.html",
+    "https://ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+    "https://la-croix.com/economie/euro-numerique-feu-vert-pour-sa-creation-alternative-europeenne-a-visa-et-mastercard-20261210",
+    "https://lemonde.fr/economie/article/2026/12/10/euro-numerique-l-union-europeenne-ouvre-la-voie-au-lancement-du-concurrent-europeen-de-visa-et-mastercard_6820285_3234.html",
+    "https://liberation.fr/economie/economie-numerique/gratuit-utilisable-en-ligne-et-sur-telephone-decrie-par-les-banques-tout-comprendre-a-leuro-numerique-20261210_OQWS4NW47FFHFGU7PUJJY2GBK4",
+    "https://liberation.fr/international/europe/feu-vert-a-la-creation-de-leuro-numerique-alternative-europeenne-a-visa-et-mastercard-20261210_7KUIQ7WN2VGWPKY3T5YHI2AYK4",
+    "https://manager-magazin.de/politik/europa/digitaler-euro-eu-einigt-sich-auf-einfuehrung-der-neuen-waehrung-a-dc798146-79e0-468b-a9ab-4d74b782f207",
+    "https://rfi.fr/fr/%C3%A9conomie/20261210-l-ue-donne-son-feu-vert-%C3%A0-la-cr%C3%A9ation-de-l-euro-num%C3%A9rique-alternative-europ%C3%A9enne-%C3%A0-visa-et-mastercard",
+    "https://spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6",
+    "https://straitstimes.com/world/europe/eu-strikes-deal-on-digital-euro"
+   ]
+  },
   {
    "id": "2026-12-10-alerte-01",
    "date": "2026-12-10",

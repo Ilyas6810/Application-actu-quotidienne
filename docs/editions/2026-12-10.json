@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-10",
+ "genere_a": "2026-12-10T15:06:26Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-10-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le directeur du FBI Kash Patel s'est rendu sans annonce à Moscou",
+   "chapeau": "Le directeur de la police fédérale américaine Kash Patel a effectué un déplacement non annoncé à Moscou du dimanche 6 au mardi 8 décembre 2026. Le département de la Justice des États-Unis a confirmé cette visite en Russie après la présence constatée d'un appareil américain sur place.",
+   "corps": "Le ministre américain de la Justice Todd Blanche a officialisé le déplacement du responsable du FBI, la police fédérale des États-Unis. La confirmation est intervenue après l'observation d'un avion américain dans la capitale russe, événement ayant suscité des spéculations d'après BBC News le 10 décembre 2026. Ce voyage constitue le premier déplacement d'un patron du FBI en Russie depuis l'année 2013, selon The Straits Times le 9 décembre 2026.\n\nLe ministère américain de la Justice a indiqué que Kash Patel a rencontré des responsables russes. Les échanges ont porté sur la coordination, le travail commun, la cybersécurité et la lutte contre le terrorisme, d'après France 24 le 10 décembre 2026. Selon le media Axios cité par Libération le 10 décembre 2026, le directeur du FBI a réuni ses échanges avec le chef du FSB, le service de sécurité russe.\n\nCe déplacement s'inscrit dans une suite de voyages officiels. Bloomberg indique le 10 décembre 2026 que cette démarche fait suite à plusieurs visites à Moscou d'altes responsables de l'administration du président Donald Trump. Le magazine Der Spiegel précise le 10 décembre 2026 que le directeur de la CIA, l'agence de renseignement américain, s'était déjà rendu dans la capitale russe durant l'été 2026.\n\n## Ce que disent les sources\n\nLe département de la Justice des États-Unis présente cette rencontre comme un travail de routine sur la cybersécurité et l'antiterrorisme, selon les déclarations rapportées par France 24 le 10 décembre 2026. À l'inverse, RFI souligne le 10 décembre 2026 que les autorités américaines n'ont pas détaillé les motifs réels de ce voyage. Der Spiegel rapporte le 10 décembre 2026 que le gouvernement russe n'a fourni aucune précision sur les objectifs de cette mission et conserve une position très réservée.\n\nLe contenu exact des entretiens et les éventuels accords conclus entre les responsables américains et russes restent inconnus.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/us-fbi-director-patel-traveled-to-moscow-and-met-russian-officials-axios-reports"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-09/fbi-director-goes-to-russia-in-latest-high-level-us-visit"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/russland-fbi-chef-kash-patel-reist-unangekuendigt-nach-moskau-a-0cb58c79-a5c0-4165-a9ac-4598998b7cf2"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261210-administration-trump-reconna%C3%AEt-directeur-fbi-kash-patel-s-est-rendu-moscou"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c9m2jrd2re1lo"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261210-les-%C3%A9tats-unis-confirment-une-visite-du-patron-du-fbi-%C3%A0-moscou-sans-en-pr%C3%A9ciser-les-raisons"
+    }
+   ],
+   "premiere_parution": "2026-12-09T19:55:25Z",
+   "suite_de": null,
+   "mots": 350,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-10-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "L'influenceur Andrew Tate inculpé au Royaume-Uni pour des infractions sexuelles",
+   "chapeau": "Le parquet britannique a annoncé l'inculpation de l'influenceur Andrew Tate pour quatre chefs d'accusation d'activités sexuelles avec une mineure de 15 ans. Cette procédure s'est déroulée le mercredi 9 décembre 2026 au Royaume-Uni.",
+   "corps": "Le Crown Prosecution Service, le service de poursuites pénales d'Angleterre et du pays de Galles, a officialisé ces nouvelles charges le mercredi 9 décembre 2026 selon Wikipédia [1]. Les faits reprochés à l'Américano-Britannique de 40 ans remontent à l'année 2012 d'après Libération [5].\n\nAndrew Tate se trouve actuellement en détention aux États-Unis, ainsi que l'indique France 24 [7]. Les autorités britanniques demandent son extradition vers le Royaume-Uni d'après The Telegraph and Argus [3].\n\nL'influenceur fait déjà l'objet de poursuites pour quarante-deux chefs d'accusation au Royaume-Uni, dont dix pour viol, selon les informations publiées par franceinfo [2]. Son frère Tristan est également incarcéré aux États-Unis et combat sa procédure d'extradition, d'après Al Jazeera [10]. Les procureurs britanniques estiment qu'il existe suffisamment d'éléments de preuve pour prononcer ces nouveaux chefs d'accusation contre l'ancien kickboxer, selon la BBC [8].\n\nCertaines sources mentionnent l'annonce de ces charges au mercredi 9 décembre 2026 [2], tandis que d'autres situent l'annonce au jeudi 10 décembre 2026 selon Folha de S.Paulo [12].",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9?evenement=4779ff221f"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/royaume-uni/au-royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-des-actes-sexuels-avec-une-mineure-de-15-ans_8321907.html"
+    },
+    {
+     "nom": "thetelegraphandargus.co.uk",
+     "url": "https://thetelegraphandargus.co.uk/news/national/26803883.andrew-tate-facing-charges-sexual-activity-girl-15"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/royaume-uni-linfluenceur-masculiniste-andrew-tate-inculpe-pour-des-infractions-sexuelles-commises-sur-une-mineure-de-15-ans-20261209_ROUW24THWVAUBKRLDY34RYZZTU"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261209-royaume-uni-l-influenceur-andrew-tate-inculpe-pour-des-actes-sexuels-impliquant-une-mineure"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6jeqpj7zvwjo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/andrew-tate-e-acusado-de-manter-relacoes-sexuais-com-menina-de-15-anos-no-reino-unido.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-09T12:00:00Z",
+   "suite_de": null,
+   "mots": 198,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-10-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Nouvelles frappes houthistes contre des infrastructures saoudiennes et la capitale",
+   "chapeau": "Les forces houthistes ont mené de nouvelles frappes aériennes contre des infrastructures énergétiques et la capitale de l'Arabie saoudite, selon des médias et des autorités le mercredi 9 décembre 2026. Cette offensive fait suite au bombardement d'un gratte-ciel à Riyad qui a blessé treize personnes.",
+   "corps": "Les rebelles houthis du Yémen ont intensifié leurs opérations transfrontalières en ciblant le centre de Riyad. D'après Haaretz le 9 décembre 2026, trois bâtiments du quartier central d'Olaya ont été touchés en moins d'une semaine. L'Arabie saoudite réagit à ces attaques par des frappes aériennes au Yémen.\n\nLes autorités locales et le propriétaire du gratte-ciel touché ont confirmé le bilan de treize personnes blessées lors de l'attaque du mercredi 9 décembre 2026, relayé par NPR à la même date. Selon The Hindu le 9 décembre 2026, la structure endommagée abrite un hôtel de luxe et des bureaux.\n\nDe plus, franceinfo indique le 10 décembre 2026 que la milice pro-iranienne a également ciblé des infrastructures énergétiques saoudiennes. Les forces houthistes avaient annoncé au préalable leurs cibles, d'après The Straits Times le 10 décembre 2026.\n\nCertaines informations sur les cibles exactes varient légèrement selon les bulletins internationaux.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/middle-east-news/2026-12-09/ty-article/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack-on-a-riyadh-landmark/000001a2-5946-d619-adb3-7d5e70ec0000"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/yemens-houthis-say-they-targeted-riyadh-tower-and-jeddah-port/article71796105.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/saudis-rattled-but-not-deterred-by-attacks-on-iconic-buildings"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/arabie-saoudite-les-houthis-du-yemen-attaquent-la-capitale-13-blesses-recenses_8323008.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/houthis-atingem-torre-iconica-na-capital-da-arabia-saudita-ataque-deixa-13-feridos.shtml"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack"
+    }
+   ],
+   "premiere_parution": "2026-12-07T17:53:13Z",
+   "suite_de": "2026-12-09-geopolitique-001",
+   "mots": 190,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-10-economie-001",
+   "rubrique": "economie",
+   "format": "standard",
+   "titre": "Nvidia réduit le salaire de son dirigeant Jensen Huang à un dollar",
+   "chapeau": "Le dirigeant de Nvidia, Jensen Huang, a accepté de réduire son salaire annuel à un dollar après sa réintégration à la tête du groupe américain le mercredi 9 décembre 2026. Cette décision financière intervient après sa démission survenue au mois de novembre 2026 à la suite de révélations liées à une liaison personnelle et à des soupçons de contrebande de composants électroniques vers la Chine.",
+   "corps": "Selon un document réglementaire transmis le mercredi 9 décembre 2026 à la Securities and Exchange Commission, l'autorité américaine de contrôle des marchés financiers, Jensen Huang a consenti à abandonner l'ensemble de ses gratifications salariales habituelles. Le dirigeant de la société américaine de semi-conducteurs percevra désormais une rémunération de base fixée à un dollar par an jusqu'en 2028. L’accord conclu avec l'entreprise prévoit également que le responsable ne recevra aucune prime d'objectif ni aucune nouvelle attribution d'actions durant cette même période allant jusqu'en 2028.\n\nLa démission initiale de Jensen Huang a provoqué la perte de droits financiers préexistants. Lors de son départ en novembre 2026, le responsable a renoncé à des actions attribuées dont les droits n'étaient pas encore consolidés. Selon la société Nvidia le mercredi 9 décembre 2026, la valeur de ces titres annulés s'élève à 189 millions de dollars. Alors que l'entreprise attribue des récompenses financières à ses autres cadres dirigeants, son premier responsable applique cet accord d'austérité salariale au moment où il reprend ses fonctions administratives.\n\nCette diminution des revenus directs n'affecte pas l'essentiel du patrimoine personnel du dirigeant de l'entreprise. D'après le classement établi par le magazine Forbes le jeudi 10 décembre 2026, la fortune de Jensen Huang est estimée à 116 milliards de dollars. Ce montant le place au seizième rang des personnes les plus riches de la planète. L'essentiel de sa richesse provient des titres du fabricant de puces électroniques qu'il détient déjà à titre personnel.\n\nLa réintégration de Jensen Huang s'inscrit dans un contexte marqué par plusieurs enquêtes internes et gouvernementales. Le dirigeant avait quitté son poste le 11 novembre 2026 après avoir admis une relation amoureuse controversée. Cette affaire d'ordre privé s'est doublée d'accusations portant sur des activités d'espionnage et de contrebande de composants informatiques à destination du territoire chinois, en violation potentielle des règles sur le commerce international.\n\nDans son premier rapport financier trimestriel publié après le départ provisoire de son dirigeant, l'entreprise américaine a abordé les répercussions juridiques de l'affaire. La firme indique que des sanctions financières importantes demeurent raisonnablement possibles. Le fabricant étudie actuellement les conséquences d'une enquête menée sur ses ventes d'équipements technologiques à Taïwan et sur le respect des restrictions d'exportation imposées par les autorités américaines.\n\nLes procédures judiciaires visant l'entreprise de semi-conducteurs se sont multipliées depuis la fin de l'année 2026. La société Nvidia fait l'objet de plusieurs actions en justice déposées par des investisseurs et des tiers en raison de la gestion des affaires de contrebande alléguées. Par ailleurs, Jensen Huang devra de nouveau s'exprimer devant les parlementaires du Congrès des États-Unis dans le cadre des auditions consacrées aux transferts de technologies et au respect des restrictions commerciales.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/jensen-huang-acuerda-nvidia-bajarse-sueldo-dolar-20261210023004-nt.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/10/nvidia-neemt-huang-zijn-salaris-af-en-waarschuwt-voor-aanzienlijke-boetes-over-mogelijke-smokkel-van-chips-naar-china-a4943442"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/economie-numerique/salaire-a-1-dollar-et-renoncement-a-des-millions-dactions-la-spectaculaire-mais-indolore-baisse-de-revenus-de-jensen-huang-patron-de-nvidia-20261210_EGU4RZ6CSJG6TESHNQAFEV2RRM"
+    }
+   ],
+   "premiere_parution": "2026-12-09T22:55:00Z",
+   "suite_de": null,
+   "mots": 507,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-10-tech-001",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Le Royaume-Uni précise l'interdiction des réseaux sociaux pour les mineurs",
+   "chapeau": "Le gouvernement britannique a présenté au Parlement les règles encadrant l'interdiction des réseaux sociaux pour les moins de 16 ans. Cette mesure doit entrer en vigueur le 26 mai 2027.",
+   "corps": "Le gouvernement britannique a présenté au Parlement les modalités de l'interdiction des réseaux sociaux pour les mineurs de moins de 16 ans, annoncée le 7 décembre 2026 (La Croix, 08/12/2026). La mesure doit entrer en vigueur le 26 mai 2027 selon Le Register (08/12/2026).\n\nEnviron 200 plateformes sont concernées par cette restriction, incluant YouTube, TikTok, X, Instagram, Snapchat, Reddit, Discord, Twitch, Pinterest et Threads (Le Monde, 08/12/2026). Les entreprises technologiques devront mettre en place des vérifications d'âge pour leurs utilisateurs (Libération, 08/12/2026).\n\nLes plateformes contrevenantes risquent une amende s'élevant à 10 % de leur chiffre d'affaires mondial d'après La Croix (08/12/2026). De nombreux adultes devront également se soumettre à des contrôles d'âge selon The Register (08/12/2026).\n\n## Ce que disent les sources\n\nFranceinfo indique que le Parlement britannique a adopté l'interdiction le 9 décembre 2026, tandis que d'autres sources précisent que le gouvernement a présenté les règles au Parlement (La Croix, 08/12/2026; ABC, 08/12/2026). ABC mentionne une annonce initiale en juin, alors que les autres sources font état d'une annonce le 7 décembre 2026.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/reseaux-sociaux-le-royaume-uni-va-interdire-l-acces-aux-moins-de-16-ans-en-2027-20261208"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/le-royaume-uni-va-bientot-interdire-a-son-tour-les-reseaux-sociaux-pour-les-moins-de-16-ans-20261208_D7YCPF2S4ZC6FFDOYM4EX7QQ4Q"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/08/le-gouvernement-britannique-prevoit-d-interdire-de-reseaux-sociaux-les-moins-de-16-ans-pour-rendre-leur-enfance-aux-enfants_6819521_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/sociedad/reino-unido-prohibira-redes-sociales-menores-anos-20261208183156-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/royaume-uni-les-moins-de-16-ans-bientot-prives-de-reseaux-sociaux_8321199.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-a-ce512cbd-1500-4b98-9a22-3876829ceb9a"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-07T22:27:46Z",
+   "suite_de": "2026-12-09-tech-001",
+   "mots": 218,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-10-tech-001",
+  "2026-12-10-monde-001",
+  "2026-12-10-monde-002",
+  "2026-12-10-economie-001",
+  "2026-12-10-geopolitique-001"
+ ]
+}

@@ -1,6 +1,139 @@
 {
- "maj": "2026-12-10T09:42:37Z",
+ "maj": "2026-12-11T05:56:06Z",
  "alertes": [
+  {
+   "id": "2026-12-11-alerte-01",
+   "date": "2026-12-11",
+   "publiee_a": "2026-12-11T05:56:06Z",
+   "titre": "En Israël, Gadi Eisenkot remplace Benyamin Nétanyahou au poste de Premier ministre",
+   "texte": "Les députés israéliens ont accordé leur confiance au gouvernement de Gadi Eisenkot le jeudi 10 décembre 2026 à Jérusalem. L'ancien chef militaire écarte ainsi Benyamin Nétanyahou après un vote parlementaire serré.",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw1mdyp0z55po"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/benyamin-netanyahou-battu-en-israel-retour-sur-un-regne-a-plein-regime-autoritaire-20261211_PSIWMMVL4ZFFLM5EYR757GZWGA"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece"
+    }
+   ],
+   "cluster": "5400a277181c5009",
+   "urls": [
+    "https://abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
+    "https://aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians",
+    "https://arynews.tv/israels-gadi-eisenkot-ousts-netanyahu-takes-power",
+    "https://bbc.co.uk/news/articles/cw1mdyp0z55po",
+    "https://bloomberg.com/news/articles/2026-12-10/how-eisenkot-beat-the-odds-to-end-netanyahu-s-grip-on-israel",
+    "https://bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote",
+    "https://bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
+    "https://corriere.it/esteri/26_dicembre_10/israele-nuovo-governo-eisenkot-netanyahu-fuori-paese-7d435458-fc33-420f-a824-c22b8208axlk.shtml",
+    "https://corriere.it/oriente-occidente-federico-rampini/26_dicembre_10/le-verita-scomode-su-eisenkot-33324fd3-3077-4821-a5cd-0195d5816xlk.shtml",
+    "https://dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10?evenement=484f971369",
+    "https://english.elpais.com/international/2026-12-10/eisenkot-ousts-netanyahu-to-become-israels-new-prime-minister.html",
+    "https://france24.com/fr/%C3%A9missions/info-ou-intox/20261210-isra%C3%ABl-les-intox-de-netanyahu-pour-saboter-l-alliance-entre-eisenkot-et-les-partis-arabes",
+    "https://france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261210-eisenkot-le-fin-de-l-%C3%A8re-netanyahu",
+    "https://france24.com/fr/moyen-orient/20261209-isra%C3%ABl-gadi-eisenkot-pr%C3%A9sente-gouvernement-avant-demander-confiance-parlement-jeudi-netanyahu-knesset",
+    "https://france24.com/fr/moyen-orient/20261210-coalition-fragile-r%C3%A9putation-internationale-ternie-les-d%C3%A9fis-qui-attendent-gadi-eisenkot",
+    "https://france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
+    "https://france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+    "https://france24.com/fr/moyen-orient/20261210-isra%C3%ABl-qui-sont-ministres-gadi-eisenkot-s-il-obtient-confiance-parlement-isra%C3%A9lien",
+    "https://france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
+    "https://france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu",
+    "https://france24.com/fr/vid%C3%A9o/20261209-isra%C3%ABl-eisenkot-trouve-son-gouvernement",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-compose-un-gouvernement-in%C3%A9dit-pour-succ%C3%A9der-%C3%A0-netanyahu",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-mise-sur-une-alliance-entre-partis-arabes-et-ultra-orthodoxes",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-prix-%C3%A0-payer-pour-se-d%C3%A9barrasser-de-netanyahu-est-tr%C3%A8s-%C3%A9lev%C3%A9",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-programme-d-eisenkot-soumis-au-vote-de-la-knesset",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-les-coulisses-de-la-composition-du-gouvernement-einsenkot",
+    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-les-d%C3%A9fis-et-les-fragilit%C3%A9s-du-futur-gouvernement-eisenkot",
+    "https://france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
+    "https://france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
+    "https://franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html",
+    "https://franceinfo.fr/monde/israel/elections-legislatives-en-israel/gadi-eisenkot-investi-premier-ministre-en-israel_8324274.html",
+    "https://franceinfo.fr/monde/israel/israel-il-faut-sortir-de-cette-impasse-de-la-guerre-perpetuelle-j-espere-que-gadi-eisenkot-aura-les-moyens-de-le-faire-declare-jean-yves-le-drian_8323212.html",
+    "https://franceinfo.fr/monde/israel/notre-chemin-ne-sera-pas-le-meme-que-le-gouvernement-sortant-promet-gadi-eisenkot-aux-portes-du-pouvoir-en-israel_8324139.html",
+    "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/israel-gadi-eisenkot-en-passe-de-detroner-benyamin-netanyahou_8319516.html",
+    "https://ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1",
+    "https://haaretz.com/israel-news/elections/2026-12-09/ty-article-magazine/.premium/who-is-gadi-eisenkot-and-what-does-he-stand-for/000001a1-7dd5-dd27-a1ef-fff549640001",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-magazine/.premium/no-civil-marriage-no-egalitarian-prayer-the-price-of-ousting-netanyahu/000001a2-6050-ddd5-afe6-7bd247e40000",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/eisenkots-a-team-stands-in-sharp-contrast-to-netanyahus-rubber-stamp-cabinet/000001a2-60ed-d337-a7a6-e5fd8c960000",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/gadi-eisenkot-becomes-israels-15th-prime-minister-after-knesset-ousts-netanyahu/000001a2-614f-dc15-a3fb-fdefb0140000",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/replacing-netanyahu-isnt-enough-israel-must-dismantle-bibi-ism-too/000001a2-5cb2-de2c-a7f3-ddfe44f90000",
+    "https://haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000",
+    "https://hackneygazette.co.uk/news/national/26808714.gadi-eisenkot-wins-vote-become-israels-prime-minister",
+    "https://kashmirlife.net/eisenkot-replaces-netanyahu-as-israels-prime-minister-after-knesset-vote-464821",
+    "https://la-croix.com/international/en-israel-le-nouveau-premier-ministre-gadi-eisenkot-promet-de-guerir-la-societe-20261210",
+    "https://la-croix.com/religion/israel-gadi-eisenkot-la-tradition-juive-sans-le-reve-messianique-20261210",
+    "https://lemonde.fr/international/article/2026/12/09/israel-la-knesset-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_6819753_3210.html",
+    "https://lemonde.fr/international/article/2026/12/10/en-israel-apres-dix-neuf-annees-au-pouvoir-le-probable-crepuscule-politique-de-benyamin-netanyahou_6820389_3210.html",
+    "https://lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+    "https://lemonde.fr/international/live/2026/12/10/en-direct-israel-gadi-eisenkot-va-t-il-succeder-a-benyamin-netanyahou-suivez-le-vote-de-confiance-a-la-knesset_6820328_3210.html",
+    "https://lemonde.fr/international/video/2026/12/10/en-images-gadi-eisenkot-devient-premier-ministre-d-israel-apres-avoir-ete-officiellement-investi_6820395_3210.html",
+    "https://liberation.fr/international/moyen-orient/benyamin-netanyahou-battu-en-israel-retour-sur-un-regne-a-plein-regime-autoritaire-20261211_PSIWMMVL4ZFFLM5EYR757GZWGA",
+    "https://liberation.fr/international/moyen-orient/en-direct-israel-lheure-du-vote-de-confiance-pour-le-gouvernement-eisenkot-netanyahou-vers-la-sortie-20261210_LS6QXCLMRFBC3HCOWNEZK6YCWY",
+    "https://liberation.fr/international/moyen-orient/en-israel-apres-des-semaines-dincertitude-gadi-eisenkot-evince-benyamin-netanyahou-20261210_VW4MUA2EYFEATPVRL32Y6STAOU",
+    "https://liberation.fr/international/moyen-orient/en-israel-les-defis-qui-attendent-gadi-eisenkot-sil-est-investi-20261210_DCADVQREVFB7JP47KO7KNEYM5I",
+    "https://liberation.fr/international/moyen-orient/israel-desormais-allie-avec-un-parti-ultraorthodoxe-gadi-eisenkot-se-rapproche-du-pouvoir-20261209_VZAX2BVPVVA5XOVIB4UEYDPKLI",
+    "https://liberation.fr/international/moyen-orient/lieberman-lapid-golan-un-trio-heteroclite-pour-tourner-la-page-netanyahou-en-israel-20261209_BOAZLBKYFZCRRJAJUSJN5RIEKM",
+    "https://liberation.fr/international/moyen-orient/qui-est-gadi-eisenkot-lanti-netanyahou-qui-pourrait-diriger-israel-20261210_3T5CPMCMFVC2VNPCLK6WJVJUHI",
+    "https://nrc.nl/nieuws/2026/12/10/eisenkot-leidt-voorlopig-einde-tijdperk-netanyahu-in-hij-zal-een-meedogenloze-oppositieleider-blijven-a4942959",
+    "https://rediff.com/news/report/eisenkot-sworn-in-as-new-israel-pm-ends-netanyahu-era/20261211.htm",
+    "https://rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
+    "https://rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-%C3%A0-la-veille-du-vote-de-confiance-eisenkot-d%C3%A9voile-ses-futurs-ministres",
+    "https://rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
+    "https://rfi.fr/fr/moyen-orient/20261210-isra%C3%ABl-eisenkot-soumet-son-gouvernement-au-vote-de-la-knesset-et-esp%C3%A8re-tourner-la-page-netanyahu",
+    "https://rfi.fr/fr/moyen-orient/20261210-isra%C3%ABl-les-r%C3%A9actions-au-nouveau-gouvernement-de-gadi-eisenkot",
+    "https://rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261208-isra%C3%ABl-gadi-eisenkot-sera-t-il-le-15e-premier-ministre",
+    "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261210-isra%C3%ABl-l-objectif-de-cette-coalition-gouvernementale-d-eisenkot-c-est-de-mettre-netanyahu-dehors",
+    "https://rozanaspokesman.com/news/world/111226/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanya.html",
+    "https://spiegel.de/ausland/israel-avigdor-lieberman-soll-verteidigungsminister-werden-jair-lapid-aussenminister-a-a5eee1db-965d-4251-8525-6a8961902cde",
+    "https://spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384",
+    "https://spiegel.de/ausland/israel-gadi-eisenkot-ultraorthodoxe-treten-in-koalition-ein-abstimmung-am-donnerstag-a-530219c0-36bd-4198-a8ab-6b53348ccaef",
+    "https://spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff",
+    "https://straitstimes.com/world/middle-east/explainer-the-challenges-awaiting-israels-eisenkot-if-he-ousts-netanyahu",
+    "https://straitstimes.com/world/middle-east/israeli-parliament-begins-vote-on-eisenkot-government-netanyahus-fate",
+    "https://theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "https://thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+    "https://thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece",
+    "https://thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+    "https://thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+    "https://thehindu.com/news/international/israels-eisenkot-names-liberman-centrist-lapid-as-ministers/article71797396.ece",
+    "https://www1.folha.uol.com.br/mundo/2026/12/construcao-de-paz-e-novo-capitulo-veja-reacoes-a-eleicao-de-eisenkot-em-israel.shtml",
+    "https://www1.folha.uol.com.br/mundo/2026/12/entenda-como-o-alistamento-militar-de-judeus-ortodoxos-pode-comprometer-novo-governo-de-israel.shtml",
+    "https://www1.folha.uol.com.br/mundo/2026/12/fracasso-de-coalizao-em-1990-expoe-riscos-para-formacao-do-governo-de-eisenkot-em-israel.shtml",
+    "https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-acaba-com-era-netanyahu-e-e-o-novo-primeiro-ministro-de-israel.shtml",
+    "https://www1.folha.uol.com.br/mundo/2026/12/quem-e-gadi-eisenkot-novo-primeiro-ministro-de-israel-que-derrubou-netanyahu.shtml"
+   ]
+  },
   {
    "id": "2026-12-10-alerte-03",
    "date": "2026-12-10",
@@ -1028,46 +1161,6 @@
     "https://rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris",
     "https://straitstimes.com/world/europe/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call",
     "https://thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece"
-   ]
-  },
-  {
-   "id": "2026-12-03-alerte-01",
-   "date": "2026-12-03",
-   "publiee_a": "2026-12-03T17:29:55Z",
-   "titre": "Le Rassemblement national participera à l'hommage national prévu aux Invalides",
-   "texte": "Le parti politique sera représenté vendredi 4 décembre 2026 à Paris lors de la cérémonie officielle. Des familles de victimes demandent son absence.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/12/03/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-rn-participera-a-la-ceremonie-aux-invalides-malgre-la-polemique_6817859_3224.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/politique/attentat-de-trappes-le-rassemblement-national-assistera-a-l-hommage-national-aux-victimes-20261203"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/hommage-aux-victimes-de-lattentat-de-trappes-le-rassemblement-national-sera-bien-present-20261203_L6FHWUTSYNBIZI7JX2GJFAWCVI"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-des-avocats-de-victimes-et-de-leurs-proches-demandent-aux-elus-rn-de-ne-pas-se-rendre-a-l-hommage-national-prevu-vendredi_8312883.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/societe/apres-l-attentat-raciste-de-trappes-ils-marchent-pour-le-vivre-ensemble-20261203"
-    }
-   ],
-   "cluster": "59bebb9ac5da942d",
-   "urls": [
-    "https://franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-des-avocats-de-victimes-et-de-leurs-proches-demandent-aux-elus-rn-de-ne-pas-se-rendre-a-l-hommage-national-prevu-vendredi_8312883.html",
-    "https://la-croix.com/societe/apres-l-attentat-raciste-de-trappes-ils-marchent-pour-le-vivre-ensemble-20261203",
-    "https://lefigaro.fr/actualite-france/attentat-de-trappes-l-hommage-national-prevu-vendredi-aux-invalides-divise-les-familles-des-victimes-20261203",
-    "https://lefigaro.fr/politique/attentat-de-trappes-le-rassemblement-national-assistera-a-l-hommage-national-aux-victimes-20261203",
-    "https://lemonde.fr/politique/article/2026/12/03/attentat-raciste-de-trappes-les-familles-de-victimes-appellent-au-retrait-de-toute-representation-du-rn-lors-de-l-hommage-national_6817893_823448.html",
-    "https://lemonde.fr/societe/article/2026/12/03/hommage-aux-victimes-de-l-attentat-de-trappes-la-presence-de-responsables-du-rassemblement-national-constitue-pour-nous-une-epreuve-supplementaire-et-une-atteinte-a-la-dignite-de-notre-memoire_6817894_3224.html",
-    "https://lemonde.fr/societe/article/2026/12/03/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-rn-participera-a-la-ceremonie-aux-invalides-malgre-la-polemique_6817859_3224.html",
-    "https://liberation.fr/politique/hommage-aux-victimes-de-lattentat-de-trappes-le-rassemblement-national-sera-bien-present-20261203_L6FHWUTSYNBIZI7JX2GJFAWCVI"
    ]
   }
  ]

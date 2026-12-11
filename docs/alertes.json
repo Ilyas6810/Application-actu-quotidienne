@@ -1,6 +1,164 @@
 {
- "maj": "2026-12-11T05:56:06Z",
+ "maj": "2026-12-11T23:36:07Z",
  "alertes": [
+  {
+   "id": "2026-12-12-alerte-01",
+   "date": "2026-12-12",
+   "publiee_a": "2026-12-11T23:35:12Z",
+   "titre": "Une fusillade dans une mosquée de Milwaukee fait deux morts",
+   "texte": "Un homme armé a tué une personne vendredi 11 décembre 2026 dans un centre islamique de Milwaukee, aux États-Unis. Un témoin a ensuite abattu le tireur, qui a également blessé une personne.",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-duas-pessoas-morrem-em-ataque-a-tiros-contra-mesquita-nos-eua.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_11/milwaukee-sparatoria-in-una-moschea-il-sindaco-moltye-vittime-bc7cae14-0c8f-44a6-9ca5-8e308c1abxlk.shtml"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html"
+    }
+   ],
+   "cluster": "036ba96aabfa4b6b",
+   "urls": [
+    "https://abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
+    "https://aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre",
+    "https://corriere.it/esteri/26_dicembre_11/milwaukee-sparatoria-in-una-moschea-il-sindaco-moltye-vittime-bc7cae14-0c8f-44a6-9ca5-8e308c1abxlk.shtml",
+    "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992",
+    "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11?evenement=b0ba19ebf9",
+    "https://france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+    "https://franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html",
+    "https://lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
+    "https://liberation.fr/international/amerique/etats-unis-une-fusillade-dans-un-centre-islamique-fait-au-moins-un-mort-dans-le-wisconsin-20261211_QEXT3UHYFJCTBJMCBONEMCA4XM",
+    "https://rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+    "https://straitstimes.com/world/united-states/police-respond-to-shooting-at-milwaukee-islamic-center-mayors-office-says",
+    "https://thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
+    "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-duas-pessoas-morrem-em-ataque-a-tiros-contra-mesquita-nos-eua.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-12-alerte-02",
+   "date": "2026-12-12",
+   "publiee_a": "2026-12-11T23:35:35Z",
+   "titre": "Donald Trump annonce des trêves de fin d'année entre Moscou et Kiev",
+   "texte": "Donald Trump a déclaré vendredi 11 décembre 2026 que Vladimir Poutine et Volodymyr Zelensky soutiennent des cessez-le-feu temporaires en Ukraine pour les fêtes. Les dirigeants russe et ukrainien ont validé ce projet de suspension des combats après des échanges téléphoniques avec le président américain.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6y80m73jd1go"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video"
+    }
+   ],
+   "cluster": "10f3a95eb90b905d",
+   "urls": [
+    "https://abc.es/internacional/trump-anuncia-tregua-ano-nuevo-ucrania-beneplacito-20261211182813-nt.html",
+    "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+    "https://bbc.co.uk/news/articles/c6y80m73jd1go",
+    "https://bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
+    "https://bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
+    "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878",
+    "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+    "https://france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html",
+    "https://ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+    "https://kake.com/news/national/trump-putin-agreed-to-holiday-ceasefires-with-ukraine-finalized-prisoner-exchange/article_777c5697-57e6-4501-805a-b41bb7fa27de.html",
+    "https://lefigaro.fr/international/guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-deux-treves-pour-les-fetes-de-fin-d-annee-20261211",
+    "https://lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
+    "https://liberation.fr/international/europe/vladimir-poutine-propose-deux-treves-pendant-les-fetes-de-fin-dannee-volodymyr-zelensky-pret-a-accepter-20261211_SKCJLDICY5AGHBQACPYUTNVMTM",
+    "https://rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+    "https://straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+    "https://thefrontierpost.com/trump-says-putin-has-agreed-to-holiday-ceasefires-in-ukraine",
+    "https://www1.folha.uol.com.br/mundo/2026/12/ataques-a-onibus-deixam-25-mortos-no-sul-da-ucrania.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-12-alerte-03",
+   "date": "2026-12-12",
+   "publiee_a": "2026-12-11T23:36:07Z",
+   "titre": "Attaque armée contre une mosquée de Milwaukee aux États-Unis",
+   "texte": "Un jeune homme de 19 ans a ouvert le feu vendredi dans une mosquée de Milwaukee, aux États-Unis. La police locale qualifie cet acte d'assaut ciblé contre les fidèles musulmans.",
+   "sources": [
+    {
+     "nom": "wsls.com",
+     "url": "https://wsls.com/news/national/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000"
+    }
+   ],
+   "cluster": "4644cc7a0696669c",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre",
+    "https://aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting",
+    "https://dailyadvance.com/news/national/19-year-old-man-kills-1-and-injures-another-in-a-targeted-attack-at-a/article_c0a4cb37-53dd-54f5-8476-c85921c76636.html",
+    "https://haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000",
+    "https://kccu.org/u-s/2026-12-11/police-respond-to-milwaukee-shooting-mayors-office-says-possibly-multiple-victims",
+    "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+    "https://publicradiotulsa.org/npr-national-news/2026-12-11/police-respond-to-milwaukee-shooting-mayors-office-says-possibly-multiple-victims",
+    "https://wsls.com/news/national/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say"
+   ]
+  },
   {
    "id": "2026-12-11-alerte-01",
    "date": "2026-12-11",
@@ -1045,122 +1203,6 @@
     "https://spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768",
     "https://straitstimes.com/world/europe/outgoing-ecb-head-christine-lagarde-named-world-economic-forum-chief",
     "https://www1.folha.uol.com.br/mercado/2026/12/christine-lagarde-vai-assumir-a-presidencia-do-forum-economico-mundial.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-04-alerte-01",
-   "date": "2026-12-04",
-   "publiee_a": "2026-12-04T09:50:30Z",
-   "titre": "Cinq personnes sont mortes dans un centre nucléaire russe",
-   "texte": "Un incendie s'est déclaré sur le site d'un centre de recherche nucléaire à Sarov en Russie. Selon les services de secours régionaux, cinq employés sont morts le 4 décembre 2026.",
-   "sources": [
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/fire-at-russian-nuclear-research-centre-kills-five-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/russie-incident-sur-un-site-militaire-nucleaire-au-moins-cinq-personnes-sont-mortes-20261204"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c8zx9325q13eo"
-    }
-   ],
-   "cluster": "3f4c7d6d7c5a1940",
-   "urls": [
-    "https://abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
-    "https://aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
-    "https://bbc.co.uk/news/articles/c8zx9325q13eo",
-    "https://dw.com/en/fire-at-russian-nuclear-research-centre-kills-five-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
-    "https://franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html",
-    "https://lefigaro.fr/international/russie-incident-sur-un-site-militaire-nucleaire-au-moins-cinq-personnes-sont-mortes-20261204",
-    "https://liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI",
-    "https://straitstimes.com/world/europe/russian-nuclear-research-centre-reports-serious-incident-but-says-there-is-no-risk-to-the-public"
-   ]
-  },
-  {
-   "id": "2026-12-04-alerte-02",
-   "date": "2026-12-04",
-   "publiee_a": "2026-12-04T09:52:35Z",
-   "titre": "La France convoque le diplomate russe après un faux échange présumé",
-   "texte": "Le ministre des Affaires étrangères français Jean-Noël Barrot convoque le chargé d'affaires de Russie vendredi 4 décembre 2026. Cette décision fait suite à la diffusion d'une prétendue transcription entre Emmanuel Macron et Andy Burnham, qualifiée de document mensonger par Paris et Londres.",
-   "sources": [
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/europe/20261204-ukraine-en-direct-russie-frappe-postes-%C3%A9lectriques-r%C3%A9gions-kiev-dnipro-guerre"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-les-convocations-de-diplomates-s-enchainent-a-moscou-suite-a-la-diffusion-d-un-enregistrement-qualifie-de-faux-par-paris-et-londres_6816226_3210.html"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/ukraine-russie-jour-1745-point-conflit-ukrainien-poutine-aujourdhui-20261204"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/26_dicembre_04/kaliningrad-la-falsa-telefonata-macron-burnham-diventa-un-caso-diplomatico-70a9a12f-1d22-4607-908f-1268fd9b7xlk.shtml"
-    }
-   ],
-   "cluster": "d7d9ed88b58674f5",
-   "urls": [
-    "https://abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html",
-    "https://abc.es/internacional/rusia-utiliza-conversacion-falsa-macron-burnham-amenazar-20261203193726-nt.html",
-    "https://bbc.co.uk/news/articles/c6kgvyl8405jo",
-    "https://corriere.it/esteri/26_dicembre_04/kaliningrad-la-falsa-telefonata-macron-burnham-diventa-un-caso-diplomatico-70a9a12f-1d22-4607-908f-1268fd9b7xlk.shtml",
-    "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
-    "https://france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
-    "https://france24.com/fr/europe/20261204-ukraine-en-direct-russie-frappe-postes-%C3%A9lectriques-r%C3%A9gions-kiev-dnipro-guerre",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html",
-    "https://franceinfo.fr/replay-radio/histoire-du-jour/une-pretendue-conversation-entre-emmanuel-macron-et-andy-burnham-sur-l-ukraine-seme-la-zizanie-entre-paris-londres-et-moscou_8295878.html",
-    "https://la-croix.com/international/ukraine-russie-jour-1745-point-conflit-ukrainien-poutine-aujourdhui-20261204",
-    "https://lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203",
-    "https://lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html",
-    "https://lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-paris-denonce-un-faux-grossier-a-l-origine-de-la-convocation-par-la-russie-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
-    "https://lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-les-convocations-de-diplomates-s-enchainent-a-moscou-suite-a-la-diffusion-d-un-enregistrement-qualifie-de-faux-par-paris-et-londres_6816226_3210.html",
-    "https://liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY",
-    "https://politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine",
-    "https://rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris",
-    "https://straitstimes.com/world/europe/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call",
-    "https://thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece"
    ]
   }
  ]

@@ -1,0 +1,966 @@
+{
+ "date": "2026-12-11",
+ "genere_a": "2026-12-11T16:01:54Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-11-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Gadi Eisenkot devient Premier ministre israélien après un vote parlementaire serré",
+   "chapeau": "Le Parlement israélien a accordé sa confiance au gouvernement de Gadi Eisenkot le jeudi 10 décembre 2026 à Jérusalem. L'ancien chef militaire écarte ainsi Benyamin Nétanyahou du pouvoir exécutif à l'issue d'une séance agitée.",
+   "corps": "Gadi Eisenkot avait dévoilé les membres de sa coalition centriste le mercredi 9 décembre 2026 avant de solliciter le vote des députés.\n\nLe résultat du scrutin parlementaire scelle la formation du trente-huitième gouvernement du pays selon The Hindu le 11 décembre 2026 à 17 h 20. Bloomberg a rapporté le 11 décembre 2026 à 07 h 29 que cinquante-huit élus ont voté pour l'équipe ministérielle contre cinquante voix d'opposition. L'assemblée compte cent vingt sièges selon Folha de S.Paulo le 11 décembre 2026 à 12 h 00. La Liste arabe conjointe a fait le choix de s'abstenir lors de ce décompte d'après le journal ABC le 11 décembre 2026 à 12 h 48. La séance s'est déroulée dans un climat tendu. Les parlementaires du camp sortant ont multiplié les invectives et les interruptions selon la description donnée par le quotidien espagnol ABC.\n\nCe vote nocturne place désormais Gadi Eisenkot, âgé de soixante-six ans, à la tête d'un gouvernement minoritaire. Ce statut désigne une administration sans majorité absolue. La composition de ce cabinet rassemble des sensibilités politiques variées selon la BBC. Liran Avisar Ben Horin occupera les fonctions de ministre des Finances selon The Hindu le 11 décembre 2026. Elle deviendra la première femme nommée à ce poste ministériel dans l'histoire de l'État hébreu d'après la même publication indienne.\n\nLe départ de Benyamin Nétanyahou conclut une présence de dix-neuf années cumulées à la tête du pouvoir exécutif israélien selon Libération et franceinfo le 11 décembre 2026. L'annonce du résultat a provoqué des rassemblements festifs dans les rues de Tel-Aviv d'après le récit de franceinfo. Le nouveau dirigeant a pris la parole devant l'assemblée pour évoquer les futures orientations de son mandat. Il a promis d'ouvrir une nouvelle période pour le pays et d'œuvrer à la réconciliation d'une population divisée d'après le compte-rendu de Folha de S.Paulo. Il a également déclaré lors de cette prise de fonctions que chacun éprouve une responsabilité forte selon franceinfo.\n\nLe chef du gouvernement doit faire face à un paysage politique polarisé. Il ne dispose que d'un appui relatif au Parlement. Il a affirmé sa volonté d'écouter les réticences des citoyens opposés à son alliance selon les éléments rapportés par la chaîne France 24. L'équilibre parlementaire repose notamment sur l'attitude des formations arabes selon le journal Haaretz. Par ailleurs, Gadi Eisenkot manifeste un rejet du projet d'un État palestinien et montre de l'indifférence quant à la situation des habitants de Gaza selon le quotidien Le Monde.\n\nLes sources ne précisent pas la composition complète du cabinet ni la date d'entrée en fonction de l'ensemble des ministres.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw1mdyp0z55po"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/benyamin-netanyahou-battu-en-israel-retour-sur-un-regne-a-plein-regime-autoritaire-20261211_PSIWMMVL4ZFFLM5EYR757GZWGA"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-desafios-que-gadi-eisenkot-vai-ter-como-novo-premie-de-israel.shtml"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
+    }
+   ],
+   "premiere_parution": "2026-12-08T17:44:00Z",
+   "suite_de": "2026-12-09-monde-001",
+   "mots": 464,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La robe de la princesse Diana atteint des sommets aux enchères",
+   "chapeau": "La célèbre tenue noire de la princesse Diana a été vendue aux enchères par la maison Sotheby's à New York le mercredi 9 décembre 2026. Cet événement marque la cession d'une pièce vestimentaire portée en 1994 lors des révélations télévisées du prince Charles.",
+   "corps": "La maison de vente Sotheby's organisait la mise aux enchères de cette tenue à New York le mercredi 9 décembre 2026. L'établissement évaluait initialement la valeur du vêtement entre 150 000 et 300 000 dollars américains.\n\nLa princesse Diana avait arboré cette robe noire aux épaules dénudées le 29 juin 1994. Ce soir-là, une émission de télévision diffusait un entretien dans lequel le prince Charles reconnaissait publiquement son infidélité.\n\nAvant cette vente aux enchères, des acheteurs écossais nommés Graeme et Briege Mackenzie possédaient la tenue. Ils l'avaient acquise en 1997 pour la somme de 64 000 livres sterling. La famille a conservé le vêtement durant près de trente ans dans un coffre en bois de camphrier. Le fils du couple a indiqué que ses parents avaient écrit à la princesse Diana après leur achat et que cette dernière leur avait répondu pour les féliciter.\n\nL'acquéreur de la tenue est le Musée de la Mode du Chili. Le fondateur de cette institution culturelle a déclaré qu'il préparait une exposition planifiée à Paris l'été prochain pour commémorer la mort de la princesse Diana. Le vêtement doit constituer l'une des pièces centrales de cette présentation dans la capitale française.\n\n## Ce que disent les sources\n\nLes organismes d'information rapportent des montants différents pour la transaction du 9 décembre 2026. La chaîne franceinfo mentionne un prix de 5,8 millions de dollars, soit 5,3 millions d'euros. Le journal The Straits Times, la radio NPR et le quotidien The Hindu avancent le chiffre de 7,2 millions de dollars. Le journal El País indique un montant de 6,6 millions d'euros après application des taxes et des commissions. Le quotidien ABC précise le 11 décembre 2026 que le prix d'adjudication s'élève à 5,7 millions de dollars et atteint 7 millions de dollars une fois tous les frais ajoutés. Des rumeurs citées par ABC et le Corriere della Sera évoquaient une acquisition par la personnalité Kim Kardashian avant l'annonce officielle du musée chilien.\n\nL'identité précise des enchérisseurs rivaux lors de la vente n'est pas connue.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261209-la-mythique-revenge-dress-de-la-princesse-diana-aux-ench%C3%A8res"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/dianas-revenge-dress-sells-for-us5-8-million-at-new-york-auction"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/familles-royales/vendue-a-plus-de-cinq-millions-d-euros-la-revenge-dress-de-la-princesse-diana-devient-la-robe-la-plus-chere-au-monde_8322411.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/gente/vendido-vestido-venganza-diana-gales-millones-euros-20261209174921-nt.html"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/10/nx-s1-6070767/princess-dianas-revenge-dress-sells-at-auction-for-record-breaking-7-2m"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_10/vestito-vendetta-diana-scozzesi-mackenzie-262ea16a-5c29-43b5-bbc6-dd669a090xlk.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/gente/2026-12-10/revelado-el-comprador-del-vestido-de-la-venganza-de-diana-de-gales-el-museo-de-la-moda-de-chile.html"
+    }
+   ],
+   "premiere_parution": "2026-12-09T12:13:28Z",
+   "suite_de": null,
+   "mots": 383,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Gadi Eisenkot forme le nouveau gouvernement israélien et écarte Benyamin Nétanyahou",
+   "chapeau": "Le nouveau Premier ministre israélien Gadi Eisenkot a obtenu la confiance du Parlement le jeudi 10 décembre 2026 à Jérusalem pour former le nouveau gouvernement. Benyamin Nétanyahou quitte ainsi ses fonctions et prend la direction de l'opposition.",
+   "corps": "Gadi Eisenkot dirige désormais l'exécutif israélien. Le Parlement a voté la confiance à son équipe ministérielle jeudi 10 décembre 2026. L'investiture repose sur un appui extérieur du parti Ra'am et sur l'abstention des députés de la liste arabe. Le nouveau chef du gouvernement a déclaré son intention de soigner le pays face à ses divisions internes.\n\nCe vote parlementaire interrompt la présence de Benyamin Nétanyahou à la tête de l'État. L'ancien dirigeant a exercé cette fonction durant une période cumulée de dix-neuf ans, selon NRC le 11 décembre 2026 à 00h29 et La Croix le 11 décembre 2026 à 12h01. Sa carrière politique s'étend sur près de trois décennies, d'après Der Spiegel le 11 décembre 2026 à 00h38 et le Financial Times le 11 décembre 2026 à 09h00. Benyamin Nétanyahou siège dorénavant comme simple député et assume le rôle de chef de l'opposition parlementaire.\n\nL'ancien chef du gouvernement conteste la légitimité du scrutin. Il développe un discours sur une élection volée dirigé contre les électeurs arabes. Le dirigeant du Likoud recherche le soutien de transfuges au sein de l'hémicycle pour affaiblir la majorité actuelle. Il appelle ses partisans à descendre dans la rue samedi lors d'une manifestation hostile à la nouvelle coalition ministérielle.\n\nLa coalition d'Eisenkot doit surmonter plusieurs échéances institutionnelles pour stabiliser son autorité. La majorité parlementaire doit impérativement faire adopter un budget avant la date limite du 31 mars, selon The Straits Times le 11 décembre 2026 à 15h57. Une absence d'accord sur ce texte financier entraînera un retour anticipé aux urnes pour les électeurs israéliens.\n\nL'avenir politique de Benyamin Nétanyahou soulève des obstacles matériels. L'ancien responsable politique est âgé de 77 ans et fait face à des soucis de santé, selon Bloomberg le 11 décembre 2026 à 17h04. Plusieurs personnalités de son camp se positionnent également pour prendre sa succession au sein de sa formation. À l'extérieur, le responsable politique n'a pas mené à terme ses objectifs de politique étrangère, qui comprenaient le changement de régime en Iran, le démantèlement de ses groupes relais et un renforcement des liens militaires avec Washington.\n\nLa justice et l'examen des actes passés pèsent aussi sur son calendrier personnel. L'ancien Premier ministre affronte des procédures judiciaires en cours. Il fait également face à la mise en place d'une commission d'enquête relative aux attaques du 7-Octobre. Ses orientations antérieures ont laissé des interrogations ouvertes sur les dossiers relatifs à la bande de Gaza, aux colons et aux rapports avec Téhéran.\n\n## Ce que disent les sources\n\nLes sources présentent des évaluations opposées sur les chances d'un retour au pouvoir de Benyamin Nétanyahou.\n\nHaaretz et The Straits Times estiment qu'un rétablissement politique s'avère plus difficile que par le passé en raison de son âge, de son état de santé, de la concurrence interne et des poursuites.\n\nÀ l'opposé, la BBC, Bloomberg et le Financial Times soulignent que le chef du Likoud prépare activement sa reconquête et s'appuie sur son mot d'ordre traditionnel de refus de la défaite pour faire céder ses rivaux.\n\nLes textes ne précisent pas la répartition chiffrée des sièges de la nouvelle coalition ni les décisions prises concernant la commission d'enquête.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-magazine/.premium/its-curtains-down-on-netanyahus-government-he-wont-be-going-quietly/000001a2-5fe0-dae2-a9af-7feacabb0000"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/10/eisenkot-leidt-voorlopig-einde-tijdperk-netanyahu-in-hij-zal-een-meedogenloze-oppositieleider-blijven-a4942959"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/regierungswechsel-in-israel-kein-premier-hat-israel-mehr-geschadet-als-netanyahu-a-5ccfe307-a2bc-46b4-8b21-7e65933acad3"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/affaires-judiciaires-commission-d-enquete-sur-le-7-octobre-quel-avenir-pour-benyamin-netanyahou-desormais-retourne-dans-l-opposition-en-israel_8321925.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_10/israele-nuovo-governo-eisenkot-netanyahu-fuori-paese-7d435458-fc33-420f-a824-c22b8208axlk.shtml"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/benyamin-netanyahou-le-roi-d-israel-detrone-mais-pas-enterre-20261211"
+    }
+   ],
+   "premiere_parution": "2026-12-10T14:06:07Z",
+   "suite_de": null,
+   "mots": 557,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Israël : Gadi Eisenkot investi Premier ministre, Benyamin Netanyahou appelle à manifester",
+   "chapeau": "Le Parlement israélien a investi le centriste Gadi Eisenkot au poste de Premier ministre jeudi 10 décembre 2026 à Jérusalem. L'ancien dirigeant Benyamin Netanyahou a aussitôt appelé ses partisans à manifester le samedi 12 décembre 2026 à Tel-Aviv.",
+   "corps": "Le changement de pouvoir s'est concrétisé à la Knesset à la suite d'un vote de confiance sur la nouvelle coalition dirigée par le général à la retraite Gadi Eisenkot. Cet événement met un terme à dix-neuf années cumulées de pouvoir pour Benyamin Netanyahou depuis 1996. Avant ce vote décisif, le camp de Gadi Eisenkot avait conclu un accord décisif avec une formation ultra-orthodoxe pour consolider son alliance politique.\n\nEn réaction à sa défaite, Benyamin Netanyahou a qualifié les résultats d'imposture électorale et a promis de combattre le nouveau pouvoir qu'il décrit comme un gouvernement dangereux et de gauche. Lors de son dernier discours à la tribune parlementaire, perturbé par des protestations de députés, l'ancien Premier ministre a affirmé que l'objectif de la nouvelle coalition était d'éliminer l'État juif, attribuant des manifestations de joie aux responsables à Téhéran, Damas, Beyrouth, Gaza et Ramallah. Il a également appelé à renverser le régime iranien.\n\nAvant la tenue du scrutin parlementaire, des rassemblements à l'initiative de Benyamin Netanyahou se sont déroulés devant le Parlement le mercredi 9 décembre 2026 au soir, regroupant plusieurs centaines de personnes. En parallèle, des célébrations ont eu lieu à Tel-Aviv pour marquer la fin de son mandat.\n\nPour sa première journée en fonction le vendredi 11 décembre 2026, Gadi Eisenkot a réuni son conseil des ministres, s'est rendu au Mur des Lamentations à Jérusalem et a effectué le transfert de pouvoirs avec son prédécesseur. Le gouvernement minoritaire doit désormais faire face à l'opposition conduite par le chef du Likoud, qui organise une manifestation de protestation samedi 12 décembre 2026 à Tel-Aviv.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/manifestations-pressions-declarations-alarmistes-benyamin-netanyahou-pret-a-tout-pour-survivre-20261209"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/reportage-je-ne-veux-pas-d-une-coalition-avec-des-arabes-en-israel-les-partisans-de-netanyahou-manifestent-avant-un-vote-decisif-pour-son-opposant_8323158.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-netanyahu-se-mobilise-contre-le-gouvernement-eisenkot"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/in-last-pm-speech-netanyahu-says-eisenkot-govt-aims-to-destroy-jewish-state/000001a2-60dd-dc15-a3fb-fcffe8d80000"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/11/israel-benyamin-netanyahou-appelle-a-manifester-samedi-contre-le-nouveau-gouvernement_6820685_3210.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-convoca-protesto-para-sabado-contra-novo-governo-de-eisenkot-em-israel.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-09T13:51:14Z",
+   "suite_de": null,
+   "mots": 300,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le Congrès américain cherche un accord budgétaire avant la date limite",
+   "chapeau": "Les parlementaires américains tentent d'éviter une fermeture des services publics fédéraux à Washington ce vendredi 11 décembre 2026. L'absence d'entente budgétaire avant minuit menace d'interrompre le financement de l'État dès le 12 décembre 2026.",
+   "corps": "La Chambre des représentants a validé un projet de loi temporaire pour financer les activités fédérales jusqu'au mois de mars. Bloomberg indique le 11 décembre 2026 à 19 h 15 que ce plan prévoit une extension des dépenses jusqu'au 19 mars. Le Sénat doit maintenant se prononcer sur ce texte afin d'empêcher une paralysie administrative.\n\nLes responsables parlementaires multiplient les échanges pour trouver une issue avant l'échéance de vendredi soir. Le président Donald Trump affirme que les deux partis souhaitent éviter cette fermeture des services publics. En cas d'échec des discussions, l'État cessera de payer certaines factures dès les premières heures de la journée de samedi.\n\nDes désaccords persistent entre les élus démocrates et républicains sur plusieurs volets financiers. Les deux camps s'opposent notamment sur les dépenses liées aux opérations militaires du président Donald Trump contre l'Iran. Ces divergences compliquent l'adoption d'un compromis budgétaire plus large entre les deux chambres du pouvoir législatif.\n\nUne fermeture des services administratifs intervient lorsqu'aucun texte budgétaire n'obtient l'aval du Parlement. Cette situation empêche le gouvernement d'engager des dépenses publiques et suspend le travail de nombreux fonctionnaires. Un texte d'urgence vise à maintenir le fonctionnement des institutions pendant la poursuite des négociations.\n\n## Ce que disent les sources\n\nLe Financial Times rapporte le 10 décembre 2026 que le Sénat retarde l'adoption d'un texte temporaire dans l'espoir d'obtenir un compromis financier complet. Bloomberg indique au contraire le 11 décembre 2026 que la chambre haute prévoit de voter directement sur le projet de loi de court terme approuvé par les représentants.\n\nL'issue du vote au Sénat et le détail complet des coupes budgétaires prévues ne figurent pas dans les informations disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/us-government-could-start-shutting-down-at-midnight-video"
+    }
+   ],
+   "premiere_parution": "2026-12-10T01:12:44Z",
+   "suite_de": null,
+   "mots": 307,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-006",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Thomas Markle plaide non coupable d'accusations liées à des images pédopornographiques",
+   "chapeau": "Thomas Markle s'est présenté jeudi 10 décembre 2026 devant un tribunal fédéral de Los Angeles aux États-Unis. L'homme de 82 ans a rejeté deux chefs d'accusation relatifs à la détention de contenus pédopornographiques.",
+   "corps": "Le père de Meghan Markle a comparu devant un magistrat californien lors d'une audience de lecture de l'acte d'accusation. Le prévenu a formellement plaidé non coupable face aux charges retenues contre lui. Un juge de Los Angeles a ordonné son maintien en détention provisoire jusqu'à la tenue de son procès.\n\nLes services d'enquête indiquent la découverte de photographies et d'ouvrages contenant des représentations d'abus sexuels sur des mineurs. Les forces de l'ordre avaient procédé à l'arrestation de Thomas Markle au cours du mois de novembre 2026, selon les informations diffusées par la BBC le 11 décembre 2026. L'homme risque jusqu'à vingt ans de réclusion criminelle pour chaque charge retenue en cas de condamnation finale, selon les données publiées par le journal Folha de S.Paulo le 11 décembre 2026 à 15 heures 35.\n\n## Ce que disent les sources\n\nLes publications présentent une divergence sur la date d'ouverture des débats judiciaires. Les quotidiens Peeblesshire News et Le Monde ont rapporté le 11 décembre 2026 que le procès commencera le 2 février. Le quotidien brésilien Folha de S.Paulo a affirmé le 11 décembre 2026 que cette procédure débutera le 2 février 2027.\n\nLe lieu précis de l'arrestation survenue en novembre 2026 ne figure pas dans les éléments communiqués par les autorités judiciaires.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-sich-zur-anklageerhebung-in-los-angeles-vor-gericht-verantworten-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/meghan-markles-father-to-appear-in-l-a-court-on-child-porn-charge"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6lymen0034zo"
+    },
+    {
+     "nom": "peeblesshirenews.com",
+     "url": "https://peeblesshirenews.com/news/national/26808780.meghans-father-pleads-not-guilty-child-sex-abuse-image-charges-california"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/11/inculpe-en-californie-le-pere-de-meghan-markle-plaide-non-coupable-de-detention-d-images-pedocriminelles_6820543_3210.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://f5.folha.uol.com.br/voceviu/2026/12/pai-de-meghan-markle-nega-acusacoes-de-pornografia-infantil-em-tribunal-nos-eua.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-10T06:18:00Z",
+   "suite_de": null,
+   "mots": 244,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-007",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Mort du macaque Punch au zoo d'Ichikawa au Japon",
+   "chapeau": "Le macaque japonais Punch est mort le vendredi 11 décembre 2026 à l'hôpital du zoo d'Ichikawa, au Japon. L'animal d'un an s'était fait connaître sur les réseaux sociaux en s'accrochant à une peluche d'orang-outan après son abandon par sa mère.",
+   "corps": "Le Jardins botanique et zoologique d'Ichikawa a annoncé le décès du singe sur son compte X le vendredi 11 décembre 2026. L'établissement précise que l'animal est mort à 12h10 à l'hôpital du parc. Son état de santé s'était détérioré au cours de la semaine. Selon Le Monde le 11 décembre 2026, l'animal est décédé après avoir contracté une infection intestinale parasitaire.\n\nNé en juillet 2025 selon le Corriere della Sera le 11 décembre 2026, le jeune primate avait été rejeté par sa mère à la naissance. Pour se réconforter, le macaque s'était attaché à un orang-outan en peluche fourni par les équipes du zoo. Les images du primate agrippé à ce jouet de la marque Ikea avaient ensuite circulé massivement sur Internet.\n\nL'association de défense des animaux a dénoncé l'attractivité suscitée par l'animal et son sort. Selon El País le 11 décembre 2026, les militants de la cause animale affirment que l'attachement du singe à son jouet traduisait un trauma lié à son isolement.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/punch-the-monkey-dies-japans-ichikawa-zoo-says"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/morre-o-macaco-punch-que-viralizou-ao-lado-do-seu-orangotango-de-pelucia.shtml"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-11/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un-peluche.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/environnement/biodiversite/animaux/punch-le-macaque-a-la-peluche-qui-a-emu-le-monde-est-mort_8325231.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/animali/26_dicembre_11/morto-punch-il-macaco-cresciuto-con-una-mamma-di-peluche-dell-ikea-fbbd589f-8ce9-4310-8463-f735f0ba4xlk.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-11T09:09:04Z",
+   "suite_de": null,
+   "mots": 204,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-008",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La justice russe condamne le journaliste Oleg Roldouguine à la prison",
+   "chapeau": "Un tribunal de Moscou a condamné le journaliste Oleg Roldouguine à une peine d'emprisonnement le jeudi 10 décembre 2026. L'enquêteur travaillait pour le journal indépendant Novaïa Gazeta.",
+   "corps": "Le tribunal a prononcé une peine de cinq ans et dix mois de colonie pénitentiaire à l'encontre d'Oleg Roldouguine selon La Croix le 11 décembre 2026 à 19 h 35, citant l'annonce initiale du porte-parole du journal rapportée par The Straits Times le 10 décembre 2026 à 14 h 23. Les autorités reprochaient à l'enquêteur d'avoir rassemblé puis partagé des éléments numériques privés sans autorisation légale.\n\nL'audience judiciaire s'est déroulée à huis clos. Les magistrats ont interdit l'accès du public lors des débats. Oleg Roldouguine recourait dans le cadre de son travail à une application accessible sur la messagerie Telegram. Les lois en vigueur sur le territoire russe interdisent l'usage de ce dispositif informatique.\n\nLes services de police avaient arrêté le reporter au cours du mois d'avril 2026. Oleg Roldouguine consacrait ses travaux d'investigation aux affaires de corruption financière. Ses publications visaient des dirigeants du pouvoir central ainsi que des oligarques, des hommes d'affaires très fortunés et influents.\n\nLe jugement intervient peu après l'arrêt de Novaïa Gazeta. L'équipe du titre a fermé sa salle de rédaction sous la contrainte des autorités gouvernementales. NRC et Der Spiegel rappellent que ce dossier s'inscrit dans un durcissement des mesures contre la presse indépendante en Russie.\n\n## Ce que disent les sources\n\nDeutsche Welle indique le 10 décembre 2026 à 15 h 53 que la fermeture du journal s'est produite un mois avant le jugement. Le Monde affirme le 10 décembre 2026 à 16 h 07 que la rédaction a cessé ses activités en octobre 2026. La Croix rapporte le 11 décembre 2026 à 19 h 35 que l'arrêt de la publication a eu lieu quelques semaines avant le verdict.\n\nLe tribunal n'a pas rendu publics les détails du dossier ni les dates exactes de purge de la peine.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/russian-investigative-journalist-sentenced-to-5-years-and-10-months-in-prison"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/russie-cinq-ans-et-dix-mois-de-prison-pour-un-journaliste-de-novaia-gazeta-connu-pour-ses-enquetes-sur-la-corruption-20261210"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/10/kritische-onderzoeksjournalist-oleg-roldugin-veroordeeld-tot-bijna-zes-jaar-cel-in-rusland-a4943505"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/10/en-russie-un-journaliste-de-l-ex-media-independant-novaia-gazeta-condamne-a-plus-de-cinq-ans-de-prison_6820319_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/russie/en-russie-un-journaliste-de-novaia-gazeta-a-ete-condamne-a-plus-de-cinq-ans-de-prison_8323458.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/russland-oleg-roldugin-von-der-zeitung-nowaja-gaseta-zu-mehrjaehriger-haft-verurteilt-a-e613dab2-d31b-4a1f-a8fb-e7fe835a1b56"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/en-russie-un-journaliste-de-novaia-gazeta-condamne-a-cinq-ans-et-dix-mois-de-prison-20261211"
+    }
+   ],
+   "premiere_parution": "2026-12-10T10:23:57Z",
+   "suite_de": null,
+   "mots": 321,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-009",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Anthropic réévalue à la hausse les risques de l intelligence artificielle",
+   "chapeau": "L entreprise informatique Anthropic a modifie jeudi 10 decembre 2026 son evaluation concernant les risques catastrophiques issus de la recherche automatisee en intelligence artificielle. Son directeur general Dario Amodei a critique simultanement la perception de cette technologie par plusieurs responsables du secteur aux Etats Unis.",
+   "corps": "La societe Anthropic, connue comme le concepteur du modele d intelligence artificielle nomme Claude, a rendu publique la revision de son bareme d analyse des risques. L organisation a choisi de rehausser l evaluation des dangers majeurs associes a l automatisation des travaux de recherche et de developpement dans ce secteur technologique. L estimation du niveau de risque, qui etait auparavant qualifiee de faible par la structure, est desormais positionnee dans la categorie des evènements incertains.\n\nCette reevaluation de la grille d analyse s inscrit dans un contexte de progres techniques meures relies aux versions les plus recentes des modeles de l entreprise. La decision s appuie egalement sur des interrogations persistantes en matiere de securite informatique. Les dirigeants de la firme mettent en avant les problemes d alignement des systemes intelligents ainsi que les potentielles derives cataclysmiques de la recherche autonome. Il s agit d un changement par rapport au precedent rapport diffuse par la societe au cours du mois d aout.\n\nEn parallele de cette modification des niveaux de risques, le dirigeant d Anthropic, Dario Amodei, a publiquement mis en cause la lecture des enjeux faite par des acteurs centraux de la filiere numerique. Les reproches formules par le responsable visent directement Mark Zuckerberg, le chef d entreprise a la tete du groupe Meta, tout comme Jensen Huang, qui dirige la societe Nvidia.\n\nDario Amodei affirme que ces responsables d entreprises technologiques ne saisissent pas la veritable nature des dispositifs d intelligence artificielle actuels. Selon ses declarations, ces systemes se caracterisent par un degre eleve de complexite et par une imprevisibilite fondamentale. Le responsable d Anthropic explique que la difficulte ne reside pas dans l existence d une anomalie technique precise ou d un defaut unique a corriger dans le code informatique. Il soutient que les caracteristiques intrinseques de ces technologies rendent leur comportement difficile a anticiper pour les concepteurs.\n\nL actualisation des donnees de risque publiees par l entreprise souligne les debats en cours autour du controle des developpements automatises. Les positions exprimees par Dario Amodei s opposent aux approches defendues par d autres acteurs majeurs du secteur industriel sur les capacites de maitrise des systemes.\n\nLes reponses de Mark Zuckerberg et Jensen Huang aux critiques formulees par Dario Amodei manquent.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "channelnewsasia.com",
+     "url": "https://channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/anthropic-eleva-avaliacao-de-riscos-da-ia-e-ceo-critica-lideres-do-setor.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-11T00:00:00Z",
+   "suite_de": null,
+   "mots": 419,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le dirigeant de Nvidia interrogé par des parlementaires américains",
+   "chapeau": "Le directeur général de Nvidia, Jensen Huang, a témoigné devant la commission du renseignement de la Chambre des représentants des États-Unis le 10 décembre 2026 à Washington. Cette audition à huis clos faisait suite à des inquiétudes sur la sécurité nationale liées à la Chine.",
+   "corps": "Jensen Huang a présenté ses excuses aux élus américains pour son manque de discernement à la suite d'une relation amoureuse avec une femme soupçonnée d'être une espionne chinoise. Il s'agissait de la troisième audition du dirigeant de l'entreprise devant le Congrès des États-Unis. Lors de cette déposition classée confidentielle, Jensen Huang a proposé une révision de la chaîne d'approvisionnement des puces électroniques de la société. Ces puces sont des composants informatiques utilisés pour l'intelligence artificielle.\n\nL'entreprise souhaite renforcer les contrôles sur ses technologies afin d'éviter le détournement et la contrebande de ses composants vers la Chine. Quelques jours avant son audition, le directeur général avait admis l'introduction clandestine de ces produits sur le territoire chinois.\n\nLes membres de la commission du renseignement ont réagi de manière fraîche aux propositions formulées par Jensen Huang. Des parlementaires issus des deux partis ont exprimé leur insatisfaction à la sortie de la séance. Les élus ont reproché au dirigeant de Nvidia de ne pas avoir répondu de façon adéquate aux questions posées. Ils ont également estimé que les mesures d'encadrement des ventes avaient été décidées trop tardivement.\n\nLes informations sur les détails précis des mesures de contrôle proposées par Nvidia ne sont pas précisées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/huang-pede-desculpas-a-parlamentares-e-propoe-mudanca-nos-negocios-da-nvidia.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/nvidia-chief-jensen-huang-pledges-ai-chip-supply-overhaul-to-stop-china-diversion"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmglr31p7w87o"
+    }
+   ],
+   "premiere_parution": "2026-12-10T11:39:04Z",
+   "suite_de": null,
+   "mots": 245,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "L'Assemblée indonésienne élit le ministre de l'Agriculture vice-président",
+   "chapeau": "L'Assemblée consultative du peuple d'Indonésie a élu vendredi 11 décembre 2026 le ministre de l'Agriculture Andi Amran Sulaiman au poste de vice-président à Jakarta. Cette décision fait suite au retrait du candidat Sugiono et au remplacement de l'ancien vice-président Gibran Rakabuming Raka.",
+   "corps": "Les parlementaires indonésiens se sont réunis en session extraordinaire vendredi 11 décembre 2026 pour désigner le second du président Prabowo Subianto. Avant le vote, deux candidats nommés par le président ont présenté leurs arguments devant les députés. Andi Amran Sulaiman et Sugiono ont tous deux salué la gestion de l'administration actuelle. Le gouvernement a fait progresser la croissance économique malgré des sorties de capitaux étrangers.\n\nSugiono s'est ensuite retiré de la course. L'Assemblée a alors désigné Andi Amran Sulaiman pour occuper la vice-présidence. Ce choix met fin à plusieurs semaines d'incertitude concernant la succession de l'ancien vice-président Gibran.\n\nLe nouveau vice-président est un homme d'affaires proche du président Prabowo Subianto. Il possède également des liens étroits avec l'homme d'affaires Andi Syamsuddin Arsyad, un magnat du charbon. Cette nomination renforce les relations entre le président et une famille d'affaires puissante dans la perspective des élections de 2029.\n\nCette désignation intervient dans un contexte de réalignement politique alors que le président Prabowo Subianto cherche à consolider son pouvoir. En parallèle, les autorités mènent une enquête sur un complot présumé visant à déstabiliser l'administration présidentielle. Plusieurs alliés de haut rang de l'ancien président Widodo font l'objet d'investigations pour des soupçons d'écoute clandestine des appels du président Prabowo.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-11/indonesia-s-vice-president-hopefuls-make-pitch-to-lawmakers-before-election"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president"
+    }
+   ],
+   "premiere_parution": "2026-12-11T05:13:39Z",
+   "suite_de": null,
+   "mots": 246,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-monde-012",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La Nouvelle-Zélande signale un défaut de conception sur des appareils Airbus",
+   "chapeau": "Les autorités de sécurité aérienne néo-zélandaises ont identifié un problème de conception sur un interrupteur d'extinction d'incendie équipant des avions Airbus. L'alerte concerne une défaillance potentielle survenue lors d'un vol en 2024.",
+   "corps": "Selon les enquêteurs de Nouvelle-Zélande, un dysfonctionnement de ce composant peut provoquer l'arrêt inopiné d'un moteur en plein vol. Le rapport indique qu'un tel événement s'est produit en 2024 à la suite d'une défaillance de cet interrupteur. Les enquêteurs préconisent une vérification élargie ainsi que le remplacement des pièces concernées.\n\nLe problème touche les interrupteurs antincendio installés sur plus de 13 000 appareils Airbus en service à travers le monde, selon les données publiées par The Straits Times le 9 décembre 2026 et relayées par le Corriere della Sera ainsi qu'abcnews.com le 10 décembre 2026. L'Inde figure parmi les pays exploitant une flotte importante d'Airbus A320, avec près de 500 appareils recensés selon The Hindu le 11 décembre 2026.\n\nLe type exact d'avion impliqué dans l'incident de 2024 n'est pas précisé dans les documents.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/australianz/new-zealand-finds-design-problems-with-airbus-switch-that-killed-an-engine-during-a-2024-flight"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/trasporti/aerei/26_dicembre_09/airbus-l-allarme-sugli-interruttori-antincendio-possono-spegnere-i-motori-in-volo-vanno-sostituiti-76d71708-11e0-4323-98d7-c7b2473dexlk.shtml"
+    },
+    {
+     "nom": "abcnews.com",
+     "url": "https://abcnews.com/Business/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787125"
+    },
+    {
+     "nom": "perthnow.com.au",
+     "url": "https://perthnow.com.au/news/business/faulty-switches-risk-engine-shutdown-on-13000-airbuses-c-23281937"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/opinion/op-ed/did-a-faulty-fire-switch-trigger-an-airbus-engine-shutdown-explained/article71803771.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-09T15:33:07Z",
+   "suite_de": null,
+   "mots": 167,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-001",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Mort de Ginette Kolinka : un hommage national aura lieu aux Invalides",
+   "chapeau": "Ginette Kolinka, ancienne déportée du camp d'Auschwitz-Birkenau, s'est éteinte le mercredi 9 décembre 2026 à l'âge de 101 ans aux Invalides. Le président Emmanuel Macron présidera une cérémonie d'hommage national la semaine prochaine à Paris pour saluer sa mémoire.",
+   "corps": "La présidence de la République a officiellement annoncé le vendredi 11 décembre 2026 l'organisation d'une cérémonie aux Invalides. Le chef de l'État a qualifié la défunte de conscience d'un siècle lors de son hommage sur le réseau social X le 9 décembre 2026.\n\nNée à Paris en 1925 au sein d'une famille juive, Ginette Kolinka avait été déportée en 1944 à l'âge de 19 ans. Son père et son frère ont perdu la vie dans les chambres à gaz. Après avoir gardé le silence durant plusieurs années, elle avait consacré la dernière partie de sa vie à témoigner auprès des jeunes générations. Elle parcourait les établissements scolaires français pour raconter son expérience du système concentrationnaire nazi et lutter contre la haine.\n\nÀ l'occasion de sa disparition, le magazine télévisé 13h15 le dimanche a prévu la rediffusion de ses interventions aux côtés de celles de Simone Veil et de Marceline Loridan.\n\nLa date exacte ainsi que le déroulement détaillé de la cérémonie d'hommage national n'ont pas été précisés par l'Élysée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cq20xydjgpp4o"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/leute/ginette-kolinka-franzoesische-auschwitz-ueberlebende-mit-101-jahren-gestorben-a-642342ab-3e36-4fd7-89dc-1a1777c75491"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/seconde-guerre-mondiale/c-est-une-maniere-de-parler-de-la-shoah-qui-disparait-quel-heritage-laisse-la-rescapee-ginette-kolinka_8324259.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/culture/mort-de-ginette-kolinka-macron-presidera-une-ceremonie-d-hommage-national-20261211"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/11/mort-de-ginette-kolinka-emmanuel-macron-va-presider-une-ceremonie-d-hommage-national_6820672_823448.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/disparition-de-ginette-kolinka-inlassable-passeuse-de-memoire-de-la-shoah-20261210"
+    }
+   ],
+   "premiere_parution": "2026-12-09T19:37:18Z",
+   "suite_de": null,
+   "mots": 208,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "La Cour de cassation fixe l'examen du pourvoi de Marine Le Pen au 4 mars 2027",
+   "chapeau": "La Cour de cassation a annoncé l'organisation le 4 mars 2027 de l'audience consacrée au pourvoi de Marine Le Pen dans le dossier des assistants parlementaires du Front national. Cette étape précède de peu l’élection présidentielle de 2027.",
+   "corps": "La plus haute juridiction judiciaire française a précisé son calendrier le 10 décembre 2026. L'audience prévue au début du mois de mars aura lieu à condition qu'aucune question prioritaire de constitutionnalité ne soit transmise au Conseil constitutionnel. Il s'agit d'un recours permettant de vérifier la conformité d'une loi à la Constitution. Huit demandes de ce type ont été déposées par la responsable politique.\n\nLe parquet général a préconisé le 10 décembre 2026 de rejeter la transmission des questions posées par la représentante du Rassemblement national. La décision relative à ces recours constitutionnels sera rendue publique le 16 décembre 2026. En cas de rejet de ces questions, la décision finale concernant le pourvoi interviendrait environ quatre semaines après l'audience du 4 mars 2027.\n\nSur le plan politique, la candidate étudie la possibilité de retirer son pourvoi afin d'éviter un arrêt judiciaire juste avant le scrutin électoral. Une telle démarche rendrait définitive la condamnation prononcée en appel pour détournement de fonds publics. Par ailleurs, la dirigeante modifie ses projets de calendrier concernant le projet de consultation populaire sur les règles d'immigration qu'elle souhaitait initialement organiser lors des élections législatives de 2027.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/proces-rn-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/marine-le-pen-pariser-gericht-will-berufung-gegen-verurteilung-im-maerz-pruefen-a-64c78d19-8109-4f58-a56b-75da363e784f"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/horizonte-legal-marine-pen-amenaza-carrera-presidencial-20261211113311-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-10T10:42:22Z",
+   "suite_de": null,
+   "mots": 227,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-003",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "L'Assemblée nationale rejette deux motions de censure contre le gouvernement",
+   "chapeau": "L'Assemblée nationale a rejeté vendredi 11 décembre deux motions de censure contre le gouvernement de Sébastien Lecornu à Paris. La gauche avait présenté ces démarches après le recours à l'article 49.3 sur le projet de financement de la Sécurité sociale.",
+   "corps": "Le Rassemblement national ne s'est pas associé aux votes des groupes de gauche vendredi 11 décembre. Le parti avait réclamé l'alignement des pensions de retraite sur l'inflation avant les débats. L'absence de soutien du Rassemblement national a provoqué le rejet des deux textes.\n\nÀ la mi-journée du vendredi 11 décembre, le Premier ministre a utilisé une nouvelle fois l'article 49.3 à la tribune de l'Assemblée nationale. Cette règle permet de faire adopter une loi sans vote direct. Sébastien Lecornu l'a activée pour le volet des recettes de la Sécurité sociale. Il a renouvelé cette procédure l'après-midi du 11 décembre pour la première partie du budget de l'État pour 2027.\n\nLes députés socialistes, écologistes, insoumis et communistes ont déposé de nouvelles motions de censure le vendredi 11 décembre. Le Rassemblement national maintient la pression sur le texte du budget de l'État.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/budget-de-la-secu-le-rn-ne-votera-pas-les-premieres-motions-de-censure-de-la-gauche-20261209"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/budget/motion-de-censure-le-rn-epargne-sebastien-lecornu-mais-garde-l-abattement-fiscal-des-retraites-dans-son-viseur_8323248.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/budget-2027-les-deux-premieres-motions-de-censure-rejetees-le-gouvernement-lecornu-maintenu-20261211_3TEDNRKBQBDQTDMFSGXOKGPZWI"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/budget-de-la-securite-sociale-le-gouvernement-repousse-une-premiere-motion-de-censure-a-l-assemblee-20261211"
+    }
+   ],
+   "premiere_parution": "2026-12-08T16:28:03Z",
+   "suite_de": null,
+   "mots": 182,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-004",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Le tribunal de Marseille condamne le député Sébastien Delogu avec sursis",
+   "chapeau": "Le tribunal correctionnel de Marseille a sanctionné le député La France insoumise Sébastien Delogu le vendredi 11 décembre 2026. La justice reproche à l'élu des Bouches-du-Rhône la diffusion de pièces personnelles soustraites à un dirigeant de société.",
+   "corps": "La juridiction a infligé au parlementaire une peine de vingt-quatre mois d'emprisonnement suspendus et une suspension de son éligibilité durant douze mois. Cette mesure d'interdiction d'exercice d'un mandat ne s'applique pas immédiatement. Le Figaro indique le 11 décembre 2026 à 18h12 qu'une peine financière de 10 000 euros complète ce jugement.\n\nL'affaire découle d'un différend social survenu en 2024. Des tiers avaient dérobé des pièces confidentielles appartenant au responsable d'entreprise avant leur publication par l'élu. Lors des débats en octobre, la procureure avait estimé que le parlementaire avait sali sa fonction. Le tribunal a jugé que le député a trahi son mandat public.\n\nL'avocat du condamné a annoncé sa volonté de former un appel contre cette décision. La défense estime ce jugement insatisfaisant.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/jugement-attendu-ce-vendredi-pour-le-depute-lfi-sebastien-delogu-qui-risque-cinq-ans-dineligibilite-20261211_VCPYSUOGIJBV5NJKMBRKTOD6II"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/justice-proces/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-une-ineligibilite-d-un-an-sans-execution-immediate_8325264.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/marseille/marseille-le-depute-lfi-sebastien-delogu-condamne-a-un-an-d-ineligibilite-20261211"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/proces-de-sebastien-delogu-le-depute-lfi-condamne-pour-recel-et-publication-de-documents-prives-20261211"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/11/le-depute-lfi-sebastien-delogu-condamne-pour-avoir-divulgue-des-documents-prives-derobes-a-un-chef-d-entreprise_6820716_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-11T13:39:40Z",
+   "suite_de": null,
+   "mots": 160,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-005",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Sébastien Lecornu prépare un nouveau 49.3 pour valider le budget 2027",
+   "chapeau": "Le Premier ministre Sébastien Lecornu prépare l'utilisation de l'article 49.3 à l'Assemblée nationale ce vendredi 11 décembre 2026. Cette mesure d'adoption du texte sans vote intervient après l'examen du projet de loi par les sénateurs à Paris.",
+   "corps": "La droite et le centre ont approuvé le projet de loi de finances au Sénat par 188 voix contre 123 selon La Croix le 9 décembre 2026. Les sénateurs ont apporté plusieurs modifications à la copie initiale du gouvernement. Le Premier ministre souhaite retenir une partie de ces amendements pour obtenir 3 à 4 milliards d'euros d'économies selon franceinfo le 10 décembre 2026.\n\nLe projet contient un prélèvement sur les avoirs en déshérence, désignant des comptes bancaires non réclamés. L'exécutif cherche à récupérer 1,4 milliard d'euros par ce dispositif d'après Le Figaro le 10 décembre 2026.\n\nL'Assemblée nationale a rejeté deux motions de censure déposées par la gauche ce vendredi 11 décembre 2026 selon Libération le 11 décembre 2026. Le gouvernement s'appuie sur l'abstention des députés du Rassemblement national pour maintenir le texte financier selon Le Monde le 11 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261209-budget-de-l-%C3%A9tat-le-s%C3%A9nat-vote-sa-copie-en-attendant-un-nouveau-49-3"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-l-avoir-remanie-20261209"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/budget/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-sur-lequel-le-premier-ministre-devrait-avoir-recours-au-49-3-a-l-assemblee_8322426.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/conjoncture/budget-2027-que-sont-les-avoirs-en-desherence-ces-comptes-oublies-des-francais-qui-suscitent-l-appetit-du-gouvernement-20261005"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/11/budget-2027-entre-sebastien-lecornu-et-le-rn-itineraire-d-une-entente-implicite_6820643_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM"
+    }
+   ],
+   "premiere_parution": "2026-12-09T12:24:01Z",
+   "suite_de": null,
+   "mots": 180,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-006",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Emmanuel Macron arrive aux Antilles après avoir reconnu un bilan territorial insuffisant",
+   "chapeau": "Le président Emmanuel Macron entame ce vendredi 11 décembre 2026 une tournée institutionnelle dans plusieurs collectivités de l'océan Atlantique. Le dirigeant effectue des étapes successives en Martinique, puis en Guadeloupe et enfin sur l'île de Saint-Martin durant la fin de semaine.",
+   "corps": "Avant son atterrissage, le chef de l'État s'est exprimé dans le journal France-Antilles le 11 décembre 2026. Il y déclare que les bénéfices de ses décisions politiques restent décevants pour ces populations ultramarines. Emmanuel Macron reconnaît des blocages persistants dans la distribution d'eau potable ou la collecte des sargasses, des algues marines malodorantes.\n\nL'exécutif pointe aussi les difficultés de la vie chère, la contamination au chlordécone, un pesticide toxique, et les trafics de drogue. Ce parcours intervient alors que le soutien local au pouvoir s'est réduit depuis huit ans.\n\nLe dirigeant français s'envolera dimanche soir vers la Floride aux États-Unis. Il y représentera la France lors de la réunion du G20 organisée les lundi et mardi suivants à Miami.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/emmanuel-macron/sargasses-eau-chlordecone-et-narcotrafic-emmanuel-macron-entamera-vendredi-un-deplacement-de-trois-jours-dans-les-antilles_8321289.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/emmanuel-macron-attendu-dans-les-antilles-ce-week-end-pour-une-tournee-bilan-20261209"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/10/emmanuel-macron-aux-antilles-la-tournee-d-adieu-d-un-president-de-la-republique-confronte-a-la-defiance_6820301_823448.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211"
+    }
+   ],
+   "premiere_parution": "2026-12-09T09:30:27Z",
+   "suite_de": null,
+   "mots": 160,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-france-007",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "David Lisnard présente son projet politique sur le plateau de France 2",
+   "chapeau": "Le maire de Cannes, David Lisnard, a participé jeudi 10 décembre 2026 à l'émission L'Heure de vérité diffusée sur France 2. Le candidat à l'élection présidentielle y a exposé les grandes lignes de son programme économique et régalien.",
+   "corps": "Le prétendant de la droite libérale a affirmé représenter la meilleure réponse face aux courants extrêmes. Pour financer son projet, l'élu propose de réduire les dépenses publiques de 200 milliards d'euros au cours du prochain quinquennat. Il suggère également de geler de manière temporaire les pensions de retraite supérieures à 2 200 euros.\n\nL'élu devance désormais ses rivaux du centre et de la droite, Édouard Philippe, Gabriel Attal et Bruno Retailleau, selon les enquêtes d'opinion citées par RFI le 11 décembre 2026. Les instituts de sondage situent la candidature du maire à un niveau équivalent à celui de Jean-Luc Mélenchon, juste derrière Marine Le Pen.\n\nLe Rassemblement national surveille la progression de ce rival. De leur côté, les proches de Marine Le Pen estiment que les mesures économiques très libérales prônées par David Lisnard finiront par lui nuire auprès des électeurs.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-david-lisnard-entre-liberalisme-decomplexe-et-prudence-20261211"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/11/presidentielle-2027-face-a-david-lisnard-marine-le-pen-affecte-le-calme-ses-proches-sortent-l-artillerie-lourde_6820687_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-10T07:37:07Z",
+   "suite_de": null,
+   "mots": 179,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Au Liban, le Hezbollah multiplie les blocages contre le gouvernement",
+   "chapeau": "Les partisans du Hezbollah poursuivent leurs manifestations au Liban ce vendredi 11 décembre 2026. Le mouvement conteste la décision judiciaire du gouvernement concernant une saisie de matériel explosif.",
+   "corps": "Le gouvernement libanais a renvoyé devant une cour criminelle supérieure une affaire relative à la saisie d'une cargaison d'explosifs attribuée au Hezbollah. Le journal Haaretz a indiqué le 9 décembre 2026 à 20 h 31 que treize personnes soupçonnées de contrebande font l'objet de ces poursuites judiciaires. The Straits Times a également précisé le 10 décembre 2026 à 18 h 28 que le cabinet libanais souhaite juger treize membres du mouvement chiite pro-iranien pour ce motif. Selon cette même source, l'organisation s'oppose aux démarches gouvernementales visant son désarmement.\n\nEn riposte, le Hezbollah a lancé un mot d'ordre de grève générale et d'actions de rue. Dès le mercredi 9 décembre, des manifestants ont dressé des barrages routiers à Beyrouth et dans sa banlieue. Ces rassemblements ont bloqué les accès à l'aéroport de la capitale. Les forces armées libanaises sont intervenues le même jour pour dégager plusieurs axes de circulation.\n\nLes contestations se sont ensuite déplacées vers le centre de la capitale. Le jeudi 10 décembre, des partisans du mouvement ont assiégé les abords du Grand Sérail, le siège de la présidence du Conseil des ministres. D'après le journal ABC, environ cent personnes, composées en grande partie de femmes selon son édition du 11 décembre 2026 à 00 h 10, ont pris part à cette action. Cet encerclement a forcé le Premier ministre Nawaf Salam à ajourner la réunion du conseil des ministres à la semaine suivante.\n\nLe vendredi 11 décembre, la contestation s'est étendue hors des secteurs traditionnellement acquis à l'organisation. À l'issue de la prière hebdomadaire, des rassemblements ont eu lieu devant au moins deux mosquées de la banlieue nord de la capitale libanaise.\n\n## Ce que disent les sources\n\nLes médias présentent des décomptes différents concernant la durée du mouvement. Selon The Hindu le 9 décembre 2026 à 21 h 41, les partisans manifestaient dans les rues pour le neuvième jour consécutif. Le quotidien Libération a affirmé le 9 décembre 2026 à 20 h 45 que les blocages duraient depuis une semaine, après une décision prise par les autorités le 1er décembre 2026. Le journal Le Monde a quant à lui rapporté le 11 décembre 2026 à 17 h 28 que la mobilisation se poursuivait pour le onzième jour consécutif.\n\nLes sources ne précisent pas la date exacte fixée pour la tenue du conseil des ministres reporté.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/liban-le-hezbollah-appelle-mercredi-a-une-greve-generale-et-a-des-manifestations-dans-tout-le-pays-20261208"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/sostenitori-di-hezbollah-bloccano-le-strade-di-beirut-le-proteste-continuano/bd2fd68b-6609-4d13-8b27-5a5f00de9xlk"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/apoiadores-do-hezbollah-bloqueiam-acesso-ao-aeroporto-de-beirute-e-exercito-e-acionado.shtml"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/middle-east-news/lebanonnews/2026-12-09/ty-article/.premium/hezbollah-protests-spread-across-lebanon-raising-fears-of-civil-unrest/000001a2-5b46-ddd5-afe6-5bd6799f0000"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/au-liban-au-coeur-du-face-a-face-entre-le-hezbollah-et-letat-notre-societe-va-mal-crois-moi-20261209_62YWLYI6O5CDTA5KVUUP2H64TY"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/liban-les-partisans-du-hezbollah-bloquent-les-principales-routes-autour-de-beyrouth-20261209"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261210-liban-gouvernement-forc%C3%A9-reporter-r%C3%A9union-%C3%A0-cause-manifestations-hezbollah"
+    }
+   ],
+   "premiere_parution": "2026-12-08T18:04:19Z",
+   "suite_de": null,
+   "mots": 415,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-11-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "Nvidia modifie la rémunération de Jensen Huang et craint des amendes",
+   "chapeau": "L'entreprise américaine Nvidia a rendu publics des documents administratifs détaillant les conditions financières du retour de son dirigeant Jensen Huang. Ces textes financiers révèlent également que la société s'expose à des sanctions financières en raison d'enquêtes sur ses exportations.",
+   "corps": "Jensen Huang a repris la direction générale de Nvidia le mercredi 9 décembre 2026 après avoir quitté son poste en novembre 2026 suite à des allégations d'adultère et de trafic de puces.\n\nLes documents transmis par la société auprès des autorités boursières précisent les conséquences financières de cet épisode. Le dirigeant a accepté un salaire de base fixé à un dollar chaque année jusqu'en 2028. Jensen Huang ne touchera pas non plus de primes sur cette période. Il ne recevra aucune nouvelle attribution d'actions durant ce même intervalle. En revanche, l'entreprise prévoit de distribuer des récompenses financières à ses autres cadres dirigeants.\n\nLa rupture temporaire de son contrat a également entraîné des pertes directes pour le dirigeant. Jensen Huang a renoncé à 189 millions de dollars d'actions non acquises lorsqu'il a quitté son poste le mois précédent, d'après les informations communiquées par le groupe le 10 décembre 2026 à 05h30 par ABC et le 10 décembre 2026 à 15h32 par The Hindu. Le magazine Forbes évalue la fortune personnelle de Jensen Huang à 116 milliards de dollars, ce qui le classe au seizième rang des patrimoines mondiaux selon des chiffres repris le 10 décembre 2026 à 09h28 par franceinfo et à 13h45 par Libération.\n\nAu-delà des aspects salariaux, l'entreprise aborde les conséquences des investigations en cours. Dans son rapport trimestriel, Nvidia indique que des sanctions pécuniaires importantes sont raisonnablement possibles. Ces craintes sont liées à des soupçons de non-respect des règles régissant les exportations de composants électroniques vers la Chine ainsi que des ventes vers Taïwan. Les agissements reprochés au directeur général ont déclenché de multiples procédures judiciaires et enquêtes visant le fonctionnement de la société. Jensen Huang devra également s'exprimer de nouveau devant les parlementaires du Congrès des États-Unis.\n\nSur les marchés financiers, le titre de l'entreprise a effacé la quasi-totalité de la progression de près de 1 000 milliards de dollars constatée depuis le retour de son dirigeant, selon les données relevées le 11 décembre 2026 à 15h55 par le journal Folha de S.Paulo.\n\n## Ce que disent les sources\n\nLes publications ne s'accordent pas sur la date exacte de la démission de Jensen Huang intervenue en novembre 2026. Le journal espagnol ABC indique, le 10 décembre 2026 à 05h30, que le dirigeant a quitté ses fonctions le 11 novembre 2026. Pour sa part, le quotidien brésilien Folha de S.Paulo écrit, le 11 décembre 2026 à 15h55, que cette démission s'est produite le 12 novembre 2026.\n\nLe calendrier des auditions parlementaires et l'issue des poursuites judiciaires ne sont pas précisés par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/jensen-huang-acuerda-nvidia-bajarse-sueldo-dolar-20261210023004-nt.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/10/nvidia-neemt-huang-zijn-salaris-af-en-waarschuwt-voor-aanzienlijke-boetes-over-mogelijke-smokkel-van-chips-naar-china-a4943442"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/economie-numerique/salaire-a-1-dollar-et-renoncement-a-des-millions-dactions-la-spectaculaire-mais-indolore-baisse-de-revenus-de-jensen-huang-patron-de-nvidia-20261210_EGU4RZ6CSJG6TESHNQAFEV2RRM"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw62pd2vdv0go"
+    }
+   ],
+   "premiere_parution": "2026-12-09T22:55:00Z",
+   "suite_de": "2026-12-10-economie-001",
+   "mots": 465,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-11-monde-001",
+  "2026-12-11-monde-002",
+  "2026-12-11-monde-003",
+  "2026-12-11-monde-004",
+  "2026-12-11-tech-001",
+  "2026-12-11-monde-005",
+  "2026-12-11-monde-006",
+  "2026-12-11-geopolitique-001"
+ ]
+}

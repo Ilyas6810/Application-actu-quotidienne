@@ -1,0 +1,1130 @@
+{
+ "date": "2026-12-12",
+ "genere_a": "2026-12-12T15:21:10Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-12-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Des explosions dans une usine d'armement font onze morts en Serbie",
+   "chapeau": "Une série d'explosions a touché une usine d'armement à Baric, près de Belgrade, samedi 12 décembre 2026 au matin. Les autorités locales et nationales recensent au moins onze morts et plus de 1 600 blessés.",
+   "corps": "Le complexe industriel Prva Iskra Namenska fabrique du matériel militaire et des matières explosives. Ce site se situe dans la commune de Baric, au sud-ouest de la capitale serbe, où vivent environ 6 000 habitants. Les premières détonations ont retenti tôt samedi matin avant de déclencher des incendies dans les installations.\n\nLes déflagrations successives ont atteint les zones d'habitation voisines. Le souffle a brisé les portes et les fenêtres de nombreux logements et provoqué une secousse sismique ressentie jusqu'à Belgrade. Un feu s'est également déclaré dans une autre entreprise proche du complexe militaire.\n\nLes services de secours ont immédiatement ordonné l'évacuation des populations riveraines. Les pompiers sont intervenus sur place pour contenir les flammes et porter assistance aux victimes. Parmi les onze personnes décédées figure un membre des équipes de pompiers, selon les déclarations du sous-commissaire du département d'urgence serbe accordées le 12 décembre 2026 à la radiotélévision publique RTS et citées par le quotidien espagnol ABC.\n\nCe site industriel produit des substances explosives comme le trinitrotoluène, appelé couramment TNT, le tét硝ate de pentaérythritol nommé PETN, ou encore le RDX, un produit chimique explosif militaire. Les installations ont déjà connu des accidents mortels au cours des décennies précédentes.\n\nLes autorités politiques et policières n'excluent aucune hypothèse pour expliquer l'origine de cette série d'explosions. Le ministre serbe de la Défense, Bratislav Gasic, a indiqué que la piste d'un sabotage restait envisagée.\n\n## Ce que disent les sources\n\nLe nombre de blessés fait l'objet d'évaluations distinctes selon les médias. Le 12 décembre 2026 à 16 h 41, Deutsche Welle et Der Spiegel à 17 h 28 rapportent un bilan de plus de 1 600 personnes blessées. Le même jour à 17 h 41, le journal ABC avance un nombre supérieur à 1 640 personnes prises en charge par les urgences sanitaires. À 18 h 14, Le Figaro indique quant à lui qu'au moins 700 personnes ont été hospitalisées. Concernant l'activité de l'établissement, le quotidien italien Corriere della Sera mentionne que l'usine produisait des armes destinées à l'Ukraine, un élément que les autres organes d'information ne précisent pas.\n\nLa cause exacte du départ de l'incendie et de la première explosion demeure inconnue.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/key-facts-about-serbias-baric-explosives-complex"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/serbie-entre-tnt-et-munitions-lusine-de-baric-deja-theatre-dexplosions-meurtrieres-par-le-passe-20261212_O3SL32CU2ZEADCE7ZZ5ROAOOBY"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212"
+    }
+   ],
+   "premiere_parution": "2026-12-12T05:30:00Z",
+   "suite_de": null,
+   "mots": 393,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Carles Puigdemont revient en Espagne après neuf ans d'exil en Belgique",
+   "chapeau": "L'ancien président régional catalan Carles Puigdemont est rentré en Espagne le samedi 12 décembre 2026. L'homme politique a atterri en Catalogne après neuf années passées en Belgique pour échapper aux poursuites judiciaires espagnoles.",
+   "corps": "Carles Puigdemont a atterri ce samedi à l'aéroport d'El Prat à Barcelone. Il voyageait à bord d'un vol affrété depuis Bruxelles. Dès son arrivée sur le sol catalan, l'ancien dirigeant s'est rendu au Parlement régional de Catalogne.\n\nCe retour intervient après neuf ans d'éloignement. En 2017, Carles Puigdemont dirigeait le gouvernement régional de Catalogne. Son administration avait organisé un vote sur la sécession de la communauté autonome. Les institutions judiciaires espagnoles avaient déclaré cette consultation contraire à la Constitution. Le dirigeant avait ensuite proclamé de manière éphémère une république catalane. Pour éviter une arrestation ordonnée par les magistrats espagnols, il s'était installé à Waterloo, en Belgique.\n\nLa situation judiciaire de l'élu a évolué récemment. Les magistrats espagnols ont totalement déchargé Carles Puigdemont de ses poursuites à la fin du mois de novembre. La justice a également annulé l'ordre de capture qui le ciblait. Ces décisions découlent d'un texte d'amnistie défendu par le chef du gouvernement espagnol sortant, le socialiste Pedro Sanchez. L'ancien président régional âgé de 63 ans selon la radio NPR le 12 décembre 2026 à 18h05 a donc pu franchir la frontière sans risque de placement en détention.\n\nCarles Puigdemont a annoncé son intention de relancer le mouvement en faveur de l'indépendance catalane. Le responsable politique dirige la formation Junts per Catalunya. Lors d'une prise de parole à Bruxelles avant son trajet, il a affirmé qu'il rentrait sans formuler de demande d'autorisation ni présenter d'excuses aux autorités. Il a ajouté qu'il n'abandonnait aucune de ses revendications politiques antérieures.\n\nLe contexte politique général a changé depuis son départ en 2017. L'adhésion au projet de séparation a reculé parmi la population locale. Le parti de Carles Puigdemont connaît également des difficultés au sein de la région. À Madrid, une nouvelle majorité politique de droite se prépare à prendre la direction des affaires nationales dans les semaines à venir. Cette même droite s'était opposée avec fermeté aux démarches séparatistes menées en 2017 par les représentants de Barcelone.\n\nCertaines précisions sur son emploi du temps exact au Parlement et les détails des soutiens présents à son arrivée manquent.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/lider-separatista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-exilado.shtml"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/12/puigdemont-is-terug-in-catalonie-en-treft-daar-een-heel-ander-politiek-landschap-aan-a4943671"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/lindependantiste-catalan-carles-puigdemont-est-rentre-en-espagne-apres-presque-une-decennie-dexil-20261212_4AWBXH64PJE2TDHKHANU2LWZEI"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/espagne/l-independantiste-catalan-carles-puigdemont-doit-rentrer-samedi-en-espagne-apres-neuf-annees-d-exil_8326347.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/barcellona-carles-puigdemont-torna-in-catalogna-dopo-anni-di-esilio-in-belgio/24a24526-f24b-4fca-bf0c-065d9e72bxlk"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261212-catalogne-carles-puigdemont-au-parlement-catalan"
+    }
+   ],
+   "premiere_parution": "2026-12-11T00:29:06Z",
+   "suite_de": null,
+   "mots": 379,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Un tireur tue une personne dans une mosquée à Milwaukee",
+   "chapeau": "Un homme armé a tué une personne et en a blessé une autre dans une mosquée de Milwaukee vendredi 11 décembre 2026. Les autorités locales indiquent que l'assaillant est mort sur les lieux après l'intervention d'un témoin.",
+   "corps": "La police de Milwaukee est intervenue vendredi 11 décembre 2026 après des tirs enregistrés dans un lieu de culte musulman de la ville, située dans l'État du Wisconsin. Le bilan humain comprend un fidèle décédé et un blessé selon les forces de l'ordre le 12 décembre 2026 à 00 h 01 via le site wsls.com. La personne décédée porte le nom de David Alston, présenté publiquement par des proches comme un héros selon Al Jazeera le 12 décembre 2026 à 14 h 42.\n\nLe tireur présumé a également perdu la vie sur les lieux de l'attaque. D'après le chef de la police de Milwaukee Jeffrey Norman, un témoin présent sur place a tiré sur l'assaillant selon Haaretz le 12 décembre 2026 à 01 h 34. Les services de police ont confirmé que le suspect était âgé de dix-neuf ans selon NPR et The Hindu. Plusieurs sources précisent qu'un individu armé se trouvant sur place a neutralisé le tireur mortellement.\n\nLes enquêteurs de la ville de Milwaukee qualifient cet acte d'assaut ciblé contre les fidèles musulmans. Les agents ont découvert sur les lieux plusieurs fusils, des chargeurs pour munitions ainsi qu'un gilet de protection pare-balles portant une croix gammée, selon les déclarations du chef de police Jeffrey Norman rapportées par NPR le 12 décembre 2026 à 00 h 51. Le port de cet équipement marqué du symbole nazi par le suspect a également été confirmé par la BBC et Al Jazeera.\n\nUn document rédigé avant les faits a été retrouvé et attribué au suspect, qui s'y présente sous l'identité de Kaiden Fitterer selon The Hindu le 12 décembre 2026 à 11 h 09. L'auteur y formule des griefs fondés sur l'origine ethnique. Il y soutient que les évolutions démographiques constatées sur le territoire des États-Unis portent atteinte à la population blanche. Le sénateur élu du Michigan Abdul El-Sayed a pour sa part affirmé que l'auteur semblait avoir suivi un processus de radicalisation en ligne lié à des discours de haine envers les musulmans, selon Haaretz le 12 décembre 2026 à 01 h 34.\n\nL'état de santé actuel de la personne blessée ainsi que l'identité de la personne armée ayant abattu le suspect ne figurent pas dans les éléments communiqués par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "wsls.com",
+     "url": "https://wsls.com/news/national/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cq4gnd3v81dro"
+    }
+   ],
+   "premiere_parution": "2026-12-11T20:01:28Z",
+   "suite_de": null,
+   "mots": 409,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Israël : Gadi Eisenkot prend ses fonctions après un vote parlementaire",
+   "chapeau": "Le nouveau Premier ministre Gadi Eisenkot entame ses premiers jours de mandat à la tête d'un gouvernement minoritaire à Jérusalem. Les réactions internationales et régionales se multiplient depuis le vote parlementaire du jeudi 10 décembre 2026.",
+   "corps": "Le Parlement israélien a investi le centriste Gadi Eisenkot au poste de Premier ministre jeudi 10 décembre 2026 à Jérusalem.\n\nLe vote s'est achevé par 58 voix pour le nouveau gouvernement contre 50 voix de refus, selon une publication de Bloomberg du 11 décembre 2026 à 07h29. Le Parlement israélien compte 120 sièges au total, d'après les informations diffusées par la Folha de S.Paulo le 11 décembre 2026 à 12h00. Le nouveau chef de l'exécutif a obtenu la confiance parlementaire grâce à l'apport extérieur du parti Ra'am et à l'abstention des élus de la Liste arabe unie.\n\nLa séance d'investiture a été marquée par des altercations verbales et des contestations de la part des députés du camp de Benyamin Netanyahou. Âgé de 66 ans, cet ancien chef d'état-major de l'armée israélienne a prononcé un discours dans lequel il promet d'ouvrir une nouvelle page politique et d'apaiser les divisions de son pays.\n\nSur le plan diplomatique, plusieurs dirigeants mondiaux, dont Donald Trump et Narendra Modi, ont adressé des félicitations officielles au nouveau dirigeant. Des pays étrangers ont manifesté un certain apaisement face à cette transition politique.\n\nSur le dossier palestinien, le président Mahmoud Abbas a affirmé sa disposition à coopérer avec la nouvelle équipe dirigeante si elle stoppe les violences des colons en Cisjordanie occupée. Gadi Eisenkot a affiché une fermeté renforcée envers les actes des colons les plus radicaux. La population gazaouie exprime pour sa part un scepticisme quant à de véritables transformations de la situation politique.\n\nLe journal Le Monde soutient toutefois que Gadi Eisenkot demeure opposé à la constitution d'un État palestinien et insensible aux épreuves subies par les Gazaouis.\n\nLes détails complets de la composition ministérielle et les mesures programmatiques précises du nouvel exécutif ne figurent pas dans les éléments communiqués.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_10/israele-nuovo-governo-eisenkot-netanyahu-fuori-paese-7d435458-fc33-420f-a824-c22b8208axlk.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw1mdyp0z55po"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-desafios-que-gadi-eisenkot-vai-ter-como-novo-premie-de-israel.shtml"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/idees/article/2026/12/11/israel-changer-de-premier-ministre-ne-suffit-pas_6820693_3232.html"
+    }
+   ],
+   "premiere_parution": "2026-12-09T17:08:58Z",
+   "suite_de": "2026-12-11-monde-004",
+   "mots": 331,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La doyenne de l'humanité Ethel Caterham meurt à l'âge de 117 ans",
+   "chapeau": "La Britannique Ethel Caterham est décédée au Royaume-Uni au cours de la deuxième semaine de décembre 2026. La femme la plus âgée de la planète résidait dans un établissement pour personnes âgées à Lightwater, dans le comté de Surrey.",
+   "corps": "Deux organisations spécialisées dans l'étude de la longévité, le Groupe de recherche en gérontologie des États-Unis et l'organisme LongeviQuest, ont communiqué cette disparition le vendredi 11 décembre 2026. Ethel Caterham a achevé sa vie dans son sommeil, au sein de sa résidence médicalisée anglaise. Les bilans de ces deux structures indiquent un âge exact de 117 ans et 111 jours au moment de sa mort.\n\nEthel Caterham est née en 1909 au sein d'un village situé dans la partie sud de l'Angleterre. Elle occupait l'avant-dernière place au milieu d'une fratrie comptant huit enfants. Sa naissance a précédé de cinq ans le début du premier conflit mondial. Au fil de son existence, elle a traversé les deux guerres mondiales, a effectué des voyages internationaux et a surmonté une infection par le coronavirus à l'âge de 110 ans. En 2025, le souverain britannique Charles III s'était déplacé pour la rencontrer dans sa maison de retraite. Concernant sa trajectoire, elle expliquait son parcours par le principe d'accepter chaque occasion favorable.\n\nLe statut d'individu le plus âgé de la planète revient désormais à la citoyenne américaine Naomi Whitehead. Cette femme âgée de 116 ans habite dans la localité de Greenville, située dans l'État de Pennsylvanie. Selon les données publiées par le média The Hindu le 12 décembre 2026 à 06h34, les États-Unis n'avaient pas compté de doyen de l'humanité parmi leurs ressortissants depuis dix ans.\n\nLes sources ne précisent pas l'identité des membres de la famille qui survivent à Ethel Caterham.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cj1dv1576x6qo"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/monde/20261211-royaume-uni-la-britannique-ethel-caterham-doyenne-de-l-humanit%C3%A9-est-morte-%C3%A0-117-ans"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/disparitions/article/2026/12/12/la-britannique-ethel-caterham-doyenne-de-l-humanite-est-morte-a-l-age-de-117-ans_6820907_3382.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/worlds-oldest-person-ethel-caterham-dies-at-117"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/la-doyenne-de-lhumanite-la-britannique-ethel-caterham-est-morte-a-117-ans-20261212_HRGFAR6YXZDWTKRRRIZCSCVB7I"
+    },
+    {
+     "nom": "wgauradio.com",
+     "url": "https://wgauradio.com/news/world/ethel-caterham/76VJ2Z4VSQ4X7D7LBPI7WXNVLY"
+    }
+   ],
+   "premiere_parution": "2026-12-11T20:27:20Z",
+   "suite_de": null,
+   "mots": 286,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-006",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Les hommages affluent au Japon après le décès du macaque Punch",
+   "chapeau": "Des centaines de personnes se sont rassemblées au zoo d'Ichikawa le samedi 12 décembre 2026 pour rendre un hommage au macaque Punch. Les visiteurs ont déposé des fleurs et des offrandes au lendemain de la disparition du jeune animal.",
+   "corps": "Le macaque japonais Punch est mort le vendredi 11 décembre 2026 à l'hôpital du jardin zoologique et botanique de la ville d'Ichikawa, situé près de Tokyo.\n\nLe samedi 12 décembre 2026, une foule nombreuse a gagné l'établissement pour saluer la mémoire du jeune primate. Les admirateurs de l'animal ont apporté des bouquets de fleurs ainsi que des fruits, notamment des pommes. De nombreuses personnes présentes ont manifesté leur peine sur les lieux.\n\nLe zoo d'Ichikawa a précisé sur le réseau social X que le décès est survenu le vendredi 11 décembre 2026 à 12 h 10. Les équipes vétérinaires de l'établissement avaient constaté une baisse d'énergie chez l'animal durant les jours précédents. Une dégradation de sa condition physique avait ensuite entraîné son transfert vers le centre de soins.\n\nLes examens menés par les vétérinaires indiquent la présence d'une infection parasitaire intestinale. Le journal Le Figaro a rapporté le 12 décembre 2026 que les praticiens soupçonnent une balantidiose, une maladie causée par un parasite qui peut atteindre le tube digestif humain.\n\nLe parcours de Punch a aussi suscité des critiques. Des associations de protection des animaux ont affirmé que l'engouement du public autour de sa peluche masquait une détresse psychologique consécutive à l'abandon maternel. Ces militants ont remis en cause la mise en avant du macaque par l'établissement.\n\n## Ce que disent les sources\n\nLes sources ne s'accordent pas sur l'âge exact du macaque au moment de son décès. Le jardin zoologique d'Ichikawa, cité par le journal ABC le 11 décembre 2026, ainsi que BBC News à la même date, mentionnent un animal âgé d'un an. En revanche, le journal Corriere della Sera et le média Al Jazeera ont indiqué le 12 décembre 2026 que Punch était âgé de seize mois.\n\nLe zoo n'a pas précisé si des dispositions particulières seront prises pour accueillir les hommages dans les prochains jours.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-11/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un-peluche.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/environnement/biodiversite/animaux/punch-le-macaque-a-la-peluche-qui-a-emu-le-monde-est-mort_8325231.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/sociedad/muere-punch-mono-japones-conmovio-mundo-tras-20261211101450-nt.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/c69w929ynr79o"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/punch-der-affe-ist-tot-a-ff772b33-d4cf-447f-9b4b-1112c93940e8"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://sante.lefigaro.fr/social/sante-publique/mort-de-punch-que-sait-on-de-la-balantidiose-cette-maladie-parasitaire-qui-peut-aussi-toucher-l-homme-20261211"
+    }
+   ],
+   "premiere_parution": "2026-12-11T09:09:04Z",
+   "suite_de": "2026-12-11-monde-007",
+   "mots": 347,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-007",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Premier ministre belge Bart De Wever démissionne faute d'accord budgétaire",
+   "chapeau": "Le Premier ministre belge Bart De Wever a présenté la démission de son gouvernement au roi Philippe à Bruxelles le samedi 12 décembre 2026. Le chef de l'État a accepté ce départ après l'échec définitif des négociations sur les finances publiques.",
+   "corps": "Le chef du gouvernement fédéral a acté la rupture des discussions avec ses partenaires politiques. Les cinq partis membres de l'alliance au pouvoir ne parviennent pas à s'entendre sur les prévisions de dépenses publiques pour l'exercice suivant. Face à cette situation de blocage institutionnel, le dirigeant nationaliste flamand a remis son mandat au chef de l'État dans la journée de samedi.\n\nLe souverain belge a formellement validé la démission de l'équipe ministérielle. Il a toutefois demandé à Bart De Wever d'assurer la gestion des affaires courantes. Cette mission transitoire doit permettre le fonctionnement administratif ordinaire du pays en attendant une solution politique. L'administration nationale utilisera un budget reconduit pour financer ses activités pendant cette période intermédiaire.\n\nCette crise met un terme à une alliance gouvernementale positionnée au centre droit. Selon Le Figaro, cette formule politique dirigeait le pays depuis février 2025. Le différend porte sur l'arbitrage entre les rentrées fiscales et les restrictions financières jugées nécessaires par le chef de l'exécutif.\n\nLe chef du gouvernement avait déjà sollicité son départ auprès de la monarchie au début du mois de novembre. Le roi des Belges avait alors rejeté sa première demande afin de prolonger la recherche d'une entente. D'après le quotidien ABC, qui cite des médias belges, Bart De Wever a expliqué avoir épuisé l'ensemble de ses marges d'imagination pour proposer des compromis acceptables à l'ensemble de ses alliés.\n\n## Ce que disent les sources\n\nSelon le journal The Straits Times, la crise politique dure depuis plusieurs mois. De son côté, le quotidien The Hindu rapporte que l'impasse sur le budget paralysait l'action du gouvernement depuis plus d'une année.\n\nLes sources ne précisent pas la composition exacte des partis de la coalition ni le montant du budget contesté.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/12/belgische-premier-bart-de-wever-dient-opnieuw-zijn-ontslag-in-bij-de-koning-a4943672"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-12/belgian-prime-minister-bart-de-wever-set-to-resign-media-report"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html"
+    }
+   ],
+   "premiere_parution": "2026-12-12T11:22:18Z",
+   "suite_de": null,
+   "mots": 327,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-008",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Sénat américain approuve un budget temporaire évitant la paralysie administrative",
+   "chapeau": "Le Sénat des États-Unis a adopté à Washington un texte budgétaire temporaire pour financer les services publics avant l'échéance fixée au 11 décembre à minuit. Cette décision parlementaire transmise au président Donald Trump empêche la fermeture des agences fédérales.",
+   "corps": "Les sénateurs ont validé la mesure provisoire déjà votée par la Chambre des représentants. Le vote est intervenu quelques heures avant l'expiration des crédits alloués aux ministères. Le texte maintient les dépenses fédérales à leur niveau actuel pour assurer le fonctionnement de l'État.\n\nLe document prolonge les capacités de paiement du gouvernement jusqu'au 19 mars, selon Al Jazeera le 12 décembre à 11 heures 47. À cette période, le Parti démocrate détiendra la majorité dans les deux chambres législatives. La prise de contrôle du Sénat et de la Chambre des représentants par les démocrates interviendra en janvier, d'après les précisions rapportées par The Hindu le 12 décembre à 12 heures 37.\n\nLe Congrès transmet à présent la loi à la Maison Blanche pour promulgation. Le président Donald Trump a fait part de son soutien au projet et doit y apposer sa signature. Ce paraphe régularise juridiquement l'ouverture des structures administratives du pays.\n\nLes parlementaires ont opté pour ce dispositif restreint après l'échec de négociations plus vastes. Les élus avaient envisagé un ensemble de mesures intégrant plusieurs dossiers de fin d'année. L'approbation de ce compromis budgétaire repousse également les différends entre les démocrates et l'exécutif au sujet du conflit armé en Iran, comme l'indique Bloomberg le 12 décembre à 5 heures 58.\n\nLes discussions préalables au vote final avaient rencontré des retards au Sénat. Un débat portant sur le système d'heure d'été avait freiné l'avancée de la procédure, selon les éléments publiés par The Straits Times le 11 décembre à 15 heures 46. Les chefs de file républicains et démocrates ont toutefois conclu leur accord avant les congés de fin d'année pour devancer la date limite.\n\nLe détail des résultats chiffrés du vote au Sénat et à la Chambre des représentants n'est pas précisé dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-senate-race-to-avoid-christmas-shutdown"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html"
+    },
+    {
+     "nom": "ksl.com",
+     "url": "https://ksl.com/article/51651385/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-11/senate-advances-house-stopgap-bill-as-us-shutdown-odds-dwindle"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwj0538ngd21o"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-11T07:47:00Z",
+   "suite_de": null,
+   "mots": 336,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-009",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Une fusillade fait deux morts dans un centre islamique à Milwaukee",
+   "chapeau": "Un homme armé a attaqué un centre islamique à Milwaukee, aux États-Unis, vendredi 11 décembre 2026. L'assaut a fait deux morts, dont le tireur, et un blessé.",
+   "corps": "Les tirs se sont produits au centre islamique Dawah de Milwaukee, dans l'État du Wisconsin. L'attaque est survenue au moment de la prière du vendredi. Le bilan compte deux personnes décédées et une personne blessée selon les données publiées par Wikipédia le 11 décembre 2026 à 16 h 00. L'une des victimes tuées est un homme âgé de 21 ans d'après la même source.\n\nLe suspect portait une tenue de camouflage ainsi qu'un gilet par-balles orné d'une croix gammée nazie. Il transportait des fusils au moment de l'attaque. L'assaillant, âgé de 19 ans selon Wikipédia et ABC, diffusait son action en direct sur Internet.\n\nLa police locale qualifie cet acte d'assaut ciblé contre les fidèles musulmans. Un individu armé présent sur les lieux a abattu le suspect peu après le début de la fusillade.\n\n## Ce que disent les sources\n\nFolha de S.Paulo et ABC affirment qu'un agent de sécurité a tué l'assaillant. Wikipédia et Deutsche Welle indiquent qu'un civil armé a neutralisé le tireur.\n\nL'identité précise des victimes ainsi que celle du tireur ne figurent pas dans les informations communiquées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11?evenement=b0ba19ebf9"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/police-respond-to-shooting-at-milwaukee-islamic-center-mayors-office-says"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-duas-pessoas-morrem-em-ataque-a-tiros-contra-mesquita-nos-eua.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/milwaukee-angreifer-mit-hakenkreuz-weste-toetet-mann-in-moschee-a-1a2690f2-000e-48bb-bf50-1c00c1ca4534"
+    }
+   ],
+   "premiere_parution": "2026-12-11T12:00:00Z",
+   "suite_de": null,
+   "mots": 208,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Benyamin Nétanyahou organise son retour au pouvoir depuis l'opposition",
+   "chapeau": "Benyamin Nétanyahou prépare son retour politique à Jérusalem après son départ du pouvoir. Le dirigeant du Likoud mène désormais l'opposition face à la nouvelle coalition gouvernementale.",
+   "corps": "Gadi Eisenkot a pris la tête du gouvernement israélien le 10 décembre 2026 après un vote de confiance au Parlement. Benyamin Nétanyahou a quitté ses fonctions après plus de 7 000 jours passés au pouvoir, selon le quotidien Haaretz le 10 décembre 2026 à 19 h 22. L'ancien dirigeant a affirmé qu'il dirigerait à nouveau le gouvernement lors du mandat suivant.\n\nL'ancien chef du gouvernement tente de diviser la majorité parlementaire. Il cherche à convaincre des députés hésitants de quitter l'alliance au pouvoir. Il mène également une campagne contestant la validité du vote des électeurs arabes.\n\nLe chef de l'opposition fait face à des obstacles personnels et politiques. Son âge et son état de santé pèsent sur son avenir, alors que des rivaux au sein de son camp aspirent à lui succéder. Sur le plan international, Benyamin Nétanyahou n'a pas atteint ses objectifs extérieurs, qui comprenaient le changement de régime en Iran, le recul des mouvements alliés de Téhéran et une coopération militaire accrue avec les États-Unis.\n\nSur le plan judiciaire, Benyamin Nétanyahou continue de faire face à des poursuites. Le journal Haaretz indique le 12 décembre 2026 à 6 h 03 que les juges de son procès subissent des pressions et que d'autres dossiers d'enquête restent en attente.\n\n## Ce que disent les sources\n\nLes sources divergent sur l'âge de l'ancien Premier ministre. Le quotidien italien Corriere della Sera indique le 11 décembre 2026 à 10 h 17 que Benyamin Nétanyahou a 78 ans. L'agence américaine Bloomberg affirme pour sa part le 11 décembre 2026 à 17 h 04 qu'il a 77 ans.\n\nL'identité précise des députés ciblés pour quitter la majorité n'est pas mentionnée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/benjamin-netanyahu-israels-political-survivor-faces-a-new-reckoning"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/third-times-the-charm-a-look-back-at-netanyahus-previous-exits-from-office/000001a2-6059-ddd5-afe6-7bdba2050000"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/regierungswechsel-in-israel-kein-premier-hat-israel-mehr-geschadet-als-netanyahu-a-5ccfe307-a2bc-46b4-8b21-7e65933acad3"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_11/netanyahu-e-davvero-finito-0845f9dc-80d2-4309-b175-2539ee320xlk.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-11/netanyahu-is-already-planning-his-return-to-power-in-israel"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cxr5gjy349nmo"
+    }
+   ],
+   "premiere_parution": "2026-12-10T14:06:07Z",
+   "suite_de": "2026-12-11-monde-003",
+   "mots": 301,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Narendra Modi effectue une visite officielle de deux jours au Canada",
+   "chapeau": "Le Premier ministre indien Narendra Modi est arrivé vendredi 11 décembre 2026 à Toronto pour un séjour de deux jours au Canada. Il y rencontre le Premier ministre canadien Mark Carney afin de relancer la coopération économique et diplomatique entre les deux pays.",
+   "corps": "Narendra Modi réalise son premier déplacement bilatéral au Canada depuis plus de dix ans. Le dirigeant indien a débuté son programme par la ville de Toronto avant de rejoindre Ottawa. Cette visite intervient après le déplacement de Mark Carney en Inde en 2026.\n\nLes deux gouvernements prévoient d'annoncer près d'une douzaine d'accords bilatéraux, selon Bloomberg le 12 décembre 2026 à 01h06. Ces textes comprennent un accord commercial provisoire ainsi que des pactes consacrés à la défense et à la sécurité. Les deux dirigeants placent les liens commerciaux avant les sujets de friction politique.\n\nLe gouvernement canadien a publié un cadre de politique étrangère avant la venue du Premier ministre indien. Ce texte qualifie l'Inde de partenaire de confiance et prévoit d'intensifier les échanges dans le commerce, la technologie et la stabilité régionale. Le porte-parole du ministère indien des Affaires extérieures, Randhir Jaiswal, a indiqué sur le réseau social X que ce voyage vise à consolider le partenariat stratégique bilatéral.\n\nNarendra Modi a tenu un rassemblement public devant plusieurs milliers de personnes à Toronto. Le dirigeant indien a salué l'action de Mark Carney dans le rétablissement du dialogue entre New Delhi et Ottawa. Le chef du gouvernement canadien n'assistait pas à cet événement public, dont l'organisation par un dirigeant étranger a suscité des critiques dans des médias canadiens.\n\nLa venue du Premier ministre indien suscite des réactions contrastées au sein de la diaspora d'origine indienne. Des militants sikhs ont manifesté pour contester sa présence lors des étapes du voyage. Les relations diplomatiques entre les deux capitales s'étaient détériorées après le meurtre en 2023 d'un militant séparatiste sikh en Colombie-Britannique.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261211-le-premier-ministre-indien-en-visite-au-canada-un-rapprochement-qui-inqui%C3%A8te-la-diaspora-sikhe"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cxq6e15l223vo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/modi-kicks-off-trip-to-repair-canada-ties-boost-trade-with-toronto-mega-rally"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-11T05:20:11Z",
+   "suite_de": null,
+   "mots": 311,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-monde-012",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le Congrès américain cherche toujours à éviter une paralysie budgétaire fédérale",
+   "chapeau": "Les parlementaires américains tentent toujours de trouver un compromis budgétaire à Washington ce samedi 12 décembre 2026. Cette absence de texte définitif menace d'interrompre les activités de l'administration centrale faute de crédits votés.",
+   "corps": "Les élus américains cherchaient déjà à éviter l'interruption des services publics avant l'échéance fixée au 11 décembre 2026.\n\nLa Chambre des représentants a approuvé un texte de financement temporaire pour maintenir les services publics jusqu'au mois de mars. Le Sénat doit examiner cette proposition de loi budgétaire à court terme qui prolongerait les fonds fédéraux jusqu'au 19 mars. Si aucun consensus n'aboutit entre les deux chambres, les administrations publiques risquent de suspendre leurs activités.\n\nLe président Donald Trump a affirmé que les deux partis politiques refusent cette paralysie de l'administration. Les élus démocrates et républicains restent pourtant divisés sur les ouvertures de crédits liées aux opérations militaires du président Donald Trump avec l'Iran. Ces désaccords persistants entre les deux formations politiques empêchent pour le moment la conclusion d'un accord financier complet.\n\nL'issue définitive du vote attendu au Sénat et la mise en œuvre effective d'une fermeture administrative ne sont pas précisées par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/us-government-could-start-shutting-down-at-midnight-video"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-10T01:12:44Z",
+   "suite_de": "2026-12-11-monde-005",
+   "mots": 187,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-001",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "L'hommage national à Ginette Kolinka aura lieu le jeudi 17 décembre",
+   "chapeau": "Le président Emmanuel Macron présidera l'hommage national à Ginette Kolinka le jeudi 17 décembre 2026 au matin aux Invalides, à Paris. La présidence de la République a fixé cette date après le décès de l'ancienne déportée survenu le mercredi 9 décembre 2026.",
+   "corps": "Ginette Kolinka s'est éteinte le mercredi 9 décembre 2026 à l'âge de 101 ans aux Invalides. Le président de la République Emmanuel Macron présidera la cérémonie d'hommage national organisée aux Invalides la semaine prochaine pour saluer sa mémoire.\n\nLa présidence de la République a annoncé la tenue de cette cérémonie officielle le vendredi 11 décembre 2026. Les informations concernant le jour exact et le moment de la journée ont été publiées le samedi 12 décembre 2026. Emmanuel Macron avait rendu hommage à la centenaire dès le mercredi 9 décembre 2026 sur le réseau social X en la qualifiant de conscience d'un siècle.\n\nNée Cherkasky à Paris en 1925 au sein d'une famille juive, Ginette Kolinka a été arrêtée par la Gestapo en mars 1944 à Avignon. Elle était alors âgée de 19 ans. Les forces allemandes l'ont déportée vers le camp de concentration et d'extermination nazi d'Auschwitz-Birkenau, situé en Pologne. Son père et son frère ont été gazés dans ce camp après leur arrivée.\n\nAprès avoir survécu à la déportation, Ginette Kolinka a parlé tardivement de son expérience dans les camps nazis. Elle a consacré la fin de sa vie à l'éducation des jeunes générations sur la Shoah. Elle fréquentait régulièrement les écoles françaises pour raconter son histoire, transmettre cette mémoire et lutter contre la haine ainsi que contre l'oubli.\n\nEn marge de cet hommage officiel, le magazine télévisé 13h15 le dimanche rediffuse son témoignage sur les camps d'extermination nazis. Ce programme télévisé associe son récit à ceux de Simone Veil et de Marceline Loridan.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cq20xydjgpp4o"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/leute/ginette-kolinka-franzoesische-auschwitz-ueberlebende-mit-101-jahren-gestorben-a-642342ab-3e36-4fd7-89dc-1a1777c75491"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/culture/mort-de-ginette-kolinka-macron-presidera-une-ceremonie-d-hommage-national-20261211"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/disparition-de-ginette-kolinka-inlassable-passeuse-de-memoire-de-la-shoah-20261210"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/emmanuel-macron-va-presider-une-ceremonie-d-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah_8324679.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY"
+    }
+   ],
+   "premiere_parution": "2026-12-09T19:37:18Z",
+   "suite_de": "2026-12-11-france-001",
+   "mots": 297,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Emmanuel Macron annonce des moyens contre le narcotrafic en Martinique",
+   "chapeau": "Le président de la République Emmanuel Macron poursuit une tournée officielle dans les collectivités territoriales des Antilles du vendredi 11 au dimanche 13 décembre 2026. Après une première étape sur l'île de la Martinique, le chef de l'État s'est rendu samedi en Guadeloupe.",
+   "corps": "Ce voyage intervient après la reconnaissance par le président de la République d'un bilan territorial jugé insuffisant dans ces territoires ultramarins.\n\nLors de sa première escale à Fort-de-France vendredi, Emmanuel Macron a annoncé le déploiement de nouveaux moyens policiers et douaniers afin de combattre le narcotrafic. Selon une information publiée par le quotidien Le Monde le 11 décembre 2026 à 19h30, les fusillades liées au trafic de drogue ont causé la mort de 30 personnes sur place. Face à la délinquance, le chef de l'État a affirmé que les autorités ne céderaient rien face aux trafiquants.\n\nLe président est arrivé samedi 12 décembre 2026 en Guadeloupe pour effectuer la deuxième étape de sa visite institutionnelle. Le dirigeant terminera ensuite son déplacement par une étape sur l'île de Saint-Martin.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/outre-mer/article/2026/12/11/a-fort-de-france-la-peur-de-mourir-d-une-balle-perdue-dans-les-reglements-de-compte-lies-au-trafic-de-drogue_6820717_1840826.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/emmanuel-macron-et-jean-luc-melenchon-aux-antilles-le-pen-a-mayotte-david-lisnard-et-natacha-polony-en-meeting-suivez-l-actualite-politique-du-week-end-20261212"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ"
+    }
+   ],
+   "premiere_parution": "2026-12-10T10:00:08Z",
+   "suite_de": "2026-12-11-france-006",
+   "mots": 171,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-003",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Sébastien Lecornu utilise le 49.3 pour les recettes du budget",
+   "chapeau": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement vendredi 11 décembre à l'Assemblée nationale sur la partie recettes du projet de loi de finances. Cette décision fait suite au rejet, le même jour à Paris, de deux motions de censure sur le budget de la Sécurité sociale.",
+   "corps": "En réaction à l'usage de l'article 49.3 de la Constitution, la gauche a déposé quatre motions de censure. Le Parti socialiste d'un côté, ainsi que La France insoumise, Les Écologistes et le Parti communiste de l'autre, ont initié ces procédures dont l'examen est prévu lundi.\n\nLe Rassemblement national a déclaré qu'il ne déposerait pas de texte et ne voterait pas les motions de la gauche. Le député Jean-Philippe Tanguy a affirmé le 12 décembre 2026 que son parti n'a pas de raison de censurer le gouvernement. Sébastien Lecornu a estimé que cette position écarte le risque de crise financière.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/budget-de-la-secu-2027-a-l-assemblee-les-motions-de-censure-cedent-le-pas-aux-calculs-politiques-20261211"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/budget/budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-attendus-a-l-assemblee_8325300.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261211-france-nouveau-49-3-sur-le-budget-et-une-nouvelle-motion-de-censure-d%C3%A9pos%C3%A9e"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/budget-satisfait-de-ses-victoires-le-rn-na-desormais-pas-de-raison-de-censurer-le-gouvernement-lecornu-20261211_RL2VZZWFGNG75IRN4ZX4BSFABA"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-et-jean-luc-melenchon-attendus-aux-antilles-marine-le-pen-a-la-reunion-et-mayotte-20261211"
+    }
+   ],
+   "premiere_parution": "2026-12-09T15:05:38Z",
+   "suite_de": "2026-12-11-france-003",
+   "mots": 151,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-004",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Un juge d'instruction parisien prononce un non-lieu pour Juan Branco",
+   "chapeau": "Un magistrat instructeur du tribunal de Paris a ordonné un non-lieu en faveur de l'avocat et candidat à l'élection présidentielle Juan Branco le vendredi 11 décembre 2026. Cette décision judiciaire met fin aux poursuites pour viols et agressions sexuelles qui visaient le juriste.",
+   "corps": "Trois femmes ont accusé Juan Branco d'atteintes sexuelles. L'une d'elles a dénoncé des actes survenus durant le printemps 2021. Le magistrat n'a pas suivi la totalité des demandes de la justice. Le ministère public souhaitait en effet un procès devant la cour criminelle concernant l'une des accusations de viol.\n\nLes avocats des trois femmes ont contesté cette ordonnance d'abandon des charges. Le conseil de l'une des plaignantes a indiqué à l'Agence France-Presse le samedi 12 décembre 2026 qu'il a engagé immédiatement une procédure d'appel. Les représentations juridiques des deux autres femmes ont également contesté la décision auprès de la chambre de l'instruction.\n\nL'avocat de la plaignante a exprimé ses regrets face à l'absence de suivi des demandes du parquet par le juge d'instruction. La procédure judiciaire se poursuit donc devant la cour d'appel.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/11/accuse-de-viols-l-avocat-juan-branco-obtient-un-non-lieu_6820750_3224.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/poursuivi-pour-viols-et-agressions-sexuelles-sur-trois-femmes-lavocat-juan-branco-obtient-un-non-lieu-20261211_OMLMX2MOMRHZRFC6P33OI5SD5A"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html"
+    }
+   ],
+   "premiere_parution": "2026-12-11T17:50:07Z",
+   "suite_de": null,
+   "mots": 176,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-005",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Plusieurs candidats à la présidentielle 2027 parcourent les territoires d'outre-mer",
+   "chapeau": "Le candidat de La France insoumise Jean-Luc Mélenchon est arrivé à Fort-de-France le samedi 12 décembre 2026 pour débuter une campagne antillaise. L'homme politique entame cette tournée au moment où le chef de l'État Emmanuel Macron parcourt ces mêmes territoires.",
+   "corps": "Le dirigeant de La France insoumise effectue des étapes en Martinique puis en Guadeloupe afin de convaincre les électeurs abstentionnistes. Dès son arrivée le 12 décembre 2026, Jean-Luc Mélenchon a adressé un message au président sortant en lui souhaitant bonne chance pour sa tournée d'excuses. Emmanuel Macron avait entamé la veille une tournée institutionnelle en Martinique, en Guadeloupe et à Saint-Martin après avoir reconnu un bilan territorial insuffisant.\n\nLa campagne électorale pour le scrutin présidentiel de 2027 s'étend à d'autres collectivités insulaires. Marine Le Pen organise des déplacements à Mayotte ainsi qu'à La Réunion dans l'océan Indien. Jordan Bardella a également effectué des visites en Guadeloupe et en Martinique avant les parcours de ses rivaux.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-2027-marine-le-pen-et-jean-luc-melenchon-en-operation-seduction-dans-les-outre-mer-20261210"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261211-pr%C3%A9sidentielle-en-france-il-y-a-dans-les-outre-mer-une-r%C3%A9serve-de-voix-importante-pour-les-candidats"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html"
+    }
+   ],
+   "premiere_parution": "2026-12-11T05:20:11Z",
+   "suite_de": "2026-12-11-france-006",
+   "mots": 155,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-006",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Marine Le Pen commence son voyage à Mayotte sur l'immigration",
+   "chapeau": "Marine Le Pen est arrivée à Mayotte samedi 12 décembre 2026 au matin. La candidate du Rassemblement national y débute un déplacement dans les territoires d'outre-mer axé sur le thème de l'immigration.",
+   "corps": "Des partisans et des opposants ont accueilli la candidate à son arrivée dans l'archipel. Ses soutiens ont organisé une réception avec des chants traditionnels, des affiches et des colliers de fleurs. Des tensions sont apparues lors de la présence d'un groupe d'adversaires politiques sur les lieux.\n\nSon entourage indique que la candidate souhaite faire supprimer le droit du sol et stopper l'ensemble des régularisations de personnes étrangères. Marine Le Pen propose aussi d'arrêter l'aide financière au développement destinée aux Comores.\n\nAprès son arrivée sur place, Marine Le Pen a déclaré que la situation continue de se dégrader dans l'archipel. La candidate du Rassemblement national a ciblé des difficultés liées au réseau d'eau, aux services d'éducation, aux flux migratoires et aux actes de violence.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/12/marine-le-pen-a-mayotte-pour-relancer-le-theme-de-l-immigration_6821153_823448.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://la1ere.franceinfo.fr/mayotte/entre-le-racisme-et-l-espoir-pour-mayotte-des-comites-d-accueil-de-soutiens-et-d-opposants-pour-l-arrivee-de-marine-le-pen-a-mayotte-1766741.html"
+    }
+   ],
+   "premiere_parution": "2026-12-12T10:11:12Z",
+   "suite_de": null,
+   "mots": 155,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-007",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "David Lisnard prépare son premier meeting pour la présidentielle 2027",
+   "chapeau": "Le maire de Cannes David Lisnard poursuit sa campagne pour l'élection présidentielle de 2027 après son passage télévisé du jeudi 10 décembre 2026. Le fondateur du mouvement Nouvelle Énergie doit intervenir dans un premier grand rassemblement public au cours des prochains jours.",
+   "corps": "Cette prise de parole intervient après son intervention du 10 décembre 2026 dans l'émission L'Heure de vérité sur France 2, où il a présenté son programme régalien et économique. Le candidat s'appuie sur une ligne politique associant le libéralisme économique à des positions conservatrices sur les questions de société et d'autorité.\n\nLe parcours de David Lisnard s'inscrit dans une opposition de style avec Édouard Philippe, maire du Havre. Les deux hommes politiques sont issus des Républicains. Les commentateurs opposent le profil d'ancien entrepreneur du maire de Cannes au parcours d'ancien élève de l'École nationale d'administration de l'édile normand.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-david-lisnard-entre-liberalisme-decomplexe-et-prudence-20261211"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-lisnard-philippe-l-entrepreneur-cannois-et-l-enarque-normand-ou-le-duel-de-deux-styles-derriere-la-bataille-des-droites-20261211"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-11T15:41:49Z",
+   "suite_de": "2026-12-11-france-007",
+   "mots": 140,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-france-008",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "David Lisnard prépare un meeting à Lyon après son passage télévisé",
+   "chapeau": "Le candidat du mouvement Nouvelle Énergie, David Lisnard, prépare un rassemblement politique prévu ce dimanche à Lyon. Cet événement fait suite à sa présentation du jeudi 10 décembre 2026 lors de l'émission télévisée L'Heure de vérité.",
+   "corps": "Le maire de Cannes devance désormais d'autres figures de droite et du centre comme Bruno Retailleau, Gabriel Attal et Édouard Philippe dans les sondages. Durant son intervention, l'élu a rejeté les accords partisans et a déclaré qu'il ne gouvernerait pas avec Marine Le Pen. Il a également proposé d'enlever la nationalité aux personnes condamnées qui ont obtenu leurs papiers récemment.\n\nCette montée dans les intentions de vote provoque des réactions dans le camp de Marine Le Pen. La responsable du Rassemblement National et ses proches attaquent le programme libéral de l'élu azuréen, principalement sur le sujet de la Sécurité sociale.\n\nÀ travers sa réunion publique lyonnaise, David Lisnard entend montrer la présence de ses soutiens sur le terrain.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/podcast/playbook-paris-podcast/david-lisnard-le-premier-crash-test"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-2027-david-lisnard-decryptage-du-phenomene-politique-de-l-automne-20261210"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/11/presidentielle-2027-dans-l-heure-de-verite-david-lisnard-se-projette-en-president-du-bon-sens-et-defend-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises_6820646_823448.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210"
+    }
+   ],
+   "premiere_parution": "2026-12-09T16:54:04Z",
+   "suite_de": "2026-12-11-france-007",
+   "mots": 154,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Moscou et Kiev acceptent deux trêves pour les fêtes",
+   "chapeau": "Le président américain Donald Trump a annoncé vendredi 11 décembre 2026 l'accord de la Russie et de l'Ukraine pour suspendre les hostilités au Nouvel An et au Noël orthodoxe. Les discussions menées depuis Washington prévoient l'arrêt des combats sur la ligne de front et une libération mutuelle de captifs.",
+   "corps": "Donald Trump s'est entretenu séparément au téléphone avec le président russe Vladimir Poutine et le président ukrainien Volodymyr Zelensky. Le chef de l'État américain a présenté le résultat de ces échanges sur son réseau social Truth Social. Les autorités russes ont ensuite confirmé ces dispositions par des déclarations officielles. Les représentants ukrainiens ont également manifesté leur adhésion à ce projet de suspension des hostilités.\n\nLe plan prévoit deux temps de pause militaire distincts. La première période d'arrêt commence le 31 décembre et se termine le 2 janvier. La seconde tranche d'interruption s'étend du 6 janvier au 8 janvier, au moment de la fête chrétienne orthodoxe. Chaque interruption doit prendre effet à minuit et une minute. Les déclarations mentionnent une application sur l'ensemble de la ligne de front qui sépare les deux armées.\n\nLe dirigeant américain a qualifié son échange téléphonique avec son homologue russe de productif. En France, Emmanuel Macron a communiqué sur le sujet en affirmant que Volodymyr Zelensky s'était montré disposé à appliquer ces dispositions. Les négociations ont abordé en parallèle une autre demande émise par les États-Unis. Le gouvernement américain souhaite intégrer une trêve supplémentaire du 24 au 26 décembre pour couvrir la fête de Noël selon le calendrier catholique.\n\nUn accord sur une libération de détenus accompagne ces discussions militaires. Le nombre de captifs concernés s'élève à 3 404 personnes, d'après les chiffres diffusés le 12 décembre 2026 à 02:12 par RFI et à 16:14 par Al Jazeera. Le conseiller du Kremlin Iouri Ouchakov a déclaré que Vladimir Poutine souhaitait finaliser cette opération avant le 25 décembre. Donald Trump avait pour sa part mentionné un échange englobant plusieurs milliers de détenus.\n\nCes annonces diplomatiques font suite à des actes de violence militaire et ciblée. Une frappe mortelle s'est déroulée la nuit précédant les communications officielles. Dans le même intervalle, une explosion de véhicule piégé a causé la mort d'un officier et d'autres soldats à Kiev. Le gouvernement ukrainien a imputé la responsabilité de cette action aux forces russes.\n\n## Ce que disent les sources\n\nL'origine de l'initiative varie selon les rédactions. Pour Libération le 11 décembre 2026 à 22:50, Vladimir Poutine a soumis la proposition des deux suspensions de combat. Pour franceinfo le 12 décembre 2026 à 01:58, le projet émane des autorités des États-Unis et Moscou l'a ensuite accepté.\n\nLes détails sur le calendrier précis des pauses présentent aussi de légers écarts de formulation. Selon Le Monde, Le Figaro, Libération, France 24 et Al Jazeera, la première étape va jusqu'au 2 janvier et la seconde jusqu'au 8 janvier. À l'inverse, franceinfo indique le 12 décembre 2026 à 01:58 que les cessez-le-feu couvrent le 31 décembre et le 1er janvier, puis les 6 et 7 janvier.\n\nLes modalités de concrétisation sur le terrain de la trêve supplémentaire de fin décembre et les lieux de transfert des prisonniers ne figurent pas dans les informations disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-deux-treves-pour-les-fetes-de-fin-d-annee-20261211"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/vladimir-poutine-propose-deux-treves-pendant-les-fetes-de-fin-dannee-volodymyr-zelensky-pret-a-accepter-20261211_SKCJLDICY5AGHBQACPYUTNVMTM"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video"
+    }
+   ],
+   "premiere_parution": "2026-12-11T17:16:45Z",
+   "suite_de": null,
+   "mots": 531,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Des frappes israéliennes font plusieurs morts dans la bande de Gaza",
+   "chapeau": "L'armée israélienne a mené des bombardements aériens dans la bande de Gaza les 11 et 12 décembre 2026. Ces attaques surviennent après la prise de fonctions du premier ministre israélien Gadi Eisenkot.",
+   "corps": "Le nouveau chef du gouvernement israélien Gadi Eisenkot a pris ses fonctions à la veille de cette série d'opérations militaires. Les forces d'Israël ont poursuivi leurs attaques sur l'ensemble du territoire gazaoui et en Cisjordanie. L'armée israélienne a déclaré avoir visé un membre du Hamas dans le secteur nord de l'enclave. Les militaires israéliens ont également indiqué avoir ciblé deux combattants dans le sud sans donner leur affiliation. Le 12 décembre 2026 à 16h18, le commandement militaire a affirmé que ses tirs ciblaient des personnes qualifiées de terroristes.\n\nLes interventions aériennes du 11 décembre 2026 ont touché plusieurs secteurs de la bande de Gaza. Un joueur membre de la sélection palestinienne de basket-ball a perdu la vie durant ces opérations. La défense civile locale a aussi déploré le décès d'une enfant âgée de six ans. L'armée d'Israël a réagi le 11 décembre 2026 à 23h45 en indiquant qu'elle n'avait pas connaissance du décès de cette jeune fille.\n\nLes frappes de l'armée israélienne ont continué durant la journée du 12 décembre 2026. Les secours gazaouis ont annoncé le décès d'un couple comprenant une femme enceinte et son conjoint. Les équipes de secours sont intervenues dans plusieurs zones habitées de la bande de Gaza pour prendre en charge les blessés.\n\n## Ce que disent les sources\n\nLes comptages des victimes pour les opérations du 11 décembre 2026 diffèrent selon les sources. L'encyclopédie Wikipédia enregistre le 11 décembre 2026 à 16h00 un résultat de huit morts et dix-huit blessés. Le journal The Hindu annonce le 12 décembre 2026 à 04h32 la mort de neuf personnes en citant la défense civile gazaouie. Le journal Le Monde et le média franceinfo avancent le 11 décembre 2026 un bilan de dix morts. Le journal brésilien Folha de S.Paulo signale de son côté au moins dix personnes tuées le 12 décembre 2026 à 01h13. Le 12 décembre 2026 à 15h36, Le Monde mentionne onze morts pour cette première journée.\n\nLes bilans de la journée du 12 décembre 2026 comportent aussi des divergences. Le média franceinfo et le journal Le Monde dénombrent quatre morts selon les secours palestiniens. La chaîne Al Jazeera et l'encyclopédie Wikipédia font état de six morts palestiniens sur l'ensemble de la bande de Gaza.\n\nL'identité de l'ensemble des victimes et le détail complet des emplacements ciblés ne sont pas précisés par les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11?evenement=d96edb880c"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/11/a-gaza-huit-morts-dans-des-frappes-israeliennes-au-lendemain-de-l-investiture-de-gadi-eisenkot_6820749_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-israel-mata-10-pessoas-em-gaza-incluindo-atleta-palestino.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israeli-strikes-kill-nine-in-gaza-say-emergency-workers/article71805741.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-11T12:00:00Z",
+   "suite_de": null,
+   "mots": 422,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Le Japon déploie des missiles à longue portée sur l'île d'Hokkaido",
+   "chapeau": "Le gouvernement japonais a mis en service une batterie de missiles à longue portée sur l'île d'Hokkaido le vendredi 11 décembre 2026. Cette installation militaire se situe dans la région nord de l'archipel nippon à proximité du territoire de la Russie.",
+   "corps": "Le matériel déployé comprend des engins du modèle Type 25. Ces équipements sont des missiles hypersoniques, c'est-à-dire des projectiles ultra-rapides. Le positionnement de ce système d'armement sur le territoire d'Hokkaido place les îles Kouriles sous la portée directe des équipements japonais. La zone couverte par le rayon d'action de ces armes englobe également la partie sud de l'île de Sakhaline, des territoires sous souveraineté russe.\n\nCe déploiement constitue la troisième installation de dispositifs de longue portée effectuée par les forces japonaises. L'opération s'inscrit dans le cadre de la stratégie de sécurité nationale adoptée par le gouvernement à Tokyo au cours de l'année 2022. Les autorités japonaises avaient planifié ce projet militaire de longue date. Le ministère de la Défense poursuit par ce moyen le renforcement de la capacité de contre-attaque du pays. Cette orientation vise à dissuader toute tentative d'agression militaire menée par des forces ennemies.\n\nLa zone choisie pour cette implantation jouxte un archipel insulaire dont la souveraineté fait l'objet d'un litige entre Tokyo et Moscou depuis la fin de la Seconde Guerre mondiale. Le déploiement des équipements d'artillerie ravive les tensions diplomatiques régionales dans le nord du pays.\n\nLes gouvernements de la Russie et de la Chine ont exprimé de fortes critiques face à cette initiative militaire. Moscou et Pékin affirment que le Japon outrepasse le cadre de ses capacités de défense autorisées. Les deux États qualifient la présence de ces nouvelles batteries de missiles d'acte inadmissible.\n\nÀ la suite de cette mise en service, le gouvernement de la Corée du Nord s'est exprimé le samedi 12 décembre 2026. Les autorités nord-coréennes ont annoncé leur décision de désigner les sites d'armements à longue portée installés au Japon comme des cibles militaires principales pour leurs forces armées.\n\nLe nombre exact de missiles intégrés dans cette nouvelle batterie d'Hokkaido n'est pas précisé par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-11/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-las-advertencias-de-rusia-y-china.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/japao-ativa-misseis-hipersonicos-perto-da-russia-moscou-e-pequim-protestam.shtml"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261211-japon-le-d%C3%A9ploiement-de-missiles-%C3%A0-hokkaido-ravive-les-tensions-avec-la-russie"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/japon/pourquoi-la-russie-voit-d-un-mauvais-il-le-deploiement-de-missiles-longue-portee-par-le-japon_8325339.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/12/au-japon-le-deploiement-de-missiles-hypersoniques-vivement-critique-par-moscou-et-pekin_6821165_3210.html"
+    }
+   ],
+   "premiere_parution": "2026-12-11T06:19:00Z",
+   "suite_de": null,
+   "mots": 346,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Quatre morts à Kiev dans l'explosion d'un véhicule piégé",
+   "chapeau": "Une détonation d'automobile a causé la mort de quatre personnes dans le centre de Kiev le 11 décembre 2026. La justice ukrainienne a ouvert une enquête pour acte terroriste après la mort de hauts responsables militaires.",
+   "corps": "L'explosion d'une voiture survenue vendredi 11 décembre 2026 au cœur de la capitale ukrainienne a provoqué la mort de quatre personnes et fait un blessé. Les services d'urgence et les forces de l'ordre ont rapidement sécurisé le périmètre de l'événement.\n\nTrois officiers supérieurs de l'armée ukrainienne figurent parmi les victimes tuées dans ce véhicule, dont un général de brigade décoré. La quatrième personne décédée au sein de l'automobile est un ancien membre de la Garde nationale.\n\nLes autorités locales et judiciaires d'Ukraine imputent la responsabilité de cette action à la Russie. Les forces de police traitent cette affaire comme un attentat terroriste. Des commentateurs et responsables côté russe ont qualifié cette attaque de réponse face aux précédentes éliminations de hauts gradés.\n\nParallèlement à cette détonation ciblée dans la capitale, la Russie a mené des frappes de missiles balistiques et de drones à travers une douzaine de régions d'Ukraine. Un bombardement russe sur des bus de transport public à Zaporijia a fait au moins 20 victimes civiles le même jour.\n\nLe nom officiel du général tué n'a pas été rendu public par les autorités dans les rapports immédiats.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/ukraine-krieg-autobombe-in-kyjiw-toetet-offenbar-ukrainischen-general-a-5f8767ef-6c79-4d1a-b47a-711ea87a4a48"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "rockymounttelegram.com",
+     "url": "https://rockymounttelegram.com/news/world/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_40719477-4d9b-5393-a6be-3f522aed8b81.html"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cqp86rd69d7ko"
+    }
+   ],
+   "premiere_parution": "2026-12-11T07:00:15Z",
+   "suite_de": null,
+   "mots": 223,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-12-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "Une cyberattaque contre le prestataire Apexx touche plusieurs compagnies aériennes européennes",
+   "chapeau": "Une faille de sécurité chez le gestionnaire de paiements Apexx a exposé les informations de plusieurs centaines de milliers de clients de compagnies aériennes en Europe. L'entreprise irlandaise Ryanair a rendu l'incident public le vendredi 11 décembre 2026.",
+   "corps": "La plateforme Apexx Global gère les règlements financiers pour le secteur aérien. Ce sous-traitant a subi une intrusion informatique dans ses installations informatiques. L'opérateur technique a déclaré qu'il avait rapidement maîtrisé cet événement interne.\n\nLes éléments subtilisés concernent l'identité des acheteurs, leurs coordonnées postales ou de messagerie, ainsi que leurs numéros de dossier de vol. Les transporteurs aériens touchés font appel à ce même intermédiaire pour finaliser leurs transactions financières.\n\nL'entreprise irlandaise Ryanair a signalé le problème en premier lieu. Selon le quotidien La Croix le 11 décembre 2026 à 23 h 23, la société a chiffré les passagers affectés à 500 000 individus. La chaîne britannique BBC News a repris ce même volume de 500 000 voyageurs le 12 décembre 2026 à 15 h 14.\n\nLe transporteur britannique Jet2 a aussi officialisé une atteinte à ses registres. D'après l'agence Bloomberg le 12 décembre 2026 à 14 h 32, Jet2 a indiqué qu'un volume de 75 000 clients subissait les conséquences de cet événement. La société a qualifié ces données d'éléments personnels restreints selon le média BBC News à 15 h 14 ce même jour. Le site bicesteradvertiser.net dénombrait un cumul de 575 000 passagers pour Ryanair et Jet2 le 12 décembre 2026 à 07 h 30.\n\n## Ce que disent les sources\n\nLes publications ne s'accordent pas sur l'ensemble des compagnies aériennes touchées par l'intrusion chez le prestataire financier.\n\nLe journal Financial Times indiquait le 12 décembre 2026 à 04 h 28 que Ryanair, Jet2 et Wizz Air faisaient face à des fuites de fichiers. Le média The Straits Times relatait également le 12 décembre 2026 à 07 h 05 l'implication de transporteurs européens à bas coût incluant Ryanair et Wizz Air pour plus de 575 000 passagers. La radio Deutsche Welle mentionnait le 12 décembre 2026 à 07 h 45 que deux autres transporteurs européens s'ajoutaient à Ryanair, sans préciser leur nom.\n\nÀ 17 h 58 le 12 décembre 2026, le quotidien Financial Times a annoncé que la compagnie Virgin Atlantic subissait à son tour les répercussions de l'attaque informatique contre Apexx, aux côtés de Ryanair et Jet2, sans citer Wizz Air dans ce compte rendu ultérieur.\n\nLe mode opératoire précis des pirates et le volume de dossiers touchés chez Wizz Air et Virgin Atlantic ne figurent pas dans les informations disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/ryanair-victime-d-une-fuite-de-donnees-touchant-500-000-voyageurs-20261211"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/data-breach-hits-european-airlines-including-ryanair-and-wizz-air"
+    },
+    {
+     "nom": "bicesteradvertiser.net",
+     "url": "https://bicesteradvertiser.net/news/national/26812906.ryanair-jet2-hit-data-breach-involving-575-000-passengers"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwgkl47djn35o"
+    }
+   ],
+   "premiere_parution": "2026-12-11T19:23:03Z",
+   "suite_de": null,
+   "mots": 422,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-12-monde-001",
+  "2026-12-12-monde-002",
+  "2026-12-12-geopolitique-001",
+  "2026-12-12-monde-003",
+  "2026-12-12-tech-001",
+  "2026-12-12-monde-004",
+  "2026-12-12-monde-005",
+  "2026-12-12-monde-006"
+ ]
+}

@@ -1,0 +1,710 @@
+{
+ "date": "2026-12-13",
+ "genere_a": "2026-12-13T14:05:58Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-13-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le bilan des explosions de l'usine de Baric passe à treize morts",
+   "chapeau": "Les autorités serbes mènent l'enquête à Baric le 13 décembre 2026 après les déflagrations survenues dans le complexe d'armement Prva Iskra. Les secours constatent une hausse du nombre de victimes dans cette zone industrielle proche de la capitale.",
+   "corps": "Une série d'explosions a détruit samedi 12 décembre 2026 une usine d'armement à Baric près de Belgrade, où les autorités comptaient alors onze morts et plus de 1 600 blessés.\n\nLe nombre de décès a augmenté dimanche 13 décembre 2026. Les autorités confirment la mort de 13 personnes d'après The Straits Times le 13 décembre 2026 à 13h03, la BBC le 13 décembre 2026 à 14h38 et le Financial Times le 13 décembre 2026 à 17h26. Les dégâts matériels touchent largement cette localité d'environ 6 000 habitants, selon les déclarations policières rapportées par The Hindu le 12 décembre 2026 à 18h04.\n\nLes débris jonchent les rues de la commune. Les secouristes et les habitants inspectent les habitations endommagées. Les forces de sécurité interdisent pour l'instant aux résidents évacués de regagner leurs logements, selon les informations diffusées par la BBC le 13 décembre 2026 à 14h38. De la fumée s'élève toujours des décombres de l'usine Prva Iskra, où les pompiers ont contenu les incendies initiaux.\n\nL'institut sismologique de Serbie a relevé plus de dix secousses successives en l'espace de quinze minutes dans le périmètre industriel, selon les informations de la BBC transmises le 13 décembre 2026 à 06h09. Les enquêteurs examinent plusieurs pistes techniques et matérielles pour déterminer l'origine de cette succession d'explosions. Les responsables gouvernementaux n'excluent pas l'hypothèse d'un acte de sabotage, d'après les indications rapportées par la BBC le 13 décembre 2026 à 10h34.\n\nCet événement survient dans un contexte politique particulier. La Serbie traverse une période de transition sans exécutif de plein exercice, souligne Politico Europe le 12 décembre 2026 à 21h25. Sur le plan international, le ministre israélien des Affaires étrangères Yair Lapid a contacté son homologue serbe Marko Djuric afin de lui proposer une assistance technique et matérielle, rapporte Haaretz le 12 décembre 2026 à 14h15.\n\n## Ce que disent les sources\n\nLes estimations sur le nombre de blessés varient selon les médias et les moments de publication. Le 12 décembre 2026 à 14h15, Haaretz évoque 1 600 blessés, tout comme Deutsche Welle à 16h41 et The Hindu à 18h04. NPR le 12 décembre 2026 à 13h18, Politico Europe le 12 décembre 2026 à 21h25 et The Straits Times le 13 décembre 2026 à 13h03 avancent un total supérieur à 1 700 personnes soignées. La BBC comptabilise près de 1 800 blessés le 13 décembre 2026 à 14h38. Le Financial Times mentionne près de 2 000 blessés le 13 décembre 2026 à 17h26. Concernant le bilan mortel initial du 12 décembre 2026, Haaretz indiquait au moins 10 décès, alors que NPR, Deutsche Welle, The Hindu et Politico Europe faisaient état d'au moins 11 morts.\n\nL'origine exacte du premier départ de feu et l'identité de l'ensemble des victimes restent à établir.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/world-news/europe/2026-12-12/ty-article/explosion-at-defense-plant-near-belgrade-injures-hundreds/000001a2-6993-d6f3-aff7-7ff775410000"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6vg2xje8mz2o"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble"
+    }
+   ],
+   "premiere_parution": "2026-12-12T05:30:00Z",
+   "suite_de": "2026-12-12-monde-001",
+   "mots": 491,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Carles Puigdemont rentre à Barcelone et appelle à remobiliser les indépendantistes",
+   "chapeau": "L'ancien dirigeant régional Carles Puigdemont est rentré à Barcelone le samedi 12 décembre 2026 après neuf années d'exil en Belgique. L'homme politique a tenu une réunion publique au Parlement catalan pour demander la relance de la lutte séparatiste.",
+   "corps": "Ce déplacement fait suite au retour en Espagne de l'ancien responsable politique le 12 décembre 2026 après neuf ans de séjour en Belgique. L'ancien dirigeant catalan a atterri à l'aéroport d'El Prat à bord d'un vol loué pour l'occasion depuis Bruxelles. Il a ensuite rejoint directement le siège de l'assemblée législative régionale catalane.\n\nCe retour sans interpellation policière découle de décisions judiciaires récentes. Les tribunaux espagnols ont définitivement exonéré l'élu de toute charge à la fin du mois de novembre 2026. L'autorité judiciaire a également abrogé le mandat d'arrêt émis contre lui. Ces mesures appliquent le texte sur l'amnistie adopté sous l'égide du chef du gouvernement sortant, Pedro Sanchez. Le texte d'amnistie annule les poursuites liées à la tentative de sécession de la région en 2017. L'ancien responsable régional avait quitté l'Espagne pour la ville de Waterloo en 2017 après la déclaration de rupture avec Madrid et le référendum jugé illégal par le tribunal constitutionnel espagnol.\n\nDès son arrivée devant ses partisans, l'ancien président régional âgé de 63 ans a proclamé un succès de son camp face à l'État espagnol. Il a déclaré que son retour constituait une victoire pour les indépendantistes et une défaite pour leurs adversaires. Le dirigeant du parti Junts per Catalunya a profité de cette première prise de parole pour lancer un mot d'ordre de remobilisation du camp souverainiste. Ce message vise à réactiver l'action politique en faveur de la création d'un État catalan indépendant.\n\nL'initiative de l'ancien président intervient dans un calendrier politique particulier pour l'Espagne. Le gouvernement central à Madrid s'apprête à passer sous la direction de la droite espagnole dans les semaines suivantes. Cette même famille politique avait réprimé les initiatives séparatistes menées à Barcelone en 2017.\n\nLe mouvement indépendantiste régional présente des divisions internes et une influence électorale moindre qu'en 2017. La cause séparatiste a perdu son statut majoritaire au sein de la population régionale. Le parti Junts per Catalunya subit une concurrence directe d'une nouvelle organisation catalane d'extrême droite. Cette force émergente menace l'assise électorale de la formation politique conservatrice de Carles Puigdemont.\n\n## Ce que disent les sources\n\nLe nombre de personnes venues accueillir l'ancien responsable politique à Barcelone le samedi 12 décembre 2026 fait l'objet d'estimations différentes. La chaîne Al Jazeera évoque des centaines de personnes lors de sa publication du 13 décembre 2026 à 01:24. La radio RFI dénombre environ 8 000 participants dans son compte rendu diffusé le 13 décembre 2026 à 01:11. Le journal ABC indique quant à lui le 13 décembre 2026 à 16:42 que l'événement a réuni seulement ses partisans fidèles dans le parc de la Ciutadella, sans foule dans les rues de la ville.\n\nLes sources ne précisent pas les prochaines démarches institutionnelles ou judiciaires de Carles Puigdemont sur le territoire espagnol.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/12/puigdemont-is-terug-in-catalonie-en-treft-daar-een-heel-ander-politiek-landschap-aan-a4943671"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/lindependantiste-catalan-carles-puigdemont-est-rentre-en-espagne-apres-presque-une-decennie-dexil-20261212_4AWBXH64PJE2TDHKHANU2LWZEI"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/espagne/l-independantiste-catalan-carles-puigdemont-doit-rentrer-samedi-en-espagne-apres-neuf-annees-d-exil_8326347.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/barcellona-carles-puigdemont-torna-in-catalogna-dopo-anni-di-esilio-in-belgio/24a24526-f24b-4fca-bf0c-065d9e72bxlk"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cjr4g9q5k1eko"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
+    }
+   ],
+   "premiere_parution": "2026-12-11T00:29:06Z",
+   "suite_de": "2026-12-12-monde-002",
+   "mots": 499,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Des milliers de manifestants se rassemblent à Tel-Aviv pour et contre le gouvernement",
+   "chapeau": "Des milliers de citoyens israéliens ont manifesté dans les rues de Tel-Aviv le samedi 12 décembre 2026. Les rassemblements ont opposé les soutiens du nouveau Premier ministre Gadi Eisenkot aux partisans de son prédécesseur Benyamin Netanyahou.",
+   "corps": "Le Parlement israélien a investi le centriste Gadi Eisenkot au poste de Premier ministre jeudi 10 décembre 2026.\n\nDeux mobilisations distinctes ont occupé le centre de Tel-Aviv samedi soir. Des milliers de citoyens favorables au nouvel exécutif ont célébré le départ de Benyamin Netanyahou sur la place des Otages. À quelques dizaines de mètres de là, des milliers de manifestants de droite ont répondu à l'appel de l'ancien Premier ministre. Les deux foules sont restées très proches géographiquement durant toute la soirée.\n\nLes partisans de Benyamin Netanyahou ont choisi le carrefour Kaplan comme lieu de rassemblement. Ce croisement accueillait en 2023 les défilés contre la réforme du système judiciaire portée par l'ancienne coalition. Des membres de l'équipe gouvernementale sortante ont rejoint ce cortège d'opposition. L'ancien dirigeant a diffusé un message vidéo pour encourager ses troupes à faire entendre leur voix. Il a promis une lutte sans répit pour faire tomber son successeur centriste.\n\nDes tensions ont éclaté pendant le rassemblement de la droite. Les manifestants ont bloqué l'autoroute principale de la métropole côtière. Les forces de l'ordre sont intervenues pour dégager les voies de circulation. Les agents ont procédé à plusieurs interpellations parmi les protestataires qui occupaient les voies rapides.\n\nSur la place des Otages, les partisans de Gadi Eisenkot ont exprimé leur soulagement face au changement politique. Selon le quotidien Haaretz le 13 décembre 2026 à 01h17, dix mille personnes ont participé au rassemblement de soutien à la nouvelle équipe. Les participants ont salué la fin de la période politique dominée par l'ancien chef du Likoud. Des doutes persistent toutefois parmi ces soutiens sur la longévité de cette coalition minoritaire, une alliance politique sans majorité absolue au Parlement.\n\nLe nouvel exécutif entame son mandat dans un contexte de fortes divisions intérieures. L'ancien chef de gouvernement prépare la riposte politique de son camp depuis son départ du pouvoir. En parallèle, la diplomatie israélienne doit établir ses premiers contacts avec le président des États-Unis Donald Trump. L'opposition de droite entend maintenir la pression dans la rue pour fragiliser le nouveau pouvoir.\n\nLes sources ne précisent pas le nombre exact de personnes arrêtées sur l'autoroute de Tel-Aviv.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/en-israel-tel-aviv-fete-lapres-netanyahou-ses-allies-preparent-la-riposte-20261211_W3GPI6MIL5BNZKYE6SORQREKHE"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/netanyahu-era-is-over-thousands-at-tel-aviv-rally-in-support-of-eisenkot/000001a2-6c11-de6e-a7a2-ff5f5ad50000"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/en-israel-deux-manifestations-rivales-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_8327397.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/migliaia-in-piazza-a-tel-aviv-per-festeggiare-il-governo-eisenkot/b267e57e-6d83-4376-b418-61226b992xlk"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-13/netanyahu-vows-to-fight-on-as-right-wing-protest-rocks-tel-aviv"
+    }
+   ],
+   "premiere_parution": "2026-12-11T09:57:27Z",
+   "suite_de": "2026-12-11-monde-004",
+   "mots": 391,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Benyamin Nétanyahou organise la contestation contre le gouvernement de Gadi Eisenkot",
+   "chapeau": "L'ancien Premier ministre israélien Benyamin Nétanyahou mobilise ses partisans dans la rue et au Parlement à Tel-Aviv et Jérusalem depuis le jeudi 10 décembre 2026. Cette offensive politique vise la nouvelle équipe dirigée par Gadi Eisenkot, installée sans majorité absolue à la Knesset.",
+   "corps": "Gadi Eisenkot a pris la tête du gouvernement israélien après un vote parlementaire le jeudi 10 décembre 2026.\n\nCe samedi 12 décembre 2026, des milliers de personnes ont participé à des rassemblements rivaux de soutien et d'opposition au nouveau pouvoir sur la rue Kaplan à Tel-Aviv, d'après le journal ABC le 12 décembre 2026 à 23h52. L'ancien Premier ministre Benyamin Nétanyahou a appelé ses partisans à manifester pour contester la légitimité du cabinet. Selon le quotidien El País le 13 décembre 2026 à 08h30, le chef du parti Likoud se présente déjà comme le prochain chef du gouvernement trois jours après son éviction. Benyamin Nétanyahou tente d'accentuer la pression sur les députés afin de provoquer la chute rapide de la coalition.\n\nL'investiture s'est conclue par 58 voix pour et 50 contre sur un total de 120 sièges parlementaires, avec l'abstention des partis arabes, selon ABC le 12 décembre 2026 à 23h52 et Folha de S.Paulo le 11 décembre 2026 à 12h00. Cette configuration confirme l'absence de majorité absolue pour le 38e gouvernement d'Israël, d'après The Hindu le 12 décembre 2026 à 06h14. La nouvelle équipe rassemble des formations aux orientations politiques disparates sous l'autorité de l'ancien responsable de l'armée, âgé de 66 ans.\n\nDans le domaine exécutif, Gadi Eisenkot nomme Liran Avisar Ben Horin au ministère des Finances, ce qui constitue la première accession d'une femme à ce poste en Israël selon The Hindu le 12 décembre 2026 à 06h14. Sur le plan sécuritaire intérieur, le nouveau Premier ministre adopte un ton ferme contre les exactions des colons extrémistes, selon franceinfo le 11 décembre 2026 à 20h50. Lors de son investiture, il a promis de réparer les divisions internes de la société israélienne.\n\nSur le front diplomatique et régional, le président palestinien Mahmoud Abbas a conditionné sa coopération avec le nouvel exécutif à l'arrêt des violences de colons en Cisjordanie occupée, indique RFI le 12 décembre 2026 à 07h40. À Gaza, les habitants palestiniens affichent leur scepticisme sur l'impact de ce changement d'autorité. Plusieurs dirigeants internationaux, dont Donald Trump, Emmanuel Macron et Ursula von der Leyen, ont également réagi à cette alternance, selon La Croix le 11 décembre 2026 à 11h40.\n\nLes sources ne précisent pas le décompte exact des manifestants présents dans les cortèges de samedi.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/benyamin-netanyahou-battu-en-israel-retour-sur-un-regne-a-plein-regime-autoritaire-20261211_PSIWMMVL4ZFFLM5EYR757GZWGA"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/eisenkot-premier-ministre-d-israel-les-reactions-internationales-20261211"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-desafios-que-gadi-eisenkot-vai-ter-como-novo-premie-de-israel.shtml"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/idees/article/2026/12/11/israel-changer-de-premier-ministre-ne-suffit-pas_6820693_3232.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/quelles-sont-les-mesures-prioritaires-de-gadi-eisenkot-le-nouveau-premier-ministre-israelien_8325477.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/dans-la-rue-comme-a-la-knesset-benyamin-netanyahou-engage-une-guerre-d-usure-contre-gadi-eisenkot-20261211"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel"
+    }
+   ],
+   "premiere_parution": "2026-12-10T14:00:03Z",
+   "suite_de": "2026-12-12-monde-004",
+   "mots": 421,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-005",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La Serbie décrète trois jours de deuil après les explosions",
+   "chapeau": "Les secours en Serbie ont découvert de nouveaux corps dimanche 13 décembre 2026 dans les décombres de l'usine d'armement de Baric. Le gouvernement serbe a décrété trois jours de deuil national après cet événement qui a touché la banlieue de Belgrade.",
+   "corps": "Une série d'explosions a détruit une grande partie de l'usine d'explosifs Prva Iskra samedi 12 décembre 2026 au matin à Baric, à une vingtaine de kilomètres de Belgrade.\n\nLes équipes de secours ont retrouvé de nouveaux corps sans vie dans les décombres au cours des opérations de déblaiement dimanche 13 décembre 2026. L'usine Prva Iskra Namenska fabrique des matières explosives destinées aux secteurs civil et militaire. Des images captées par des aéronefs sans pilote dimanche 13 décembre 2026 montrent de la fumée et un foyer résiduel sur le site de production.\n\nLes autorités serbes ont ouvert des enquêtes officielles pour déterminer l'origine de l'événement. Le ministère de la Défense et le gouvernement indiquent qu'ils n'excluent aucune hypothèse. Les enquêteurs examinent la possibilité d'une défaillance humaine, d'un problème technique isolé ou d'un acte malveillant. Les représentants de l'exécutif déclarent qu'il demeure impossible à ce stade de trancher entre un accident industriel et une opération de sabotage. Les déflagrations ont aussi détruit et endommagé plusieurs bâtiments et habitations dans les localités voisines.\n\nCes explosions surviennent pendant une période de transition politique en Serbie. La coalition issue de la Liste étudiante a remporté les élections parlementaires organisées le 25 octobre 2026. Les nouveaux responsables politiques se préparent à former le futur exécutif.\n\n## Ce que disent les sources\n\nLe décompte des victimes mortelles varie selon les médias et les communications officielles. Le journal Le Monde indique le 13 décembre 2026 à 14h16 que le bilan atteint 13 morts après la découverte de nouveaux corps. Le quotidien Libération rapporte le 13 décembre 2026 à 14h57 un bilan provisoire des secours serbes d'au moins 13 morts et 1 800 blessés. Le média brésilien Folha de S.Paulo mentionne le 13 décembre 2026 à 15h30 au moins 13 victimes décédées. Les chaînes franceinfo indiquent le 13 décembre 2026 à 16h43 puis à 17h03 que le nombre de morts s'élève désormais à au moins 13 personnes, contre 11 annoncées initialement samedi. À l'inverse, la chaîne France 24 maintient le 13 décembre 2026 à 15h12 un bilan d'au moins 11 morts et près de 1 800 blessés. Le journal espagnol El País écrit le 13 décembre 2026 à 15h02 que les services d'urgence dénombrent pour l'instant 11 morts, tout en titrant sur au moins 13 morts.\n\nLe nombre de personnes blessées diffère également selon les rapports publiés. Le journal espagnol ABC comptabilise le 12 décembre 2026 à 22h47 plus de 1 770 blessés. Le magazine allemand Der Spiegel fait état le 13 décembre 2026 à 09h12 de presque 1 800 blessés, mentionnant également des spéculations sur un sabotage dans le contexte de la guerre en Ukraine. L'agence américaine Associated Press rapportait le 12 décembre 2026 à 16h00 plus de 1 600 blessés, tandis que le journal français La Croix mentionnait le 12 décembre 2026 à 20h03 un bilan provisoire d'environ 1 600 personnes blessées. Le quotidien Libération note aussi l'instauration d'un état d'urgence le 13 décembre 2026 à 14h57.\n\nL'origine exacte des explosions et l'identité des nouvelles victimes restent inconnues à ce jour.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/serbie-des-morts-et-700-blesses-apres-une-deflagration-dans-une-usine-d-explosifs-20261212"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/serbien-explodierte-munitionsfabrik-soll-ukraine-nicht-beliefert-haben-staatstrauer-angeordnet-a-de19a58b-1c32-4545-b76e-cc1f037eec59"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/en-serbie-une-violente-explosion-dans-une-usine-de-munitions-fait-au-moins-300-blesses-pres-de-belgrade-20261212_TCB6VZ7IXNGZRNY5DDWL7JP77A"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/dans-une-serbie-en-pleine-transition-politique-l-explosion-d-une-usine-d-armement-nourrit-les-soupcons-de-sabotage-20261213"
+    }
+   ],
+   "premiere_parution": "2026-12-12T05:58:04Z",
+   "suite_de": "2026-12-12-monde-001",
+   "mots": 545,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-006",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le roi Philippe confie la gestion des affaires courantes au gouvernement démissionnaire",
+   "chapeau": "Le roi Philippe a chargé le gouvernement démissionnaire d'expédier les affaires courantes et prépare des consultations politiques à Bruxelles le 13 décembre 2026. Cette décision suit le départ de Bart De Wever après l'échec des discussions budgétaires.",
+   "corps": "Le roi Philippe a formellement demandé à l'équipe ministérielle sortante de maintenir l'administration du pays. L'exécutif travaille désormais avec un budget reconduit de manière temporaire. Le chef de l'État s'apprête à entamer des consultations avec les dirigeants des différentes formations politiques belges.\n\nCe processus institutionnel ouvre plusieurs options pour la Belgique. Les discussions royales pourraient déboucher sur une nouvelle tentative d'accord parlementaire ou sur l'organisation d'élections anticipées. L'équipe de centre-droit dirigeait l'État fédéral depuis février 2025.\n\nLa coalition regroupait cinq partis politiques autour d'un même projet de gestion publique. Les discussions internes portaient sur la planification des dépenses publiques pour l'année à venir. Bart De Wever a expliqué, selon la presse belge citée par ABC, avoir épuisé ses solutions pour concilier les réductions financières obligatoires avec les exigences de ses partenaires.\n\nCe départ constitue la seconde tentative de démission du dirigeant politique en l'espace de quelques semaines. Bart De Wever avait déjà proposé de quitter ses fonctions au début du mois de novembre 2026. Le roi Philippe avait alors rejeté sa demande pour exiger la reprise des pourparlers.\n\n## Ce que disent les sources\n\nLes sources divergent sur la période budgétaire concernée et sur les montants discutés. Folha de S.Paulo indique le 12 décembre 2026 à 19:02 que le blocage portait sur les prévisions de l'exercice 2027. À l'inverse, The Straits Times et Folha de S.Paulo mentionnent le budget de l'année à venir sans préciser de somme. De son côté, RFI rapporte le 13 décembre 2026 à 13:57 un manque d'accord sur le budget 2027 concernant un volume de dix milliards d'euros d'économies.\n\nLe calendrier précis des consultations royales et l'éventuelle date d'un nouveau scrutin législatif ne sont pas précisés.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/belgique-le-roi-philippe-accepte-la-demission-du-gouvernement-de-bart-de-wever-faute-d-accord-sur-le-budget-20261212"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/premie-da-belgica-renuncia-apos-impasse-sobre-orcamento.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/en-belgique-le-premier-ministre-nationaliste-demissionne-sur-fond-de-crise-budgetaire-20261212_VBSQM6P7ZFEX5JEJPXTLPR52GY"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-20261212"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-12T11:22:18Z",
+   "suite_de": "2026-12-12-monde-007",
+   "mots": 320,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-007",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump demande à Volodymyr Zelensky de négocier la paix à Moscou",
+   "chapeau": "Le président américain Donald Trump a demandé au président ukrainien Volodymyr Zelensky de se rendre à Moscou pour négocier un accord avec Vladimir Poutine. Les deux dirigeants ont échangé par téléphone vendredi 11 décembre 2026 dans un contexte de tensions diplomatiques.",
+   "corps": "Donald Trump et Volodymyr Zelensky ont tenu une conversation téléphonique d'une durée de cinquante minutes selon les informations rapportées par le Financial Times le 13 décembre 2026. Durant cet échange, le président des États-Unis a reproché au président ukrainien de freiner les démarches visant à achever le conflit avec la Russie. Selon des responsables ukrainiens et européens cités par Folha de S.Paulo le 13 décembre 2026, Donald Trump a haussé le ton et a demandé si Kiev restait engagé envers la paix.\n\nLe chef d'État américain a exprimé son mécontentement face à l'absence de traité de paix entre Moscou et Kiev selon les informations relayées par The Straits Times. Donald Trump a invité son homologue ukrainien à faire le déplacement dans la capitale russe pour mener des discussions directes avec Vladimir Poutine. Cette injonction est intervenue à la veille de la réunion des dirigeants du G20.\n\nEn parallèle, Volodymyr Zelensky a renouvelé son invitation à Donald Trump pour un déplacement officiel sur le sol ukrainien. Le président américain ne s'est rendu en Ukraine au cours d'aucun de ses mandats présidentiels d'après The Straits Times. Volodymyr Zelensky a diffusé cette proposition sur les réseaux sociaux le 12 décembre 2026 au matin selon The Hindu. Le dirigeant ukrainien a indiqué qu'il souhaitait permettre à son homologue américain d'observer par lui-même la pensée de la population locale.\n\nCette proposition de visite fait suite à des annonces sur des trêves temporaires. Selon le site gulfcoastnewsnow.com le 13 décembre 2026, Donald Trump a déclaré que Vladimir Poutine avait accepté l'instauration de deux pauses dans les combats pour les célébrations de Noël et du Nouvel An, accompagnées d'un échange de 1 702 prisonniers pour chaque camp.\n\nLes sources ne précisent pas la réponse de Volodymyr Zelensky à la demande de se rendre à Moscou.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "burnhamandhighbridgeweeklynews.co.uk",
+     "url": "https://burnhamandhighbridgeweeklynews.co.uk/news/national/26812596.zelensky-invites-trump-visit-ukraine-see-people-really-think"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/zelensky-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-fala-alto-com-zelenski-por-telefone-e-o-acusa-de-obstruir-esforcos-de-paz.shtml"
+    },
+    {
+     "nom": "gulfcoastnewsnow.com",
+     "url": "https://gulfcoastnewsnow.com/article/zelenskyy-invitation-trump-to-visit-ukraine/74685772"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/article71810009.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-12T08:27:22Z",
+   "suite_de": null,
+   "mots": 341,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "L'Inde et le Canada concluent un accord commercial bilatéral majeur",
+   "chapeau": "Le Premier ministre canadien Mark Carney et son homologue indien Narendra Modi ont annoncé à Ottawa la fin des négociations commerciales entre leurs deux pays le 13 décembre 2026. Cette entente prévoit la diminution ou la suppression des taxes douanières sur la majorité des échanges bilatéraux.",
+   "corps": "Les deux dirigeants ont officialisé la finalisation de ce pacte de libre-échange au terme du déplacement officiel de Narendra Modi au Canada. Le texte négocié porte le nom de partenariat économique global, un accord qui abaisse les barrières douanières mutuelles.\n\nSelon les informations communiquées par Mark Carney, rapportées par Deutsche Welle le 13 décembre 2026 à 02 h 24, le texte prévoit de réduire ou de supprimer les droits de douane sur 95 % des flux commerciaux bilatéraux. The Straits Times confirme cette part de 95 % à la même date à 03 h 12.\n\nLe ministre du Commerce indien Piyush Goyal, qui a dirigé les pourparlers pour la délégation de son pays, a salué l'aboutissement officiel de ces discussions. D'après ses déclarations relayées par The Hindu le 13 décembre 2026 à 16 h 31, l'application concrète de l'accord doit intervenir dans un délai de quatre à cinq mois.\n\nCette conclusion marque une reprise des relations diplomatiques et économiques entre Ottawa et New Delhi. Mark Carney et Narendra Modi ont tous deux souligné une nouvelle impulsion dans les liens liant les deux nations lors de cette annonce conjointe.\n\n## Ce que disent les sources\n\nFinancial Times affirme le 13 décembre 2026 à 03 h 21 que le Canada et l'Inde ont signé l'accord commercial. En revanche, Deutsche Welle à 02 h 24, The Hindu à 04 h 33 et BBC News à 07 h 36 indiquent que les deux pays ont conclu la phase des négociations, sans préciser si le document officiel a déjà été formellement paraphé.\n\nLes sources ne précisent pas la liste exhaustive des biens concernés par les baisses de taxes.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/canada-india-move-closer-to-major-trade-deal-after-talks"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqp9deerlrgdo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+    }
+   ],
+   "premiere_parution": "2026-12-12T22:24:00Z",
+   "suite_de": null,
+   "mots": 316,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-009",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Canada et l'Inde signent un accord de libre-échange à Ottawa",
+   "chapeau": "Le Premier ministre canadien Mark Carney a reçu son homologue indien Narendra Modi à Ottawa le samedi 12 décembre 2026. Les deux chefs de gouvernement ont conclu un accord commercial bilatéral pour rétablir leurs liens économiques.",
+   "corps": "Cette rencontre marque la première visite officielle du dirigeant indien en territoire canadien depuis onze ans. Les deux gouvernements ont finalisé un traité commercial après plusieurs mois de pourparlers bilatéraux. Le texte prévoit une diminution ou une suppression des taxes douanières sur plus de 95 % des catégories de produits échangés entre les deux nations, selon les informations diffusées par Interfax le 13 décembre 2026 à 04:06 et onvista.de à 04:00.\n\nCe partenariat vise une hausse marquée des flux de marchandises et de services entre les deux pays. Selon la radio RFI le 13 décembre 2026 à 11:16, le projet commun prévoit de multiplier par deux la valeur des transactions d'ici à l'année 2030. Cette projection fixe un objectif annuel de 70 milliards de dollars canadiens, une somme équivalente à environ 45 milliards d'euros. Le journal Le Monde indiquait également le 13 décembre 2026 à 03:12 que ce texte vise à faire plus que doubler les flux marchands entre les deux capitales.\n\nCette signature scelle un dégel diplomatique formel après plusieurs années de tensions directes. En 2023, le pouvoir canadien avait reproché aux autorités indiennes leur implication dans l'assassinat d'un militant séparatiste sikh de nationalité canadienne dans la ville de Vancouver. Ces accusations avaient ensuite conduit les deux capitales à ordonner des renvois mutuels de diplomates, sur fond de reproches liés à des violences et des actes d'intimidation relevés sur le sol canadien.\n\nLa conclusion de ces négociations intervient également avant la tenue d'un sommet du G20 programmé aux États-Unis. D'après le magazine Der Spiegel, cette démarche commune prend place dans le contexte des orientations politiques de Donald Trump. Lors des discussions, Narendra Modi a repris les thèmes développés plus tôt par Mark Carney au forum de Davos.\n\nLe texte complet de l'accord commercial et le détail précis des biens exemptés de droits de douane ne figurent pas dans les éléments transmis.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
+    },
+    {
+     "nom": "onvista.de",
+     "url": "https://onvista.de/news/2026/12-12-kanada-und-indien-schliessen-freihandelsabkommen-0-10-26591232"
+    },
+    {
+     "nom": "Interfax",
+     "url": "https://interfax.ru/world/1135253"
+    },
+    {
+     "nom": "santafenewmexican.com",
+     "url": "https://santafenewmexican.com/news/canada-and-india-reach-free-trade-deal-as-modi-echoes-carney-s-davos-message/article_84ded882-f9f5-5d0b-b0b7-cbf7ced9cbd8.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/kanada-und-indien-schliessen-freihandelsabkommen-a-d3b7362c-6032-4e95-bb85-9a37f01c0de5"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261213-le-canada-et-l-inde-concluent-un-accord-de-libre-%C3%A9change-pour-doubler-leurs-%C3%A9changes-commerciaux"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261213-le-canada-et-l-inde-scellent-leur-r%C3%A9conciliation-avec-un-accord-de-libre-%C3%A9change"
+    }
+   ],
+   "premiere_parution": "2026-12-12T06:51:37Z",
+   "suite_de": null,
+   "mots": 352,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Des rassemblements aux États-Unis après la mort du cuisinier Jacky Liang",
+   "chapeau": "Des milliers de personnes ont manifesté le 12 décembre dans plusieurs villes des États-Unis en hommage à Jacky Liang Jiecai. Des jeunes ont battu à mort cet immigré chinois de 42 ans dans le métro de New York la veille de Thanksgiving.",
+   "corps": "Des collectifs citoyens ont organisé des hommages à travers l'ensemble du territoire américain. Les participants ont respecté un silence d'une durée de 42 secondes pour marquer l'âge de la victime. Les cortèges ont réuni de nombreux membres de la communauté sino-américaine, notamment lors d'un rassemblement dans le quartier chinois d'une grande ville.\n\nLes manifestants demandent des comptes à la justice au sujet des agresseurs de Jacky Liang Jiecai. Les protestataires réclament aussi des réformes pour accroître la sécurité des familles immigrées. La mort du cuisinier a provoqué une vague de contestation dans le pays.\n\nDes événements ont eu lieu à Los Angeles, San Francisco et Atlanta. Les rassemblements se sont étendus d'Anchorage en Alaska jusqu'au quartier de Brooklyn à New York. C'est à cet endroit que Jacky Liang Jiecai a subi l'attaque mortelle.\n\n## Ce que disent les sources\n\nLe journal The Hindu indiquait le 13 décembre 2026 à 01 h 55 que plus de 100 rassemblements étaient prévus. Le quotidien The Straits Times affirmait le 13 décembre 2026 à 08 h 15 que des milliers d'habitants ont manifesté dans plus de 80 villes.\n\nLes détails sur l'enquête judiciaire et le profil des agresseurs ne figurent pas dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/what-we-know-about-the-death-of-jacky-liang-jiecai-chinese-chef-killed-in-new-york-subway-attack"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/article71809005.ece"
+    },
+    {
+     "nom": "chicagotribune.com",
+     "url": "https://chicagotribune.com/2026/12/12/rally-in-chinatown-to-honor-jacky-liang"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang"
+    }
+   ],
+   "premiere_parution": "2026-12-12T03:20:00Z",
+   "suite_de": null,
+   "mots": 242,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Une juge bloque le projet de golf de Donald Trump à Washington",
+   "chapeau": "Une juge fédérale a interdit la fermeture d'un parc public situé à Washington, le samedi 12 décembre 2026. L'administration du président américain Donald Trump envisageait de transformer ce terrain en un complexe de golf de haut niveau.",
+   "corps": "La magistrate a émis une injonction préliminaire. Cette décision judiciaire stoppe le début des travaux voulus par le pouvoir exécutif fédéral à l'East Potomac Park. Le jugement maintient ainsi l'accès de cet espace de détente pour la population locale.\n\nLe gouvernement fédéral avait sollicité la clôture de ce site en novembre 2026. Donald Trump s'est engagé directement dans le projet de réaménagement. Le plan présidentiel prévoit la transformation des trois circuits de jeu actuels pour concevoir une installation de classe internationale. Le chef de l'État désire y recevoir des tournois professionnels renommés.\n\nCette interdiction temporaire s'applique pour une durée non définie. Elle interrompt un vaste plan de restructuration de la capitale américaine conduit par l'équipe présidentielle. L'ordonnance judiciaire se fonde sur de récentes initiatives de l'exécutif pour suspendre le chantier programmé.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/usa-donald-trump-darf-naherholungsgebiet-in-washington-nicht-in-golfplatz-verwandeln-a-18e8584d-bd66-4194-b436-5db8f83979f5"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/13/la-justice-interdit-la-fermeture-d-un-parc-de-washington-dont-donald-trump-souhaite-faire-un-golf-haut-de-gamme_6821366_3210.html"
+    },
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Golf/Actualites/Une-juge-bloque-jusqu-a-nouvel-ordre-la-fermeture-d-un-parc-ou-donald-trump-veut-installer-un-parcours-haut-de-gamme/1750613"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+    }
+   ],
+   "premiere_parution": "2026-12-13T05:22:00Z",
+   "suite_de": null,
+   "mots": 168,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-monde-012",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Des explosions dans une usine d'explosifs font treize morts en Serbie",
+   "chapeau": "Des détonations ont touché une fabrique de matériel militaire à Barič près de Belgrade dans la nuit précédant le 12 décembre 2026. Le gouvernement serbe a décrété trois jours de deuil national après ces événements.",
+   "corps": "Le site industriel de l'entreprise Prva Iskra a subi une série de déflagrations avant le lever du jour. Cette usine fabrique des matières explosives et se trouve dans la localité de Barič, située à environ 29 kilomètres de la capitale serbe.\n\nLes équipes de secours ont découvert de nouvelles victimes sous les décombres le 13 décembre 2026. Les autorités locales ont ouvert une enquête officielle pour déterminer les circonstances précises de ces explosions. Les enquêteurs examinent plusieurs hypothèses de travail, parmi lesquelles figure la possibilité d'un acte de sabotage délibéré. Des témoins résidant à proximité ont rapporté des secousses ressenties dans leurs habitations ainsi que des cris au milieu de la nuit.\n\n## Ce que disent les sources\n\nLe nombre exact de victimes varie selon le moment de publication des informations fournies par les médias.\n\nBloomberg a rapporté le 12 décembre 2026 à 11 h 04 un premier bilan d'au moins 11 morts et d'au moins 1 770 blessés. Le journal The Straits Times a indiqué le 13 décembre 2026 à 11 h 09 un bilan de 11 personnes tuées et de près de 1 800 blessés.\n\nLe journal The Hindu a annoncé le 13 décembre 2026 à 15 h 00 que les secouristes avaient extrait de nouveaux corps, portant le total des décès à 13 personnes. La chaîne Al Jazeera a confirmé le 13 décembre 2026 à 16 h 25 ce chiffre de 13 morts en ajoutant un total supérieur à 1 700 personnes blessées.\n\nL'origine exacte des explosions et les conclusions des inspecteurs ne sont pas encore connues.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/crjeqjz25z27o"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/serbia-holds-national-mourning-for-victims-of-factory-blasts"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece"
+    },
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13?evenement=e1b46c58d6"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    }
+   ],
+   "premiere_parution": "2026-12-12T07:04:45Z",
+   "suite_de": null,
+   "mots": 294,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-france-001",
+   "rubrique": "france",
+   "format": "standard",
+   "titre": "Les Ecologistes votent pour l'alliance avec Jean-Luc Mélenchon en 2027",
+   "chapeau": "Les adhérents des Ecologistes ont approuvé l'accord de coalition avec La France insoumise pour l'élection présidentielle de 2027, dimanche 13 décembre 2026. Cette décision adoptée par vote interne conduit au retrait de la candidature de leur secrétaire nationale Marine Tondelier en faveur de Jean-Luc Mélenchon.",
+   "corps": "Le résultat de la consultation interne a été communiqué dimanche 13 décembre 2026 lors d'une conférence de presse et sur les réseaux sociaux du parti. Le texte de coalition obtient 67 % des voix selon les déclarations des Ecologistes rapportées par Libération à 13h12, RFI à 13h26 et France 24 à 13h32. La participation a atteint 75 %, un niveau qualifié de record par la formation politique d'après France 24 à 13h32.\n\nLe scrutin a débuté le jeudi 10 décembre 2026 au matin et s'est achevé le dimanche 13 décembre 2026. Environ 12 000 membres du mouvement disposaient du droit de vote selon Le Monde le 13 décembre 2026 à 05h27. Les militants devaient se prononcer sur l'approbation de l'accord négocié le 30 novembre 2026 avec La France insoumise. Ce compromis concerne l'élection présidentielle ainsi que les scrutins législatifs à venir.\n\nL'issue du vote entraîne l'abandon officiel de la campagne propre menée par Marine Tondelier. La dirigeante écologiste avait soutenu la conclusion de cette entente électorale. Elle a confirmé l'arrêt de sa candidature personnelle après la proclamation des votes. La direction de la formation a fait face à des contestations internes durant les semaines précédant le vote selon La Croix.\n\nLe vote est intervenu après des publications du média en ligne Mediapart. Ces informations évoquaient la diffusion passée de six contenus antisémites sur les comptes Facebook de Jean-Luc Mélenchon selon les précisions rapportées par Le Monde.\n\nJean-Luc Mélenchon a réagi à cette décision. Le représentant de La France insoumise a parlé d'encouragement et a évoqué la possibilité d'une issue électorale victorieuse d'après les éléments recueillis par franceinfo. De son côté, Raphaël Glucksmann, investi par le Parti socialiste et Place publique, a affirmé son intention de conserver sa candidature de manière autonome jusqu'au terme de l'élection d'après Le Monde.\n\nLe nombre total de votants ainsi que le décompte exact des bulletins favorables et défavorables ne figurent pas dans les sources transmises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-les-ecologistes-donnent-leur-feu-vert-a-jean-luc-melenchon-20261213"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213"
+    }
+   ],
+   "premiere_parution": "2026-12-12T10:15:46Z",
+   "suite_de": null,
+   "mots": 363,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "David Lisnard rassemble ses partisans à Lyon pour la présidentielle",
+   "chapeau": "Le candidat à l'élection présidentielle David Lisnard organise son premier grand rassemblement politique à Lyon ce dimanche 13 décembre 2026. Le maire de Cannes cherche à mesurer ses soutiens militants avant la pause de fin d'année.",
+   "corps": "David Lisnard, président du mouvement Nouvelle Énergie, réunit ses partisans dans la métropole lyonnaise ce dimanche après-midi. Cette réunion publique marque une étape importante de son parcours électoral en vue du scrutin présidentiel de 2027. L'élu cannois entend exposer les orientations de son programme et consolider sa visibilité politique sur le territoire national.\n\nCe rassemblement intervient quelques jours après son intervention télévisée dans l'émission L'Heure de vérité. Le représentant de la droite libérale souhaite se positionner en alternative face aux candidatures de Marine Le Pen et de Jean-Luc Mélenchon. Son discours est programmé pour quinze heures au cours de cette journée dominicale.\n\nL'événement suscite des réactions contrastées dans le paysage politique. L'ancien Premier ministre Dominique de Villepin qualifie ainsi la dynamique de David Lisnard de malentendu. Les organisateurs et les observateurs considèrent néanmoins cette réunion comme une épreuve clé pour vérifier la capacité de mobilisation de l'équipe de campagne avant l'interruption des activités politiques pour les fêtes de fin d'année.\n\n## Ce que disent les sources\n\nFrance 24, Libération et Le Figaro rapportent dans leurs éditions du 13 décembre 2026 que plus de 12 000 participants sont attendus pour cette réunion politique. Le site franceinfo, à la même date à 10 h 58, annonce quant à lui une prévision supérieure à 10 000 personnes pour ce premier rassemblement public.\n\nLe nombre définitif de participants présents dans la salle n'est pas encore précisé par les organisateurs.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-a-lyon-david-lisnard-veut-faire-la-demonstration-de-sa-force-militante-20261211"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/info-en-continu/20261213-pr%C3%A9sidentielle-apr%C3%A8s-l-heure-de-v%C3%A9rit%C3%A9-lisnard-compte-ses-troupes-%C3%A0-lyon"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM"
+    }
+   ],
+   "premiere_parution": "2026-12-11T17:52:45Z",
+   "suite_de": null,
+   "mots": 270,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-13-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Donald Trump réunit le G20 à Miami avec Vladimir Poutine en visioconférence",
+   "chapeau": "Les dirigeants des vingt principales économies mondiales se rassemblent à Miami à partir de ce dimanche 13 décembre 2026 sous la présidence de Donald Trump. Le président russe Vladimir Poutine interviendra par écran interposé lors de cette rencontre organisée en Floride, tandis que le président ukrainien Volodymyr Zelensky n'a pas reçu d'invitation.",
+   "corps": "Le président américain accueille les chefs d'État et de gouvernement dans sa propriété de golf située en Floride. Le sommet officiel se déroule sur deux journées, le lundi 14 et le mardi 15 décembre. Les débats porteront notamment sur le conflit en cours sur le territoire ukrainien ainsi que sur les rapports diplomatiques avec le gouvernement chinois.\n\nPlusieurs dirigeants internationaux participent en personne aux discussions en Floride, dont le président français Emmanuel Macron et le président chinois Xi Jinping. Donald Trump a précisé que Vladimir Poutine interviendrait à distance via une application de communication vidéo. Selon Der Spiegel le 13 décembre 2026 à 06:33 et Al Jazeera le 13 décembre 2026 à 12:07, le chef de l'État russe avait reçu une invitation pour se rendre sur place mais a décliné le déplacement physique.\n\nL'absence de Volodymyr Zelensky marque l'organisation de ce rendez-vous multilatéral. Donald Trump a justifié cette décision en affirmant que l'Ukraine ne fait pas partie du groupe des vingt pays membres. Le président des États-Unis a déclaré avoir contacté son homologue ukrainien par téléphone pour lui demander de trouver une entente avec Moscou. Selon les déclarations de Donald Trump rapportées par Le Monde, Vladimir Poutine manifesterait une volonté plus forte d'aboutir à un accord que Volodymyr Zelensky.\n\n## Ce que disent les sources\n\nFrance 24 mentionne le 13 décembre 2026 à 03:53 que les dirigeants mondiaux se retrouvent dès le dimanche à Miami. De son côté, Bloomberg indique le 13 décembre 2026 à 06:54 que le sommet de deux jours débute le lundi. franceinfo rapporte le 13 décembre 2026 à 10:44 et Libération confirme le 13 décembre 2026 à 13:48 que l'ouverture du sommet intervient le lundi 14 décembre.\n\nLe Figaro indique le 13 décembre 2026 à 08:05 que le parti républicain a essuyé un revers lors du récent scrutin de mi-mandat. Der Spiegel mentionne le 13 décembre 2026 à 06:33 que Donald Trump a déclaré ne pas craindre une montée des tensions militaires russes en Ukraine. Al Jazeera note le 13 décembre 2026 à 12:07 que Volodymyr Zelensky a critiqué la décision de ne pas convier les représentants de son pays aux échanges.\n\nLes sources ne précisent pas la liste exhaustive de tous les chefs d'État présents à Miami ni l'ordre du jour officiel complet de la réunion.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-12/putin-will-loom-over-trump-s-miami-g20-summit-from-moscow"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261212-g20-trump-accueille-les-dirigeants-mondiaux-dans-son-golf-%C3%A0-miami-poutine-pr%C3%A9sent-%C3%A0-distance"
+    },
+    {
+     "nom": "almanar.com.lb",
+     "url": "https://almanar.com.lb/article/1449692"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-attendu-en-visioconference-20261213"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    }
+   ],
+   "premiere_parution": "2026-12-12T05:00:00Z",
+   "suite_de": null,
+   "mots": 441,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-13-monde-001",
+  "2026-12-13-monde-002",
+  "2026-12-13-monde-003",
+  "2026-12-13-monde-004",
+  "2026-12-13-monde-005",
+  "2026-12-13-monde-006",
+  "2026-12-13-monde-007",
+  "2026-12-13-geopolitique-001"
+ ]
+}

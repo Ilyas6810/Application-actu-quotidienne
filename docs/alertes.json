@@ -1,6 +1,97 @@
 {
- "maj": "2026-12-13T21:40:37Z",
+ "maj": "2026-12-14T14:16:11Z",
  "alertes": [
+  {
+   "id": "2026-12-14-alerte-02",
+   "date": "2026-12-14",
+   "publiee_a": "2026-12-14T14:13:09Z",
+   "titre": "Kevin Escoffier condamne a deux ans de prison avec sursis",
+   "texte": "Le tribunal de Lorient a condamne lundi 14 decembre 2026 le navigateur Kevin Escoffier a deux ans de prison avec sursis pour agressions sexuelles. Le skipper recoit egalement une interdiction de competition selon La Croix et franceinfo du 14 decembre 2026, tandis que Le Figaro mentionne quatre plaignantes et que L'Equipe precise le jugement de Lorient ce lundi 14 decembre 2026.",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Voile/Actualites/Kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles/1750884"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/le-navigateur-kevin-escoffier-condamne-a-2-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/sport/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-des-agressions-sexuelles-sur-deux-femmes_8328771.html"
+    }
+   ],
+   "cluster": "0e06e817b40f9dc1",
+   "urls": [
+    "https://franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-des-agressions-sexuelles-sur-deux-femmes_8328771.html",
+    "https://la-croix.com/sport/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214",
+    "https://lefigaro.fr/faits-divers/le-navigateur-kevin-escoffier-condamne-a-2-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214",
+    "https://lemonde.fr/societe/article/2026/12/14/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles_6821564_3224.html",
+    "https://lequipe.fr/Voile/Actualites/Kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles/1750884",
+    "https://liberation.fr/societe/police-justice/jugement-attendu-lundi-apres-midi-pour-kevin-escoffier-poursuivi-pour-agressions-sexuelles-20261214_G2FA333DTREPTIAMXD5QDZRYWQ"
+   ]
+  },
+  {
+   "id": "2026-12-14-alerte-03",
+   "date": "2026-12-14",
+   "publiee_a": "2026-12-14T14:16:11Z",
+   "titre": "Israël valide une commission d'enquête sur les attaques du sept octobre",
+   "texte": "Le gouvernement israélien dirigé par Gadi Eisenkot a voté lundi 14 décembre 2026 à Jérusalem la création d'une commission d'enquête indépendante. Cette instance examinera les défaillances de sécurité liées aux attaques menées par le Hamas le 7 octobre 2023.",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/israel-une-commission-denquete-sur-le-7-octobre-en-passe-detre-approuvee-par-le-nouveau-premier-ministre-eisenkot-20261214_WNLKCCVCWJC4PBMX2FE4OPWXNU"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/israel-le-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre-20261214"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/14/israel-un-premier-pas-gadi-eisenkot-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821559_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
+    }
+   ],
+   "cluster": "8bec0ee3d56086fb",
+   "urls": [
+    "https://abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html",
+    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+    "https://france24.com/fr/moyen-orient/20261214-isra%C3%ABl-gadi-eisenkot-lance-commission-enqu%C3%AAte-7-octobre",
+    "https://france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre",
+    "https://franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-qu-il-approuvera-lundi-la-creation-de-la-commission-d-enquete-sur-le-7-octobre_8327700.html",
+    "https://la-croix.com/international/israel-le-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre-20261214",
+    "https://lemonde.fr/guerre-au-proche-orient/article/2026/12/14/israel-le-nouveau-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821550_6325529.html",
+    "https://lemonde.fr/international/video/2026/12/14/israel-un-premier-pas-gadi-eisenkot-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821559_3210.html",
+    "https://liberation.fr/international/moyen-orient/israel-une-commission-denquete-sur-le-7-octobre-en-passe-detre-approuvee-par-le-nouveau-premier-ministre-eisenkot-20261214_WNLKCCVCWJC4PBMX2FE4OPWXNU",
+    "https://rfi.fr/fr/moyen-orient/20261214-isra%C3%ABl-le-gouvernement-approuve-une-commission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
+    "https://spiegel.de/ausland/israel-gadi-eisenkot-kuendigt-einrichtung-von-untersuchungskommission-zum-7-oktober-2023-an-a-c1a28b57-8631-405b-bac7-d2ad404832f0",
+    "https://spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc",
+    "https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml"
+   ]
+  },
   {
    "id": "2026-12-14-alerte-01",
    "date": "2026-12-14",

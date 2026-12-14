@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-14",
+ "genere_a": "2026-12-14T15:05:42Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-14-monde-001",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un séisme de magnitude 5,8 frappe le nord-ouest de la Chine",
+   "chapeau": "Un séisme de magnitude 5,8 a frappé le nord-ouest de la Chine le lundi 14 décembre 2026. Cette catastrophe a provoqué la mort de plus de soixante personnes et de nombreux blessés.",
+   "corps": "Un tremblement de terre est intervenu dans le nord-ouest de la Chine le lundi 14 décembre 2026 au matin. L'hypocentre du séisme, d'une magnitude de 5,8, se situe à dix kilomètres de profondeur selon le journal ABC le 14 décembre 2026. L'épicentre se trouve dans le comté de Huining, situé dans la province du Gansu.\n\nLes secousses ont entraîné l'effondrement de nombreux bâtiments et habitations dans cette région rurale. Des milliers de logements ont subi des dégâts matériels importants. Des équipes de secours recherchent les personnes coincées sous les décombres malgré des températures négatives et de la neige.\n\nLe président chinois Xi Jinping a ordonné la mobilisation générale des services de secours pour venir en aide aux populations touchées, d'après les informations rapportées par Le Monde le 14 décembre 2026. Le dirigeant chinois se trouve alors à Miami pour participer au sommet du G20 selon le Corriere della Sera le 14 décembre 2026.\n\n## Ce que disent les sources\n\nLes médias divergent sur le nombre précis de victimes. NPR indique au moins 62 morts le 14 décembre 2026. Libération annonce pour sa part au moins 61 morts le 14 décembre 2026. France 24 mentionne 129 blessés le 14 décembre 2026, tandis qu'ABC évoque plus d'une centaine de blessés et 41 personnes piégées le 14 décembre 2026.\n\nLe nombre exact des disparus reste indéterminé.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/asie-pacifique/en-chine-un-seisme-fait-au-moins-61-morts-et-des-dizaines-de-blesses-20261214_UNRCORRKVVHF7LKQOW77FTH22E"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_14/terremoto-cina-oggi-51a66cd2-a4e9-4fd6-8f70-92d24094axlk.shtml"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261214-chine-un-s%C3%A9isme-dans-le-nord-ouest-du-pays-fait-62-morts-et-129-bless%C3%A9s"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6p9d30727jro"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+    }
+   ],
+   "premiere_parution": "2026-12-13T12:00:00Z",
+   "suite_de": null,
+   "mots": 256,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-14-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Canada et l'Inde suppriment leurs droits de douane bilatéraux",
+   "chapeau": "Le Premier ministre canadien Mark Carney et le dirigeant indien Narendra Modi ont conclu un pacte commercial à Ottawa samedi 12 décembre 2026. Cette entente prévoit de réduire ou d'annuler les taxes sur la quasi-totalité des marchandises échangées entre les deux nations.",
+   "corps": "Cet arrangement bilatéral intervient au terme de la venue du chef du gouvernement indien en terre canadienne.\n\nLe texte négocié touche la grande majorité des flux de marchandises. Selon les déclarations de Mark Carney rapportées par Deutsche Welle le 13 décembre 2026 à 02 h 24, le traité abaisse ou supprime les droits de douane sur 95 % des échanges. Les droits de douane désignent les taxes perçues aux frontières. L'agence Interfax a précisé le 13 décembre 2026 à 04 h 06 que cette mesure concerne plus de 95 % des catégories de produits.\n\nLe ministre indien du Commerce Piyush Goyal a conduit les discussions pour son pays. D'après ses propos cités par The Hindu le 13 décembre 2026 à 16 h 31, l'accord entrera en vigueur dans un délai de quatre à cinq mois. Les autorités prévoient de multiplier par deux le volume de leur commerce commun d'ici à 2030, d'après les informations diffusées par Al Jazeera le 13 décembre 2026 à 20 h 55. Le journal Le Monde indiquait également le 13 décembre 2026 à 03 h 12 que le texte vise à plus que doubler ces flux financiers.\n\nLe journal Folha de S.Paulo rapporte que le dispositif inclut des baisses tarifaires sur les denrées agricoles. Cette entente s'inscrit dans une volonté réciproque d'atténuer leur dépendance envers les États-Unis. Les deux capitales réagissent aux taxes douanières décidées par Donald Trump, selon les analyses présentées par le média brésilien et par Der Spiegel le 13 décembre 2026 à 10 h 47.\n\nCe rapprochement économique met fin à une période de tensions politiques ouvertes entre Ottawa et New Delhi. Le Monde et France 24 rappellent que les relations diplomatiques s'étaient dégradées en 2023 après des incidents liés à des membres de la communauté sikhe résidant au Canada.\n\nLe texte complet du traité et la liste exacte des marchandises exemptées ne figurent pas dans les éléments communiqués.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/canada-india-move-closer-to-major-trade-deal-after-talks"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Interfax",
+     "url": "https://interfax.ru/world/1135253"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqp9deerlrgdo"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/kanada-und-indien-schliessen-freihandelsabkommen-a-d3b7362c-6032-4e95-bb85-9a37f01c0de5"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261213-le-canada-et-l-inde-scellent-leur-r%C3%A9conciliation-avec-un-accord-de-libre-%C3%A9change"
+    }
+   ],
+   "premiere_parution": "2026-12-11T21:06:16Z",
+   "suite_de": "2026-12-13-monde-009",
+   "mots": 357,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-14-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Londres accuse Moscou d'une cyberattaque contre son secteur énergétique",
+   "chapeau": "Le Premier ministre britannique Andy Burnham a accusé la Russie d'avoir mené une action informatique clandestine contre les infrastructures énergétiques du pays. Cette déclaration publique intervient à Londres ce lundi 14 décembre 2026.",
+   "corps": "Andy Burnham désigne un service précis de Moscou comme l'auteur des opérations. Londres impute ces actions à une unité spécialisée du FSB. Le FSB désigne la sécurité d'État russe. Le gouvernement britannique qualifie la responsabilité russe de presque certaine.\n\nLe gouvernement britannique a immédiatement instauré de nouvelles mesures punitives contre les services secrets de Moscou. Ces sanctions visent une branche dédiée aux opérations sur internet. Parallèlement, l'Union européenne sanctionne également des fonctionnaires russes, des canaux de communication politique et une entreprise de jeux vidéo.\n\nLondres lie cette même brigade à une agression informatique antérieure menée contre les réseaux d'électricité en Pologne. Selon les renseignements britanniques, cette action contre les installations nationales présente une intention agressive évidente mais conserve des conséquences pratiques limitées. Il s'agit d'une opération première en son genre sur le territoire britannique.\n\nAndy Burnham a toutefois mis en garde contre une aggravation du conflit avec la Russie. Selon un rapport déclassifié du comité conjoint du renseignement britannique, le pouvoir russe ne souhaite pas de guerre ouverte avec les pays occidentaux. Ce document officiel affirme néanmoins que la Russie intensifiera ses agressions hybrides en Europe durant l'année 2027. Ces annonces se déroulent avant la tenue prochaine d'un sommet des vingt premières économies mondiales, rencontre à laquelle Vladimir Poutine doit assister.\n\n## Ce que disent les sources\n\nSur la date exacte de l'intrusion, la majorité des publications, dont El País, RFI, franceinfo, Le Monde et La Croix, la situent au mois de juin. Der Spiegel mentionne pour sa part une agression menée en juillet, tandis qu'Al Jazeera et le Financial Times évoquent simplement l'été.\n\nSur la réalité de l'opération, le gouvernement britannique affirme que la Russie a visé ses infrastructures de distribution et de production de combustible. Le représentant de Moscou, Dmitri Peskov, a rejeté ces déclarations et affirme que les accusations britanniques sont totalement sans fondement.\n\nLes sources ne précisent pas la nature exacte des sanctions économiques adoptées ni l'identité technique de l'unité visée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/le-royaume-uni-accuse-la-russie-dune-recente-cyberattaque-contre-son-secteur-energetique-20261214_UGEKAVQAORDC5L7DELMULZPF3A"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-14/andy-burnham-acusa-a-rusia-de-haber-perpetrado-un-ciberataque-en-junio-contra-el-sector-energetico-britanico.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html"
+    }
+   ],
+   "premiere_parution": "2026-12-14T05:00:00Z",
+   "suite_de": null,
+   "mots": 357,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-14-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Le gouvernement israélien ouvre une enquête d'État sur le 7 octobre",
+   "chapeau": "Le nouveau cabinet israélien réuni à Jérusalem a validé le lancement d'une commission d'enquête officielle lundi 14 décembre 2026. Cette procédure indépendante vise à examiner les défaillances de sécurité liées aux attaques menées par le Hamas trois ans plus tôt.",
+   "corps": "Le gouvernement dirigé par le Premier ministre Gadi Eisenkot a voté la mise en place d'une commission d'enquête d'État. Cette décision intervient trois ans après les événements du 7 octobre 2023. Les ministres ont approuvé l'ouverture de ces investigations de façon unanime.\n\nCette démarche constitue la première enquête officielle des autorités israéliennes sur les failles sécuritaires entourant l'assaut du groupe armé palestinien. Les investigations prévues doivent porter sur les décisions politiques et militaires prises au cours des années qui ont précédé l'opération du 7 octobre.\n\nSelon le quotidien The Hindu le 14 décembre 2026 à 17 h 56, l'attaque menée par le Hamas depuis la bande de Gaza avait causé environ 1 200 morts en Israël et entraîné la capture de 251 otages emmenés vers l'enclave palestinienne. Le même média indique que la procédure d'enquête pourrait s'étendre sur plusieurs années.\n\nCette commission dispose d'un statut indépendant. Elle aura le mandat d'analyser les défaillances du renseignement ainsi que la gestion gouvernementale préalable. L'ancien Premier ministre Benjamin Netanyahu s'était opposé à la formation d'une telle instance pendant la durée de la guerre. Ce refus répété de lancer des investigations avait provoqué l'opposition d'une partie de la population israélienne.\n\nL'arrivée au pouvoir de Gadi Eisenkot marque une rupture avec l'orientation de l'ancienne administration sur ce dossier judiciaire et politique. Le cabinet sortant avait freiné les initiatives de ce type pendant plusieurs années.\n\n## Ce que disent les sources\n\nLe journal The Hindu indique dans l'adresse de son article que le cabinet a voté cette enquête à l'unanimité. De son côté, The Straits Times mentionne un vote favorable du gouvernement sans préciser si tous les membres du cabinet ont voté pour.\n\nLa composition de la commission d'enquête et son calendrier précis de travail ne figurent pas dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "inquirer.com",
+     "url": "https://inquirer.com/news/nation-world/israel-official-inquiry-october-7-failures-20261214.html"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/all-you-need-to-know-about-israels-october-7-state-inquiry/000001a2-73b7-d6e4-a3e3-73bf22a80000"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/israels-new-government-launches-long-awaited-october-7-inquest"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm930evq1nv1o"
+    }
+   ],
+   "premiere_parution": "2026-12-14T00:00:00Z",
+   "suite_de": null,
+   "mots": 335,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-14-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Andy Burnham veut interpeller Vladimir Poutine au sommet du G20",
+   "chapeau": "Le Premier ministre britannique Andy Burnham annonce son intention d'interpeller Vladimir Poutine lors du sommet du G20 organisé à Miami le 14 décembre 2026. Le chef du gouvernement du Royaume-Uni prévoit de rester dans la salle si le président russe intervient par liaison vidéo.",
+   "corps": "Le chef du gouvernement britannique Andy Burnham participe à la réunion des dirigeants du G20 à Miami, aux États-Unis. Le président américain Donald Trump accueille cette rencontre internationale. Donald Trump a choisi de convier le dirigeant russe Vladimir Poutine à s'exprimer devant l'assemblée par liaison vidéo. Cette démarche a surpris plusieurs gouvernements alliés de l'Ukraine.\n\nAndy Burnham a indiqué aux journalistes qu'il ne quitterait pas la pièce si Vladimir Poutine apparaît à l'écran. Cette position déroge à la consigne habituelle de non-engagement que le Royaume-Uni applique vis-à-vis des autorités russes. Le Premier ministre britannique entend dénoncer l'offensive militaire menée en Ukraine par la Fédération de Russie. Andy Burnham affirme qu'il réclamera l'instauration d'un arrêt immédiat des combats lors de cet échange virtuel. La présidente de la Commission européenne Ursula von der Leyen prévoit également de demeurer dans la salle de réunion pour contester l'intervention militaire russe.\n\nCe positionnement britannique crée un risque de friction diplomatique avec l'hôte américain Donald Trump. Les équipes de fonctionnaires britanniques tentaient encore de clarifier les modalités techniques et le cadre de la prise de parole du président russe. Andy Burnham n'a jamais entretenu d'échange direct avec le président de la Russie par le passé.\n\nParallèlement à ces préparatifs diplomatiques, Andy Burnham attribue aux services de renseignement russes la responsabilité d'une intrusion informatique. Selon le Premier ministre britannique, cette cyberattaque a ciblé le réseau énergétique de son pays avant l'ouverture des discussions de Miami.\n\n## Ce que disent les sources\n\nBloomberg, Politico Europe, The Straits Times, Financial Times, dunfermlinepress.com, BBC News et ABC affirment le 14 décembre 2026 que Vladimir Poutine doit participer aux échanges par téléconférence. À l'inverse, le quotidien The Hindu rapporte le 14 décembre 2026 à 07:41 que Vladimir Poutine ne prend pas part à l'événement et mandate à sa place son ministre des Affaires étrangères Sergueï Lavrov.\n\nLes sources ne précisent pas la nature exacte du piratage informatique visant le réseau énergétique britannique ni l'horaire de l'intervention russe.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "dunfermlinepress.com",
+     "url": "https://dunfermlinepress.com/news/national/26815045.burnham-blames-russian-spies-energy-hack-ahead-g20-putin-confrontation"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmwy0zje01glo"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/reino-unido-acusa-rusia-provocar-ciberataque-sector-20261214095643-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-13T20:00:00Z",
+   "suite_de": null,
+   "mots": 371,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-14-economie-001",
+   "rubrique": "economie",
+   "format": "standard",
+   "titre": "Les applications de Meta subissent une panne mondiale ce lundi",
+   "chapeau": "Les services numériques du groupe américain Meta ont connu d'importantes interruptions d'accès dans le monde ce lundi 14 décembre 2026. Des millions d'utilisateurs en Europe, en Amérique et en Asie n'ont pas pu faire fonctionner leurs applications habituelles.",
+   "corps": "L'incident a touché les principales plateformes de l'entreprise Meta Platforms Inc. Les difficultés ont concerné le réseau social Facebook. Le service d'images Instagram a également subi ces blocages. L'application de messagerie WhatsApp et le canal Messenger ont présenté des dysfonctionnements similaires. L'outil Threads a également enregistré des anomalies de fonctionnement lors du même intervalle horaire.\n\nLes usagers ont constaté des blocages précis lors de leurs tentatives de connexion. Les flux de publications ne s'actualisaient plus sur les écrans. Les membres des réseaux ne pouvaient pas afficher les nouveaux contenus partagés. De nombreuses personnes n'ont pas réussi à acheminer leurs messages textuels privés. Les plateformes indiquaient des erreurs de chargement répétées à chaque tentative d'ouverture.\n\nLe site spécialisé Downdetector centralise les rapports techniques d'utilisateurs. Cet observatoire privé relève les pannes de réseaux. Selon les chiffres publiés par ce site le 14 décembre 2026 et cités par Le Monde à 11 h 23, des dizaines de milliers d'abonnés ont signalé des arrêts de service aux États-Unis. La plateforme d'observation a relevé une hausse continue des alertes dès le dimanche soir sur le territoire nord-américain.\n\nEn Europe, les signalements ont également progressé au cours de la matinée. Le site d'information franceinfo rapporte le 14 décembre 2026 à 11 h 42 que des centaines d'internautes en France ont déclaré des difficultés d'accès. La source indique aussi que plusieurs milliers de cas similaires apparaissaient en parallèle sur le sol des États-Unis. D'autres déclarations de pannes sont parvenues depuis le continent asiatique et depuis l'Amérique du Sud.\n\nLes premiers dysfonctionnements ont débuté au milieu de la nuit selon le journal La Croix. Le quotidien précise que les perturbations ont commencé vers trois heures du matin lundi 14 décembre. Les signalements se sont ensuite multipliés pendant plusieurs heures sur les fuseaux horaires européens et américains.\n\nLe groupe Meta a réagi publiquement par l'intermédiaire de ses représentants. L'entreprise a d'abord indiqué qu'elle connaissait l'existence de ces difficultés techniques. La société a précisé qu'elle travaillait au rétablissement des connexions pour l'ensemble des usagers. Un porte-parole du groupe a déclaré à la BBC que les équipes techniques avaient résolu les problèmes aussi vite que possible. Ce représentant a présenté des excuses officielles aux utilisateurs pour la gêne occasionnée.\n\nLe fonctionnement régulier des applications est réapparu de manière progressive au fil de la journée. Les flux d'actualités ont recommencé à charger leurs données habituelles. Les messages instantanés ont pu circuler à nouveau entre les téléphones portables et les ordinateurs.\n\nL'entreprise Meta n'a pas communiqué les raisons techniques de cette panne.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/whatsapp-instagram-messenger-les-services-de-meta-touches-par-une-panne-massive-ce-lundi-20261214"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/tec/2026/12/meta-enfrenta-instabilidade-global-que-afeta-instagram-e-whatsapp.shtml"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/instagram-whatsapp-une-panne-touche-plusieurs-plateformes-du-groupe-meta-20261214"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9co-tech/20261214-instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affect%C3%A9s-par-une-panne"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/pixels/article/2026/12/14/instagram-facebook-et-d-autres-plateformes-de-meta-affectes-par-des-interruptions-de-service-dans-le-monde_6821529_4408996.html"
+    },
+    {
+     "nom": "somersetlive.co.uk",
+     "url": "https://somersetlive.co.uk/news/uk-world-news/facebook-instagram-down-users-unable-11278780"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/reseaux-sociaux/facebook/instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affectes-par-une-panne_8328318.html"
+    }
+   ],
+   "premiere_parution": "2026-12-14T06:12:43Z",
+   "suite_de": null,
+   "mots": 457,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-14-geopolitique-001",
+  "2026-12-14-geopolitique-002",
+  "2026-12-14-geopolitique-003",
+  "2026-12-14-economie-001",
+  "2026-12-14-monde-001",
+  "2026-12-14-monde-002"
+ ]
+}

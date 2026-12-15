@@ -1,6 +1,171 @@
 {
- "maj": "2026-12-14T14:16:11Z",
+ "maj": "2026-12-15T12:12:08Z",
  "alertes": [
+  {
+   "id": "2026-12-15-alerte-01",
+   "date": "2026-12-15",
+   "publiee_a": "2026-12-15T12:04:03Z",
+   "titre": "Les États-Unis et l'Inde signent un accord commercial bilatéral",
+   "texte": "Le président américain Donald Trump et le premier ministre indien Narendra Modi ont officialisé un accord commercial le lundi 14 décembre 2026 à Miami. Cet engagement vise un volume d'échanges de 500 milliards de dollars d'ici 2030.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-signs-trade-deal-with-india-says-it-is-worth-us500-billion"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/les-etats-unis-et-l-inde-signent-un-accord-commercial-au-g20-20261215"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-15/us-india-trade-deal-confronts-lingering-distrust-video"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
+    }
+   ],
+   "cluster": "8713f24303911b7d",
+   "urls": [
+    "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
+    "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister",
+    "https://bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20",
+    "https://bloomberg.com/news/articles/2026-12-14/trump-tells-g20-leaders-he-ll-sign-trade-agreement-with-india",
+    "https://bloomberg.com/news/articles/2026-12-15/trump-s-trade-truce-with-india-brings-relief-but-new-doubts",
+    "https://bloomberg.com/news/videos/2026-12-15/us-india-trade-deal-confronts-lingering-distrust-video",
+    "https://dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14?evenement=a2564fb593",
+    "https://franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html",
+    "https://la-croix.com/les-etats-unis-et-l-inde-signent-un-accord-commercial-au-g20-20261215",
+    "https://lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html",
+    "https://news.webindia123.com/news/Articles/World/20261214/4532646.html",
+    "https://reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14",
+    "https://straitstimes.com/world/united-states/trump-signs-trade-deal-with-india-says-it-is-worth-us500-billion",
+    "https://thehindu.com/news/international/donald-trump-says-us-to-sign-trade-deal-with-india/article71815553.ece",
+    "https://thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+    "https://thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
+    "https://thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece"
+   ]
+  },
+  {
+   "id": "2026-12-15-alerte-02",
+   "date": "2026-12-15",
+   "publiee_a": "2026-12-15T12:10:19Z",
+   "titre": "La Russie et l'Ukraine entament un échange de prisonniers inédit",
+   "texte": "La Russie et l'Ukraine débutent ce mardi 15 décembre 2026 un échange de prisonniers en Biélorussie. Les opérations doivent se dérouler sur deux jours.",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/bielorrusia-anuncia-mayor-intercambio-prisioneros-rusia-ucrania-20261215103013-nt.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-15/ukraine-and-russia-to-begin-biggest-pow-swap-since-2022-invasion"
+    },
+    {
+     "nom": "bordermail.com.au",
+     "url": "https://bordermail.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html"
+    }
+   ],
+   "cluster": "45993f435edf6e6e",
+   "urls": [
+    "https://abc.es/internacional/bielorrusia-anuncia-mayor-intercambio-prisioneros-rusia-ucrania-20261215103013-nt.html",
+    "https://bloomberg.com/news/articles/2026-12-15/ukraine-and-russia-to-begin-biggest-pow-swap-since-2022-invasion",
+    "https://bordermail.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap",
+    "https://dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
+    "https://straitstimes.com/world/europe/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days"
+   ]
+  },
+  {
+   "id": "2026-12-15-alerte-03",
+   "date": "2026-12-15",
+   "publiee_a": "2026-12-15T12:12:08Z",
+   "titre": "Vladimir Poutine intervient au sommet du G20 à Miami",
+   "texte": "Le président russe Vladimir Poutine s'est exprimé par visioconférence devant les dirigeants du G20 réunis à Miami, lundi 14 décembre 2026. Les représentants des nations européennes ont immédiatement répliqué aux propos du chef d'État sur le conflit ukrainien.",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/15/de-russische-president-poetin-spreekt-wereldleiders-toe-op-g20-maar-luistert-niet-naar-hun-antwoord-a4943822"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/g20/g20-en-floride-l-objectif-de-poutine-etait-de-se-replacer-au-centre-du-jeu-international-et-c-est-en-bonne-partie-une-mission-accomplie-constate-l-essayiste-romuald-sciora_8330109.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/sommet-du-g20-a-miami-la-russie-au-cour-des-divisions-d-un-monde-fracture-et-sans-arbitre-20261215"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215"
+    }
+   ],
+   "cluster": "3943cb0f3b516126",
+   "urls": [
+    "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261215-le-kremlin-cherche-t-il-une-confrontation-avec-l-otan",
+    "https://france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+    "https://franceinfo.fr/monde/g20/g20-en-floride-l-objectif-de-poutine-etait-de-se-replacer-au-centre-du-jeu-international-et-c-est-en-bonne-partie-une-mission-accomplie-constate-l-essayiste-romuald-sciora_8330109.html",
+    "https://franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html",
+    "https://franceinfo.fr/replay-radio/ca-dit-quoi/mort-de-raoni-poutine-vs-europe-au-g20-et-fin-de-la-2g-ca-dit-quoi-ce-mardi-15-decembre_8320812.html",
+    "https://la-croix.com/international/sommet-du-g20-a-miami-la-russie-au-cour-des-divisions-d-un-monde-fracture-et-sans-arbitre-20261215",
+    "https://la-croix.com/international/ukraine-russie-jour-1755-point-conflit-ukrainien-poutine-aujourdhui-20261214",
+    "https://lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214",
+    "https://lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215",
+    "https://lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
+    "https://lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html",
+    "https://lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html",
+    "https://liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4",
+    "https://nrc.nl/nieuws/2026/12/14/jetten-europese-leiders-geven-poetin-heel-duidelijk-weerwoord-als-hij-inbelt-bij-g20-a4943787",
+    "https://nrc.nl/nieuws/2026/12/15/de-russische-president-poetin-spreekt-wereldleiders-toe-op-g20-maar-luistert-niet-naar-hun-antwoord-a4943822",
+    "https://rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine",
+    "https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml"
+   ]
+  },
   {
    "id": "2026-12-14-alerte-02",
    "date": "2026-12-14",
@@ -824,217 +989,6 @@
     "https://spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9",
     "https://straitstimes.com/world/united-states/progressive-alexandria-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate",
     "https://thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece"
-   ]
-  },
-  {
-   "id": "2026-12-07-alerte-01",
-   "date": "2026-12-07",
-   "publiee_a": "2026-12-06T20:37:58Z",
-   "titre": "En Israël, Gadi Eisenkot affirme pouvoir former un nouveau gouvernement",
-   "texte": "Le centriste Gadi Eisenkot a affirmé au président israélien avoir réuni les soutiens nécessaires pour bâtir un cabinet ministériel en Israël le 6 décembre 2026. L'ancien chef de l'armée prévoit de soumettre cette équipe au vote des parlementaires afin de succéder à Benyamin Nétanyahou.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html"
-    },
-    {
-     "nom": "NRC",
-     "url": "https://nrc.nl/nieuws/2026/12/06/eisenkot-zegt-tegen-israelische-president-dat-hij-eruit-is-en-een-nieuwe-regering-kan-vormen-a4943150"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/gadi-eisenkot-le-general-sous-estime-bientot-premier-ministre-d-israel-20261206"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks"
-    }
-   ],
-   "cluster": "78df71ef157024aa",
-   "urls": [
-    "https://2news.com/news/national/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/article_9a4ee4be-d39d-5d62-91be-4e565c825337.html",
-    "https://abc.es/internacional/eisenkot-anuncia-formara-gobierno-israel-desalojar-netanyahu-20261206203241-nt.html",
-    "https://aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-    "https://aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-    "https://aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government",
-    "https://aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader",
-    "https://aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government",
-    "https://bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government",
-    "https://dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
-    "https://dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6?evenement=f2e02178d6",
-    "https://france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
-    "https://france24.com/fr/vid%C3%A9o/20261205-isra%C3%ABl-va-t-il-tourner-la-page-netanyahu",
-    "https://franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html",
-    "https://ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-tells-president-herzog-he-succeeded-in-forming-a-government/000001a2-3b62-d445-a3ab-fffb48a30000",
-    "https://la-croix.com/international/israel-gadi-eisenkot-parvient-a-former-un-gouvernement-d-urgence-20261206",
-    "https://lefigaro.fr/international/gadi-eisenkot-le-general-sous-estime-bientot-premier-ministre-d-israel-20261206",
-    "https://lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
-    "https://lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
-    "https://liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y",
-    "https://liberation.fr/international/moyen-orient/israel-gadi-eisenkot-sattend-a-presenter-son-gouvernement-ce-dimanche-20261206_NJIJX4MICVEILGWCLVYYK6AH4E",
-    "https://nrc.nl/nieuws/2026/12/06/eisenkot-zegt-tegen-israelische-president-dat-hij-eruit-is-en-een-nieuwe-regering-kan-vormen-a4943150",
-    "https://rfi.fr/fr/moyen-orient/20261204-isra%C3%ABl-eisenkot-esp%C3%A8re-pr%C3%A9senter-un-gouvernement-dans-les-prochains-jours-netanyahu-joue-ses-derni%C3%A8res-cartes",
-    "https://rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
-    "https://spiegel.de/ausland/eisenkot-will-israel-mit-minderheitsregierung-fuehren-a-b1750150-7372-4e23-8e8c-f378ec6cf0ac",
-    "https://straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks",
-    "https://thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
-    "https://thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-    "https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-anuncia-novo-governo-em-israel-e-sinaliza-fim-da-era-netanyahu.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-07-alerte-02",
-   "date": "2026-12-07",
-   "publiee_a": "2026-12-06T20:39:34Z",
-   "titre": "Marine Le Pen s'est entretenue avec Giorgia Meloni à Rome",
-   "texte": "La candidate du Rassemblement national Marine Le Pen a rencontré la cheffe du gouvernement italien Giorgia Meloni dimanche 6 décembre 2026 à Rome. Les deux responsables politiques ont abordé la constitution d'alliances au sein de la droite européenne lors du rassemblement du parti Fratelli d'Italia.",
-   "sources": [
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes"
-    },
-    {
-     "nom": "Politico Europe",
-     "url": "https://politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome"
-    },
-    {
-     "nom": "NRC",
-     "url": "https://nrc.nl/nieuws/2026/12/06/op-het-partijfeest-van-premier-meloni-pleit-marine-le-pen-voor-een-europese-wedergeboorte-en-droomt-ze-van-de-macht-a4943064"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/a-rome-marine-le-pen-appelle-a-une-alliance-france-italie-espagne-20261206"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/elections/entre-marine-le-pen-et-giorgia-meloni-je-textreme-moi-non-plus-20261206_LUWV4UEKOFDUZFLNMTWPRGS6FU"
-    }
-   ],
-   "cluster": "6249a98e7e1265b5",
-   "urls": [
-    "https://france24.com/fr/europe/20261206-en-qu%C3%AAte-de-nouveaux-alli%C3%A9s-europ%C3%A9ens-marine-le-pen-%C3%A0-rome-pour-rencontrer-giorgia-meloni",
-    "https://france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
-    "https://france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
-    "https://franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html",
-    "https://franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html",
-    "https://franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
-    "https://franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html",
-    "https://franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html",
-    "https://la-croix.com/international/a-rome-marine-le-pen-appelle-a-une-alliance-france-italie-espagne-20261206",
-    "https://la-croix.com/politique/le-pen-et-meloni-vers-un-rapprochement-de-deux-figures-de-l-extreme-droite-europeenne-20261204",
-    "https://lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206",
-    "https://lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
-    "https://lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
-    "https://lemonde.fr/politique/article/2026/12/05/marion-marechal-artisane-de-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-cherche-sa-place-dans-la-campagne-presidentielle_6818564_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html",
-    "https://liberation.fr/politique/elections/entre-marine-le-pen-et-giorgia-meloni-je-textreme-moi-non-plus-20261206_LUWV4UEKOFDUZFLNMTWPRGS6FU",
-    "https://liberation.fr/politique/elections/marine-le-pen-un-week-end-a-rome-et-un-rapprochement-de-raison-avec-giorgia-meloni-20261205_AS5EWV2UZVE5VGHQNXKEURNJYQ",
-    "https://nrc.nl/nieuws/2026/12/06/op-het-partijfeest-van-premier-meloni-pleit-marine-le-pen-voor-een-europese-wedergeboorte-en-droomt-ze-van-de-macht-a4943064",
-    "https://politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome"
-   ]
-  },
-  {
-   "id": "2026-12-07-alerte-03",
-   "date": "2026-12-07",
-   "publiee_a": "2026-12-06T20:44:35Z",
-   "titre": "Le président sortant Adama Barrow remporte l'élection présidentielle en Gambie",
-   "texte": "La commission électorale a proclamé dimanche 6 décembre 2026 la victoire d'Adama Barrow à la présidence en Gambie. Le chef de l'État sortant décroche un troisième mandat face à une opposition divisée.",
-   "sources": [
-    {
-     "nom": "Associated Press",
-     "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cxq6ejrddn1vo"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html"
-    }
-   ],
-   "cluster": "cb8835b0863367db",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
-    "https://aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
-    "https://aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise",
-    "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
-    "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306",
-    "https://bbc.co.uk/news/articles/cxq6ejrddn1vo",
-    "https://bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition",
-    "https://dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
-    "https://dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5?evenement=7bda26d286",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5?evenement=be46a1d0af",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6?evenement=139285ef3e",
-    "https://france24.com/fr/%C3%A9missions/focus/20261204-gambie-l-interdiction-de-l-excision-au-c%C5%93ur-de-la-bataille-pr%C3%A9sidentielle",
-    "https://france24.com/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-1-1-million-d-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-barrow-brigue-un-3e-mandat",
-    "https://france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
-    "https://france24.com/fr/vid%C3%A9o/20261204-gambie-quel-bilan-pour-les-10-ans-de-pouvoir-d-adama-barrow",
-    "https://france24.com/fr/vid%C3%A9o/20261204-pr%C3%A9sidentielle-en-gambie-le-bilan-mitig%C3%A9-d-adama-barrow",
-    "https://france24.com/fr/vid%C3%A9o/20261205-les-gambiens-%C3%A9lisent-leur-pr%C3%A9sident-trois-candidats-dont-le-sortant-se-d%C3%A9tachent",
-    "https://lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
-    "https://liberation.fr/international/afrique/en-gambie-le-president-adama-barrow-frappe-a-la-porte-dun-troisieme-mandat-20261204_37MNW267LBFL7OEEQ2DLO4VBK4",
-    "https://rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie",
-    "https://rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte",
-    "https://rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
-    "https://straitstimes.com/world/europe/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president",
-    "https://straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
-    "https://thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece"
    ]
   }
  ]

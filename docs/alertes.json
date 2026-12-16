@@ -1,6 +1,192 @@
 {
- "maj": "2026-12-15T12:12:08Z",
+ "maj": "2026-12-16T17:25:41Z",
  "alertes": [
+  {
+   "id": "2026-12-16-alerte-01",
+   "date": "2026-12-16",
+   "publiee_a": "2026-12-16T17:22:12Z",
+   "titre": "La famille de Ginette Kolinka assistera à l'hommage national aux Invalides",
+   "texte": "Les proches de Ginette Kolinka confirment leur présence à la cérémonie organisée jeudi 17 décembre aux Invalides, à Paris. Ils maintiennent ce déplacement malgré la participation contestée d'élus du Rassemblement national.",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/a-vif/hommage-national-a-ginette-kolinka-l-ironie-de-lhistoire-20261216"
+    }
+   ],
+   "cluster": "1845f9f9b42c8c32",
+   "urls": [
+    "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+    "https://france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261216-hommage-%C3%A0-ginette-kolinka-les-limites-de-la-d%C3%A9diabolisation-du-rn",
+    "https://france24.com/fr/france/20261214-hommage-national-ginette-kolinka-presence-rassemblement-national-polemique-extreme-droite",
+    "https://france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
+    "https://france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+    "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille",
+    "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+    "https://france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+    "https://franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html",
+    "https://franceinfo.fr/politique/front-national/le-rn-sera-present-a-l-hommage-national-de-ginette-kolinka_8330235.html",
+    "https://franceinfo.fr/politique/hommage-a-ginette-kolinka-monsieur-macron-devrait-surtout-reflechir-a-sa-responsabilite-directe-dans-le-retour-de-l-antisemitisme-repond-jean-philippe-tanguy-au-president_8331462.html",
+    "https://franceinfo.fr/politique/la-famille-de-ginette-kolinka-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-national-preside-par-emmanuel-macron_8329149.html",
+    "https://franceinfo.fr/politique/temoignage-ce-serait-vraiment-un-outrage-a-sa-memoire-la-belle-fille-de-ginette-kolinka-se-dit-fermement-opposee-a-la-presence-du-rn-a-l-hommage-national_8329257.html",
+    "https://franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-le-rn-a-t-il-sa-place-a-l-hommage-a-ginette-kolinka_8331372.html",
+    "https://franceinfo.fr/replay-radio/8h30-fauvelle-dely/le-rn-present-a-l-hommage-national-a-ginette-kolinka-antisemitisme-presidentielle-le-8h30-franceinfo-de-haim-korsia_8310270.html",
+    "https://franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/edito-ginette-kolinka-pourquoi-le-rn-veut-il-s-imposer-a-l-hommage-national_8331924.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/ginette-kolinka-un-hommage-au-c-ur-de-la-polemique_8330325.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-il-faut-respecter-les-volontes-de-la-famille-estime-gerard-larcher-au-sujet-de-la-presence-du-rn_8331501.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-devrait-faire-un-pas-de-retrait-estime-le-grand-rabbin-de-france-qui-appelle-a-respecter-la-volonte-de-la-famille_8331486.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-est-un-non-respect-a-la-memoire-et-a-la-dignite-reagit-le-petit-fils-des-resistants-raymond-et-lucie-aubrac_8330298.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/si-j-ai-ete-deportee-c-est-bien-parce-qu-elle-etait-au-pouvoir-ce-que-disait-ginette-kolinka-a-propos-de-l-extreme-droite_8329965.html",
+    "https://franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+    "https://la-croix.com/a-vif/hommage-national-a-ginette-kolinka-l-ironie-de-lhistoire-20261216",
+    "https://la-croix.com/politique/hommage-a-ginette-kolinka-ce-que-la-rescapee-des-camps-disait-du-rn-20261215",
+    "https://la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+    "https://la-croix.com/societe/hommage-national-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-du-rn-20261214",
+    "https://lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
+    "https://lefigaro.fr/actualite-france/mort-de-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-prevu-jeudi-a-paris-20261214",
+    "https://lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216",
+    "https://lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+    "https://lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215",
+    "https://lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216",
+    "https://lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215",
+    "https://lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216",
+    "https://lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html",
+    "https://lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html",
+    "https://lemonde.fr/politique/article/2026/12/14/hommage-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rassemblement-national_6821612_823448.html",
+    "https://lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
+    "https://lemonde.fr/politique/article/2026/12/16/hommage-national-a-ginette-kolinka-le-grand-rabbin-de-france-appelle-le-rn-qui-maintient-sa-presence-a-faire-un-pas-de-retrait_6822170_823448.html",
+    "https://lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html",
+    "https://lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+    "https://liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI",
+    "https://liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM",
+    "https://liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU",
+    "https://liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4",
+    "https://liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M",
+    "https://liberation.fr/politique/le-rn-simpose-malgre-tout-a-la-ceremonie-en-lhonneur-de-ginette-kolinka-la-famille-pouvait-decliner-un-hommage-national-20261215_ECRBKIO3SRDNRNW6QLGUQJ225Y",
+    "https://liberation.fr/politique/les-proches-de-ginette-kolinka-sopposent-a-la-venue-du-rn-a-lhommage-national-20261214_HOJDL5QZSJBONAPFJB2M2N6BEQ",
+    "https://liberation.fr/societe/hommage-national-pour-ginette-kolinka-comme-pour-pengo-bossio-wangi-le-dernier-mot-devrait-toujours-revenir-aux-familles-20261215_VV4F4YWHW5DCZHRMSEBJG4QB5U",
+    "https://liberation.fr/societe/michel-wieviorka-sociologue-la-presence-du-rn-a-cette-ceremonie-est-en-totale-contradiction-avec-ce-qua-ete-lexistence-de-ginette-kolinka-20261215_LU66ZYUDZVGUTAPV3ZJ7QL2V3A",
+    "https://rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+    "https://tvmag.lefigaro.fr/programme-tv/actu-tele/hommage-national-a-ginette-kolinka-ou-et-a-quelle-heure-suivre-la-ceremonie-en-direct-20261216"
+   ]
+  },
+  {
+   "id": "2026-12-16-alerte-02",
+   "date": "2026-12-16",
+   "publiee_a": "2026-12-16T17:22:57Z",
+   "titre": "Emmanuel Macron affirme le soutien de la France à l'Ukraine",
+   "texte": "Emmanuel Macron a reçu Volodymyr Zelensky ce mercredi 16 décembre à Paris. Le chef de l'État français a soutenu la volonté de paix de l'Ukraine face aux déclarations de Donald Trump.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/macron-backs-zelenskiy-in-rebuke-to-trump-touts-anti-ballistic-missile-progress"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216"
+    }
+   ],
+   "cluster": "7842b2177ca8172e",
+   "urls": [
+    "https://france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump",
+    "https://france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html",
+    "https://la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216",
+    "https://lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
+    "https://rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
+    "https://straitstimes.com/world/europe/macron-backs-zelenskiy-in-rebuke-to-trump-touts-anti-ballistic-missile-progress"
+   ]
+  },
+  {
+   "id": "2026-12-16-alerte-03",
+   "date": "2026-12-16",
+   "publiee_a": "2026-12-16T17:25:41Z",
+   "titre": "Deux casques bleus népalais tués par des tirs israéliens en Syrie",
+   "texte": "Deux casques bleus népalais sont morts le mercredi 16 décembre 2026 dans le sud de la Syrie après le tir d'un obus israélien sur une installation des Nations unies. L'armée israélienne a déclaré avoir touché ce bâtiment par erreur.",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/2026-12-16/ty-article/.premium/two-un-peacekeepers-killed-by-accidental-idf-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-16/israel-accidently-kills-two-nepalese-un-peacekeepers-in-syria"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6j9mkke711no"
+    }
+   ],
+   "cluster": "108416a2280e5150",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+    "https://aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers",
+    "https://aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2",
+    "https://bbc.co.uk/news/articles/c6j9mkke711no",
+    "https://bloomberg.com/news/articles/2026-12-16/israel-accidently-kills-two-nepalese-un-peacekeepers-in-syria",
+    "https://dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16?evenement=1b8cf51e14",
+    "https://haaretz.com/israel-news/2026-12-16/ty-article/.premium/two-un-peacekeepers-killed-by-accidental-idf-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
+    "https://straitstimes.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports"
+   ]
+  },
   {
    "id": "2026-12-15-alerte-01",
    "date": "2026-12-15",
@@ -791,204 +977,6 @@
     "https://rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
     "https://straitstimes.com/world/europe/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away",
     "https://tvmag.lefigaro.fr/programme-tv/actu-tele/j-espere-que-la-haine-disparaitra-de-nos-vocabulaires-et-qu-on-pourra-vivre-ensemble-le-message-d-espoir-de-ginette-kolinka-dans-quelle-epoque-20250126"
-   ]
-  },
-  {
-   "id": "2026-12-08-alerte-01",
-   "date": "2026-12-08",
-   "publiee_a": "2026-12-08T18:32:54Z",
-   "titre": "L'auteur américain de bandes dessinées Frank Miller est mort à New York",
-   "texte": "L'auteur et dessinateur américain Frank Miller est mort dimanche 6 décembre 2026 à New York à l'âge de 69 ans. Sa famille a annoncé son décès causé par une maladie cardiovasculaire, rapportent ABC et Le Figaro le 8 décembre.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/culture/bd/frank-miller-dessinateur-et-auteur-de-batman-dark-knight-et-sin-city-est-mort-20261208_EQJPI3DINBE6FA3USFNZYPQDJU"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/cultura/muere-frank-miller-genio-comic-anos-20261208175828-nt.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/culture/mort-de-frank-miller-scenariste-et-dessinateur-qui-a-cree-300-batman-dark-knight-et-sin-city-20261208"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/spettacoli/26_dicembre_08/morto-frank-miller-20048802-2ef7-45b9-919c-f85dff1b1xlk.shtml"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/crgj3p5z121eo"
-    }
-   ],
-   "cluster": "058e2327d72bfbc3",
-   "urls": [
-    "https://abc.es/cultura/muere-frank-miller-genio-comic-anos-20261208175828-nt.html",
-    "https://bbc.co.uk/news/articles/crgj3p5z121eo",
-    "https://corriere.it/spettacoli/26_dicembre_08/morto-frank-miller-20048802-2ef7-45b9-919c-f85dff1b1xlk.shtml",
-    "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
-    "https://franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html",
-    "https://franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html",
-    "https://lefigaro.fr/culture/mort-de-frank-miller-scenariste-et-dessinateur-qui-a-cree-300-batman-dark-knight-et-sin-city-20261208",
-    "https://lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html",
-    "https://liberation.fr/culture/bd/frank-miller-dessinateur-et-auteur-de-batman-dark-knight-et-sin-city-est-mort-20261208_EQJPI3DINBE6FA3USFNZYPQDJU",
-    "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-frank-miller-autor-de-300-e-sin-city-que-revolucionou-os-quadrinhos-aos-69.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-08-alerte-02",
-   "date": "2026-12-08",
-   "publiee_a": "2026-12-08T18:36:30Z",
-   "titre": "Sébastien Lecornu utilise l'article 49.3 pour le budget de la Sécurité sociale",
-   "texte": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement mardi 8 décembre 2026 à Paris sur le budget de la Sécurité sociale. En réaction immédiate, les partis de gauche ont annoncé le dépôt de deux motions de censure distinctes.",
-   "sources": [
-    {
-     "nom": "Politico Europe",
-     "url": "https://politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/economie/budget-de-la-secu-lecornu-declenche-un-premier-493-la-gauche-annonce-une-motion-de-censure-20261208"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/budget-2027-sebastien-lecornu-declenche-son-premier-493-20261208_KQ5HYMKPJFHTRLIW4G4UMTY3L4"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/economie/budget-ces-couteuses-concessions-qui-n-ont-pas-suffi-a-amadouer-le-ps-20261208"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html"
-    }
-   ],
-   "cluster": "20b3e68c948c844b",
-   "urls": [
-    "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
-    "https://france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
-    "https://france24.com/fr/vid%C3%A9o/20261208-budget-lecornu-engage-la-responsabilit%C3%A9-du-gouvernement-en-recourant-au-49-3",
-    "https://france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale",
-    "https://franceinfo.fr/economie/budget/budget-le-premier-ministre-declenche-l-article-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale_8320365.html",
-    "https://franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html",
-    "https://franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html",
-    "https://franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html",
-    "https://franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html",
-    "https://franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html",
-    "https://franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html",
-    "https://franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure_8295329.html",
-    "https://la-croix.com/economie/budget-2027-le-rn-ne-fera-pas-le-choix-du-desordre-le-compte-n-y-est-pas-pour-les-socialistes-20261208",
-    "https://la-croix.com/economie/budget-de-la-secu-lecornu-declenche-un-premier-493-la-gauche-annonce-une-motion-de-censure-20261208",
-    "https://la-croix.com/politique/budget-2027-sebastien-lecornu-a-l-heure-des-choix-20261208",
-    "https://la-croix.com/politique/budget-sebastien-lecornu-entre-dans-les-moments-decisifs-20261207",
-    "https://lefigaro.fr/economie/budget-ces-couteuses-concessions-qui-n-ont-pas-suffi-a-amadouer-le-ps-20261208",
-    "https://lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208",
-    "https://lefigaro.fr/politique/budget-de-la-secu-le-gouvernement-peut-il-etre-censure-faites-le-test-20261208",
-    "https://lefigaro.fr/politique/sebastien-lecornu-doit-il-recourir-au-49-3-pour-faire-adopter-le-budget-de-2027-20261206",
-    "https://lemonde.fr/les-decodeurs/article/2026/12/08/comment-fonctionne-l-article-49-3-declenche-par-sebastien-lecornu-pour-faire-passer-le-budget-2027-de-la-secu_6663236_4355771.html",
-    "https://lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
-    "https://lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html",
-    "https://lemonde.fr/politique/article/2026/12/08/budget-de-la-secu-le-gouvernement-ajuste-sa-copie-avant-un-possible-49-3_6819441_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/07/en-direct-le-rn-ne-censurera-probablement-pas-le-budget-2027-les-discussions-entre-le-ps-et-le-gouvernement-dans-l-impasse_6819113_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-le-rn-n-a-pas-arrete-sa-position-quant-a-une-eventuelle-censure-du-gouvernement-en-cas-de-recours-au-49-3_6819389_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html",
-    "https://lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html",
-    "https://liberation.fr/economie/budget-2027-le-gouvernement-peaufine-sa-copie-avant-une-probable-serie-de-493-20261207_OSYXJJ7A4BEWLKIZNJE23EPCZM",
-    "https://liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY",
-    "https://liberation.fr/politique/budget-2027-malgre-un-reveil-du-gouvernement-les-socialistes-toujours-sceptiques-20261207_VIAZS655BNBLLHLFUOWTWUCKBI",
-    "https://liberation.fr/politique/budget-2027-sebastien-lecornu-declenche-son-premier-493-20261208_KQ5HYMKPJFHTRLIW4G4UMTY3L4",
-    "https://liberation.fr/politique/on-va-juste-la-fermer-et-accrocher-nos-ceintures-le-gouvernement-se-prepare-a-etre-encore-sauve-par-le-rn-20261208_MXUUS6JTYFE6BJHFDDVIR7WUHI",
-    "https://politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes",
-    "https://rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure"
-   ]
-  },
-  {
-   "id": "2026-12-08-alerte-03",
-   "date": "2026-12-08",
-   "publiee_a": "2026-12-08T18:38:41Z",
-   "titre": "Alexandria Ocasio-Cortez annonce sa candidature au Sénat américain en 2028",
-   "texte": "La représentante démocrate Alexandria Ocasio-Cortez a annoncé ce mardi 8 décembre 2026 sa candidature au Sénat des États-Unis à New York pour 2028. Cette décision écarte sa participation à la prochaine élection présidentielle et vise à succéder au sénateur Chuck Schumer.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/26_dicembre_08/alexandria-ocasio-cortez-corsa-senato-f29e5a7e-8d16-4380-827e-9eb44885axlk.shtml"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c6rmgpnrznwmo"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA"
-    },
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/us-news/2026-12-08/ty-article/.premium/alexandria-ocasio-cortez-announces-2028-u-s-senate-bid/000001a2-5634-ddd5-afe6-5ff6b1250000"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president"
-    }
-   ],
-   "cluster": "99b7852f883be80e",
-   "urls": [
-    "https://abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html",
-    "https://aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president",
-    "https://bbc.co.uk/news/articles/c6rmgpnrznwmo",
-    "https://bloomberg.com/news/articles/2026-12-08/alexandria-ocasio-cortez-intends-to-run-for-senate-in-2028",
-    "https://boston.com/news/politics/2026/12/08/rep-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer-passing-on-presidential-run",
-    "https://corriere.it/esteri/26_dicembre_08/alexandria-ocasio-cortez-corsa-senato-f29e5a7e-8d16-4380-827e-9eb44885axlk.shtml",
-    "https://corriere.it/esteri/26_dicembre_08/ocasio-cortez-senato-54f71871-a062-4631-9ef5-2a51cade0xlk.shtml",
-    "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
-    "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html",
-    "https://france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
-    "https://franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html",
-    "https://ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1",
-    "https://haaretz.com/us-news/2026-12-08/ty-article/.premium/alexandria-ocasio-cortez-announces-2028-u-s-senate-bid/000001a2-5634-ddd5-afe6-5ff6b1250000",
-    "https://ktiv.com/2026/12/08/aoc-announces-2028-us-senate-run-replace-schumer",
-    "https://lancasteronline.com/news/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/article_15c4e9a0-c135-5143-8b7c-725cce4e0108.html",
-    "https://lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
-    "https://liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA",
-    "https://npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-    "https://spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9",
-    "https://straitstimes.com/world/united-states/progressive-alexandria-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate",
-    "https://thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece"
    ]
   }
  ]

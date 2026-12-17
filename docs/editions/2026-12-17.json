@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-17",
+ "genere_a": "2026-12-17T06:49:44Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-17-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump oppose son veto à une loi sur Jeffrey Epstein",
+   "chapeau": "Le président américain Donald Trump a posé son veto, mercredi 16 décembre 2026 à Washington, à un projet de loi de transparence sur l'affaire Jeffrey Epstein. Ce texte du Congrès visait à obligatoirement publier de nouveaux documents du ministère de la Justice.",
+   "corps": "Le président des États-Unis a usé de son droit de blocage mercredi 16 décembre 2026. Donald Trump a notifié sa décision aux membres de la Chambre des représentants par une lettre. L'annonce est intervenue quelques minutes avant la limite de minuit.\n\nSelon le journal Le Figaro du 17 décembre 2026, la Constitution américaine accordait au chef de l'État un délai de dix jours ouvrés pour promulguer le texte ou y poser son veto. Sans intervention présidentielle dans ce délai, la loi devenait automatiquement exécutoire.\n\nLe Congrès des États-Unis avait voté cette proposition de loi au début du mois de décembre 2026. Les élus républicains et démocrates avaient adopté le texte à la quasi-unanimité. Selon la radio NPR du 17 décembre 2026, cette décision constitue le troisième veto de Donald Trump au cours de son second mandat. C'est aussi son deuxième veto contre un texte sur le dossier Epstein.\n\nLa mesure visait à contraindre le ministère américain de la Justice à rendre publics des éléments additionnels sur Jeffrey Epstein, condamné pour délinquance sexuelle. Selon la chaîne Al Jazeera du 17 décembre 2026, le projet accordait aux victimes de Jeffrey Epstein le droit d'obtenir la totalité de leurs dossiers personnels, dont les rapports du FBI, la police fédérale des États-Unis.\n\nLe texte non promulgué permettait aux victimes, aux magistrats et aux parlementaires de poursuivre le ministère de la Justice. Ces actions en justice devenaient possibles si le ministère bloquait la diffusion de documents. Les pièces visées concernaient d'éventuels liens entre l'ancien financier et Donald Trump.\n\nCette décision crée une opposition entre le président et le parlement américain sur ce dossier.\n\nDes informations manquent dans les sources fournies concernant les suites de cette décision au Congrès.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/trump-vetoes-new-bill-requiring-release-of-epstein-files"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_17/usa-trump-mette-il-veto-alla-pubblicazione-degli-epstein-files-d3bdaac4-b5e2-4517-9c7d-61e13948exlk.shtml"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-la-transparence-20261217"
+    }
+   ],
+   "premiere_parution": "2026-12-16T17:30:30Z",
+   "suite_de": null,
+   "mots": 325,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-17-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Cuba accorde une grâce présidentielle à 709 personnes pour Noël",
+   "chapeau": "Le gouvernement cubain a annoncé mardi 15 décembre 2026 la libération anticipée de 709 détenus à l'occasion des fêtes de fin d'année. Cette décision, communiquée au Vatican et aux États-Unis, suscite des analyses divergentes sur la présence de prisonniers politiques parmi les bénéficiaires.",
+   "corps": "Le gouvernement cubain a officialisé mardi 15 décembre 2026 une mesure de grâce présidentielle concernant 709 personnes incarcérées, d'après le journal officiel Granma du 16 décembre 2026. Cette décision constitue la troisième vague de libérations anticipées enregistrée sur l'île au cours de l'année 2026, selon le quotidien El País du 16 décembre 2026.\n\nLes autorités cubaines ont indiqué avoir communiqué cette démarche au pape Léon XIV, d'après le journal ABC du 17 décembre 2026. Divers observateurs internationaux relèvent que cette mesure intervient dans un contexte de tensions avec Washington, marqué par des pressions exercées par l'administration américaine, selon des informations rapportées par Bloomberg le 16 décembre 2026 et NPR le 17 décembre 2026.\n\n## Ce que disent les sources\n\nLes sources divergent quant à la nature des profils libérés. Le journal allemand Deutsche Welle et le quotidien français La Croix indiquent le 16 décembre 2026 que le gouvernement cubain n'a pas précisé si des prisonniers politiques figuraient parmi les personnes graciées. À l'inverse, l'agence américaine Bloomberg et la radio NPR affirment les 16 et 17 décembre 2026 que la liste inclut des prisonniers politiques. Par ailleurs, la BBC et le journal espagnol ABC rapportent les 16 et 17 décembre 2026, en se basant sur des médias d'opposition et des organisations de défense des droits humains, que de premières libérations effectives ont touché des opposants politiques.\n\nCertains éléments manquent encore dans les sources pour établir le calendrier précis de l'ensemble des libérations.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-16/cuba-pardons-more-than-700-political-prisoners-as-us-ramps-up-pressure"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/cuba-anuncia-indulto-de-natal-a-709-presos-presos-em-acordo-com-vaticano.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/cuba-to-pardon-709-prisoners-before-christmas"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/accord-avec-le-vatican-cuba-annonce-une-grace-presidentielle-pour-plus-de-700-prisonniers-20261216"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-16/cuba-pardons-709-prisoners-amid-mounting-us-pressure.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas"
+    }
+   ],
+   "premiere_parution": "2026-12-16T00:00:00Z",
+   "suite_de": "2026-12-16-monde-003",
+   "mots": 283,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-17-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Un mandat d'arrêt vise l'agent inculpé pour le meurtre d'Alex Pretti",
+   "chapeau": "Les autorités américaines ont lancé un mandat d'arrêt national contre l'agent fédéral Jesus Ochoa à Minneapolis. Ce policier fait face à des poursuites pour le meurtre de l'infirmier Alex Pretti commis en janvier 2026.",
+   "corps": "La justice américaine recherche activement l'agent de la police aux frontières Jesus Ochoa. Les autorités ont émis un mandat d'arrêt à l'échelle nationale contre ce fonctionnaire résidant au Texas. Les responsables publics demandent au policier de se rendre directement aux forces de l'ordre. La justice de l'État du Minnesota rencontre plusieurs obstacles juridiques pour mener à bien ces poursuites judiciaires.\n\nLe procureur du Minnesota a inculpé Jesus Ochoa le mardi 15 décembre 2026. La justice accuse l'agent de meurtre au second degré. Cette qualification désigne une homicide intentionnel sans préméditation. La loi prévoit une peine de prison prolongée pour cette infraction. Un second agent présent sur les lieux de l'intervention n’est pas poursuivi par la justice.\n\nL'affaire remonte au 24 janvier 2026 à Minneapolis. Alex Pretti manifestait contre les opérations de contrôle migratoire menées dans la plus grande ville du Minnesota. L'administration du président Donald Trump avait déployé ces interventions sous le nom d'opération Metro Surge. Deux agents de la police de l'immigration ont abattu cet infirmier de soins intensifs âgé de 37 ans. Le citoyen américain opposait une résistance lors de son arrestation par les forces fédérales.\n\nL'autopsie a révélé dix blessures par balle sur le corps de la victime. Deux de ces impacts se situent directement dans le dos du manifestant. Le décès d'Alex Pretti est survenu peu après la mort d'une autre citoyenne américaine nommée Renee Good. La police de l'immigration avait également tué cette femme à Minneapolis au cours de la même période.\n\nCes décès consécutifs ont déclenché des manifestations quotidiennes dans la ville de Minneapolis. Des rassemblements de protestation se sont ensuite propagés à l'ensemble du territoire américain. C'est la première fois qu'un agent fédéral fait face à des accusations pénales pour la mort d'Alex Pretti.\n\n## Ce que disent les sources\n\nLes publications désignent l'employeur de Jesus Ochoa sous des appellations différentes. Le journal brésilien Folha de S.Paulo, la radio publique américaine NPR, la chaîne allemande Deutsche Welle et la radio française RFI présentent Jesus Ochoa comme un agent de la police de l'immigration, connue sous le sigle ICE. Le journal britannique Financial Times, le réseau qatari Al Jazeera et le site français franceinfo qualifient l'accusé d'agent de la police aux frontières.\n\nLes informations concernant les éléments manquants sur la localisation actuelle de Jesus Ochoa et sur la nature exacte des obstacles judiciaires rencontrés par le Minnesota ne sont pas précisées par les autorités.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/agente-do-ice-que-matou-manifestante-em-minneapolis-e-formalmente-acusado-de-homicidio.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/un-agent-federal-americain-inculpe-pour-le-meurtre-dalex-pretti-a-minneapolis-en-janvier-20261215_BDQINKZLFNDTTHMKBR24JVMIBE"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-15T20:03:31Z",
+   "suite_de": "2026-12-16-geopolitique-003",
+   "mots": 434,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-17-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "La Russie et l'Ukraine réalisent un vaste échange de prisonniers",
+   "chapeau": "La Russie et l'Ukraine ont achevé mercredi 16 décembre 2026 une vaste opération d'échange de prisonniers de guerre en Biélorussie. Des émissaires des États-Unis ont assisté à ces opérations à la frontière.",
+   "corps": "La Russie et l'Ukraine ont poursuivi ce mercredi 16 décembre 2026 leur échange de prisonniers de guerre sur le sol biélorusse, après un premier volet mené la veille.\n\nSelon The Straits Times du 16 décembre 2026, 2 000 prisonniers ont été échangés au total entre les deux belligérants au cours de ces deux journées. The Hindu du 16 décembre 2026 évoque pour sa part un total de 1 002 prisonniers de chaque camp. Bloomberg du 17 décembre 2026 mentionne l'échange de 502 prisonniers pour la seule journée du mercredi. Des médias comme Associated Press le 15 décembre 2026 et The Straits Times le 16 décembre 2026 qualifient cette opération de plus grand échange de prisonniers depuis le début du conflit.\n\nDes émissaires des États-Unis, identifiés comme Steve Witkoff et Jared Kushner par Politico Europe le 16 décembre 2026, ont observé le déroulement des opérations à la frontière entre la Biélorussie et l'Ukraine. Deutsche Welle rapporte le 16 décembre 2026 que ces représentants des États-Unis ont salué cette opération comme une percée diplomatique. Bloomberg indique le 17 décembre 2026 que les médiateurs des États-Unis espèrent que cet événement contribuera à instaurer la confiance entre les deux nations.\n\nEn parallèle, Al Jazeera signale le 16 décembre 2026 que des attaques russes ont frappé l'Ukraine, faisant des victimes. Folha de S.Paulo rapporte le même jour qu'une frappe a causé la mort de sept personnes à Kiev.\n\n## Ce que disent les sources\n\nLes sources divergent sur le nombre exact de personnes concernées par l'échange. Associated Press indique le 15 décembre 2026 un total de 3 404 prisonniers prévus pour l'ensemble du processus. The Hindu mentionne le 16 décembre 2026 un total de 1 002 prisonniers de chaque camp. The Straits Times rapporte le même jour un total de 2 000 prisonniers échangés. Bloomberg chiffre à 502 le nombre de prisonniers échangés pour la journée du mercredi 17 décembre 2026.\n\nLes détails précis sur le nombre total exact de personnes libérées par chaque partie restent partiels dans l'ensemble des rapports disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/us-envoys-arrive-in-belarus-for-second-day-of-major-prisoner-swap"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-fazem-maior-troca-de-prisioneiros-ataque-mata-7-em-kiev.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-16/us-envoys-oversee-russian-ukraine-prisoner-exchange-video"
+    }
+   ],
+   "premiere_parution": "2026-12-15T09:32:00Z",
+   "suite_de": "2026-12-16-geopolitique-001",
+   "mots": 369,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-17-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "Google verse un milliard de dollars pour l'utilisation de l'IA à l'école",
+   "chapeau": "L'entreprise Google a conclu un accord d'un milliard de dollars avec l'Agence américaine de protection des consommateurs le mercredi 16 décembre 2026 aux États-Unis. Cet arrangement met fin aux poursuites accusant la société d'avoir imposé des outils d'intelligence artificielle aux élèves sans l'accord des parents.",
+   "corps": "La Federal Trade Commission, l'organisme fédéral américain de régulation du commerce, a obtenu un accord financier majeur avec la société Alphabet, maison mère de Google. L'entreprise informatique s'engage à payer une somme d'un milliard de dollars pour clore les litiges juridiques relatifs à la présence de ses modules d'intelligence artificielle dans les programmes éducatifs. La chaîne BBC News et la radio NPR ont précisé le 17 décembre 2026 qu'il s'agit d'un montant record pour ce type de dossier contentieux.\n\nLe compromis modifie directement le fonctionnement des services de recherche internet fournis aux établissements d'enseignement. Les autorités américaines reprochaient à la firme d'avoir intégré automatiquement ses technologies interactives dans les outils informatiques utilisés par les enfants. Le régulateur affirmait que la firme avait enfreint la législation sur la protection de la vie privée des mineurs. Selon les plaintes déposées, Google intégrait ces dispositifs d'intelligence artificielle, des programmes informatiques simulant le raisonnement humain, sans solliciter la permission préalable des représentants légaux des élèves.\n\nEn vertu des termes validés par l'agence de régulation, Google autorise désormais les écoles et les familles à désactiver l'ensemble des modules d'intelligence artificielle. Les établissements scolaires conserveront la possibilité d'utiliser le moteur de recherche classique sans devoir adopter les fonctions complémentaires. L'accord couvre notamment le robot conversationnel nommé Gemini, ainsi que les extensions d'affichage d'informations appelées AI Overviews et AI Mode.\n\nCette décision marque un changement de stratégie pour le groupe informatique. En novembre 2026, Google déclarait encore vouloir généraliser l'usage obligatoire de ses outils d'intelligence artificielle dans l'ensemble des environnements de recherche, y compris au sein des classes. La firme accepte aujourd'hui d'offrir une version expurgée de ces fonctionnalités à la demande des utilisateurs ou des administrations scolaires.\n\nLe gouvernement américain a apporté des précisions sur le fondement juridique de la procédure. Selon les éléments apportés par le journal Der Spiegel le 17 décembre 2026, les autorités fédérales n'ont pas mis en cause la technologie d'intelligence artificielle en elle-même. La contestation ciblait exclusivement l'absence de choix laissé aux utilisateurs et le manque de consentement des familles avant le déploiement des logiciels auprès du jeune public. De son côté, la Federal Trade Commission a présenté cette résolution comme une avancée pour la maîtrise parentale sur les outils numériques employés par les enfants.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+    },
+    {
+     "nom": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cr782p8756ggo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/google-volta-atras-e-concorda-em-permitir-que-escolas-usem-aplicativo-de-busca-sem-ia.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+    }
+   ],
+   "premiere_parution": "2026-12-16T00:15:00Z",
+   "suite_de": null,
+   "mots": 419,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-17-monde-001",
+  "2026-12-17-tech-001",
+  "2026-12-17-geopolitique-001",
+  "2026-12-17-geopolitique-002",
+  "2026-12-17-monde-002"
+ ]
+}

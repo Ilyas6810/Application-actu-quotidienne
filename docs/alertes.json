@@ -1,6 +1,64 @@
 {
- "maj": "2026-12-16T17:25:41Z",
+ "maj": "2026-12-17T00:10:32Z",
  "alertes": [
+  {
+   "id": "2026-12-17-alerte-01",
+   "date": "2026-12-17",
+   "publiee_a": "2026-12-17T00:10:32Z",
+   "titre": "Google verse un milliard de dollars pour clore un litige",
+   "texte": "Google a conclu un accord d'un milliard de dollars avec l'agence américaine de protection des consommateurs. L'entreprise californienne autorise désormais les écoles des États-Unis à désactiver ses outils d'intelligence artificielle.",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cr782p8756ggo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/google-volta-atras-e-concorda-em-permitir-que-escolas-usem-aplicativo-de-busca-sem-ia.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b"
+    }
+   ],
+   "cluster": "688b51a96cc5c0e2",
+   "urls": [
+    "https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
+    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+    "https://bbc.co.uk/news/articles/cr782p8756ggo",
+    "https://bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+    "https://c-level.folha.uol.com.br/ia/2026/12/google-volta-atras-e-concorda-em-permitir-que-escolas-usem-aplicativo-de-busca-sem-ia.shtml",
+    "https://france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+    "https://ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
+    "https://npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+    "https://npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+    "https://spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b",
+    "https://straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features",
+    "https://wflanews.iheart.com/content/2026-12-16-google-to-pay-1-billion-to-settle-ftc-case-over-ai-chatbot",
+    "https://wncw.org/2026-12-16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+    "https://wxpr.org/2026-12-16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+   ]
+  },
   {
    "id": "2026-12-16-alerte-01",
    "date": "2026-12-16",

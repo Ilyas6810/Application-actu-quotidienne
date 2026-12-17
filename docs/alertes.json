@@ -1,6 +1,109 @@
 {
- "maj": "2026-12-17T00:10:32Z",
+ "maj": "2026-12-17T05:57:48Z",
  "alertes": [
+  {
+   "id": "2026-12-17-alerte-02",
+   "date": "2026-12-17",
+   "publiee_a": "2026-12-17T05:55:28Z",
+   "titre": "Donald Trump oppose son veto à une loi sur Jeffrey Epstein",
+   "texte": "Le président américain Donald Trump a mis son veto mercredi 16 décembre 2026 à une loi votée par le Congrès. Ce texte visait à contraindre le ministère de la Justice à rendre publics des documents supplémentaires concernant le criminel sexuel Jeffrey Epstein.",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/trump-vetoes-new-bill-requiring-release-of-epstein-files"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_17/usa-trump-mette-il-veto-alla-pubblicazione-degli-epstein-files-d3bdaac4-b5e2-4517-9c7d-61e13948exlk.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+    }
+   ],
+   "cluster": "7cc9b260f667aeab",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation",
+    "https://aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
+    "https://bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+    "https://bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files",
+    "https://corriere.it/esteri/26_dicembre_17/usa-trump-mette-il-veto-alla-pubblicazione-degli-epstein-files-d3bdaac4-b5e2-4517-9c7d-61e13948exlk.shtml",
+    "https://krgv.com/news/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency",
+    "https://lemonde.fr/international/article/2026/12/16/affaire-epstein-une-loi-sur-la-transparence-entrera-en-vigueur-a-minuit-aux-etats-unis-sauf-si-donald-trump-y-met-son-veto_6822250_3210.html",
+    "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+    "https://nacion.com/el-mundo/a-ultima-hora-trump-veta-ley-que-obligaria-a/XN3CQU5LZVFQ3P5A6PHGZFKYPY/story",
+    "https://npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+    "https://spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4",
+    "https://straitstimes.com/world/new-epstein-files-law-set-to-take-effect-at-midnight-without-trump-action",
+    "https://straitstimes.com/world/trump-vetoes-new-bill-requiring-release-of-epstein-files",
+    "https://theepochtimes.com/us/trump-vetoes-epstein-records-bill-after-its-passage-by-congress-6137302",
+    "https://timesofindia.indiatimes.com/world/us/terrible-for-republicans-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms",
+    "https://wdsu.com/article/trump-vetoes-epstein-files-bill/74727798",
+    "https://wiky.com/2026/12/16/trump-vetoes-new-bill-requiring-release-of-epstein-files"
+   ]
+  },
+  {
+   "id": "2026-12-17-alerte-03",
+   "date": "2026-12-17",
+   "publiee_a": "2026-12-17T05:57:48Z",
+   "titre": "Des puces Nvidia d'une valeur de 200 millions de dollars retrouvées en Californie",
+   "texte": "Les forces de l'ordre américaines ont arrêté deux hommes au début du mois de décembre 2026 près de Los Angeles. Ils ont découvert des composants informatiques volés dans des camions, estimés à 200 millions de dollars par Deutsche Welle le 17 décembre 2026.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/nvidia-chips-worth-us200-million-found-in-stolen-big-rig-trucks"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/panorama/nvidia-chips-im-wert-von-200-millionen-dollar-in-gestohlenem-lkw-sichergestellt-a-968f0bfd-47b5-46b9-98c9-fd21544b0a85"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/plus-de-200-millions-de-dollars-de-puces-nvidia-volees-sont-retrouvees-par-la-police-en-californie-20261217"
+    }
+   ],
+   "cluster": "f2d3687f5239064b",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase",
+    "https://dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss",
+    "https://lefigaro.fr/secteur/high-tech/plus-de-200-millions-de-dollars-de-puces-nvidia-volees-sont-retrouvees-par-la-police-en-californie-20261217",
+    "https://spiegel.de/panorama/nvidia-chips-im-wert-von-200-millionen-dollar-in-gestohlenem-lkw-sichergestellt-a-968f0bfd-47b5-46b9-98c9-fd21544b0a85",
+    "https://straitstimes.com/world/united-states/nvidia-chips-worth-us200-million-found-in-stolen-big-rig-trucks",
+    "https://thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+   ]
+  },
   {
    "id": "2026-12-17-alerte-01",
    "date": "2026-12-17",

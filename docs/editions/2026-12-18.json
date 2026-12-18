@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-18",
+ "genere_a": "2026-12-18T06:10:28Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-18-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Congrès américain surpasse le veto présidentiel sur le dossier Jeffrey Epstein",
+   "chapeau": "Le Congrès des États-Unis a voté jeudi 17 décembre 2026 à Washington pour annuler le veto opposé par Donald Trump à la loi de transparence sur l'affaire Jeffrey Epstein. Les élus des deux chambres ont ainsi validé le texte de manière définitive en dépit du refus initial du chef de l'État.",
+   "corps": "Donald Trump avait utilisé son droit de veto mercredi 16 décembre 2026 pour bloquer la diffusion imposée de nouvelles archives du ministère de la Justice sur Jeffrey Epstein. Les parlementaires américains ont réagi dès le lendemain en rejetant cette décision exécutive par un nouveau vote.\n\nLe vote d'annulation a mobilisé la Chambre des représentants et le Sénat. Selon le quotidien ABC le 17 décembre 2026 à 23 h 54, la Chambre des représentants a approuvé le texte par 415 voix contre 5 voix. Le Sénat s'est prononcé dans le même sens sans opposition. Cette procédure parlementaire permet d'outrepasser l'opposition présidentielle. Le texte prend ainsi valeur de loi fédérale sur tout le territoire national.\n\nLa loi adoptée ordonne la publication intégrale des pièces détenues par les services judiciaires fédéraux au sujet du financier Jeffrey Epstein. Le texte lève les verrous administratifs maintenus par le ministère de la Justice. Il exige la communication de documents relatifs au réseau d'abus sexuels lié à Jeffrey Epstein, mort en détention au cours de l'année 2019.\n\nLes arguments mis en avant par les acteurs politiques divergent. Donald Trump a justifié son veto en déclarant que le projet de loi porte préjudice aux victimes de Jeffrey Epstein et viole les principes de la Constitution américaine. La chaîne BBC News rapporte le 18 décembre 2026 à 09 h 44 que le président américain a également affirmé n'avoir rien à cacher tout en évoquant le risque de poursuites judiciaires contre des responsables publics. Les parlementaires républicains et démocrates soutiennent au contraire la nécessité d'une transparence complète sur les actes commis au sein de ce réseau d'exploitation.\n\nL'application de la nouvelle norme législative fait l'objet de contestations et de démarches judiciaires immédiates. Plusieurs victimes de Jeffrey Epstein ont intenté une action en justice contre le ministère de la Justice quelques heures après le vote du Congrès, selon l'agence Bloomberg le 18 décembre 2026 à 02 h 08. Par ailleurs, le quotidien The Straits Times indique le 18 décembre 2026 à 03 h 12 que l'administration présidentielle pourrait engager des recours devant les tribunaux fédéraux afin d'empêcher l'exécution pratique de la loi.\n\nLe calendrier précis de divulgation des archives judiciaires et l'issue des actions déposées devant la justice ne sont pas précisés par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/congreso-desafia-trump-anula-veto-ley-transparencia-20261217200528-nt.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-17/us-house-backs-overturning-trumps-veto-on-release-of-new-documents-related-to-the-epstein-case.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/affaire-epstein-le-congres-se-dresse-contre-donald-trump-20261217"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_17/epstein-il-congresso-annulla-il-veto-la-sconfitta-piu-grave-da-95-anni-per-un-presidente-repubblicano-2dba5a6c-7307-424c-ae91-f67abcfdexlk.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-17/epstein-victims-sue-doj-after-congress-overrides-trump-veto"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/explainer-congress-overrode-trumps-veto-of-epstein-transparency-bill-now-what"
+    }
+   ],
+   "premiere_parution": "2026-12-16T17:30:30Z",
+   "suite_de": "2026-12-17-monde-001",
+   "mots": 425,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-18-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le ministre américain Howard Lutnick auditionné au Sénat sur Nvidia",
+   "chapeau": "Le secrétaire américain au Commerce Howard Lutnick a comparu devant une commission sénatoriale le jeudi 17 décembre 2026 à Washington. Les parlementaires l'ont interrogé sur le contournement des contrôles d'exportation de puces d'intelligence artificielle vers des entreprises chinoises.",
+   "corps": "Le ministre américain du Commerce a répondu pendant plus de trois heures aux questions de la commission bancaire du Sénat des États-Unis, selon RFI et The Hindu le 18 décembre 2026. L'audition portait sur l'acheminement de composants électroniques de l'entreprise Nvidia vers la Chine en contournant les restrictions fédérales en vigueur.\n\nLe ministère du Commerce applique les règles de sécurité nationale sur le commerce extérieur. Ces règles interdisent la livraison de certains circuits intégrés de pointe à des firmes chinoises. Les sénateurs ont reproché au responsable gouvernemental un défaut de surveillance dans l'application de ces limites administratives.\n\nHoward Lutnick a rejeté les accusations de faiblesse en matière de protection du pays. Le secrétaire d'État a affirmé son innocence devant les élus. Il a également écarté les demandes de démission formulées par des membres du Congrès.\n\nLe ministre a renvoyé la responsabilité des défaillances vers d'autres acteurs du gouvernement et du secteur privé. Il a notamment pointé le rôle du ministre des Finances Scott Bessent ainsi que celui de l'administration précédente, d'après Le Figaro et Bloomberg le 18 décembre 2026. Il a également cité l'entreprise Nvidia parmi les entités responsables de l'application de ces contrôles.\n\nCe témoignage intervient plusieurs semaines après l'audition de Jensen Huang devant le Congrès, selon The Hindu. Le dirigeant du fabricant de puces avait été interrogé par les élus sur les mêmes transferts de composants technologiques.\n\nLes sources ne précisent ni le volume exact de puces transférées ni l'identité formelle des acheteurs en Chine.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-17/nvidia-scandal-puts-trumps-commerce-secretary-in-the-hot-seat-on-capitol-hill.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/17/in-nvidia-schandaal-behaagt-minister-lutnick-zijn-baas-trump-nog-maar-het-congres-ruikt-bloed-a4944038"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/face-au-senat-americain-le-ministre-du-commerce-howard-lutnick-de-plus-en-plus-isole-20261217"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-17/lutnick-blames-bessent-greer-in-heated-senate-hearing-video"
+    }
+   ],
+   "premiere_parution": "2026-12-16T11:02:44Z",
+   "suite_de": null,
+   "mots": 285,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-18-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Sénat des Philippines vote la destitution de Sara Duterte",
+   "chapeau": "Le Sénat des Philippines a révoqué la vice-présidente Sara Duterte jeudi 17 décembre 2026 à Manille. Les sénateurs ont également prononcé son inéligibilité politique à la suite d'un procès pour enrichissement inexpliqué.",
+   "corps": "La chambre haute du Parlement a mis un terme au mandat de la responsable politique. Cette procédure de destitution, appelée impeachment, lui interdit désormais d'exercer toute fonction publique de manière permanente. Cette sanction bloque ses projets de candidature pour le scrutin présidentiel de 2028. L'élue occupait la position de favorite pour cette future élection face aux partisans du pouvoir en place.\n\nLes griefs retenus portent principalement sur des questions financières. Le dossier judiciaire impute à la responsable la perception de fonds non justifiés. Selon les informations publiées par franceinfo le 17 décembre 2026 à 14 h 36, la somme contestée atteint près de 12 millions d'euros. La procédure a conclu à sa responsabilité dans la détention de ce patrimoine d'origine injustifiée. L'AFP a précisé le 17 décembre 2026 que le vote sanctionne également une atteinte à la confiance publique et une infraction à la loi fondamentale du pays.\n\nSara Duterte rejette l'ensemble des motifs retenus contre elle. L'ancienne vice-présidente a dénoncé une manœuvre politique organisée pour entraver son action. Cette issue judiciaire intervient dans un contexte de rupture avec l'actuel chef de l'État, Ferdinand Marcos Júnior. Les deux dirigeants appartenaient autrefois à la même coalition gouvernementale. Leurs relations se sont transformées en une rivalité directe au sommet de l'appareil institutionnel de l'archipel.\n\nL'ancienne numéro deux du régime est la fille de Rodrigo Duterte. Ce dernier a dirigé les Philippines avant le mandat présidentiel actuel. L'ancien dirigeant se trouve actuellement détenu par la Cour pénale internationale. Ferdinand Marcos Júnior est pour sa part le fils de l'ancien dictateur Ferdinand Marcos. L'affrontement entre ces deux familles marque la vie publique nationale. Le vote du Sénat prive la famille Duterte de son principal levier politique pour la prochaine course au pouvoir suprême.\n\n## Ce que disent les sources\n\nLe journal La Croix indique que Sara Duterte a fait face à des accusations de menaces de mort contre Ferdinand Marcos Júnior au début de l'affaire, un fait absent des autres comptes rendus. Le quotidien El País mentionne également le délit de fraude parmi les causes du renvoi. Les agences et médias internationaux comme l'AFP et Bloomberg retiennent la violation de la Constitution et l'abus de confiance, tandis que franceinfo, la Folha de S.Paulo et The Straits Times se concentrent sur le seul enrichissement inexpliqué.\n\nLe nombre exact de voix ayant validé cette condamnation au Sénat n'est pas précisé par les publications transmises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/la-vice-presidente-des-philippines-sara-duterte-destituee-par-le-senat-pour-enrichissement-inexplique_8332911.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/asie-pacifique/aux-philippines-la-vice-presidente-sara-duterte-destituee-par-le-senat-20261217_7JAVXATACRCRFHXNYN6VBB65SY"
+    },
+    {
+     "nom": "AFP",
+     "url": "https://afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cr20vvnp85nzo"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office"
+    }
+   ],
+   "premiere_parution": "2026-12-16T05:57:51Z",
+   "suite_de": null,
+   "mots": 430,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-18-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Sénat américain interroge Howard Lutnick sur l'exportation illégale de puces vers la Chine",
+   "chapeau": "Le secrétaire au Commerce des États-Unis a témoigné jeudi devant la commission bancaire du Sénat à Washington. Howard Lutnick a répondu aux questions des parlementaires au sujet du transfert non autorisé de puces d'intelligence artificielle produites par Nvidia vers la Chine.",
+   "corps": "Howard Lutnick a fait face aux questions de la commission bancaire du Sénat des États-Unis le 17 décembre 2026. L'audition portait sur l'enquête fédérale liée aux exportations de puces d'intelligence artificielle de la société Nvidia vers la Chine. Le sénateur républicain de Caroline du Sud, Tim Scott, président de la commission, a exigé la transmission de tous les dossiers du département du Commerce relatifs à cette affaire.\n\nDurant son discours d'ouverture, Howard Lutnick a déclaré que la femme d'affaires chinoise Alice Huang ferait l'objet d'une inculpation par le ministère de la Justice sous peu. Alice Huang est une ancienne dirigeante de l'entreprise Megaspeed International Pte. Selon la chaîne Al Jazeera le 17 décembre 2026 à 19 h 30, les composants d'intelligence artificielle transférés illégalement vers la Chine représentent une valeur de plusieurs milliards de dollars. Howard Lutnick a également mentionné l'inculpation prochaine d'un second acteur du dossier nommé Kang Wei.\n\nLe sénateur démocrate Raphael Warnock a demandé au secrétaire au Commerce si Jensen Huang, le dirigeant de l'entreprise Nvidia, devait être mis en accusation. Howard Lutnick a répondu par la négative. Le secrétaire au Commerce a affirmé qu'il ne portait pas la responsabilité des retards d'inscription de Megaspeed sur la liste des entités sanctionnées.\n\nHoward Lutnick a contesté les décisions d'autres membres de l'administration du président Donald Trump. Le secrétaire au Commerce a rejeté la responsabilité sur le secrétaire au Trésor Scott Bessent ainsi que sur le Bureau du représentant américain au commerce. Howard Lutnick a affirmé que Scott Bessent s'était trompé concernant la société Megaspeed. Des sénateurs des deux partis ont mis en cause la crédibilité du secrétaire au Commerce et son maintien en fonction.\n\n## Ce que disent les sources\n\nHoward Lutnick a affirmé devant la commission sénatoriale qu'Alice Huang serait mise en examen très rapidement. Le procureur général des États-Unis Todd Blanche a réfuté cette annonce en déclarant qu'une inculpation imminente d'Alice Huang par la justice n'était pas confirmée.\n\nLe journal espagnol El País qualifie Alice Huang de maîtresse du dirigeant de Nvidia Jensen Huang. Le quotidien espagnol ABC la décrit en outre comme une espionne chinoise présumée. Le média britannique Financial Times mentionne également cette qualification d'espionne suspectée. Les autres sources désignent Alice Huang uniquement comme une femme d'affaires ou une ancienne dirigeante d'entreprise sans mentionner ces liens personnels ni ces soupçons d'espionnage.\n\nLa date d'une décision judiciaire formelle et les détails précis du réseau d'acheminement des puces vers la Chine ne figurent pas dans les sources.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "2paragraphs.com",
+     "url": "https://2paragraphs.com/2026/12/lutnick-predicts-alice-huang-indictment-very-very-soon-says-bessent-was-wrong-about-megaspeed"
+    },
+    {
+     "nom": "mymotherlode.com",
+     "url": "https://mymotherlode.com/news/national/11396748/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/lutnick-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/secretario-comercio-eeuu-afirma-alice-huang-imputada-20261217155454-nt.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1"
+    }
+   ],
+   "premiere_parution": "2026-12-17T00:00:00Z",
+   "suite_de": null,
+   "mots": 451,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-18-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le Premier ministre britannique propose de remplacer la Chambre des lords",
+   "chapeau": "Le Premier ministre britannique Andy Burnham a présenté jeudi 17 décembre 2026 un projet de loi visant à remplacer la Chambre des lords par une assemblée élue. Cette annonce s'inscrit dans un plan décennal dévoilé à Londres.",
+   "corps": "Le Premier ministre britannique Andy Burnham a annoncé le jeudi 17 décembre 2026 un plan décennal prévoyant la suppression de la Chambre des lords. Cette chambre haute non élue serait remplacée par un Sénat élu ou une assemblée élue selon les sources, dont la composition dépendrait des résultats des prochaines élections législatives.\n\nLe plan prévoit également un élargissement du contrôle public sur les transports et l'eau, ainsi qu'un investissement de 60 milliards de livres sterling dans les logements sociaux, d'après les informations publiées le 17 décembre 2026 par Folha de S.Paulo. Buckingham Palace a exprimé des préoccupations et demandé des assurances au sujet de ce projet constitutionnel.\n\nLe gouvernement britannique compte répondre aux interrogations formulées par le Palais. Les sources ne précisent pas les détails calendaires exacts de la mise en œuvre de cette réforme.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/premie-do-reino-unido-propoe-substituir-camara-dos-lordes-por-senado-eleito-e-ampliar-controle-estatal.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/royaume-uni-andy-burnham-annonce-un-projet-de-loi-pour-remplacer-la-chambre-des-lords-par-une-assemblee-elue-20261217_RIQUF7ZE4RHAHJVJXT53CARVVA"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/revolution-constitutionnelle-au-royaume-uni-andy-burnham-veut-abolir-la-chambre-des-lords-20261217"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/uk-pm-burnham-sets-out-plan-to-replace-house-of-lords-with-an-elected-senate"
+    }
+   ],
+   "premiere_parution": "2026-12-17T07:06:41Z",
+   "suite_de": null,
+   "mots": 173,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-18-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "L'Union européenne inflige une amende de 1,91 milliard d'euros à TikTok",
+   "chapeau": "La Commission européenne a condamné TikTok à une amende de 1,91 milliard d'euros jeudi 17 décembre 2026 à Bruxelles. L'institution reproche au réseau social une conception logicielle favorisant l'accoutumance au détriment de la santé physique et mentale des utilisateurs.",
+   "corps": "La Commission européenne applique le règlement sur les services numériques. Le texte encadre les plateformes sur le territoire communautaire. Les autorités européennes ont fixé le montant de la sanction financière à 1,91 milliard d'euros le 17 décembre 2026, selon le quotidien ABC le 17 décembre 2026 à 16 h 25 ainsi que le quotidien Folha de S.Paulo le 17 décembre 2026 à 16 h 51. Le quotidien brésilien précise le même jour que cette somme correspond à 12,3 milliards de réais. La chaîne Al Jazeera convertit ce montant à 2,1 milliards de dollars le 17 décembre 2026 à 18 h 57. Selon le média espagnol ABC, cette sanction constitue la plus lourde décision monétaire prononcée par l'exécutif européen sous ce régime légal.\n\nL'enquête des services européens cible l'architecture technique de la plateforme de partage de vidéos. La Commission européenne juge cette structure nocive pour le bien-être des personnes inscrites. Les régulateurs soulignent des effets négatifs sur la santé corporelle et psychique des usagers. Les jeunes utilisateurs et les personnes vulnérables subissent ces dommages de façon prioritaire selon les déclarations des représentants de l'Union européenne rapportées par le journal ABC. La vice-présidente de la Commission européenne Henna Virkkunen a indiqué que les mineurs possèdent un accès permanent au service à toute heure du jour et de la nuit. Elle a comparé le fonctionnement du système à celui d'une machine à sous, d'après les propos cités par le journal El País.\n\nL'exécutif de l'Union européenne exige une transformation concrète du fonctionnement de l'application. Les représentants européens demandent la neutralisation des options qui favorisent une utilisation compulsive du service. Selon la chaîne Deutsche Welle, les autorités souhaitent préserver le sommeil des enfants perturbé par la consultation de l'écran. L'organe réglementaire européen ordonne également la coupure par défaut de deux fonctions précises selon Politico Europe. Le défilement infini, qui charge sans arrêt de nouveaux contenus, ne doit plus fonctionner de manière automatique. Le lancement successif et immédiat des vidéos sans action manuelle doit également cesser selon le média.\n\nL'entreprise TikTok a rejeté l'ensemble des conclusions formulées par l'exécutif communautaire. La société appartient au groupe chinois ByteDance. Un représentant de la plateforme a affirmé dans un communiqué que l'entreprise conteste avec fermeté cette décision institutionnelle, d'après les informations diffusées par franceinfo. L'opérateur de réseau social a fait savoir qu'il va déposer un recours contentieux devant les juridictions de l'Union européenne pour faire annuler cette condamnation, confirment les médias ABC, La Croix, Politico Europe et Ars Technica.\n\n## Ce que disent les sources\n\nLes sources présentent deux niveaux de précision pour le montant de l'amende imposée le 17 décembre 2026. Les médias ABC, Folha de S.Paulo, Deutsche Welle et La Croix rapportent une somme exacte de 1,91 milliard d'euros. Le quotidien El País indique une sanction de 1,900 milliard d'euros. Les publications Politico Europe, franceinfo, Al Jazeera, BBC News et Le Figaro arrondissent le montant à 1,9 milliard d'euros. Les sites Ars Technica et NPR convertissent le total à deux milliards de dollars.\n\nLes sources ne précisent pas le calendrier imposé à TikTok pour appliquer les modifications techniques requises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/tec/2026/12/ue-multa-tiktok-em-quase-2-bilhoes-de-euros-por-design-viciante-e-cobra-mudancas.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/scrolling-pushs-tiktok-lourdement-sanctionne-par-l-ue-pour-son-caractere-addictif-20261217"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/bruxelles-inflige-a-tiktok-une-amende-record-de-19-milliard-deuros"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users"
+    }
+   ],
+   "premiere_parution": "2026-12-17T00:00:00Z",
+   "suite_de": null,
+   "mots": 560,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-18-monde-001",
+  "2026-12-18-monde-002",
+  "2026-12-18-monde-003",
+  "2026-12-18-tech-001",
+  "2026-12-18-monde-004",
+  "2026-12-18-monde-005"
+ ]
+}

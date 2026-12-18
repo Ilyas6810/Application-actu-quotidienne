@@ -1,6 +1,173 @@
 {
- "maj": "2026-12-18T09:40:52Z",
+ "maj": "2026-12-18T22:08:14Z",
  "alertes": [
+  {
+   "id": "2026-12-19-alerte-01",
+   "date": "2026-12-19",
+   "publiee_a": "2026-12-18T22:05:12Z",
+   "titre": "Luigi Mangione écope de trente-cinq ans de prison à New York",
+   "texte": "Un tribunal fédéral de New York a condamné Luigi Mangione à trente-cinq ans de réclusion vendredi 18 décembre 2026. La justice le sanctionne pour la traque et la mort du dirigeant d'assurance santé Brian Thompson.",
+   "sources": [
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_18/luigi-mangione-sentenza-stalking-processo-omicidio-brian-thompson-4dea6828-e7f5-4cb7-a39c-755f85d1exlk.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-18/luigi-mangione-sentenced-to-35-years-for-the-death-of-unitedhealthcare-ceo.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/meurtre-du-pdg-de-unitedhealthcare-luigi-mangione-condamne-a-35-ans-de-prison-20261218"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-18/mangione-sentenced-to-35-years-in-prison-video"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html"
+    }
+   ],
+   "cluster": "37fa85249a064dbb",
+   "urls": [
+    "https://abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+    "https://abcnews4.com/news/nation-world/luigi-mangione-faces-sentencing-on-federal-charges-in-unitedhealthcare-ceo-brian-thompson-killing-shooting-new-york-manhattan-2024-back-pain-health-insurance-25-to-life-state-murder-charges",
+    "https://aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing",
+    "https://aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect",
+    "https://bbc.co.uk/news/articles/cm3eglnlvn8po",
+    "https://bloomberg.com/news/videos/2026-12-18/mangione-sentenced-to-35-years-in-prison-video",
+    "https://cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom",
+    "https://corriere.it/esteri/26_dicembre_18/luigi-mangione-sentenza-stalking-processo-omicidio-brian-thompson-4dea6828-e7f5-4cb7-a39c-755f85d1exlk.shtml",
+    "https://dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18?evenement=adda470ea7",
+    "https://english.elpais.com/usa/2026-12-18/luigi-mangione-sentenced-to-35-years-for-the-death-of-unitedhealthcare-ceo.html",
+    "https://fox17.com/news/nation-world/luigi-mangione-faces-sentencing-on-federal-charges-in-unitedhealthcare-ceo-brian-thompson-killing-shooting-new-york-manhattan-2024-back-pain-health-insurance-25-to-life-state-murder-charges",
+    "https://franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html",
+    "https://franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html",
+    "https://ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+    "https://jacarandafm.com/news/news/mangione-faces-sentencing-over-killing-of-us-health",
+    "https://lefigaro.fr/international/meurtre-du-patron-d-assurance-brian-thompson-a-new-york-luigi-mangione-fixe-sur-sa-peine-ce-vendredi-20261218",
+    "https://lefigaro.fr/international/meurtre-du-pdg-de-unitedhealthcare-luigi-mangione-condamne-a-35-ans-de-prison-20261218",
+    "https://lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+    "https://liberation.fr/international/amerique/meurtre-dun-patron-dassurance-a-new-york-luigi-mangione-fixe-sur-sa-peine-vendredi-20261217_SDPGTZAF2ZHDZP4466FC3BCKNU",
+    "https://newsday.com/news/new-york/crime/ceo-killing-luigi-mangione-sentence-crt4s8a4",
+    "https://reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+    "https://rfi.fr/fr/podcasts/journal-d-ha%C3%AFti-et-des-am%C3%A9riques/20261218-%C3%A9tats-unis-qui-sont-les-soutiens-de-luigi-mangione",
+    "https://spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05",
+    "https://straitstimes.com/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+    "https://straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing",
+    "https://thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+    "https://wclk.com/2026-12-18/ahead-of-luigi-mangiones-sentencing-brian-thompsons-family-voices-sorrow-and-loss",
+    "https://wiky.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case",
+    "https://www1.folha.uol.com.br/mercado/2026/12/pena-contra-luigi-mangione-por-matar-ceo-sera-anunciada-nesta-sexta-promotoria-pede-prisao-perpetua.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-19-alerte-02",
+   "date": "2026-12-19",
+   "publiee_a": "2026-12-18T22:06:26Z",
+   "titre": "L'Assemblée nationale valide les budgets 2027 de l'État et de la Sécurité sociale",
+   "texte": "Les députés ont définitivement adopté les budgets 2027 de l'État et de la Sécurité sociale le vendredi 18 décembre à Paris. Cette issue fait suite au rejet des quatre dernières motions de censure déposées par la gauche contre le gouvernement de Sébastien Lecornu.",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html"
+    }
+   ],
+   "cluster": "46ef6c4a67e4c494",
+   "urls": [
+    "https://france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+    "https://france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+    "https://france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
+    "https://france24.com/fr/vid%C3%A9o/20261218-france-le-moment-du-vote-final-sur-le-budget-apr%C3%A8s-sept-recours-%C3%A0-l-article-49-3",
+    "https://franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html",
+    "https://franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html",
+    "https://la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218",
+    "https://lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
+    "https://lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218",
+    "https://lefigaro.fr/politique/budget-lecornu-active-les-deux-derniers-49-3-pour-son-adoption-avant-2027-20261216",
+    "https://lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+    "https://lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
+    "https://liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY",
+    "https://liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE",
+    "https://rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
+   ]
+  },
+  {
+   "id": "2026-12-19-alerte-03",
+   "date": "2026-12-19",
+   "publiee_a": "2026-12-18T22:08:14Z",
+   "titre": "La justice valide l'interdiction du défilé parisien prévu ce samedi",
+   "texte": "Le tribunal administratif a rejeté la contestation des organisateurs concernant le parcours entre République et Nation à Paris ce 19 décembre. La préfecture de police maintient l'obligation de tenir un rassemblement immobile sur le cours de Vincennes.",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/actualite-france/manifestation-du-19-decembre-decouvrez-en-carte-le-parcours-du-cortege-parisien-20261217"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/imposition-dun-rassemblement-statique-le-19-decembre-le-trauma-du-17-octobre-nexcuse-pas-tout-20261217_AURAVCDRTVDOHH4VRKOHOID3LI"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre"
+    }
+   ],
+   "cluster": "31648939d9afc60f",
+   "urls": [
+    "https://france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+    "https://franceinfo.fr/societe/manifestations/la-cgt-n-y-sera-pas-reagit-le-co-secretaire-general-du-syndicat-a-paris-a-propos-du-rassemblement-statique-organise-cours-de-vincennes_8335782.html",
+    "https://franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html",
+    "https://lefigaro.fr/actualite-france/manifestation-du-19-decembre-decouvrez-en-carte-le-parcours-du-cortege-parisien-20261217",
+    "https://lefigaro.fr/flash-actu/manifestation-du-19-decembre-le-recours-des-organisateurs-au-sujet-du-trace-a-ete-rejete-par-la-justice-20261218",
+    "https://lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
+    "https://liberation.fr/economie/social/manifestation-du-19-decembre-la-prefecture-interdit-le-parcours-propose-par-la-cgt-et-impose-un-rassemblement-statique-20261217_BNJCGSN4F5DE3BGXMMREGX2WFA",
+    "https://liberation.fr/politique/imposition-dun-rassemblement-statique-le-19-decembre-le-trauma-du-17-octobre-nexcuse-pas-tout-20261217_AURAVCDRTVDOHH4VRKOHOID3LI"
+   ]
+  },
   {
    "id": "2026-12-18-alerte-01",
    "date": "2026-12-18",
@@ -991,139 +1158,6 @@
     "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
     "https://publicradiotulsa.org/npr-national-news/2026-12-11/police-respond-to-milwaukee-shooting-mayors-office-says-possibly-multiple-victims",
     "https://wsls.com/news/national/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say"
-   ]
-  },
-  {
-   "id": "2026-12-11-alerte-01",
-   "date": "2026-12-11",
-   "publiee_a": "2026-12-11T05:56:06Z",
-   "titre": "En Israël, Gadi Eisenkot remplace Benyamin Nétanyahou au poste de Premier ministre",
-   "texte": "Les députés israéliens ont accordé leur confiance au gouvernement de Gadi Eisenkot le jeudi 10 décembre 2026 à Jérusalem. L'ancien chef militaire écarte ainsi Benyamin Nétanyahou après un vote parlementaire serré.",
-   "sources": [
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cw1mdyp0z55po"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu"
-    },
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/moyen-orient/benyamin-netanyahou-battu-en-israel-retour-sur-un-regne-a-plein-regime-autoritaire-20261211_PSIWMMVL4ZFFLM5EYR757GZWGA"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece"
-    }
-   ],
-   "cluster": "5400a277181c5009",
-   "urls": [
-    "https://abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
-    "https://aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians",
-    "https://arynews.tv/israels-gadi-eisenkot-ousts-netanyahu-takes-power",
-    "https://bbc.co.uk/news/articles/cw1mdyp0z55po",
-    "https://bloomberg.com/news/articles/2026-12-10/how-eisenkot-beat-the-odds-to-end-netanyahu-s-grip-on-israel",
-    "https://bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote",
-    "https://bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
-    "https://corriere.it/esteri/26_dicembre_10/israele-nuovo-governo-eisenkot-netanyahu-fuori-paese-7d435458-fc33-420f-a824-c22b8208axlk.shtml",
-    "https://corriere.it/oriente-occidente-federico-rampini/26_dicembre_10/le-verita-scomode-su-eisenkot-33324fd3-3077-4821-a5cd-0195d5816xlk.shtml",
-    "https://dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
-    "https://dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10?evenement=484f971369",
-    "https://english.elpais.com/international/2026-12-10/eisenkot-ousts-netanyahu-to-become-israels-new-prime-minister.html",
-    "https://france24.com/fr/%C3%A9missions/info-ou-intox/20261210-isra%C3%ABl-les-intox-de-netanyahu-pour-saboter-l-alliance-entre-eisenkot-et-les-partis-arabes",
-    "https://france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261210-eisenkot-le-fin-de-l-%C3%A8re-netanyahu",
-    "https://france24.com/fr/moyen-orient/20261209-isra%C3%ABl-gadi-eisenkot-pr%C3%A9sente-gouvernement-avant-demander-confiance-parlement-jeudi-netanyahu-knesset",
-    "https://france24.com/fr/moyen-orient/20261210-coalition-fragile-r%C3%A9putation-internationale-ternie-les-d%C3%A9fis-qui-attendent-gadi-eisenkot",
-    "https://france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
-    "https://france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
-    "https://france24.com/fr/moyen-orient/20261210-isra%C3%ABl-qui-sont-ministres-gadi-eisenkot-s-il-obtient-confiance-parlement-isra%C3%A9lien",
-    "https://france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
-    "https://france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu",
-    "https://france24.com/fr/vid%C3%A9o/20261209-isra%C3%ABl-eisenkot-trouve-son-gouvernement",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-compose-un-gouvernement-in%C3%A9dit-pour-succ%C3%A9der-%C3%A0-netanyahu",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-mise-sur-une-alliance-entre-partis-arabes-et-ultra-orthodoxes",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-prix-%C3%A0-payer-pour-se-d%C3%A9barrasser-de-netanyahu-est-tr%C3%A8s-%C3%A9lev%C3%A9",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-programme-d-eisenkot-soumis-au-vote-de-la-knesset",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-les-coulisses-de-la-composition-du-gouvernement-einsenkot",
-    "https://france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-les-d%C3%A9fis-et-les-fragilit%C3%A9s-du-futur-gouvernement-eisenkot",
-    "https://france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
-    "https://france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
-    "https://franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html",
-    "https://franceinfo.fr/monde/israel/elections-legislatives-en-israel/gadi-eisenkot-investi-premier-ministre-en-israel_8324274.html",
-    "https://franceinfo.fr/monde/israel/israel-il-faut-sortir-de-cette-impasse-de-la-guerre-perpetuelle-j-espere-que-gadi-eisenkot-aura-les-moyens-de-le-faire-declare-jean-yves-le-drian_8323212.html",
-    "https://franceinfo.fr/monde/israel/notre-chemin-ne-sera-pas-le-meme-que-le-gouvernement-sortant-promet-gadi-eisenkot-aux-portes-du-pouvoir-en-israel_8324139.html",
-    "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/israel-gadi-eisenkot-en-passe-de-detroner-benyamin-netanyahou_8319516.html",
-    "https://ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1",
-    "https://haaretz.com/israel-news/elections/2026-12-09/ty-article-magazine/.premium/who-is-gadi-eisenkot-and-what-does-he-stand-for/000001a1-7dd5-dd27-a1ef-fff549640001",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-magazine/.premium/no-civil-marriage-no-egalitarian-prayer-the-price-of-ousting-netanyahu/000001a2-6050-ddd5-afe6-7bd247e40000",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/eisenkots-a-team-stands-in-sharp-contrast-to-netanyahus-rubber-stamp-cabinet/000001a2-60ed-d337-a7a6-e5fd8c960000",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/gadi-eisenkot-becomes-israels-15th-prime-minister-after-knesset-ousts-netanyahu/000001a2-614f-dc15-a3fb-fdefb0140000",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/replacing-netanyahu-isnt-enough-israel-must-dismantle-bibi-ism-too/000001a2-5cb2-de2c-a7f3-ddfe44f90000",
-    "https://haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/eisenkots-anti-netanyahu-qualities-are-just-what-israel-needs-to-erase-bibi-ism/000001a2-616e-ddd5-afe6-7bfecd170000",
-    "https://hackneygazette.co.uk/news/national/26808714.gadi-eisenkot-wins-vote-become-israels-prime-minister",
-    "https://kashmirlife.net/eisenkot-replaces-netanyahu-as-israels-prime-minister-after-knesset-vote-464821",
-    "https://la-croix.com/international/en-israel-le-nouveau-premier-ministre-gadi-eisenkot-promet-de-guerir-la-societe-20261210",
-    "https://la-croix.com/religion/israel-gadi-eisenkot-la-tradition-juive-sans-le-reve-messianique-20261210",
-    "https://lemonde.fr/international/article/2026/12/09/israel-la-knesset-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_6819753_3210.html",
-    "https://lemonde.fr/international/article/2026/12/10/en-israel-apres-dix-neuf-annees-au-pouvoir-le-probable-crepuscule-politique-de-benyamin-netanyahou_6820389_3210.html",
-    "https://lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
-    "https://lemonde.fr/international/live/2026/12/10/en-direct-israel-gadi-eisenkot-va-t-il-succeder-a-benyamin-netanyahou-suivez-le-vote-de-confiance-a-la-knesset_6820328_3210.html",
-    "https://lemonde.fr/international/video/2026/12/10/en-images-gadi-eisenkot-devient-premier-ministre-d-israel-apres-avoir-ete-officiellement-investi_6820395_3210.html",
-    "https://liberation.fr/international/moyen-orient/benyamin-netanyahou-battu-en-israel-retour-sur-un-regne-a-plein-regime-autoritaire-20261211_PSIWMMVL4ZFFLM5EYR757GZWGA",
-    "https://liberation.fr/international/moyen-orient/en-direct-israel-lheure-du-vote-de-confiance-pour-le-gouvernement-eisenkot-netanyahou-vers-la-sortie-20261210_LS6QXCLMRFBC3HCOWNEZK6YCWY",
-    "https://liberation.fr/international/moyen-orient/en-israel-apres-des-semaines-dincertitude-gadi-eisenkot-evince-benyamin-netanyahou-20261210_VW4MUA2EYFEATPVRL32Y6STAOU",
-    "https://liberation.fr/international/moyen-orient/en-israel-les-defis-qui-attendent-gadi-eisenkot-sil-est-investi-20261210_DCADVQREVFB7JP47KO7KNEYM5I",
-    "https://liberation.fr/international/moyen-orient/israel-desormais-allie-avec-un-parti-ultraorthodoxe-gadi-eisenkot-se-rapproche-du-pouvoir-20261209_VZAX2BVPVVA5XOVIB4UEYDPKLI",
-    "https://liberation.fr/international/moyen-orient/lieberman-lapid-golan-un-trio-heteroclite-pour-tourner-la-page-netanyahou-en-israel-20261209_BOAZLBKYFZCRRJAJUSJN5RIEKM",
-    "https://liberation.fr/international/moyen-orient/qui-est-gadi-eisenkot-lanti-netanyahou-qui-pourrait-diriger-israel-20261210_3T5CPMCMFVC2VNPCLK6WJVJUHI",
-    "https://nrc.nl/nieuws/2026/12/10/eisenkot-leidt-voorlopig-einde-tijdperk-netanyahu-in-hij-zal-een-meedogenloze-oppositieleider-blijven-a4942959",
-    "https://rediff.com/news/report/eisenkot-sworn-in-as-new-israel-pm-ends-netanyahu-era/20261211.htm",
-    "https://rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
-    "https://rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-%C3%A0-la-veille-du-vote-de-confiance-eisenkot-d%C3%A9voile-ses-futurs-ministres",
-    "https://rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
-    "https://rfi.fr/fr/moyen-orient/20261210-isra%C3%ABl-eisenkot-soumet-son-gouvernement-au-vote-de-la-knesset-et-esp%C3%A8re-tourner-la-page-netanyahu",
-    "https://rfi.fr/fr/moyen-orient/20261210-isra%C3%ABl-les-r%C3%A9actions-au-nouveau-gouvernement-de-gadi-eisenkot",
-    "https://rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261208-isra%C3%ABl-gadi-eisenkot-sera-t-il-le-15e-premier-ministre",
-    "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261210-isra%C3%ABl-l-objectif-de-cette-coalition-gouvernementale-d-eisenkot-c-est-de-mettre-netanyahu-dehors",
-    "https://rozanaspokesman.com/news/world/111226/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanya.html",
-    "https://spiegel.de/ausland/israel-avigdor-lieberman-soll-verteidigungsminister-werden-jair-lapid-aussenminister-a-a5eee1db-965d-4251-8525-6a8961902cde",
-    "https://spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384",
-    "https://spiegel.de/ausland/israel-gadi-eisenkot-ultraorthodoxe-treten-in-koalition-ein-abstimmung-am-donnerstag-a-530219c0-36bd-4198-a8ab-6b53348ccaef",
-    "https://spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff",
-    "https://straitstimes.com/world/middle-east/explainer-the-challenges-awaiting-israels-eisenkot-if-he-ousts-netanyahu",
-    "https://straitstimes.com/world/middle-east/israeli-parliament-begins-vote-on-eisenkot-government-netanyahus-fate",
-    "https://theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-    "https://thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
-    "https://thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece",
-    "https://thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
-    "https://thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-    "https://thehindu.com/news/international/israels-eisenkot-names-liberman-centrist-lapid-as-ministers/article71797396.ece",
-    "https://www1.folha.uol.com.br/mundo/2026/12/construcao-de-paz-e-novo-capitulo-veja-reacoes-a-eleicao-de-eisenkot-em-israel.shtml",
-    "https://www1.folha.uol.com.br/mundo/2026/12/entenda-como-o-alistamento-militar-de-judeus-ortodoxos-pode-comprometer-novo-governo-de-israel.shtml",
-    "https://www1.folha.uol.com.br/mundo/2026/12/fracasso-de-coalizao-em-1990-expoe-riscos-para-formacao-do-governo-de-eisenkot-em-israel.shtml",
-    "https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-acaba-com-era-netanyahu-e-e-o-novo-primeiro-ministro-de-israel.shtml",
-    "https://www1.folha.uol.com.br/mundo/2026/12/quem-e-gadi-eisenkot-novo-primeiro-ministro-de-israel-que-derrubou-netanyahu.shtml"
    ]
   }
  ]

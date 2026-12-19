@@ -1,0 +1,538 @@
+{
+ "date": "2026-12-19",
+ "genere_a": "2026-12-19T06:02:40Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-19-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Luigi Mangione écope de trente-cinq ans de prison à New York",
+   "chapeau": "Un tribunal fédéral de New York a condamné Luigi Mangione le vendredi 18 décembre 2026. La justice sanctionne le jeune homme pour des poursuites liées à la mort du dirigeant Brian Thompson en 2024.",
+   "corps": "La juge Margaret Garnett a prononcé la peine dans un tribunal fédéral situé au sud de Manhattan. Luigi Mangione, un ingénieur de 28 ans selon Le Monde le 19 décembre 2026 à 01h55, a reçu une peine d'emprisonnement de 35 ans. Le quotidien ABC précise le 19 décembre 2026 à 02h05 que la durée exacte atteint 35 ans et cinq mois de détention, assortie d'une période de cinq années de liberté surveillée. Cette décision fait suite à la mort de Brian Thompson, âgé de 50 ans lors de sa fonction de directeur général de la compagnie d'assurance UnitedHealthcare selon NRC le 19 décembre 2026 à 02h33.\n\nLes faits se sont déroulés en pleine rue il y a deux ans, en 2024, sur le trottoir d'un hôtel du quartier de Midtown à Manhattan. Brian Thompson dirigeait la première société d'assurance maladie privée du pays, un poste qu'il occupait depuis l'année 2021 d'après NRC le 19 décembre 2026 à 02h33. L'agression mortelle a suscité un débat dans le pays au sujet de l'accès aux soins de santé et du rôle attribué à ces entreprises privées.\n\nLors de l'audience de détermination de la peine, la magistrate Margaret Garnett a qualifié cet acte d'assassinat idéologique destiné à transmettre un message sur le système médical, indique Bloomberg le 19 décembre 2026 à 03h28. Luigi Mangione a pris la parole devant la cour. Selon NRC le 19 décembre 2026 à 02h33, il a affirmé avoir agi sous le coup de la colère contre le modèle de protection de santé, tout en déclarant éprouver un sentiment terrible face à son acte. D'après le Corriere della Sera le 19 décembre 2026 à 02h24, il a également affirmé qu'il était un homme faible et non un héros. La BBC rapporte le 19 décembre 2026 à 04h16 qu'il a admis avoir tué le responsable d'entreprise et a formulé des excuses.\n\nLes réquisitions et les demandes des parties divergeaient nettement avant le prononcé du jugement. Le Figaro rapporte le 19 décembre 2026 à 02h11 que le ministère public réclamait la prison à perpétuité. La défense de Luigi Mangione sollicitait une peine maximale de 25 ans d'emprisonnement, d'après la même publication. Le quotidien The Hindu indique le 19 décembre 2026 à 08h48 que les procureurs fédéraux avaient initialement envisagé la peine capitale, mais la juge Margaret Garnett a rejeté les chefs d'inculpation qui autorisaient cette condamnation à mort.\n\n## Ce que disent les sources\n\nLes médias présentent des qualifications juridiques distinctes quant au chef d'accusation précis tranché lors de ce jugement fédéral du 18 décembre 2026. Le Monde, Bloomberg, franceinfo et d'autres publications indiquent que la cour a condamné Luigi Mangione pour le meurtre ou l'assassinat de Brian Thompson. Le journal Corriere della Sera affirme en revanche que cette condamnation fédérale porte spécifiquement sur le délit de traque criminelle, appelé stalking en anglais. Le quotidien italien ajoute qu'un second procès pour l'accusation d'homicide doit se dérouler devant une cour de l'État de New York en février prochain, procédure pour laquelle Luigi Mangione a plaidé non coupable.\n\nLes sources ne précisent pas les motifs précis qui ont conduit la juge à rejeter les chefs d'inculpation ouvrant la voie à la peine de mort.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/meurtre-du-pdg-de-unitedhealthcare-luigi-mangione-condamne-a-35-ans-de-prison-20261218"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_18/luigi-mangione-sentenza-stalking-processo-omicidio-brian-thompson-4dea6828-e7f5-4cb7-a39c-755f85d1exlk.shtml"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/18/rechter-veroordeelt-luigi-mangione-tot-ruim-35-jaar-cel-voor-moord-op-directeur-zorgverzekeraar-a4944164"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
+    }
+   ],
+   "premiere_parution": "2026-12-18T00:00:00Z",
+   "suite_de": null,
+   "mots": 563,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Obsèques à New York du chef Jacky Liang tué dans le métro",
+   "chapeau": "Des centaines de personnes ont assisté vendredi 18 décembre 2026 à New York aux obsèques de Jacky Liang Jiecai. Ce cuisinier d'origine chinoise a succombé à ses blessures après une agression commise par des adolescents sur un quai de métro.",
+   "corps": "La cérémonie d'adieu s'est déroulée au salon funéraire Wan Shou dans le quartier de Brooklyn. L'assistance a réuni des proches de la victime, des membres de la communauté asiatique et des habitants de la ville. Le cousin du défunt a pris la parole devant l'assemblée pour affirmer la présence du public au nom de la bienveillance collective. Les personnes présentes ont principalement échangé en mandarin et en cantonais au cours de ce rassemblement.\n\nDes représentants politiques ont participé à cet hommage public. Le maire de New York Zohran Mamdani et la gouverneure de l'État Kathy Hochul ont assisté aux obsèques. Plusieurs participants ont formulé des reproches envers la municipalité quant aux délais de prise de parole du maire après l'agression. Des dirigeants de la communauté juive new-yorkaise ont également pris part à l'événement en signe de soutien mutuel. Les deux communautés partagent des revendications sur la tranquillité publique et l'enseignement.\n\nL'agression est survenue dans la soirée du 25 novembre 2026 sur un quai du réseau ferroviaire souterrain à Brooklyn. Jacky Liang, père de famille âgé de 42 ans, a été roué de coups par un groupe de mineurs. Transporté dans un état grave, il est mort le 4 décembre 2026 des suites de ses traumatismes. Les forces de l'ordre ont arrêté trois suspects à la suite de cette attaque.\n\nCe décès a suscité plusieurs manifestations de protestation dans les rues de New York. Les participants ont scandé le slogan proclamant leur identification à la victime afin d'alerter sur la sécurité des personnes d'origine asiatique. La famille du cuisinier et une partie des manifestants demandent un durcissement des règles judiciaires appliquées aux mineurs mis en cause pour des faits criminels.\n\n## Ce que disent les sources\n\nLes médias présentent des informations différentes sur l'âge de l'un des trois mineurs interpellés. France 24 a rapporté le 18 décembre 2026 à 20 h 42 que le groupe comprend un jeune homme de dix-sept ans, un second de treize ans et une jeune fille de quinze ans. Le Monde a indiqué pour sa part le 18 décembre 2026 à 22 h 26 que les trois personnes poursuivies avaient douze, quinze et dix-sept ans au moment de l'attaque.\n\nLes sources ne précisent pas les chefs d'accusation exacts retenus contre les trois mineurs par la justice américaine.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/a-new-york-la-communaute-asiatique-ne-veut-plus-souffrir-en-silence-nous-sommes-jacky-20261218"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/mourners-gather-to-remember-chinese-chef-jacky-liang-fatally-beaten-in-ny-subway"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/jewish/2026-12-18/ty-article/.premium/jacky-liangs-murder-sees-new-york-jews-rally-behind-chinese-community/000001a2-89d1-d329-a1a6-bbdbf7090000"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261218-%C3%A9tats-unis-%C3%A9motion-aux-obs%C3%A8ques-du-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-de-new-york"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/18/new-york-qui-etait-jacky-liang-le-chef-tue-par-trois-adolescents-dans-le-metro_6822879_3210.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/funeral-de-chines-morto-de-forma-brutal-no-metro-de-nova-york-mobiliza-migrantes-e-autoridades.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6greryl1xlvo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+    }
+   ],
+   "premiere_parution": "2026-12-17T18:01:13Z",
+   "suite_de": null,
+   "mots": 420,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump affirme ne rien cacher après le vote du Congrès",
+   "chapeau": "Le président Donald Trump a affirmé vendredi 18 décembre 2026 à Washington qu'il n'avait rien à cacher après la validation forcée d'une loi sur l'affaire Jeffrey Epstein. L'administration américaine examine désormais des démarches judiciaires pour restreindre la diffusion des pièces judiciaires.",
+   "corps": "Cette prise de parole fait suite à l'annulation jeudi 17 décembre par le Congrès du veto présidentiel sur la loi de transparence concernant Jeffrey Epstein.\n\nDonald Trump a réagi publiquement aux votes parlementaires. Le chef de l'État a déclaré qu'il n'avait rien à dissimuler dans ce dossier judiciaire. Il a maintenu les arguments présentés lors de son refus initial du texte législatif. Selon lui, la diffusion intégrale de ces éléments expose la vie privée des victimes d'agressions. Le président soutient aussi que cette mesure fragilise des fonctionnaires face à des poursuites légales devant les tribunaux.\n\nLe gouvernement fédéral prépare une réplique sur le plan du droit. L'administration envisage de saisir la justice afin d'empêcher ou de ralentir l'application de cette nouvelle norme. Des spécialistes juridiques et des observateurs soulignent que la Maison-Blanche dispose d'instruments procéduraux pour contester la portée des obligations imposées. Ces démarches visent à limiter le volume de dossiers que le ministère de la Justice devra rendre publics.\n\nLe texte entré en vigueur porte le titre officiel d'Epstein Files Transparency Act II. Il impose au ministère américain de la Justice de diffuser de nouvelles archives conservées dans le cadre des enquêtes sur Jeffrey Epstein. La loi supprime les obstacles administratifs que ce ministère appliquait jusqu'alors pour retenir certaines pièces d'instruction. Le vote des élus visait spécifiquement à lever ces restrictions administratives.\n\nLe texte avait reçu un soutien quasi unanime au Sénat et à la Chambre des représentants au début du mois de décembre 2026, avant le veto présidentiel. Les parlementaires républicains et démocrates ont ensuite voté ensemble le 17 décembre pour écarter l'opposition présidentielle. Les représentants du Parti démocrate ont déjà fait savoir qu'ils comptaient demander de nouvelles divulgations de documents une fois installés dans leur future majorité parlementaire.\n\nLa position officielle du ministère américain de la Justice et le calendrier précis des recours judiciaires éventuels ne figurent pas dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/explainer-congress-overrode-trumps-veto-of-epstein-transparency-bill-now-what"
+    },
+    {
+     "nom": "Xinhua",
+     "url": "https://english.news.cn/20261218/1de89bac2fcc4ea39838c99b57dc5039/c.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqj9mmre7v1mo"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/affaire-jeffrey-epstein/affaire-epstein-camouflet-pour-trump-le-congres-contourne-son-veto-pour-obtenir-de-nouveaux-dossiers_8334594.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217"
+    }
+   ],
+   "premiere_parution": "2026-12-16T17:30:30Z",
+   "suite_de": "2026-12-18-monde-001",
+   "mots": 356,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Aux Philippines, l'éviction de Sara Duterte reconfigure la présidentielle de 2028",
+   "chapeau": "Le Sénat des Philippines a révoqué jeudi 17 décembre 2026 la vice-présidente Sara Duterte à Manille. L'ancienne responsable politique a déclaré le lendemain accepter ce jugement qui lui interdit toute candidature au scrutin présidentiel prévu en 2028.",
+   "corps": "Le Sénat philippin a prononcé la destitution et l'inéligibilité à perpétuité de Sara Duterte le 17 décembre 2026 pour enrichissement inexpliqué.\n\nSara Duterte a réagi publiquement au verdict le vendredi 18 décembre 2026. Selon BBC News le 18 décembre 2026 à 11 h 05, l'ancienne vice-présidente a fait savoir qu'elle acceptait la décision des sénateurs. Cette condamnation supprime sa possibilité de se présenter à l'élection présidentielle de 2028.\n\nL'ancienne vice-présidente figurait en position de favorite pour briguer la direction de l'État lors de ce futur scrutin, selon les informations rapportées le 17 décembre 2026 par El País et La Croix, puis le 18 décembre 2026 par BBC News et The Straits Times. Cette destitution modifie l'organisation des candidatures pour la succession du chef de l'État en fonction, Ferdinand Marcos Júnior.\n\nLe jugement a été rendu en l'absence de l'élue. Selon France 24 le 18 décembre 2026 à 19 h 37, un tribunal formé de vingt sénateurs a voté cette révocation en lui reprochant l'acquisition de plus de 12,8 millions de dollars sans explication sur l'origine des fonds.\n\nLa décision met un terme à l'alliance conclue par le passé entre Sara Duterte et le président Ferdinand Marcos Júnior. Les deux figures politiques étaient devenues des adversaires déclarées, d'après les observations publiées par Le Monde le 18 décembre 2026. Ferdinand Marcos Júnior est le fils de l'ancien dictateur Ferdinand Marcos, tandis que Sara Duterte est la fille de l'ancien président Rodrigo Duterte, relève El País.\n\nLe clan Duterte fait face à d'autres procédures judiciaires. Pendant que Sara Duterte perd son mandat exécutif, son père Rodrigo Duterte fait l'objet d'accusations relatives à des crimes contre l'humanité, rapporte le Financial Times le 18 décembre 2026 à 10 h 30.\n\nMalgré l'exclusion de l'ancienne vice-présidente, l'influence de ce groupe familial perdure sur l'échiquier politique national. La condamnation a déplacé l'attention vers Sebastian Duterte, dit Baste, frère cadet de la responsable destituée, présenté comme une option pour la course présidentielle selon The Straits Times le 18 décembre 2026 à 15 h 06. Deutsche Welle précise pour sa part le 18 décembre 2026 à 17 h 35 que le courant politique nommé dutertismo conserve sa présence dans le pays.\n\n## Ce que disent les sources\n\nLes motifs de la condamnation font l'objet de présentations différentes selon les médias. Selon Folha de S.Paulo, La Croix et France 24, le Sénat a condamné Sara Duterte pour une accusation liée à un enrichissement inexpliqué et illicite. À l'inverse, l'AFP indique le 17 décembre 2026 que les sénateurs l'ont reconnue coupable d'abus de confiance publique et de violation délibérée de la Constitution philippine. La Croix mentionne pour sa part que les accusations de trahison de la Constitution ainsi que des accusations de menaces de mort contre Ferdinand Marcos étaient initiales dans le dossier.\n\nLes sources ne précisent pas la composition exacte des votes individuels des sénateurs ni les intentions formelles de Sebastian Duterte.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "AFP",
+     "url": "https://afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/senado-das-filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.shtml"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/philippines-sara-duterte-la-sulfureuse-vice-presidente-destituee-sur-fond-d-enrichissement-inexplique-20261217"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6e9kkejj9gzo"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/newsletters/2026-12-18/philippines-sara-duterte-ousting-sets-up-2028-political-challenge"
+    }
+   ],
+   "premiere_parution": "2026-12-16T23:00:00Z",
+   "suite_de": "2026-12-18-monde-003",
+   "mots": 520,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Projet de Sénat au Royaume-Uni : le Premier ministre cherche un consensus",
+   "chapeau": "Le Premier ministre britannique Andy Burnham s'est engagé vendredi 18 décembre 2026 à collaborer avec le roi Charles III et les forces politiques pour réformer le Parlement à Londres. Cette annonce intervient après une prise de parole inhabituelle du palais de Buckingham sur la disparition de la Chambre des lords.",
+   "corps": "Andy Burnham avait présenté le jeudi 17 décembre 2026 son plan pour remplacer la Chambre haute du Parlement par une assemblée élue. Le Premier ministre a réagi le 18 décembre 2026 aux réserves attribuées au roi Charles III. Il a qualifié de légitimes les préoccupation du souverain concernant la suppression de l'institution parlementaire.\n\nLe chef du gouvernement propose de créer un Sénat des nations et des régions. La nouvelle chambre comptera 400 membres, soit une taille réduite d'au moins la moitié par rapport à l'effectif actuel. Andy Burnham présente cette structure comme une étape intermédiaire avant la mise en place d'une assemblée totalement élue.\n\nLe projet de loi doit obtenir la validation du Parlement britannique pour entrer en vigueur.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-17/opinion-don-t-abolish-the-house-of-lords-video"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/uk-pm-burnham-wants-consensual-path-to-new-400-member-senate"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-to-abolish-the-house-of-lords"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/grossbritannien-premier-andy-burnham-beschwichtigt-geruechte-um-royale-sorgen-vor-einem-aus-des-house-of-lords-a-a9552b7e-17f7-44ea-adbd-688b3f1a409e"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqn0d03ywprro"
+    }
+   ],
+   "premiere_parution": "2026-12-17T07:06:41Z",
+   "suite_de": "2026-12-18-monde-005",
+   "mots": 169,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-monde-006",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Un glissement de terrain fait au moins vingt et un morts au Pérou",
+   "chapeau": "Une coulée de boue a frappé le district d'Ascensión dans la région andine du Pérou le mercredi 16 décembre 2026 dans la soirée. Le phénomène provoqué par de fortes précipitations a détruit de nombreuses habitations et fait au moins vingt et un morts.",
+   "corps": "Le sinistre s'est produit à 3 600 mètres d'altitude dans la province de Huancavelica. Une masse composée de terre, d'eau et de roches s'est détachée des pentes de la montagne. Le torrent de matière a recouvert plusieurs logements installés sur le relief.\n\nDes pluies très abondantes associées au phénomène climatique El Niño ont entraîné ce glissement de terrain. La rupture d'une canalisation d'eau reliée à un ruisseau a également favorisé le déclenchement du phénomène. Les précipitations ont détruit vingt-trois logements. Les autorités ont aussi comptabilisé cinquante-quatre bâtiments endommagés.\n\nLes équipes de secours effectuent des recherches dans les décombres pour retrouver les personnes enfouies. La coulée de boue a forcé l'évacuation de dizaines de résidents. Le sinistre a privé de logement cent quatre-vingt-dix-quatre personnes.\n\n## Ce que disent les sources\n\nLes bilans humains de la catastrophe ont évolué au fil des heures selon les médias.\n\nLe journal britannique Reuters a mentionné le 17 décembre 2026 à 16 h 00 un bilan de dix-neuf morts, dont huit enfants, et douze blessés. Le journal singapourien The Straits Times a fait état le 17 décembre 2026 à 17 h 58 d'au moins treize morts, dix blessés et quatre disparus.\n\nLa chaîne française franceinfo a rapporté le 17 décembre 2026 à 19 h 42 la mort d'au moins treize personnes, tout comme le quotidien espagnol El País le 17 décembre 2026 à 20 h 33. La chaîne qatarie Al Jazeera a communiqué le 17 décembre 2026 à 20 h 43 un bilan de treize morts, quatre disparus et cent quatre-vingt-dix-quatre personnes déplacées. Le quotidien brésilien Folha de S.Paulo a transmis le 17 décembre 2026 à 23 h 48 les chiffres de l'Institut national de défense civile du Pérou, qui recensait treize morts et douze blessés, dont sept graves.\n\nLe journal français Libération a indiqué le 18 décembre 2026 à 10 h 53 un bilan d'au moins dix-neuf morts, dix blessés et treize disparus. Le média allemand Deutsche Welle a confirmé le 18 décembre 2026 à 12 h 47 la mort d'au moins dix-neuf personnes. Le média britannique BBC News a annoncé le 18 décembre 2026 à 21 h 01 un total d'au moins vingt et une victimes mortelles.\n\nLe journal français La Croix a publié le 19 décembre 2026 à 1 h 29 un bilan d'au moins vingt et un morts et onze disparus. La chaîne Al Jazeera a confirmé le 19 décembre 2026 à 5 h 08 la recherche de onze personnes disparues et la mort de vingt et une personnes. Le quotidien français Le Monde a fait état le 19 décembre 2026 à 6 h 57 d'au moins vingt et un morts.\n\nLes autorités n'ont pas communiqué l'évaluation financière des dégâts matériels.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/ameriques/au-perou-au-moins-13-personnes-sont-mortes-lors-d-une-coulee-de-boue-dans-les-andes_8333772.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/america/2026-12-17/un-alud-de-lodo-deja-al-menos-13-muertos-y-decenas-de-evacuados-en-el-centro-de-peru.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/deslizamento-de-terra-na-cordilheira-dos-andes-deixa-13-mortos-e-destroi-mais-de-20-casas-no-peru.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/perou-au-moins-13-morts-lors-dune-coulee-de-boue-dans-les-andes-20261217_HVRMGTYNJRH7ZADRKQE7D3KGUE"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-17T12:00:00Z",
+   "suite_de": null,
+   "mots": 492,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Un soldat américain jugé coupable de fraude pour des paris",
+   "chapeau": "Un jury fédéral de New York a déclaré coupable de fraude électronique le militaire Gannon Ken Van Dyke vendredi 18 décembre 2026. Ce membre des forces spéciales avait parié sur la plateforme Polymarket sur la capture du dirigeant vénézuélien Nicolás Maduro.",
+   "corps": "Un tribunal fédéral situé à Manhattan a rendu son verdict le vendredi 18 décembre 2026. Le jury a reconnu le soldat américain Gannon Ken Van Dyke coupable de fraude électronique, une infraction liée aux communications électroniques. Ce procès constitue la première procédure pénale portant sur un délit d'initié présumé au sein d'un marché de prédiction.\n\nL'accusé appartenait aux forces spéciales de l'armée de terre des États-Unis et était rattaché à Fort Bragg. Il a pris part aux opérations militaires qui ont conduit à l'arrestation de l'ancien président vénézuélien Nicolás Maduro et de sa femme, survenue à Caracas le 3 janvier.\n\nSelon l'accusation, le militaire a employé des secrets militaires et des données confidentielles concernant cette intervention pour placer des mises sur la plateforme de paris en ligne Polymarket. Ces opérations financières anticipaient l'éviction et l'arrestation du chef d'État vénézuélien.\n\nLe jury n'a cependant pas retenu l'intégralité des charges présentées contre lui. Les jurés ont acquitté le soldat pour quatre autres chefs d'accusation, parmi lesquels figurait l'usage illégal d'informations confidentielles pour parier. Le tribunal a également écarté l'accusation formelle de délit d'initié.\n\n## Ce que disent les sources\n\nConcernant les gains financiers obtenus par le prévenu, la majorité des médias mentionne un montant supérieur à 400 000 dollars. Financial Times (19/12/2026 à 03:30), Folha de S.Paulo (19/12/2026 à 03:47), The Straits Times (19/12/2026 à 03:50), ironmountaindailynews.com (19/12/2026 à 04:00), BBC News (19/12/2026 à 04:12) et Deutsche Welle (19/12/2026 à 05:54) rapportent tous que le militaire a gagné plus de 400 000 dollars américains. Folha de S.Paulo précise également que cette somme équivaut à 2,2 millions de réaux brésiliens. De son côté, la chaîne américaine kcby.com indique le 19/12/2026 à 04:07 que le gain s'élève précisément à 440K dollars.\n\nLa peine exacte qui sera prononcée contre le soldat ne figure pas dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case"
+    },
+    {
+     "nom": "wral.com",
+     "url": "https://wral.com/news/ap/2071c-us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduro-s-ouster-in-venezuela"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/soldado-dos-eua-que-participou-da-captura-de-maduro-e-condenado-por-apostar-na-operacao.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
+    },
+    {
+     "nom": "ironmountaindailynews.com",
+     "url": "https://ironmountaindailynews.com/news/2026/12/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets"
+    },
+    {
+     "nom": "kcby.com",
+     "url": "https://kcby.com/news/nation-world/soldier-who-helped-capture-maduro-found-guilty-after-betting-on-missions-outcome"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwkgrrjdgek1o"
+    }
+   ],
+   "premiere_parution": "2026-12-18T22:42:28Z",
+   "suite_de": null,
+   "mots": 369,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Donald Trump menace de retirer les soldats américains de Corée du Sud",
+   "chapeau": "Le président américain Donald Trump a conditionné le maintien des troupes des États-Unis en Corée du Sud à un accord bilatéral lors d'une entrevue avec son homologue sud-coréen en Floride. Cette déclaration a été formulée avant et pendant des échanges officiels le 19 décembre 2026.",
+   "corps": "Donald Trump a prévenu que l'armée américaine quitterait le territoire sud-coréen sans entente préalable. Le dirigeant américain a lié la présence militaire des États-Unis aux relations commerciales entre les deux capitales. Il a dénoncé l'ampleur du déficit commercial américain face à Séoul ainsi que le coût financier du déploiement de ses forces armées. Selon Donald Trump, Washington n'obtient aucune contrepartie pour cette protection militaire.\n\nLe chef d'État américain a formulé cette mise en garde face au président sud-coréen Lee Jae-myung. Les deux délégations négocient actuellement un texte pour maintenir les soldats américains sur place. Donald Trump a précisé qu'en cas d'échec des discussions, ses unités militaires devront partir. Il réclame une hausse de la contribution financière de Séoul et un rééquilibrage des échanges économiques bilatéraux.\n\nEn parallèle, Donald Trump a déclaré qu'il prévoyait une rencontre avec le dirigeant nord-coréen Kim Jong Un au cours de l'année 2027. Le président des États-Unis a exprimé le souhait d'organiser cet échange avec Pyongyang l'an prochain.\n\n## Ce que disent les sources\n\nLe journal ABC avance le 19 décembre 2026 à 02:17 le chiffre de 45 000 soldats américains déployés en Corée du Sud. Les autres sources mentionnent la présence de contingents sans chiffrer l'effectif des troupes concernées par ce retrait éventuel.\n\nLes détails chiffrés du déficit commercial contesté par Donald Trump et le montant exact demandé aux autorités sud-coréennes ne figurent pas dans les comptes rendus.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/trump-amenaza-retirar-tropas-corea-sur-afirma-20261218231609-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit"
+    },
+    {
+     "nom": "eastlothiancourier.com",
+     "url": "https://eastlothiancourier.com/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed"
+    },
+    {
+     "nom": "tageblatt.de",
+     "url": "https://tageblatt.de/Nachrichten/Wir-sind-nicht-dumm-Trump-droht-Suedkorea-mit-Truppenabzug-797667.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08"
+    }
+   ],
+   "premiere_parution": "2026-12-18T22:17:39Z",
+   "suite_de": null,
+   "mots": 278,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "L'Ukraine frappe le pont de Crimée avant une trêve",
+   "chapeau": "Les forces armées ukrainiennes ont mené une nouvelle attaque contre le pont de Crimée vendredi 18 décembre 2026. Les autorités russes locales ont confirmé cette offensive visant l'infrastructure qui relie la péninsule au continent.",
+   "corps": "Le responsable installé par Moscou en Crimée a annoncé l'arrêt immédiat du passage sur l'ouvrage. Les équipes de secours se sont rendues sur les lieux de l'impact pour sécuriser la zone.\n\nCet axe de transport sert de voie de ravitaillement pour les forces de la Fédération de Russie. Moscou a rattaché cette péninsule à son territoire en 2014 lors d'une annexion illégale. L'armée de Kiev avait déjà endommagé une portion de l'ouvrage au cours du mois de novembre 2026. Selon la chaîne France 24, la circulation des voitures demeurait coupée depuis cette opération précédente.\n\nCe nouvel assaut survient peu avant l'application d'un arrêt temporaire des hostilités. D'après le journal brésilien Folha de S.Paulo, les États-Unis ont négocié une série de trois pauses dans les combats. Selon le quotidien espagnol ABC, le président américain Donald Trump a prévu une première interruption des opérations militaires du 31 décembre au 2 janvier.\n\nUne autre opération militaire ukrainienne a touché un minibus dans la région de Lougansk vendredi 18 décembre 2026. D'après les autorités prorusses locales citées par ABC, franceinfo et La Croix, cette frappe a causé la mort de trois personnes.\n\n## Ce que disent les sources\n\nLe ministère russe des Transports a affirmé que les trains circulaient de nouveau après une interruption de quelques heures, rapporte le quotidien indien The Hindu le 18 décembre 2026 à 19h09. La chaîne britannique BBC News indique le 19 décembre 2026 à 09h13 que la circulation demeure suspendue sur la structure.\n\nL'ampleur exacte des dégâts matériels causés par cette frappe sur le pont n'est pas connue.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/ucrania-ataca-nuevo-puente-crimea-deja-tres-20261218083259-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261218-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-par-l-arm%C3%A9e-ukrainienne"
+    }
+   ],
+   "premiere_parution": "2026-12-18T06:37:00Z",
+   "suite_de": null,
+   "mots": 294,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-19-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "TikTok conteste en justice les exigences de l'Union européenne",
+   "chapeau": "L'entreprise chinoise TikTok a annoncé son intention de contester la décision de la Commission européenne devant la justice de l'Union européenne. La société réagit depuis Bruxelles aux exigences de modification logicielle imposées par le régulateur communautaire.",
+   "corps": "La Commission européenne a infligé le 17 décembre 2026 une amende de 1,91 milliard d'euros à la plateforme TikTok pour son architecture incitant à une consommation compulsive. L'exécutif européen ordonne désormais à la société de revoir le fonctionnement technique de son application mobile.\n\nLes régulateurs exigent l'arrêt des options qui encouragent une utilisation continue et perturbent le sommeil des plus jeunes. Bruxelles impose la désactivation du défilement infini, qui charge sans fin de nouveaux contenus à l'écran. L'Union européenne exige également la coupure par défaut de la lecture automatique des vidéos.\n\nLa vice-présidente de la Commission européenne, Henna Virkkunen, affirme que les mineurs peuvent utiliser le service en continu toute la semaine. Les autorités communautaires estiment que le réseau social fonctionne sur le principe des machines à sous.\n\nLa direction de TikTok a rejeté ces griefs et prépare son recours juridique. L'entreprise chinoise va saisir les tribunaux de l'Union européenne pour contester cette sanction financière et ces injonctions techniques. TikTok affirme vouloir défendre ses droits face à cette application du règlement sur les services numériques, le cadre juridique européen régissant les plateformes numériques.\n\nL'enquête européenne sur ces fonctionnalités avait débuté en 2024 selon The Hindu le 18 décembre 2026 à 12:25. Le montant de la pénalité s'élève à 1,91 milliard d'euros selon Folha de S.Paulo le 17 décembre 2026 à 16:51 et Deutsche Welle le 17 décembre 2026 à 17:38. Cette somme représente environ 2,1 milliards de dollars américains d'après Al Jazeera le 17 décembre 2026 à 18:57 ou 12,3 milliards de réais brésiliens selon Folha de S.Paulo le 17 décembre 2026 à 16:51.\n\nLa décision ne précise pas le calendrier exact fixé par la Commission européenne pour l'application des modifications techniques ordonnées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/tec/2026/12/ue-multa-tiktok-em-quase-2-bilhoes-de-euros-por-design-viciante-e-cobra-mudancas.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/bruxelles-inflige-a-tiktok-une-amende-record-de-19-milliard-deuros"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cmn4kk0d0wv8o"
+    },
+    {
+     "nom": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/l-amende-record-de-bruxelles-a-tiktok-envoie-un-signal-fort-aux-plateformes-20261217"
+    }
+   ],
+   "premiere_parution": "2026-12-17T00:00:00Z",
+   "suite_de": "2026-12-18-tech-001",
+   "mots": 330,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-19-monde-001",
+  "2026-12-19-monde-002",
+  "2026-12-19-geopolitique-001",
+  "2026-12-19-monde-003",
+  "2026-12-19-monde-004",
+  "2026-12-19-geopolitique-002",
+  "2026-12-19-geopolitique-003",
+  "2026-12-19-tech-001"
+ ]
+}

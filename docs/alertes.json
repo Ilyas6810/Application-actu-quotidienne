@@ -1,6 +1,48 @@
 {
- "maj": "2026-12-18T22:08:14Z",
+ "maj": "2026-12-19T21:21:38Z",
  "alertes": [
+  {
+   "id": "2026-12-20-alerte-01",
+   "date": "2026-12-20",
+   "publiee_a": "2026-12-19T21:21:38Z",
+   "titre": "Washington soupçonne Moscou dans l'explosion d'une usine en Serbie",
+   "texte": "Les services de renseignement américains attribuent à des agents russes les déflagrations survenues dans une fabrique d'explosifs en Serbie, a rapporté la presse samedi 19 décembre 2026. L'événement survenu le 12 décembre a provoqué la mort d'au moins quatorze personnes dans la ville de Baric.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eeuu-apunta-agentes-rusos-autores-explosiones-mortales-20261219213641-nt.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
+    }
+   ],
+   "cluster": "10d85f2290581e31",
+   "urls": [
+    "https://abc.es/internacional/eeuu-apunta-agentes-rusos-autores-explosiones-mortales-20261219213641-nt.html",
+    "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+    "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
+    "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+    "https://spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8",
+    "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
+   ]
+  },
   {
    "id": "2026-12-19-alerte-01",
    "date": "2026-12-19",
@@ -1000,164 +1042,6 @@
     "https://lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
     "https://straitstimes.com/world/united-states/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences",
     "https://thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece"
-   ]
-  },
-  {
-   "id": "2026-12-12-alerte-01",
-   "date": "2026-12-12",
-   "publiee_a": "2026-12-11T23:35:12Z",
-   "titre": "Une fusillade dans une mosquée de Milwaukee fait deux morts",
-   "texte": "Un homme armé a tué une personne vendredi 11 décembre 2026 dans un centre islamique de Milwaukee, aux États-Unis. Un témoin a ensuite abattu le tireur, qui a également blessé une personne.",
-   "sources": [
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-duas-pessoas-morrem-em-ataque-a-tiros-contra-mesquita-nos-eua.shtml"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/26_dicembre_11/milwaukee-sparatoria-in-una-moschea-il-sindaco-moltye-vittime-bc7cae14-0c8f-44a6-9ca5-8e308c1abxlk.shtml"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html"
-    }
-   ],
-   "cluster": "036ba96aabfa4b6b",
-   "urls": [
-    "https://abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
-    "https://aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre",
-    "https://corriere.it/esteri/26_dicembre_11/milwaukee-sparatoria-in-una-moschea-il-sindaco-moltye-vittime-bc7cae14-0c8f-44a6-9ca5-8e308c1abxlk.shtml",
-    "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992",
-    "https://dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11?evenement=b0ba19ebf9",
-    "https://france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
-    "https://franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html",
-    "https://lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
-    "https://liberation.fr/international/amerique/etats-unis-une-fusillade-dans-un-centre-islamique-fait-au-moins-un-mort-dans-le-wisconsin-20261211_QEXT3UHYFJCTBJMCBONEMCA4XM",
-    "https://rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
-    "https://straitstimes.com/world/united-states/police-respond-to-shooting-at-milwaukee-islamic-center-mayors-office-says",
-    "https://thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
-    "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-duas-pessoas-morrem-em-ataque-a-tiros-contra-mesquita-nos-eua.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-12-alerte-02",
-   "date": "2026-12-12",
-   "publiee_a": "2026-12-11T23:35:35Z",
-   "titre": "Donald Trump annonce des trêves de fin d'année entre Moscou et Kiev",
-   "texte": "Donald Trump a déclaré vendredi 11 décembre 2026 que Vladimir Poutine et Volodymyr Zelensky soutiennent des cessez-le-feu temporaires en Ukraine pour les fêtes. Les dirigeants russe et ukrainien ont validé ce projet de suspension des combats après des échanges téléphoniques avec le président américain.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c6y80m73jd1go"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video"
-    }
-   ],
-   "cluster": "10f3a95eb90b905d",
-   "urls": [
-    "https://abc.es/internacional/trump-anuncia-tregua-ano-nuevo-ucrania-beneplacito-20261211182813-nt.html",
-    "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
-    "https://bbc.co.uk/news/articles/c6y80m73jd1go",
-    "https://bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
-    "https://bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
-    "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878",
-    "https://dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-    "https://france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html",
-    "https://ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-    "https://kake.com/news/national/trump-putin-agreed-to-holiday-ceasefires-with-ukraine-finalized-prisoner-exchange/article_777c5697-57e6-4501-805a-b41bb7fa27de.html",
-    "https://lefigaro.fr/international/guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-deux-treves-pour-les-fetes-de-fin-d-annee-20261211",
-    "https://lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
-    "https://liberation.fr/international/europe/vladimir-poutine-propose-deux-treves-pendant-les-fetes-de-fin-dannee-volodymyr-zelensky-pret-a-accepter-20261211_SKCJLDICY5AGHBQACPYUTNVMTM",
-    "https://rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
-    "https://straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
-    "https://thefrontierpost.com/trump-says-putin-has-agreed-to-holiday-ceasefires-in-ukraine",
-    "https://www1.folha.uol.com.br/mundo/2026/12/ataques-a-onibus-deixam-25-mortos-no-sul-da-ucrania.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-12-alerte-03",
-   "date": "2026-12-12",
-   "publiee_a": "2026-12-11T23:36:07Z",
-   "titre": "Attaque armée contre une mosquée de Milwaukee aux États-Unis",
-   "texte": "Un jeune homme de 19 ans a ouvert le feu vendredi dans une mosquée de Milwaukee, aux États-Unis. La police locale qualifie cet acte d'assaut ciblé contre les fidèles musulmans.",
-   "sources": [
-    {
-     "nom": "wsls.com",
-     "url": "https://wsls.com/news/national/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-    },
-    {
-     "nom": "NPR",
-     "url": "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
-    },
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000"
-    }
-   ],
-   "cluster": "4644cc7a0696669c",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre",
-    "https://aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting",
-    "https://dailyadvance.com/news/national/19-year-old-man-kills-1-and-injures-another-in-a-targeted-attack-at-a/article_c0a4cb37-53dd-54f5-8476-c85921c76636.html",
-    "https://haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000",
-    "https://kccu.org/u-s/2026-12-11/police-respond-to-milwaukee-shooting-mayors-office-says-possibly-multiple-victims",
-    "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-    "https://publicradiotulsa.org/npr-national-news/2026-12-11/police-respond-to-milwaukee-shooting-mayors-office-says-possibly-multiple-victims",
-    "https://wsls.com/news/national/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say"
    ]
   }
  ]

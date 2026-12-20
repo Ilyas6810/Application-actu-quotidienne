@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-20",
+ "genere_a": "2026-12-20T05:52:25Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-20-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Manifestation à Tel-Aviv contre le gouvernement de Gadi Eisenkot",
+   "chapeau": "Des milliers de personnes ont manifesté à Tel-Aviv le samedi 19 décembre 2026 contre l'équipe ministérielle de Gadi Eisenkot. Le rassemblement convoqué par Benyamin Nétanyahou a provoqué des affrontements avec les forces de l'ordre.",
+   "corps": "L'ancien premier ministre Benyamin Nétanyahou a incité ses partisans à descendre dans les rues de Tel-Aviv le samedi 19 décembre 2026. L'homme politique conteste la légitimité de la coalition dirigée par son successeur, Gadi Eisenkot. Ce rassemblement constitue la deuxième mobilisation de ce type organisée un samedi de suite. Gadi Eisenkot a pris ses fonctions à la tête de l'exécutif un peu plus d'une semaine avant cet événement. Benyamin Nétanyahou a quitté le pouvoir après avoir dirigé le pays durant dix-neuf années cumulées depuis 1996.\n\nDans un message vidéo diffusé lors du rassemblement, Benyamin Nétanyahou a affirmé son intention de mener le combat dans les rues et sur tous les terrains afin de faire chuter le cabinet de son rival. L'ancien dirigeant reproche notamment au chef du gouvernement de s'appuyer sur l'appui parlementaire d'élus issus de la minorité arabe israélienne pour diriger le pays.\n\nLe défilé a rassemblé des militants de droite et de partisans d'extrême droite. Au cours de la soirée, des manifestants ont allumé des feux sur la voie publique et ont bloqué une autoroute. Des heurts ont ensuite opposé les participants aux forces de l'ordre.\n\nAvant le rassemblement, les autorités publiques avaient émis des avertissements concernant d'éventuels actes de violence visant la population arabe.\n\n## Ce que disent les sources\n\nLe bilan humain et le nombre d'arrestations varient selon les médias et les rapports de police.\n\nLe journal israélien Haaretz indique le 19 décembre 2026 à 21 h 29 que la police compte 43 agents blessés et 45 manifestants arrêtés.\n\nDe leur côté, RFI le 20 décembre 2026 à 04 h 03 et Al Jazeera le 20 décembre 2026 à 06 h 13 rapportent un bilan policier de 29 agents blessés et de plus de 20 personnes interpellées. Le quotidien Le Figaro le 20 décembre 2026 à 07 h 53 ainsi que le journal The Hindu le 20 décembre 2026 à 08 h 49 mentionnent également le chiffre de 29 membres des forces de l'ordre blessés.\n\nLes sources ne précisent pas le nombre total de manifestants blessés lors de ces événements.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/2026-12-19/ty-article-live/.premium/netanyahu-expected-to-address-thousands-at-right-wing-rally-against-eisenkot/000001a2-8f17-deb3-adbe-cfd79e080000"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/in-migliaia-in-piazza-a-tel-aviv-contro-il-nuovo-governo-eisenkot/6b7bcc31-137d-4646-8e7c-fc9df5f46xlk"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/c6x292zylee7o"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html"
+    }
+   ],
+   "premiere_parution": "2026-12-19T09:00:00Z",
+   "suite_de": null,
+   "mots": 377,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le ministère australien des Affaires intérieures visé par un piratage informatique",
+   "chapeau": "Le ministère des Affaires intérieures d'Australie a subi un piratage informatique le dimanche 20 décembre 2026. L'organisme public a signalé cette intrusion numérique dans un contexte de plusieurs attaques récentes sur le territoire australien.",
+   "corps": "Le ministère des Affaires intérieures australien a confirmé une cyberattaque contre ses plateformes numériques. L'incident concerne un nombre restreint de services en ligne jugés secondaires par l'administration. Cette administration gère les politiques de sécurité intérieure, les frontières et le maintien de l'ordre public.\n\nCette offensive s'inscrit dans une série continue d'intrusions informatiques. Plusieurs entités et structures australiennes ont subi des agressions similaires durant les dernières semaines. L'attaque contre les Affaires intérieures constitue la cible gouvernementale la plus en vue touchée par cette série.\n\nLes cyberattaques désignent des accès malveillants visant des ordinateurs. Le ministère australien n'a pas encore précisé la nature exacte des systèmes secondaires visés. Les informations disponibles n'indiquent pas l'origine des attaques ni l'identité des pirates informatiques.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks"
+    },
+    {
+     "nom": "odt.co.nz",
+     "url": "https://odt.co.nz/news/world/australias-home-affairs-department-hit-by-cyber-attack-i5fvhfhl"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqp8686d0k52o"
+    }
+   ],
+   "premiere_parution": "2026-12-19T23:47:27Z",
+   "suite_de": null,
+   "mots": 153,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Les services américains accusent la Russie d'une explosion en Serbie",
+   "chapeau": "Les services de renseignement des États-Unis relient la Russie à l'explosion survenue dans une usine d'armement en Serbie le 12 décembre 2026. Le gouvernement serbe a sollicité une assistance internationale le samedi 19 décembre 2026 afin d'élucider cet événement.",
+   "corps": "Les services de renseignement des États-Unis attribuent les détonations d'une usine serbe à des agents russes. Le quotidien The New York Times a rapporté ces conclusions le samedi 19 décembre 2026. L'agence Associated Press a ensuite diffusé des informations sur les réactions politiques à Belgrade.\n\nL'événement a touché le site industriel Prva Iskra le 12 décembre 2026. Ce complexe produit des explosifs militaires. L'usine se trouve dans la localité de Baric. Cette commune compte environ 6 600 habitants. Les explosions ont causé des dégâts importants dans toute la zone habitée. Les enquêteurs étudient plusieurs hypothèses pour expliquer la détonation. Les autorités locales n'écartent aucune piste technique ou criminelle.\n\nLes services de renseignement américains désignent précisément le service d'espionnage militaire russe, le GRU. Leurs représentants évoquent cette implication auprès du New York Times. Le président par intérim de la Serbie, Aleksandar Cupic, a dirigé une cellule de crise le samedi 19 décembre 2026. Cette rencontre a rassemblé les membres du gouvernement et les responsables des services de sécurité. Aleksandar Cupic a annoncé à cette occasion une demande officielle d'aide internationale pour conduire les investigations.\n\nCette crise intervient dans un contexte électoral particulier pour la Serbie. Les citoyens serbes doivent voter pour désigner un nouveau président une semaine après ces révélations. Les relations diplomatiques entre la Serbie et la Russie traversent une période de tensions pendant cette campagne.\n\n## Ce que disent les sources\n\nLe bilan humain exact fait l'objet de divergences selon les médias.\n\nEl País indique le 19 décembre 2026 à 22 h 47 un bilan de 14 morts, d'après les premières mentions du New York Times.\n\nDer Spiegel rapporte le 19 décembre 2026 à 23 h 29 un total de 16 morts et de 1 700 blessés.\n\nABC signale le 20 décembre 2026 à 0 h 36 au moins 16 personnes décédées.\n\nLe Figaro avance le 20 décembre 2026 à 1 h 10 un bilan de 16 morts et de 1 700 blessés.\n\nabc6onyourside.com affirme le 20 décembre 2026 à 1 h 23 qu'au moins 16 personnes ont péri et que 1 700 personnes sont blessées.\n\nBBC News évoque le 20 décembre 2026 à 6 h 00 un bilan de 16 morts.\n\nLa Russie n'a pas commenté publiquement les accusations portées par les responsables américains.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eeuu-apunta-agentes-rusos-autores-explosiones-mortales-20261219213641-nt.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
+    },
+    {
+     "nom": "abc6onyourside.com",
+     "url": "https://abc6onyourside.com/news/nation-world/us-intelligence-links-deadly-serbian-factory-blasts-to-russias-gru"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c8r4g4v691xgo"
+    }
+   ],
+   "premiere_parution": "2026-12-19T18:47:47Z",
+   "suite_de": null,
+   "mots": 415,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La justice américaine condamne Luigi Mangione à trente-cinq ans de prison",
+   "chapeau": "La juge fédérale Margaret Garnett a prononcé la peine de Luigi Mangione le vendredi 18 décembre 2026 à New York. L'homme de 28 ans est sanctionné pour des poursuites fédérales liées à la mort de Brian Thompson survenue en 2024.",
+   "corps": "Un tribunal fédéral de New York a fixé la sanction de Luigi Mangione à la suite de la mort du directeur général de l'assureur privé UnitedHealthcare.\n\nLa juge fédérale Margaret Garnett a rendu son verdict dans un tribunal du sud de Manhattan. Le journal espagnol ABC indique le 19 décembre 2026 à 11 h 42 que le magistrat a fixé une peine de 35 ans et cinq mois de détention, complétée par cinq années de liberté surveillée. Ce tribunal se situe près du trottoir de l'hôtel de Midtown où Brian Thompson a perdu la vie. L'homme d'affaires dirigeait cette société d'assurance maladie depuis l'année 2021. Luigi Mangione avait reconnu sa culpabilité au mois d'août précédent pour des faits de traque criminelle ayant entraîné ce décès.\n\nL'audience a comporté des prises de parole directes. Luigi Mangione a exprimé des regrets pendant son intervention. Il a expliqué son geste par sa colère envers le système de santé américain, tout en déclarant éprouver un sentiment terrible au sujet de son acte. Les proches de Brian Thompson ont également livré des témoignages au tribunal. Des partisans de l'accusé se sont réunis devant le bâtiment judiciaire new-yorkais à la suite de l'annonce du jugement. Les procureurs fédéraux souhaitaient obtenir la réclusion criminelle à perpétuité. La défense réclamait une sanction maximale fixée à 25 ans.\n\nCe dossier fédéral a connu plusieurs étapes procédurales. Le quotidien The Hindu rapporte le 19 décembre 2026 à 8 h 48 que l'accusation réclamait au départ la peine de mort. La juge Margaret Garnett a toutefois rejeté les chefs d'accusation qui permettaient d'appliquer le châtiment suprême. L'accusé doit faire face à une autre procédure judiciaire. Selon la chaîne France 24 le 19 décembre 2026 à 14 h 20, Luigi Mangione comparaîtra en février pour un procès distinct pour meurtre.\n\nLes sources ne précisent pas la date exacte de la comparution prévue en février.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/meurtre-du-pdg-de-unitedhealthcare-luigi-mangione-condamne-a-35-ans-de-prison-20261218"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/18/rechter-veroordeelt-luigi-mangione-tot-ruim-35-jaar-cel-voor-moord-op-directeur-zorgverzekeraar-a4944164"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/c68x0x8pp517o"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/meurtre-dun-patron-dassurance-a-new-york-luigi-mangione-fixe-sur-sa-peine-vendredi-20261217_SDPGTZAF2ZHDZP4466FC3BCKNU"
+    }
+   ],
+   "premiere_parution": "2026-12-18T00:00:00Z",
+   "suite_de": "2026-12-19-monde-001",
+   "mots": 352,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-monde-005",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Manifestations contre la vie chere en France et plusieurs centaines d interpellations",
+   "chapeau": "Les autorites francaises ont deploye 70 000 policiers le samedi 19 decembre 2026 a travers tout le pays lors d une journee de contestation contre la vie chere. Les rassemblements ont reuni 73 000 manifestants et ont donne lieu a l arrestation de plusieurs centaines de personnes.",
+   "corps": "Le ministere francais de l Interieur a evalue la participation globale a 73 000 personnes sur le territoire national le 19 decembre 2026, selon Al Jazeera, The Straits Times et El Pais. Le quotidien The Straits Times a denombre 5 500 personnes a Paris le 19 decembre 2026 a 23 h 49.\n\nLes services de police ont interpelle 662 individus au cours de cette journee de protestation, selon un bilan rapporte le 19 decembre 2026 a 17 h 26 par la chaine Al Jazeera. Le quotidien espagnol El Pais a confirme le 20 decembre 2026 a 01 h 21 que le total des arrestations a depasse six cents cas.\n\nLe pouvoir executif francais avait prevu d envoyer 70 000 membres des forces de l ordre sur la voie publique, selon les declarations officielles relayees par Bloomberg le 18 decembre 2026 a 11 h 56. Cette operation visait a bloquer les risques de degradation et de pillage, ont precise l ensemble des sources de presse.\n\nLes representants de l Etat ont instaure des interdictions de defiler et diverses restrictions de circulation avant les rassemblements, d apres le site d information news-gazette.com et l agence clickondetroit.com. Ces dispositions ont repondu a la volonte d eviter de nouvelles destructions, identiques a celles qui se sont produites le 17 octobre precedent, selon France 24 et Deutsche Welle.\n\nDes manifestants se sont regroupes malgre les mesures administratives d interdiction, note la redaction de news-gazette.com. Le journal Der Spiegel a indique le 19 decembre 2026 a 23 h 39 que l affluence globale de cette mobilisation demeure plus faible que celle enregistree en octobre.\n\nLes sources ne fournissent pas le bilan des eventuels blesses ni les lieux exacts de chaque regroupement en province.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/french-police-gear-up-for-another-day-of-protests-on-saturday"
+    },
+    {
+     "nom": "news-gazette.com",
+     "url": "https://news-gazette.com/news/nation-world/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70-000-police/article_80f10369-c40b-5bbb-8622-49a04d4d087a.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+    },
+    {
+     "nom": "clickondetroit.com",
+     "url": "https://clickondetroit.com/news/world/2026/12/19/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/frankreich-70-000-polizisten-im-einsatz-gegen-73-000-demonstranten-a-7fadba38-6a0f-4f7b-bdf0-2717bf899da6"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush"
+    }
+   ],
+   "premiere_parution": "2026-12-18T07:56:52Z",
+   "suite_de": null,
+   "mots": 337,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-monde-006",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Bangladesh : heurts meurtriers entre forces de sécurité et partisans de Sheikh Hasina",
+   "chapeau": "Les forces de l'ordre du Bangladesh ont affronté les militants de la Ligue Awami samedi 19 décembre 2026 dans le centre du pays. Ces affrontements armés sont survenus pendant des manifestations réclamant le retour de l'ancienne dirigeante Sheikh Hasina.",
+   "corps": "Des membres de la Ligue Awami ont organisé des blocages d'axes routiers majeurs dans plusieurs localités du pays. Cette formation politique fait actuellement l'objet d'une interdiction légale de la part du gouvernement. Les manifestants réclament la rentrée d'exil de Sheikh Hasina, qui a quitté le pouvoir et s'est réfugiée en Inde en 2024. L'ancienne Première ministre a promis de revenir sur le sol bangladais avant la fin du mois de décembre 2026.\n\nLes violences ont éclaté lorsque les forces de l'ordre sont intervenues pour disperser les rassemblements. Les agents de sécurité ont ouvert le feu sur les foules qui barraient les routes principales. Les heurts les plus récents se sont concentrés dans le sous-district de Muksudpur, situé dans le district de Gopalganj, ainsi que dans le sous-district de Rajoir, au sein du district de Madaripur. Face à ces mobilisations, les autorités de l'État ont renforcé les dispositifs de sécurité sur l'ensemble du territoire national.\n\nCes tensions avaient déjà débuté plus tôt dans la semaine dans le sud-ouest bangladais. Le 17 décembre 2026, des partisans de l'ancienne Première ministre marchaient vers un poste de police dans le sous-district de Zajira, dans le district de Shariatpur. Les gardes-frontières du Border Guard Bangladesh, le bataillon de réponse spéciale et les membres de la force Ansar ont alors stoppé leur avancée. Cet affrontement avait donné lieu à des échanges de tirs d'armes à feu et à des détonations d'engins explosifs de confection artisanale.\n\n## Ce que disent les sources\n\nLe bilan des victimes de la journée du 19 décembre 2026 varie fortement selon les publications. D'après Al Jazeera, dans son édition du 20 décembre 2026 à 03:46, sept personnes sont mortes et plus de 60 ont été blessées après des tirs des forces de sécurité. Bloomberg, citant le journal Prothom Alo le 20 décembre 2026 à 01:34, mentionne également sept morts, mais recense au moins 75 blessés. Le journal The Hindu comptabilise pour sa part sept décès et plus de 80 blessés le 20 décembre 2026 à 01:10. L'agence Reuters a rapporté le 19 décembre 2026 à 16:00 un bilan d'au moins sept morts et au moins 62 blessés. À l'opposé, Deutsche Welle le 19 décembre 2026 à 22:57 et The Straits Times le 19 décembre 2026 à 20:33 font état de six morts et de plus de 50 blessés. De leur côté, newindianexpress.com le 19 décembre 2026 à 20:00 et Al Jazeera le 20 décembre 2026 à 02:00 rapportent cinq morts et au moins 60 ou 61 blessés. The Straits Times indiquait plus tôt, le 19 décembre 2026 à 20:05, la mort d'au moins quatre personnes. Enfin, pour les violences du 17 décembre 2026, Wikipédia dénombre au moins 30 blessés, dont sept par balle, alors que The Hindu, citant le journal Ittefaq le 18 décembre 2026 à 12:00, ne décompte qu'au moins 15 blessés.\n\nL'identité précise des victimes ainsi que la part exacte des blessés parmi les agents de l'État et parmi les manifestants ne sont pas précisées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17?evenement=9924e52254"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/several-people-injured-in-clashes-in-southwestern-bangladesh-ahead-of-hasinas-planned-return/article71829789.ece"
+    },
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19"
+    },
+    {
+     "nom": "newindianexpress.com",
+     "url": "https://newindianexpress.com/world/2026/Dec/19/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/south-asia/clashes-between-ex-pm-hasina-supporters-police-kill-four-in-bangladesh"
+    },
+    {
+     "nom": "canberratimes.com.au",
+     "url": "https://canberratimes.com.au/story/9412289/five-dead-more-hurt-in-violent-protests-in-bangladesh"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-19/bangladesh-clashes-leave-seven-dead-as-violence-spreads"
+    }
+   ],
+   "premiere_parution": "2026-12-17T12:00:00Z",
+   "suite_de": null,
+   "mots": 544,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Un militaire américain déclaré coupable de fraude pour des paris en ligne",
+   "chapeau": "Un jury fédéral de New York a reconnu le militaire Gannon Ken Van Dyke coupable d'un chef d'accusation de fraude électronique liée à des paris sur la chute de Nicolás Maduro. Les jurés ont en revanche acquitté ce membre des forces spéciales de quatre autres charges.",
+   "corps": "Un jury fédéral avait déjà déclaré ce militaire américain coupable de fraude électronique vendredi 18 décembre 2026 pour avoir parié sur la plateforme Polymarket quant à l'arrestation de Nicolás Maduro.\n\nLe verdict rendu par le tribunal fédéral de Manhattan retient la culpabilité de Gannon Ken Van Dyke pour un unique chef d'accusation de fraude électronique. Cette décision conclut le premier procès pénal relatif à un délit d'initié présumé sur un marché de prédiction, un marché financier fondé sur des événements futurs. L'accusé risque jusqu'à vingt ans d'emprisonnement dans une prison fédérale. Le juge fédéral a fixé la date du prononcé de la peine au 25 juin.\n\nLe jury a acquitté le soldat de quatre autres chefs d'accusation. Ces chefs écartés comprenaient notamment l'utilisation illégale de données confidentielles pour engager des paris sur l'arrestation de l'ancien dirigeant vénézuélien.\n\nCe soldat des forces spéciales de l'armée de terre appartenait à l'unité de Fort Bragg. Les procureurs ont soutenu qu'il avait fait partie de l'équipe chargée de la capture de Nicolás Maduro lors de l'intervention des États-Unis au Venezuela. Selon l'accusation, il s'est servi de secrets militaires et de son information sur les opérations préparatoires pour placer des mises sur la plateforme en ligne Polymarket durant les semaines précédant la destitution du dirigeant.\n\n## Ce que disent les sources\n\nSelon Reuters le 18 décembre 2026 à 16:00, The Straits Times le 19 décembre 2026 à 03:50, Iron Mountain Daily News le 19 décembre 2026 à 04:00, la BBC le 19 décembre 2026 à 04:12 et Deutsche Welle le 19 décembre 2026 à 05:54, les gains ou mises de Gannon Ken Van Dyke dépassent 400 000 dollars américains. De son côté, KCBY rapporte le 19 décembre 2026 à 04:07 que le militaire aurait engrangé la somme de 440K dollars par l'intermédiaire de ces paris.\n\nLes sources ne précisent pas les montants exacts des mises initiales déposées par le militaire sur la plateforme.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-18/el-soldado-de-ee-uu-acusado-de-lucrarse-con-apuestas-sobre-la-captura-de-nicolas-maduro-espera-el-veredicto-del-jurado.html"
+    },
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case"
+    },
+    {
+     "nom": "wral.com",
+     "url": "https://wral.com/news/ap/2071c-us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduro-s-ouster-in-venezuela"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
+    },
+    {
+     "nom": "ironmountaindailynews.com",
+     "url": "https://ironmountaindailynews.com/news/2026/12/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets"
+    },
+    {
+     "nom": "kcby.com",
+     "url": "https://kcby.com/news/nation-world/soldier-who-helped-capture-maduro-found-guilty-after-betting-on-missions-outcome"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwkgrrjdgek1o"
+    }
+   ],
+   "premiere_parution": "2026-12-18T09:30:00Z",
+   "suite_de": "2026-12-19-geopolitique-001",
+   "mots": 369,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "L'armée américaine mène deux frappes maritimes dans le Pacifique et les Caraïbes",
+   "chapeau": "Les forces armées des États-Unis ont pris pour cible deux embarcations soupçonnées de trafic de stupéfiants dans l'océan Pacifique oriental et la mer des Caraïbes entre le 19 et le 20 décembre 2026. L'opération a causé la mort de quatre personnes dans la zone caribéenne tandis que trois rescapés ont été secourus dans les eaux pacifiques.",
+   "corps": "Le commandement militaire américain a conduit une série d'opérations contre des navires présentés comme impliqués dans le transport illicite de stupéfiants. Les interventions se sont déroulées sur deux théâtres maritimes distincts en l'espace de quarante-huit heures.\n\nLe commandement Sud des États-Unis a déclaré avoir ciblé un petit bateau samedi dans la mer des Caraïbes. Selon les déclarations de l'armée américaine, cette action armée a tué quatre occupants du navire. L'état-major américain a également diffusé des enregistrements vidéo de cette intervention menée dans les eaux caribéennes.\n\nCette action fait suite à une précédente frappe exécutée la veille dans l'est de l'océan Pacifique. Les autorités militaires américaines ont rapporté qu'un navire lié selon elles au trafic de drogue avait été visé vendredi dans cette zone. Trois personnes ont survécu à cette frappe maritime et ont été secourues vivantes, d'après les rapports de l'armée des États-Unis.\n\nLe commandement Sud des forces armées a affirmé que des renseignements confirmés démontraient la participation active du bâtiment pacifique à des activités de narcotrafic. Les secours apportés à ces trois individus constituent une issue peu fréquente dans le cadre des actions conduites par l'administration du président Donald Trump contre le transport de stupéfiants maritimes en Amérique latine.\n\nCes manœuvres s'inscrivent dans une séquence opérationnelle continue. Le 18 décembre 2026, le commandement Sud américain avait déjà annoncé une frappe létale dans les Caraïbes contre un navire naviguant sur des couloirs de contrebande. Cette action du 18 décembre avait causé la mort de trois personnes, qualifiées de narcoterroristes par les autorités militaires.\n\nSelon le décompte publié par la chaîne Al Jazeera le 18 décembre 2026 à 11 h 23, la frappe signalée ce jour-là représentait la quatrième intervention de ce type en l'espace de trois semaines. Le même média relevait à cette date que l'administration Trump avait provoqué la mort de plus de 250 personnes à bord d'embarcations lors de ces missions.\n\nDes observateurs et des voix critiques ont exprimé des réserves sur la légalité et sur l'utilité pratique de ces frappes ciblées en mer. Les autorités militaires soutiennent pour leur part que les cibles détruites empruntent des routes établies pour l'acheminement des cargaisons illégales.\n\nL'identité ainsi que la nationalité des personnes tuées et des trois rescapés secourus dans l'océan Pacifique ne sont pas précisées par les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece"
+    },
+    {
+     "nom": "wvtm13.com",
+     "url": "https://wvtm13.com/article/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel/74750829"
+    },
+    {
+     "nom": "reflector.com",
+     "url": "https://reflector.com/news/national/us-military-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-while-3-survive/article_38ada4c7-8659-50a4-b60c-005d8be340f2.html"
+    },
+    {
+     "nom": "orissapost.com",
+     "url": "https://orissapost.com/us-military-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-while-3-survive-in-eastern-pacific"
+    }
+   ],
+   "premiere_parution": "2026-12-18T04:39:00Z",
+   "suite_de": null,
+   "mots": 436,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-20-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "La Roumanie accuse la Russie d'attaques de drones en mer Noire",
+   "chapeau": "Trois navires de commerce ont subi des frappes de drones le 18 décembre 2026 au large des côtes roumaines en mer Noire. Les autorités de Bucarest et les dirigeants européens attribuent ces actions militaires aux forces armées russes.",
+   "corps": "Le président roumain Nicusor Dan a affirmé samedi que la Russie porte la responsabilité des frappes contre trois bâtiments civils. Selon la présidence roumaine, aucun doute ne subsiste sur l'origine russe des tirs. Le ministère roumain des Affaires étrangères a également désigné Moscou comme auteur des tirs. Les bateaux touchés naviguaient sous les pavillons de trois nations distinctes, à savoir le Panama, le Togo et Chypre. Ces trois bâtiments avaient quitté la Turquie et faisaient route vers des installations portuaires situées en Roumanie et en Ukraine.\n\nLes appareils sans pilote ont provoqué un incendie sur l'une des embarcations touchées par les projectiles. Le commandant d'un navire-citerne est porté disparu depuis les frappes. Samedi après-midi, les forces armées roumaines ont fait décoller un avion de chasse de type F-16 pour intercepter un engin. L'appareil de combat a détruit un drone volant dans l'espace aérien national roumain au-dessus de la mer Noire. Cet aéronef sans pilote avait pénétré illégalement sur le territoire aérien de ce pays membre de l'Organisation du traité de l'Atlantique nord.\n\nLes institutions internationales et plusieurs gouvernements partenaires ont réagi à la suite de ces événements maritimes. La présidente de la Commission européenne Ursula von der Leyen a formellement condamné les agressions russes contre les trois bateaux de commerce dans les eaux territoriales roumaines. La responsable européenne a déclaré que ces actes menacent la liberté de navigation ainsi que la sécurité européenne. L'Union européenne a annoncé la mise au point d'un protocole d'urgence destiné à répondre aux actes hostiles visant ses pays membres. À Paris, le président Emmanuel Macron a réprouvé la poursuite d'une dynamique d'escalade menée par Moscou dans le contexte de la guerre en Ukraine. Les partenaires européens ont engagé des consultations directes entre leurs gouvernements.\n\nLe président Nicusor Dan a indiqué que la Roumanie maintient un contact direct et permanent avec ses alliés de l'Organisation du traité de l'Atlantique nord. Cette crise intervient après la révélation par le ministère roumain de la Défense de plusieurs projets de sabotage déjoués ces derniers mois. Les autorités militaires roumaines affirment que la Russie coordonnait ces tentatives neutralisées sur le sol roumain.\n\nSelon le journal The Straits Times, à la date du 19 décembre 2026 à 17 h 16, dix-huit bateaux au total ont été pris pour cible au large des côtes de la Roumanie et de la Bulgarie depuis le mois d'octobre 2026. Cette série d'incidents maritimes répétés suscite une vigilance accrue des États membres de l'alliance atlantique riverains du bassin pontique.\n\n## Ce que disent les sources\n\nLe journal El País rapporte le 19 décembre 2026 à 15 h 45 que la Roumanie accuse la Russie d'avoir fait partir les drones d'attaque depuis la péninsule de Crimée. La présidente de la Commission européenne Ursula von der Leyen déclare le même jour que les tirs se sont produits précisément au sein des eaux territoriales de la Roumanie. La BBC qualifie également la zone touchée d'eaux territoriales d'un pays membre de l'Alliance atlantique. En revanche, les déclarations rapportées par RFI, La Croix, Deutsche Welle et Le Monde mentionnent des frappes survenues à proximité des côtes roumaines en mer Noire sans désigner expressément les eaux souveraines du pays.\n\nL'identité du capitaine disparu, le modèle précis des engins aériens employés et la position officielle des autorités russes sur ces accusations ne sont pas précisés dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea"
+    },
+    {
+     "nom": "Commission européenne",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/que-sait-on-de-l-attaque-russe-sur-trois-navires-marchands-en-mer-noire-20261219"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-18T23:31:00Z",
+   "suite_de": null,
+   "mots": 593,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-20-monde-001",
+  "2026-12-20-geopolitique-001",
+  "2026-12-20-geopolitique-002",
+  "2026-12-20-geopolitique-003",
+  "2026-12-20-monde-002",
+  "2026-12-20-monde-003",
+  "2026-12-20-monde-004",
+  "2026-12-20-monde-005"
+ ]
+}

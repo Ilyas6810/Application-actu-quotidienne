@@ -1,6 +1,198 @@
 {
- "maj": "2026-12-20T12:19:30Z",
+ "maj": "2026-12-20T21:43:19Z",
  "alertes": [
+  {
+   "id": "2026-12-21-alerte-01",
+   "date": "2026-12-21",
+   "publiee_a": "2026-12-20T21:40:42Z",
+   "titre": "Arsenal bat Manchester United qui devient dernier du championnat anglais",
+   "texte": "Le club d'Arsenal a battu Manchester United sur le score de 3 à 2 à domicile le dimanche 20 décembre 2026. Ce résultat place l'équipe mancunienne au dernier rang de Premier League à l'issue de la seizième journée.",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Football/Actualites/Battu-par-le-leader-arsenal-au-terme-d-un-match-spectaculaire-manchester-united-est-dernier-de-premier-league/1752321"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/deportes/futbol/2026-12-20/el-arsenal-deja-al-manchester-united-como-colista-de-la-premier.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/esporte/2026/12/manchester-united-perde-do-arsenal-e-fica-na-lanterna-da-premier-league.shtml"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/sports/football/angleterre/premier-league-la-relegation-n-arrivera-pas-a-manchester-united-assure-le-capitaine-bruno-fernandes-20261220"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/sport/football/videos/cxr5g11e830do"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/sports/20261220-premier-league-la-rel%C3%A9gation-n-arrivera-pas-%C3%A0-manchester-united-promet-bruno-fernandes"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/sport/fussball/premier-league-manchester-united-stuerzt-nach-arsenal-pleite-ans-tabellenende-a-48476a79-b71d-434f-8480-2bb378d3a32d"
+    }
+   ],
+   "cluster": "2a1be57fc5a2bce7",
+   "urls": [
+    "https://aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups",
+    "https://aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal",
+    "https://bbc.co.uk/sport/football/videos/cxr5g11e830do",
+    "https://elpais.com/deportes/futbol/2026-12-20/el-arsenal-deja-al-manchester-united-como-colista-de-la-premier.html",
+    "https://lefigaro.fr/sports/football/angleterre/premier-league-la-relegation-n-arrivera-pas-a-manchester-united-assure-le-capitaine-bruno-fernandes-20261220",
+    "https://lefigaro.fr/sports/football/angleterre/premier-league-manchester-united-s-enfonce-a-la-derniere-place-apres-sa-defaite-contre-arsenal-20261220",
+    "https://lequipe.fr/Football/Actualites/Battu-par-le-leader-arsenal-au-terme-d-un-match-spectaculaire-manchester-united-est-dernier-de-premier-league/1752321",
+    "https://lequipe.fr/Football/Actualites/Les-compos-d-arsenal-manchester-united-en-premier-league-william-saliba-remplacant-marcus-rashford-titulaire/1752285",
+    "https://rfi.fr/fr/sports/20261220-arsenal-l-emporte-contre-manchester-united-qui-passera-no%C3%ABl-dernier-de-premier-league",
+    "https://rfi.fr/fr/sports/20261220-premier-league-la-rel%C3%A9gation-n-arrivera-pas-%C3%A0-manchester-united-promet-bruno-fernandes",
+    "https://spiegel.de/sport/fussball/premier-league-manchester-united-stuerzt-nach-arsenal-pleite-ans-tabellenende-a-48476a79-b71d-434f-8480-2bb378d3a32d",
+    "https://www1.folha.uol.com.br/esporte/2026/12/manchester-united-perde-do-arsenal-e-fica-na-lanterna-da-premier-league.shtml"
+   ]
+  },
+  {
+   "id": "2026-12-21-alerte-02",
+   "date": "2026-12-21",
+   "publiee_a": "2026-12-20T21:41:00Z",
+   "titre": "L'équipe de France féminine de handball gagne l'Euro contre l'Allemagne",
+   "texte": "L'équipe de France féminine de handball a battu l'Allemagne sur le score de 28 à 18 dimanche 20 décembre 2026 à Katowice en Pologne. Les joueuses françaises obtiennent ainsi leur deuxième titre européen dans cette compétition.",
+   "sources": [
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/sports/finale-de-leuro-de-handball-les-bleues-sacrees-apres-une-demonstration-contre-lallemagne-20261220_GPW2OQITWNESJMZTZ6G5FQETGQ"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html"
+    },
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Handball/Actualites/Retour-sur-les-cinq-titres-decroches-par-l-equipe-de-france-feminine-de-handball-avant-le-deuxieme-sacre-europeen-de-katowice/1752336"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/sports/handball/euro-de-handball-impressionnantes-les-bleues-s-offrent-un-deuxieme-titre-continental-20261220"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/sports/handball/championnat-d-europe/le-bonheur-des-francaises-sacrees-championnes-d-europe_8337906.html"
+    }
+   ],
+   "cluster": "c2722703ed954528",
+   "urls": [
+    "https://france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+    "https://franceinfo.fr/sports/handball/ca-a-ete-une-forme-de-masterclass-salue-le-directeur-technique-national-apres-la-victoire-des-bleues-a-l-euro-de-handball_8337861.html",
+    "https://franceinfo.fr/sports/handball/championnat-d-europe/direct-euro-de-handball-les-bleues-bientot-sur-le-toit-de-l-europe-suivez-la-finale-france-allemagne-avec-nous_8336649.html",
+    "https://franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html",
+    "https://franceinfo.fr/sports/handball/championnat-d-europe/l-impressionnante-victoire-des-francaises-en-finale-de-l-euro-un-titre-qui-les-qualifie-pour-les-jo-2028_8337855.html",
+    "https://franceinfo.fr/sports/handball/championnat-d-europe/le-bonheur-des-francaises-sacrees-championnes-d-europe_8337906.html",
+    "https://franceinfo.fr/sports/handball/championnat-d-europe/revanche-a-prendre-perspective-de-titre-pourquoi-la-finale-des-bleues-a-l-euro-est-un-tournant-pour-le-handball-francais_8336355.html",
+    "https://lefigaro.fr/sports/handball/en-direct-euro-de-handball-f-face-a-l-allemagne-les-bleues-revent-d-un-nouveau-sacre-mondial-20261220",
+    "https://lefigaro.fr/sports/handball/euro-de-handball-f-les-bleues-vont-elles-remporter-la-finale-face-a-l-allemagne-20261219",
+    "https://lefigaro.fr/sports/handball/euro-de-handball-impressionnantes-les-bleues-s-offrent-un-deuxieme-titre-continental-20261220",
+    "https://lefigaro.fr/sports/handball/euro-de-handball-laura-glauser-superstar-un-ticket-pour-los-angeles-2028-la-mannschaft-perdue-les-tops-et-les-flops-de-france-allemagne-20261220",
+    "https://lefigaro.fr/sports/handball/euro-de-handball-on-a-envie-de-vivre-cela-encore-et-encore-affirme-laura-glauser-20261220",
+    "https://lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
+    "https://lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html",
+    "https://lemonde.fr/sport/live/2026/12/20/en-direct-france-allemagne-suivez-la-finale-de-l-euro-feminin-de-handball_6823756_3242.html",
+    "https://lequipe.fr/Handball/Actualites/Battues-trois-fois-par-l-allemagne-en-un-an-comment-les-bleues-peuvent-inverser-la-tendance-en-finale-de-l-euro/1752159",
+    "https://lequipe.fr/Handball/Actualites/Finale-de-l-euro-france-allemagne-un-duel-en-chiffres/1752250",
+    "https://lequipe.fr/Handball/Actualites/Les-bleues-sacrees-championnes-d-europe-apres-un-recital-en-finale-contre-l-allemagne/1752326",
+    "https://lequipe.fr/Handball/Actualites/Retour-sur-les-cinq-titres-decroches-par-l-equipe-de-france-feminine-de-handball-avant-le-deuxieme-sacre-europeen-de-katowice/1752336",
+    "https://lequipe.fr/Handball/Actualites/Une-premiere-periode-record-pour-les-bleues-lors-de-la-finale-de-l-euro-contre-l-allemagne/1752311",
+    "https://lequipe.fr/Handball/Article/-il-nous-fallait-des-ondes-positives-comment-une-soiree-entre-joueuses-a-relance-les-bleus-a-l-assaut-du-titre-europeen/1752169",
+    "https://liberation.fr/sports/finale-de-leuro-de-handball-les-bleues-sacrees-apres-une-demonstration-contre-lallemagne-20261220_GPW2OQITWNESJMZTZ6G5FQETGQ",
+    "https://liberation.fr/sports/il-sest-passe-des-choses-a-linterieur-du-groupe-les-handballeuses-francaises-en-quete-dor-europeen-face-a-lallemagne-20261220_YS46UWKSJ5FLFP3JHSERFP4QBY",
+    "https://rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro",
+    "https://video.lefigaro.fr/figaro/sports/handball/handball-imperiales-les-bleues-decrochent-leur-deuxieme-titre-de-championnes-d-europe-20261220"
+   ]
+  },
+  {
+   "id": "2026-12-21-alerte-03",
+   "date": "2026-12-21",
+   "publiee_a": "2026-12-20T21:43:19Z",
+   "titre": "Manifestation du Hezbollah à Beyrouth suivie de tirs mortels",
+   "texte": "Des dizaines de milliers de partisans du Hezbollah ont manifesté contre le gouvernement libanais dimanche 20 décembre 2026 à Beyrouth. Des coups de feu ont éclaté lors de la dispersion du rassemblement et ont fait au moins un mort.",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/milhares-vao-as-ruas-em-beirute-em-ato-pro-hezbollah-ao-menos-2-morrem.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220"
+    }
+   ],
+   "cluster": "674ff24ae053b11d",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+    "https://aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally",
+    "https://bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+    "https://bbc.co.uk/news/videos/cqkgg2n19l4ro",
+    "https://dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112",
+    "https://dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20?evenement=05659675f7",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20?evenement=7f510adf19",
+    "https://france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
+    "https://france24.com/fr/moyen-orient/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth",
+    "https://france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement",
+    "https://france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-rassemble-150-000-personnes-dans-une-d%C3%A9monstration-de-force",
+    "https://franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html",
+    "https://haaretz.com/middle-east-news/lebanonnews/2026-12-20/ty-article/hezbollah-holds-largest-rally-yet-decrying-disarming-attempts-by-lebanese-govt/000001a2-93a7-deb3-adbe-d7e7176f0000",
+    "https://la-croix.com/international/liban-le-hezbollah-en-demonstration-de-force-dans-les-rues-de-beyrouth-20261220",
+    "https://lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
+    "https://lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html",
+    "https://lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+    "https://liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU",
+    "https://npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "https://rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
+    "https://rfi.fr/fr/podcasts/invit%C3%A9-international/20261220-liban-face-%C3%A0-son-d%C3%A9sarmement-le-hezbollah-r%C3%A9agit-dans-la-rue-et-par-la-force",
+    "https://spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98",
+    "https://straitstimes.com/world/middle-east/1-killed-in-beirut-shooting-after-massive-hezbollah-rally-fuelling-sectarian-fears",
+    "https://straitstimes.com/world/middle-east/hezbollah-stages-biggest-beirut-rally-yet-against-governments-disarmament-push",
+    "https://straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
+    "https://thegazette.com/news/world/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/article_354445a5-098f-5e2f-8d92-42c459a1015b.html",
+    "https://thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+    "https://video.corriere.it/esteri/a-beirut-migliaia-di-sostenitori-di-hezbollah-in-piazza-contro-il-governo-tensioni-tra-manifestanti-e-forze-di-sicurezza/aecfbe45-9f23-4944-a64f-89df5b8c3xlk",
+    "https://wnmufm.org/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+    "https://www1.folha.uol.com.br/mundo/2026/12/milhares-vao-as-ruas-em-beirute-em-ato-pro-hezbollah-ao-menos-2-morrem.shtml"
+   ]
+  },
   {
    "id": "2026-12-20-alerte-02",
    "date": "2026-12-20",
@@ -1129,41 +1321,6 @@
     "https://politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20",
     "https://straitstimes.com/world/europe/burnham-will-use-g20-presidency-to-tell-moscow-hard-truths-uk-official",
     "https://straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20"
-   ]
-  },
-  {
-   "id": "2026-12-13-alerte-01",
-   "date": "2026-12-13",
-   "publiee_a": "2026-12-13T06:02:47Z",
-   "titre": "Donald Trump écarte pour l'instant une opération armée contre Cuba",
-   "texte": "Le président américain a rejeté l'idée d'une frappe immédiate contre Cuba ce dimanche 13 décembre 2026. Selon plusieurs médias internationaux, Donald Trump a toutefois affirmé qu'une évolution surviendrait prochainement sur l'île, tandis que le président Miguel Díaz-Canel assure que son pays résistera à toute agression extérieure.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/trump-dit-ne-pas-envisager-d-action-militaire-imminente-a-cuba-20261213"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html"
-    }
-   ],
-   "cluster": "0c86a755a6b3f785",
-   "urls": [
-    "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
-    "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
-    "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
-    "https://lefigaro.fr/international/trump-dit-ne-pas-envisager-d-action-militaire-imminente-a-cuba-20261213",
-    "https://lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
-    "https://straitstimes.com/world/united-states/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences",
-    "https://thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece"
    ]
   }
  ]

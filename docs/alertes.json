@@ -1,6 +1,128 @@
 {
- "maj": "2026-12-19T21:21:38Z",
+ "maj": "2026-12-20T12:19:30Z",
  "alertes": [
+  {
+   "id": "2026-12-20-alerte-02",
+   "date": "2026-12-20",
+   "publiee_a": "2026-12-20T12:18:03Z",
+   "titre": "JD Vance subit des huées lors d'un rassemblement en Arizona",
+   "texte": "Le vice-président des États-Unis JD Vance a été hué à Phoenix lors d'un rassemblement conservateur samedi 19 décembre. Des participants ont interrompu son intervention publique devant l'organisation Turning Point USA.",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/jd-vance-buhrufe-der-republikaner-jugend-beim-america-fest-a-987d5cb4-6bb7-43f0-a93f-e2f740171cbf"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-20/ty-article/.premium/jd-vance-booed-by-young-conservatives-despite-sidestepping-iran-war-in-speech/000001a2-9227-d329-a1a6-bbaf23ec0000"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/pourquoi-ne-ramenez-vous-pas-vos-fesses-ici-jd-vance-interrompu-et-chahute-lors-dun-discours-en-arizona-20261220_XUMAMFF5BBCJ3CDKSU37IX2QCY"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "cluster": "9a959a2ba4b6e25c",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
+    "https://aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona",
+    "https://bbc.co.uk/news/articles/c933g3k08dd7o",
+    "https://cbs4local.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
+    "https://dorsetecho.co.uk/news/national/26832948.vance-booed-bids-rally-support-midterm-losses",
+    "https://dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-19/abucheos-al-vicepresidente-jd-vance-en-una-conferencia-conservadora.html",
+    "https://fox11online.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
+    "https://foxrochester.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
+    "https://franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html",
+    "https://ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+    "https://haaretz.com/us-news/2026-12-20/ty-article/.premium/jd-vance-booed-by-young-conservatives-despite-sidestepping-iran-war-in-speech/000001a2-9227-d329-a1a6-bbaf23ec0000",
+    "https://hngnews.com/nation_world/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm/article_fbe289a0-5773-5e05-ad71-0e5aa0733904.html",
+    "https://impartialreporter.com/news/national/26832948.vance-booed-bids-rally-support-midterm-losses",
+    "https://koreaherald.com/article/10975079",
+    "https://ktul.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
+    "https://liberation.fr/international/amerique/pourquoi-ne-ramenez-vous-pas-vos-fesses-ici-jd-vance-interrompu-et-chahute-lors-dun-discours-en-arizona-20261220_XUMAMFF5BBCJ3CDKSU37IX2QCY",
+    "https://midmichigannow.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
+    "https://rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
+    "https://rockymounttelegram.com/news/national/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm/article_9b11fc98-077f-56b0-bc64-3980cb01944d.html",
+    "https://rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance",
+    "https://spiegel.de/ausland/jd-vance-buhrufe-der-republikaner-jugend-beim-america-fest-a-987d5cb4-6bb7-43f0-a93f-e2f740171cbf",
+    "https://straitstimes.com/world/united-states/us-v-p-vance-jeered-during-speech-at-conservative-conference",
+    "https://straitstimes.com/world/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-losses",
+    "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece",
+    "https://wtov9.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event"
+   ]
+  },
+  {
+   "id": "2026-12-20-alerte-03",
+   "date": "2026-12-20",
+   "publiee_a": "2026-12-20T12:19:30Z",
+   "titre": "La Jordanie exécute les auteurs d'une attaque meurtrière contre une église",
+   "texte": "Les autorités jordaniennes ont exécuté dimanche neuf condamnés, dont trois hommes jugés coupables d'une fusillade dans un édifice chrétien du gouvernorat de Karak. Cet assaut mené en octobre avait provoqué la mort de neuf personnes.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+    },
+    {
+     "nom": "Xinhua",
+     "url": "https://english.news.cn/20261220/d5e0ed7c4608436db4ee1d77d2794cbf/c.html"
+    },
+    {
+     "nom": "clickondetroit.com",
+     "url": "https://clickondetroit.com/news/world/2026/12/20/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/middle-east-news/2026-12-20/ty-article/jordan-executes-three-men-over-church-attack-that-left-nine-dead/000001a2-92c1-dbce-a3e2-f3edf8cd0000"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw144zz42exeo"
+    }
+   ],
+   "cluster": "3748df838489f620",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+    "https://bbc.co.uk/news/articles/cw144zz42exeo",
+    "https://clickondetroit.com/news/world/2026/12/20/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news",
+    "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
+    "https://english.news.cn/20261220/d5e0ed7c4608436db4ee1d77d2794cbf/c.html",
+    "https://haaretz.com/middle-east-news/2026-12-20/ty-article/jordan-executes-three-men-over-church-attack-that-left-nine-dead/000001a2-92c1-dbce-a3e2-f3edf8cd0000",
+    "https://straitstimes.com/world/middle-east/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says",
+    "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml"
+   ]
+  },
   {
    "id": "2026-12-20-alerte-01",
    "date": "2026-12-20",

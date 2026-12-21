@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-21",
+ "genere_a": "2026-12-21T06:27:19Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-21-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "J.D. Vance essuie des huées lors d'un rassemblement en Arizona",
+   "chapeau": "Le vice-président des États-Unis J.D. Vance a subi les huées de militants conservateurs samedi 19 décembre 2026 à Phoenix en Arizona. Cet incident est survenu au rassemblement AmericaFest organisé par l'association Turning Point USA dans la perspective du scrutin présidentiel de 2028.",
+   "corps": "Le vice-président américain J.D. Vance a prononcé une allocution devant les participants du festival annuel AmericaFest en Arizona. Des membres de l'assistance ont interrompu son intervention par des cris et des sifflets. Les agents de sécurité ont escorté plusieurs dizaines de perturbateurs vers la sortie de la salle selon le quotidien Haaretz le 20 décembre 2026 à 12 h 30.\n\nL'association de jeunesse Turning Point USA organisait cette rencontre politique. Cette structure soutient une éventuelle candidature de J.D. Vance pour l'élection présidentielle de 2028. Charlie Kirk dirigeait cette organisation avant sa mort par balle survenue en 2025. J.D. Vance entretenait des liens étroits avec ce responsable politique disparu.\n\nLe vice-président des États-Unis s'est directement adressé à l'un des contestataires pendant son intervention. Il l'a invité à monter sur l'estrade pour s'exprimer. J.D. Vance a également déclaré devant la salle qu'il comprenait la frustration exprimée par les partisans de Donald Trump. Certains participants ont notamment interpellé l'orateur au sujet du conflit militaire en cours avec l'Iran.\n\nCette contestation publique intervient après les défaites électorales subies par le Parti républicain lors du scrutin de mi-mandat. Cette expression électorale intermédiaire renouvelle une partie du Congrès. Le vice-président cherche à rassembler sa base militante face aux divisions internes qui traversent sa formation politique. Le gouvernement actuel enregistre une impopularité notable auprès d'une fraction de l'électorat républicain.\n\nUne partie de la jeunesse de droite affiche une hostilité directe envers la personne du vice-président. Le slogan Never Vance traduit le refus catégorique d'une frange militante de soutenir son accession future à la tête de l'exécutif fédéral. Bien que favori pour décrocher l'investiture républicaine dans deux ans, J.D. Vance suscite le rejet de plusieurs composantes du parti.\n\nDes participants à la réunion attribuent ce chahut à l'influence de Nick Fuentes selon The Hindu le 20 décembre 2026 à 10 h 19. Nick Fuentes milite pour la suprématie de la population blanche. Ce dirigeant politique entretient un différend public de longue date avec J.D. Vance. Il a expressément incité ses sympathisants à saboter la prise de parole du responsable gouvernemental.\n\n## Ce que disent les sources\n\nLes comptes rendus divergent sur le traitement du conflit iranien par le responsable politique durant son discours. La chaîne France 24 affirme le 20 décembre 2026 à 17 h 18 que le public a hué et interpellé J.D. Vance sur la guerre en Iran. Le journal Haaretz indique le même jour à 12 h 30 que J.D. Vance a délibérément évité d'aborder ce conflit militaire dans son allocution malgré les huées reçues.\n\nLes sources ne précisent pas le nombre total de personnes présentes dans la salle de conférence lors du discours.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-20/ty-article/.premium/jd-vance-booed-by-young-conservatives-despite-sidestepping-iran-war-in-speech/000001a2-9227-d329-a1a6-bbaf23ec0000"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/vance-vice-de-trump-e-vaiado-em-evento-conservador-enquanto-campanha-informal-pela-presidencia-ganha-forca.shtml"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261220-aux-%C3%A9tats-unis-j-d-vance-chahut%C3%A9-par-de-jeunes-conservateurs-%C3%A0-l-approche-de-2028"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c933g3k08dd7o"
+    }
+   ],
+   "premiere_parution": "2026-12-19T02:45:00Z",
+   "suite_de": null,
+   "mots": 489,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Bangladesh renforce la sécurité après des violences mortelles liées à Sheikh Hasina",
+   "chapeau": "Les autorités bangladaises ont déployé des milliers de membres des forces de l'ordre à la suite d'affrontements mortels survenus en fin de semaine dernière dans le centre du pays. Ces violences ont éclaté lors de défilés de partisans réclamant le retour de l'ancienne Première ministre Sheikh Hasina, actuellement réfugiée en Inde.",
+   "corps": "Samedi 19 décembre 2026, des heurts armés avaient déjà opposé les services de sécurité et les membres de la Ligue Awami dans le centre du pays.\n\nLe gouvernement du Bangladesh a réagi à cette vague de contestation par des dispositions sécuritaires accrues. Les autorités ont envoyé plusieurs milliers de garde-frontières pour quadriller le territoire et contenir les défilés. Lundi 21 décembre 2026, l'exécutif a élargi les prérogatives de police judiciaire dévolues aux officiers de l'armée intégrés au sein de ce corps de surveillance des frontières, d'après les informations diffusées le 21 décembre 2026 à 10 h 01 par The Straits Times. Cette mesure confère des pouvoirs légaux de maintien de l'ordre à ces militaires. Les forces étatiques cherchent à empêcher de nouveaux blocages des grandes voies de communication et à juguler les mobilisations de la formation politique de l'ancienne cheffe de gouvernement, une organisation frappée d'interdiction.\n\nLes manifestants fidèles à l'ancienne dirigeante ont occupé plusieurs axes routiers importants dans la zone centrale du territoire national. Pour lever ces barrages et disperser les cortèges, les effectifs des forces de l'ordre ont ouvert le feu. Les heurts ont provoqué la mort de manifestants et blessé de nombreux participants. Sheikh Hasina a qualifié ces actions de massacre, selon The Hindu le 20 décembre 2026 à 21 h 53.\n\nCes tensions s'inscrivent dans la perspective annoncée du retour de Sheikh Hasina. L'ancienne Première ministre avait quitté le Bangladesh pour trouver refuge en Inde en août 2024, au terme d'un soulèvement de la population. Les tribunaux bangladais ont ensuite prononcé sa condamnation à mort par contumace. Jugement rendu sans la présence de l'accusé. Sheikh Hasina a toutefois affirmé qu'elle rentrerait dans son pays avant la fin du mois de décembre 2026. Cette perspective a provoqué la reprise des rassemblements de ses partisans et l'élévation du niveau d'alerte des forces publiques.\n\n## Ce que disent les sources\n\nLe bilan humain exact fait l'objet de chiffres distincts selon les organes d'information et les moments de publication. Le 19 décembre 2026 à 20 h 05, The Straits Times a d'abord comptabilisé au moins quatre morts. Le même quotidien a rapporté six morts et plus de 50 blessés le 19 décembre 2026 à 20 h 33, un total également communiqué par Deutsche Welle le 19 décembre 2026 à 22 h 57 d'après des médecins et des policiers. Al Jazeera a mentionné cinq morts et 61 blessés le 20 décembre 2026 à 02 h 00. Ce même média a ensuite revu ce décompte à sept morts et plus de 60 blessés le 20 décembre 2026 à 03 h 46. The Hindu a évoqué sept morts et plus de 80 blessés le 20 décembre 2026 à 01 h 10. Enfin, France 24 le 20 décembre 2026 à 14 h 53, Le Monde le 20 décembre 2026 à 18 h 37, The Straits Times le 20 décembre 2026 à 12 h 00 et RFI le 20 décembre 2026 à 21 h 57 ont rapporté un bilan de huit personnes tuées. Concernant les blessés, France 24 a relevé plus d'une cinquantaine de personnes touchées le 20 décembre 2026 à 14 h 53, tandis que RFI a rapporté près d'une centaine de blessés le 20 décembre 2026 à 21 h 57 et The Hindu a signalé plus de 100 blessés le 20 décembre 2026 à 21 h 53.\n\nL'identité précise des personnes décédées ainsi que la date exacte fixée pour le voyage de retour de Sheikh Hasina ne figurent pas dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/south-asia/clashes-between-ex-pm-hasina-supporters-police-kill-four-in-bangladesh"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/20/le-bangladesh-deploie-des-forces-de-securite-apres-des-violences-meurtrieres-qui-ont-fait-huit-morts_6823754_3210.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261220-au-bangladesh-les-forces-de-s%C3%A9curit%C3%A9-d%C3%A9ploy%C3%A9es-face-au-possible-retour-de-l-ex-premi%C3%A8re-ministre"
+    }
+   ],
+   "premiere_parution": "2026-12-19T16:00:00Z",
+   "suite_de": "2026-12-20-monde-006",
+   "mots": 630,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Tensions en Israël après des manifestations contre le gouvernement Eisenkot",
+   "chapeau": "Le Premier ministre israélien Gadi Eisenkot a affirmé dimanche 20 décembre 2026 que son gouvernement ne cédera pas face aux troubles civils. Cette prise de parole fait suite au rassemblement organisé samedi 19 décembre à Tel-Aviv par les partisans de l'ancien Premier ministre Benyamin Nétanyahou.",
+   "corps": "Des milliers de personnes ont manifesté samedi 19 décembre 2026 à Tel-Aviv contre la nouvelle équipe gouvernementale de Gadi Eisenkot, à l'appel de Benyamin Nétanyahou, provoquant des affrontements avec les forces de l'ordre.\n\nLe Premier ministre Gadi Eisenkot a réagi aux événements. Il a déclaré que son gouvernement ne cédera pas face à la violence. L'ancien Premier ministre Benyamin Nétanyahou a renouvelé ses appels à faire tomber l'équipe au pouvoir. L'ancien dirigeant a promis de mener un combat continu pour renverser son successeur.\n\nDes anciens membres du cabinet ministériel de Benyamin Nétanyahou ont pris part aux rassemblements de Tel-Aviv. Les manifestants ont bloqué un axe autoroutier urbain majeur. La chaîne Al Jazeera a précisé le 20 décembre 2026 à 22h25 que plus de 7 000 contestataires ont coupé l'autoroute Ayalon. Des personnes ont allumé des feux sur les voies de circulation pendant les heurts.\n\nLa police a comptabilisé 29 agents blessés lors de ces tensions selon Al Jazeera le 20 décembre 2026 à 06h13. Les services de police ont procédé à plus de 20 interpellations sur place à cette même date. Les forces de sécurité ont fait face aux manifestants de droite et d'extrême droite le long des grands axes routiers.\n\nLes autorités publiques ont renouvelé leurs mises en garde contre les actes visant la population arabe du pays. Des actions contre cette minorité avaient déjà eu lieu les jours précédant le rassemblement de samedi.\n\nGadi Eisenkot a pris ses fonctions de Premier ministre au début du mois de décembre 2026 après de longues années de pouvoir de Benyamin Nétanyahou. Les observateurs décrivent la nouvelle coalition gouvernementale comme centriste mais politiquement fragile.\n\nLes sources ne précisent pas le nombre total de manifestants blessés ni la réponse judiciaire apportée aux personnes arrêtées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/video-verticali/israele-in-migliaia-in-a-piazza-a-tel-aviv-contro-il-governo-eisenkot-il-punto-della-nostra-inviata/3640c733-6850-41fc-a331-bd53e5a3fxlk"
+    }
+   ],
+   "premiere_parution": "2026-12-19T09:00:00Z",
+   "suite_de": "2026-12-20-monde-001",
+   "mots": 336,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le ministère australien des Affaires intérieures subit une cyberattaque",
+   "chapeau": "Le ministère des Affaires intérieures d'Australie a subi une intrusion numérique le dimanche 20 décembre 2026. Cette action informatique touche des services en ligne secondaires de l'organisme public.",
+   "corps": "Le ministère des Affaires intérieures d'Australie a déclaré le dimanche 20 décembre 2026 qu'il faisait face à un incident informatique. Cet événement s'inscrit dans une série d'attaques numériques recensées sur le territoire australien au cours des semaines précédentes.\n\nSelon le ministère des Affaires intérieures d'Australie le dimanche 20 décembre 2026, l'intrusion touche un nombre restreint de services en ligne qui ne sont pas essentiels. Les services bancaires et des données confidentielles ont subi des perturbations et des violations lors d'une suite d'attaques signalée par Deutsche Welle le 20 décembre 2026.\n\nLe ministère des Affaires intérieures d'Australie constitue la structure gouvernementale la plus importante à être la cible de ces actions selon Bloomberg le 20 décembre 2026. L'organisme public a indiqué qu'il gérait la situation liée à cet incident informatique d'après The Hindu le 21 décembre 2026.\n\nCertaines informations précises manquent concernant l'identité des auteurs et l'origine géographique exacte de cette cyberattaque.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks"
+    },
+    {
+     "nom": "odt.co.nz",
+     "url": "https://odt.co.nz/news/world/australias-home-affairs-department-hit-by-cyber-attack-i5fvhfhl"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqp8686d0k52o"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-19T23:47:27Z",
+   "suite_de": "2026-12-20-monde-002",
+   "mots": 179,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-005",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Explosion meurtrière dans une usine en Serbie : les détails des bilans",
+   "chapeau": "Les autorités poursuivent les investigations après les déflagrations survenues le 12 décembre 2026 dans une fabrique d'explosifs à Baric, en Serbie. Les services américains attribuent cet événement à la Russie, alors que Belgrade sollicite un appui international.",
+   "corps": "Cette usine d'armement détruite figurait sur une liste de cibles potentielles établie par le renseignement russe, selon des personnes informées citées par Bloomberg le 20 décembre 2026 à 15 heures 08. L'évaluation des services de renseignement des États-Unis désigne l'agence de renseignement militaire russe, le GRU, comme responsable des explosions, d'après les informations rapportées par plusieurs médias le 20 décembre 2026.\n\nLe site industriel touché se situe dans la ville de Baric, une agglomération qui compte environ 6 600 résidents selon ABC le 20 décembre 2026 à 0 heure 36. L'incident a entraîné des dégradations majeures dans la localité. Les enquêteurs locaux examinent toutes les pistes matérielles et n'écartent aucune explication technique ou humaine à ce stade des recherches.\n\nCet événement intervient dans un calendrier politique particulier pour le pays. Une élection doit désigner un nouveau président serbe une semaine après ces révélations. Les autorités de Belgrade montrent une retenue à mettre en cause publiquement Moscou, un allié traditionnel du pays, selon le Financial Times le 20 décembre 2026 à 22 heures 28. Le président serbe par intérim, Aleksandar Cupic, a réuni les responsables de la sécurité de l'État avant d'officialiser la demande d'aide extérieure.\n\n## Ce que disent les sources\n\nLes médias rapportent des bilans humains différents pour cet événement survenu le 12 décembre 2026. ABC, Bloomberg, Le Figaro, Libération, The Straits Times et le Financial Times font état de 16 morts. Concernant les blessés, Le Figaro mentionne 1 700 personnes touchées le 20 décembre 2026 à 1 heure 10. Bloomberg rapporte plus de 1 700 blessés le 20 décembre 2026 à 15 heures 08, tout comme franceinfo le 21 décembre 2026 à 1 heure 09. De son côté, La Croix indique un bilan de 16 morts et de plus de 1 800 blessés le 20 décembre 2026 à 13 heures 12. Les autres publications ne précisent pas le nombre de blessés.\n\nL'origine exacte des déflagrations ainsi que la réponse formelle des autorités russes ne sont pas précisées par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/19/amerikaanse-inlichtingendiensten-denken-dat-rusland-achter-dodelijke-explosie-in-servie-zat-a4944190"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eeuu-apunta-agentes-rusos-autores-explosiones-mortales-20261219213641-nt.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/explosion-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times-20261220"
+    }
+   ],
+   "premiere_parution": "2026-12-19T12:00:00Z",
+   "suite_de": "2026-12-20-monde-003",
+   "mots": 368,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-006",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La Jordanie exécute neuf condamnés pour des infractions terroristes",
+   "chapeau": "Les autorités jordaniennes ont procédé ce week-end à l'exécution par pendaison de neuf condamnés. Ces personnes avaient reçu des condamnations pour terrorisme, notamment pour un attentat meurtrier contre un lieu de culte chrétien.",
+   "corps": "Le gouvernement jordanien a appliqué la peine capitale à neuf détenus. Selon El País le 20 décembre 2026 à 13h27, les autorités ont exécuté ces prisonniers par pendaison durant le week-end.\n\nTrois des hommes exécutés avaient été jugés pour un assaut armé perpétré contre un édifice chrétien. Al Jazeera a précisé le 20 décembre 2026 à 04h54 que ces trois personnes se composaient de deux frères jordaniens et de leur beau-frère. Une cour de justice avait prononcé leur peine de mort en novembre.\n\nLes autorités jordaniennes ont justifié ces peines en évoquant les agissements contre la minorité chrétienne du territoire. Selon le média Haaretz le 20 décembre 2026 à 14h10, l'administration jordanienne a signalé le retour d'actions menées par des combattants du groupe État islamique.\n\nLe portail d'actualité Wikipédia a recensé le 20 décembre 2026 à 16h00 les motifs retenus contre les autres condamnés. L'un d'eux avait commis une attaque à l'arme blanche à l'ambassade du Sri Lanka à Amman en novembre, causant le décès d'un agent de sécurité. Deux autres détenus exécutés avaient participé à une opération armée menée en 2016 à Al-Karak, au cours de laquelle dix individus avaient péri.\n\nCette série d'exécutions a provoqué une réaction institutionnelle hors des frontières jordaniennes. D'après The Hindu le 20 décembre 2026 à 17h16, la cheffe de la diplomatie européenne Kaja Kallas a réaffirmé le refus catégorique de l'Union européenne envers la peine de mort, tout en qualifiant les actes commis d'odieux.\n\n## Ce que disent les sources\n\nLes bilans humains de la fusillade d'octobre 2026 présentent des variations selon les publications. The Straits Times le 20 décembre 2026 à 01h34, ainsi que Haaretz le 20 décembre 2026 à 14h10, dénombrent 9 morts. Folha de S.Paulo indique pour sa part 9 morts et 34 blessés le 20 décembre 2026 à 02h05. Enfin, Wikipédia rapporte un total de 10 morts le 20 décembre 2026 à 16h00 lors de cet assaut localisé à Hamoud.\n\nLe jour exact des exécutions diffère aussi selon les médias. Folha de S.Paulo évoquait samedi 19 décembre 2026, tandis qu'El País mentionne des pendaisons menées dimanche 20 décembre 2026.\n\nL'identité précise de plusieurs des condamnés exécutés n'a pas été communiquée par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+    },
+    {
+     "nom": "Xinhua",
+     "url": "https://english.news.cn/20261220/d5e0ed7c4608436db4ee1d77d2794cbf/c.html"
+    },
+    {
+     "nom": "clickondetroit.com",
+     "url": "https://clickondetroit.com/news/world/2026/12/20/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/middle-east-news/2026-12-20/ty-article/jordan-executes-three-men-over-church-attack-that-left-nine-dead/000001a2-92c1-dbce-a3e2-f3edf8cd0000"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw144zz42exeo"
+    }
+   ],
+   "premiere_parution": "2026-12-19T21:34:41Z",
+   "suite_de": null,
+   "mots": 398,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-007",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "En Malaisie la coalition Barisan Nasional quitte le gouvernement d Anwar Ibrahim",
+   "chapeau": "La coalition politique Barisan Nasional a annoncé lundi 21 décembre 2026 à Kuala Lumpur son retrait du gouvernement d union de Malaisie. Les ministres issus de cette alliance démissionnent de leurs postes après avoir déclaré une perte totale de confiance envers le Premier ministre Anwar Ibrahim.",
+   "corps": "Le président du Barisan Nasional et vice-Premier ministre Ahmad Zahid Hamidi a officialisé la rupture le 21 décembre 2026. La formation politique cesse son soutien à l exécutif dirigé par Anwar Ibrahim. Les membres du gouvernement appartenant à ce groupe quittent leurs fonctions ministérielles.\n\nAhmad Zahid Hamidi reproche au Premier ministre des ingérences dans les affaires politiques. Le dirigeant du Barisan Nasional affirme aussi qu Anwar Ibrahim projetait de le remplacer à son poste de vice-Premier ministre. Le parti a ainsi formulé un vote de défiance envers l administration actuelle.\n\nCette défection coordonnée des élus et ministres de la coalition fragilise l alliance au pouvoir. L événement ouvre la possibilité de la tenue d élections législatives anticipées dans le pays.\n\n## Ce que disent les sources\n\nLes analyses divergent sur les conséquences directes de cette défection pour le pouvoir en place. The Straits Times et Al Jazeera indiquent que ce départ collectif risque de provoquer la convocation d un scrutin national anticipé. The Straits Times suggère également dans une autre publication que cette sortie du Barisan Nasional pourrait à l inverse offrir à Anwar Ibrahim une marge de manœuvre accrue pour diriger le pays.\n\nLa réaction formelle d Anwar Ibrahim et le calendrier précis du départ des ministres ne figurent pas dans les informations disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/se-asia/malaysias-bn-withdraws-support-for-pm-anwars-unity-government-cabinet-reps-quit"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/key-political-coalition-says-has-withdrawn-support-for-malaysias-unity-government/article71840013.ece"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition"
+    }
+   ],
+   "premiere_parution": "2026-12-21T01:41:18Z",
+   "suite_de": null,
+   "mots": 260,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Andy Burnham envisage des compromis sur la réforme de la Chambre des lords",
+   "chapeau": "Le Premier ministre britannique Andy Burnham a ouvert la porte à des concessions sur son projet de réforme parlementaire au Royaume-Uni. Il a précisé ses intentions dans un entretien publié dimanche 20 décembre 2026.",
+   "corps": "Le chef du gouvernement travailliste avait annoncé le vendredi 18 décembre 2026 sa volonté de supprimer la Chambre des lords pour instaurer un Sénat élu.\n\nAndy Burnham a déclaré au journal The Observer qu'il tiendrait compte des réserves formulées par les opposants à son texte. Bloomberg a rapporté ces propos le 20 décembre 2026 à 17h07. Le dirigeant montre ainsi une volonté d'ajuster certains points de sa proposition face aux contestations.\n\nLe projet initial prévoit le remplacement de l'institution vieille de sept siècles par une seconde chambre élue. Selon The Straits Times le 18 décembre 2026 à 12h10, cette nouvelle assemblée réduirait l'effectif actuel d'au moins la moitié. Dailymaverick.co.za a indiqué le 18 décembre 2026 à 13h36 que la future institution compterait environ 400 membres, contre environ le double à ce jour.\n\nCette initiative gouvernementale s'inscrit dans un plan décennal évoqué par le Financial Times. Elle a déclenché une prise de position publique rare de la part du palais de Buckingham. Andy Burnham a affirmé le 18 décembre 2026 avoir mis le roi Charles III au courant de ses projets de réorganisation institutionnelle.\n\nLe Premier ministre a répété qu'il souhaitait bâtir un accord avec la royauté ainsi qu'avec les autres formations politiques. Plusieurs médias soulignent les obstacles politiques qui attendent le chef de l'exécutif pour faire voter ce changement institutionnel devant le Parlement.\n\nLe détail des concessions précises qu'Andy Burnham est prêt à accorder sur ce texte n'est pas précisé par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/uk-pm-burnham-wants-consensual-path-to-new-400-member-senate"
+    },
+    {
+     "nom": "dailymaverick.co.za",
+     "url": "https://dailymaverick.co.za/article/2026-12-18-uk-pm-burnham-wants-consensual-path-to-new-400-member-senate"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/grossbritannien-premier-andy-burnham-beschwichtigt-geruechte-um-royale-sorgen-vor-einem-aus-des-house-of-lords-a-a9552b7e-17f7-44ea-adbd-688b3f1a409e"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece"
+    },
+    {
+     "nom": "krdo.com",
+     "url": "https://krdo.com/news/national-world/cnn-world/2026/12/18/uk-pms-plan-to-scrap-the-house-of-lords-faces-unusual-palace-response-what-comes-next"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqn0d03ywprro"
+    }
+   ],
+   "premiere_parution": "2026-12-18T08:10:37Z",
+   "suite_de": "2026-12-19-monde-005",
+   "mots": 279,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-monde-009",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La justice chilienne suspend la mine de Los Bronces après une pollution",
+   "chapeau": "Les autorités chiliennes ont ordonné la fermeture temporaire de la mine de cuivre de Los Bronces, située à l'est de Santiago. Cette décision fait suite à des déversements polluants dans les cours d'eau approvisionnant la capitale en eau potable.",
+   "corps": "La justice et le régulateur environnemental du Chili ont imposé une suspension de dix jours des opérations du site de Los Bronces. Ce site d'extraction est géré par la compagnie britannique Anglo American. L'infrastructure se trouve à environ 65 kilomètres à l'est de la capitale chilienne. Ce gisement rassemble 2 % des réserves mondiales de cuivre selon les données publiées par franceinfo le 19 décembre 2026.\n\nLes déversements ont atteint la rivière Mapocho et ont entraîné une présence excessive de manganèse dans l'eau potable. Le manganèse désigne un élément chimique métallique présent dans les minerais. Cette contamination a contraint les autorités à stopper le fonctionnement de six usines de traitement des eaux destinées aux habitants de Santiago.\n\nFace à ces fuites, le régulateur chilien a engagé des poursuites administratives. Une enquête pénale vise également l'entreprise pour ces faits de pollution. Les déversements d'eau contaminée se poursuivaient encore le 21 décembre 2026 selon Al Jazeera.\n\nPour expliquer l'origine de l'incident, le groupe Anglo American a mis en cause l'augmentation du débit d'eau générée par la fonte des neiges dans la chaîne des Andes. Les détails sur la durée exacte de la coupure d'eau pour les résidents ne sont pas précisés.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm8686eyen6vo"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill"
+    }
+   ],
+   "premiere_parution": "2026-12-19T14:01:45Z",
+   "suite_de": null,
+   "mots": 237,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Manifestation du Hezbollah à Beyrouth contre le gouvernement libanais",
+   "chapeau": "Les partisans du Hezbollah ont manifesté dimanche 20 décembre 2026 à Beyrouth contre les mesures du gouvernement libanais. Des tirs d'armes à feu ont provoqué la mort d'au moins une personne pendant l'événement dans la capitale.",
+   "corps": "La formation chiite libanaise a mobilisé ses partisans dans les rues de la capitale dimanche 20 décembre 2026. La foule a convergé vers le centre de Beyrouth. Les manifestants se sont regroupés à proximité du bâtiment qui abrite le siège du gouvernement libanais. Cette action publique intervient après trois semaines de contestations régulières menées par cette organisation politique et militaire.\n\nLes manifestants ont exprimé leur refus des décisions récentes prises par les autorités étatiques. Le cortège a réclamé l'annulation de deux mesures gouvernementales qui visent l'arsenal et les opérations armées du mouvement. Les participants ont scandé leur rupture de confiance avec l'appareil étatique libanais. Les contestataires dénoncent le projet gouvernemental de désarmer le groupe chiite. Ils s'opposent aussi à tout processus d'accord ou de rapprochement avec Israël. Israël maintient par ailleurs une présence militaire dans une zone située au sud du territoire libanais.\n\nLa situation sécuritaire régionale suscite aussi des réactions parmi la population civile. Les citoyens suivent l'évolution de la FINUL. La FINUL désigne les forces de paix de l'ONU. Le mandat de cette mission internationale a été renouvelé par les instances concernées. Son départ futur demeure toutefois un motif d'inquiétude pour les habitants.\n\nDes violences ont éclaté au moment de la dispersion du rassemblement dans les rues adjacentes. Des heurts ont opposé des manifestants aux agents des forces de l'ordre près du siège gouvernemental en soirée. Des tirs menés par des individus armés ont touché des participants en marge du cortège. L'armée libanaise a annoncé la capture de l'auteur présumé des tirs.\n\nLe chef du gouvernement libanais Nawaf Salam a pris la parole à la suite de ces événements meurtriers. Le premier ministre a formulé un appel public à la cohésion nationale. L'universitaire Karim Emile Bitar de l'Université Saint-Joseph de Beyrouth explique que le Hezbollah manifeste une défiance accrue envers les institutions étatiques en raison de son affaiblissement actuel. L'organisation soutenue par l'Iran fait face à des blocages politiques complets avec l'exécutif national libanais.\n\n## Ce que disent les sources\n\nSur l'ampleur de la participation, La Croix (le 20 décembre 2026 à 21h13), Libération (le 20 décembre 2026 à 21h56), France 24 (le 21 décembre 2026 à 01h18) et Le Figaro (le 21 décembre 2026 à 01h19) dénombrent près de 200 000 manifestants. Pour sa part, franceinfo (le 20 décembre 2026 à 22h50) avance plus de 150 000 participants. Der Spiegel (le 20 décembre 2026 à 20h37), Corriere della Sera (le 20 décembre 2026 à 21h35), Folha de S.Paulo (le 20 décembre 2026 à 21h46), Le Monde (le 20 décembre 2026 à 22h30) et BBC News (le 21 décembre 2026 à 07h20) mentionnent seulement des dizaines de milliers ou des milliers de personnes.\n\nSur le bilan des victimes, Der Spiegel (le 20 décembre 2026 à 20h37), franceinfo (le 20 décembre 2026 à 22h50), Le Figaro (le 21 décembre 2026 à 01h19), Bloomberg (le 21 décembre 2026 à 02h19) et Al Jazeera (le 21 décembre 2026 à 03h32) enregistrent une personne tuée par balle. À l'opposé, Folha de S.Paulo (le 20 décembre 2026 à 21h46) et Le Monde (le 20 décembre 2026 à 22h30) indiquent la mort d'au moins deux personnes sous les tirs.\n\nL'identité précise des tireurs et le contenu détaillé des deux décrets contestés ne figurent pas dans les informations disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/liban-le-hezbollah-en-demonstration-de-force-dans-les-rues-de-beyrouth-20261220"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/a-beirut-migliaia-di-sostenitori-di-hezbollah-in-piazza-contro-il-governo-tensioni-tra-manifestanti-e-forze-di-sicurezza/aecfbe45-9f23-4944-a64f-89df5b8c3xlk"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/milhares-vao-as-ruas-em-beirute-em-ato-pro-hezbollah-ao-menos-2-morrem.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli"
+    }
+   ],
+   "premiere_parution": "2026-12-20T02:11:53Z",
+   "suite_de": null,
+   "mots": 581,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-21-sport-001",
+   "rubrique": "sport",
+   "format": "standard",
+   "titre": "Arsenal bat Manchester United et prend la tête du championnat anglais",
+   "chapeau": "Arsenal a battu Manchester United sur le score de 3-2 à Londres dimanche 20 décembre 2026. Cette rencontre de la seizième journée de Premier League place le club visiteur au dernier rang du tournoi.",
+   "corps": "Arsenal a conservé la première place du championnat d'Angleterre grâce à sa victoire à domicile. Selon L'Équipe le 20 décembre 2026 à 22h29, ce succès offre six points d'avance au club londonien sur Manchester City, son premier poursuivant. La BBC a précisé le 21 décembre 2026 à 00h03 qu'Arsenal détient le titre de champion en titre de cette compétition.\n\nManchester United occupe désormais le vingtième et dernier rang du classement anglais. L'Équipe a indiqué le 21 décembre 2026 à 02h00 que le club mancunien n'avait pas atteint cette position à Noël depuis l'année 1936. Le quotidien espagnol El País a également rappelé le 20 décembre 2026 à 23h11 que cette situation ne s'était pas produite depuis quatre-vingt-dix ans. Depuis l'instauration de la formule actuelle en 1992, seules quatre formations ont évité la relégation après avoir occupé cette place pendant la période de Noël, d'après L'Équipe le 21 décembre 2026 à 03h18. La relégation désigne la descente en division inférieure.\n\nSur le terrain, la rencontre a compté cinq buts. Arsenal a pris l'avantage au cours de la première mi-temps. Le journal allemand Der Spiegel a noté le 21 décembre 2026 à 01h21 la participation offensive de l'attaquant allemand Kai Havertz du côté d'Arsenal. Le club visiteur a réagi en seconde période. Le joueur portugais Bruno Fernandes a inscrit deux buts pour Manchester United, selon le compte rendu de L'Équipe le 20 décembre 2026 à 22h29.\n\nAprès le coup de sifflet final, le capitaine mancunien Bruno Fernandes a commenté la situation comptable de sa formation. Le joueur a affirmé publiquement que la relégation n'arriverait pas à Manchester United, selon les déclarations rapportées par Le Figaro le 21 décembre 2026 à 00h00 et par RFI le 21 décembre 2026 à 00h41. L'équipe reste sous la direction de l'entraîneur argentin Mauricio Pochettino, mentionné par Al Jazeera, la Folha de S.Paulo, la BBC et L'Équipe.\n\nLes sources ne précisent pas les noms des autres buteurs d'Arsenal ni le nombre exact de points accumulés par Manchester United.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Football/Actualites/Battu-par-le-leader-arsenal-au-terme-d-un-match-spectaculaire-manchester-united-est-dernier-de-premier-league/1752321"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/deportes/futbol/2026-12-20/el-arsenal-deja-al-manchester-united-como-colista-de-la-premier.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/esporte/2026/12/manchester-united-perde-do-arsenal-e-fica-na-lanterna-da-premier-league.shtml"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/sports/football/angleterre/premier-league-manchester-united-s-enfonce-a-la-derniere-place-apres-sa-defaite-contre-arsenal-20261220"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/sport/football/videos/cxr5g11e830do"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/sports/20261220-premier-league-la-rel%C3%A9gation-n-arrivera-pas-%C3%A0-manchester-united-promet-bruno-fernandes"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/sport/fussball/premier-league-manchester-united-stuerzt-nach-arsenal-pleite-ans-tabellenende-a-48476a79-b71d-434f-8480-2bb378d3a32d"
+    }
+   ],
+   "premiere_parution": "2026-12-19T22:11:36Z",
+   "suite_de": null,
+   "mots": 366,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-21-geopolitique-001",
+  "2026-12-21-monde-001",
+  "2026-12-21-monde-002",
+  "2026-12-21-monde-003",
+  "2026-12-21-monde-004",
+  "2026-12-21-monde-005",
+  "2026-12-21-monde-006",
+  "2026-12-21-sport-001"
+ ]
+}

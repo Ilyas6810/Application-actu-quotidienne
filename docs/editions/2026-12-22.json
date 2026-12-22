@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-22",
+ "genere_a": "2026-12-22T07:20:46Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-22-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Congrès américain vote de nouvelles restrictions sur les puces d'intelligence artificielle",
+   "chapeau": "Le Congrès des États-Unis a adopté le lundi 21 décembre 2026 un ensemble de mesures durcissant l'exportation de puces d'intelligence artificielle et de matériel de fabrication vers la Chine. Le texte a été transmis au président Donald Trump pour promulgation.",
+   "corps": "Le Congrès des États-Unis a approuvé un ensemble législatif composé de trois textes de loi. Ces mesures visent à restreindre l'accès de la Chine aux puces électroniques conçues pour l'intelligence artificielle ainsi qu'aux équipements de pointe servant à leur fabrication. Les dispositions adoptées prévoient un contrôle parlementaire renforcé sur les ventes de ces composants à l'étranger. Elles obligent également les entreprises du secteur à suivre la localisation de certains semi-conducteurs. Les nouvelles règles encadrent en outre l'accès des entreprises chinoises à des capacités de calcul informatique situées hors de leur territoire national.\n\nCette initiative parlementaire fait suite aux révélations liées à une affaire impliquant l'entreprise Nvidia. L'adoption du texte a bénéficié d'un soutien bipartisan réunissant des représentants démocrates et républicains. Le vote à l'unanimité enregistré le 21 décembre 2026 par les élus constitue une contestation de la manière dont l'administration de Donald Trump a géré cette controverse industrielle. Les mesures doivent désormais être signées par le président américain pour entrer officiellement en vigueur.\n\nLe gouvernement chinois a rejeté ces dispositions en qualifiant les restrictions américaines de scandaleuses. Le ministère chinois du Commerce a averti que Pékin adopterait des mesures de rétorsion si Washington poursuivait l'application de ce dispositif. Les représentants chinois ont également mis en garde contre l'érection d'un rideau de silicium dans le domaine de l'intelligence artificielle, terme désignant une séparation technologique étanche entre puissances économiques. De leur côté, des dirigeants de l'Union européenne, de la Commission européenne et des Pays-Bas ont exprimé des critiques envers cette législation votée à Washington.\n\nLes détails complets des trois projets de loi ainsi que la nature précise des mesures de riposte envisagées par la Chine ne sont pas mentionnés dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/ckq66r34m9z0o"
+    }
+   ],
+   "premiere_parution": "2026-12-21T09:47:49Z",
+   "suite_de": null,
+   "mots": 321,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-22-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump et Gadi Eisenkot se rencontrent en Floride ce mardi",
+   "chapeau": "Le président américain Donald Trump accueille le nouveau chef du gouvernement israélien Gadi Eisenkot ce mardi 22 décembre 2026 à Mar-a-Lago, en Floride. Cette première réunion officielle bilatérale vise à examiner la situation sécuritaire régionale et les tensions relatives à l'Iran.",
+   "corps": "Le Premier ministre de l'État hébreu, Gadi Eisenkot, a entamé son déplacement vers les États-Unis ce mardi 22 décembre 2026. L'homme politique israélien a pris ses fonctions officielles le 10 décembre, après avoir évincé son prédécesseur Benjamin Netanyahu. Cette entrevue constitue le premier échange direct entre les deux dirigeants depuis la passation de pouvoir en Israël.\n\nLe dossier iranien occupe la tête des sujets prévus pour cette séance de travail en Floride. Les discussions entre la délégation israélienne et les représentants américains aborderont également les conflits liés à la bande de Gaza, au territoire syrien et au Liban. Les deux chefs de gouvernement évalueront leurs stratégies respectives face aux enjeux de stabilité régionale.\n\nAvant de décoller pour ce voyage de courte durée, Gadi Eisenkot a formulé des déclarations élogieuses à l'égard de l'actuel locataire de la Maison-Blanche. L'exécutif israélien cherche à maintenir et consolider son partenariat stratégique avec la diplomatie de Washington. Le nouveau dirigeant entend également rétablir la confiance mutuelle après une période de crispations bilatérales.\n\nCe rendez-vous intervient dans un contexte de relations bilatérales altérées par des tensions politiques internes aux États-Unis. D'après le journal indien The Hindu, Gadi Eisenkot a manifesté une orientation moins rigide que Benjamin Netanyahu. L'ancien dirigeant entretenait des liens étroits avec Donald Trump tout en ayant parfois suscité l'irritation du président républicain.\n\nL'ordre du jour et la teneur définitive des accords qui pourraient découler de cette entrevue à huis clos ne sont pas précisés par les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-21/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/israel-etats-unis-gadi-eisenkot-chez-donald-trump-une-visite-express-pour-s-apprivoiser-20261221"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-21T05:00:00Z",
+   "suite_de": null,
+   "mots": 286,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-22-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "J.D. Vance affronte des contestations internes chez les jeunes conservateurs",
+   "chapeau": "Le vice-président des États-Unis J.D. Vance a été pris à partie par des militants conservateurs à Phoenix en Arizona le samedi 19 décembre 2026. Cette hostilité publique complique ses démarches pour préparer le scrutin présidentiel prévu en 2028.",
+   "corps": "Le vice-président américain a essuyé des huées de militants de droite samedi 19 décembre 2026 à Phoenix lors de la convention AmericaFest organisée par Turning Point USA.\n\nAprès cet incident, J.D. Vance cherche à construire son propre profil politique. Depuis le scrutin parlementaire de mi-mandat en novembre, il multiplie les prises de parole publiques. Il tente de s'extraire de la tutelle politique de Donald Trump. Cette démarche rencontre des réticences directes au sein de la base militante républicaine. Les jeunes militants conservateurs contestent son autorité pour conduire leur camp politique.\n\nDurant son discours en Arizona, J.D. Vance a interpellé un contradicteur dans le public. Il lui a demandé de monter sur la tribune pour s'exprimer. L'organisation hôte, Turning Point USA, portait la marque de son créateur Charlie Kirk. Cet ancien responsable de l'association, proche de J.D. Vance, est mort par balle en 2025. Cette disparition a modifié l'équilibre interne du mouvement de jeunesse républicain.\n\nCe rassemblement montre les divisions internes au Parti républicain après la défaite essuyée aux élections de mi-mandat. Une fraction de cette jeunesse rejette la personne de J.D. Vance sous le mot d'ordre « Never Vance ». Ce refus illustre les obstacles placés sur sa route vers l'investiture républicaine de 2028, pour laquelle les observateurs le placent pourtant parmi les favoris. Les analystes politiques relèvent la difficulté pour le vice-président de promouvoir un discours populiste tout en assumant le bilan d'un exécutif contesté.\n\n## Ce que disent les sources\n\nLes médias identifient différentes composantes parmi les contestataires présents dans la salle.\n\nRFI indique le 21 décembre 2026 que les huées proviennent de militants radicaux appelés groypers, partisans de l'agitateur Nick Fuentes.\n\nLe journal Le Monde rapporte le 21 décembre 2026 qu'une partie de l'assistance soutenait la candidature pour 2028 de John McEntee, un ancien conseiller du premier mandat de Donald Trump devenu très critique envers le pouvoir.\n\nLes sources ne précisent pas le contenu exact du discours prononcé par J.D. Vance avant ces interruptions.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/vance-vice-de-trump-e-vaiado-em-evento-conservador-enquanto-campanha-informal-pela-presidencia-ganha-forca.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-20/vance-faces-challenges-defining-his-political-identity-video"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c933g3k08dd7o"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/pourquoi-ne-ramenez-vous-pas-vos-fesses-ici-jd-vance-interrompu-et-chahute-lors-dun-discours-en-arizona-20261220_XUMAMFF5BBCJ3CDKSU37IX2QCY"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220"
+    }
+   ],
+   "premiere_parution": "2026-12-19T11:06:30Z",
+   "suite_de": "2026-12-21-monde-001",
+   "mots": 368,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-22-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "SpaceX et Elon Musk distribuent des actions aux enfants américains",
+   "chapeau": "Elon Musk et son entreprise aérospatiale SpaceX ont commencé la distribution de parts de la société aux enfants des États-Unis lundi 21 décembre 2026. Cette attribution de titres s'effectue directement sur des dispositifs d'investissement appelés comptes Trump.",
+   "corps": "Donald Trump a précisé lundi 21 décembre 2026 que chaque bénéficiaire reçoit deux actions de l'entreprise spatiale. Ces instruments d'épargne s'adressent aux personnes de moins de dix-huit ans résidant aux États-Unis.\n\nSelon le Mendocino Beacon, le 22 décembre 2026 à 04:27, la valeur combinée des deux parts s'élevait à plus de 300 dollars lors de leur versement lundi.\n\nCe programme d'épargne devait initialement accueillir uniquement des fonds indiciels diversifiés, d'après The Straits Times. Ces fonds regroupent plusieurs actifs pour répartir les placements financiers.\n\nLe volume des titres déjà transférés représente environ 13 milliards de dollars déposés sur les comptes des mineurs, selon BBC News le 22 décembre 2026 à 07:30.\n\n## Ce que disent les sources\n\nBloomberg rapporte le 21 décembre 2026 à 23:58 que la valeur globale de cette opération pourrait dépasser 20 milliards de dollars. L'agence indique que cette contribution se placerait parmi les donations caritatives les plus importantes enregistrées.\n\nFolha de S.Paulo indique le 22 décembre 2026 à 01:53 que le montant potentiel dépasse 20 milliards de dollars, ce qui correspond à 113,5 milliards de réais brésiliens. Le quotidien précise qu'il s'agit du versement d'une première tranche.\n\nFinancial Times mentionne le 22 décembre 2026 à 01:59 que cette dotation de parts pourrait franchir le seuil des 20 milliards de dollars. Le journal économique britannique écrit que ce don d'actions se hisserait au deuxième rang des donations philanthropiques répertoriées.\n\nfranceinfo indique le 22 décembre 2026 à 02:53 que Donald Trump a évalué cette dotation en actions à un total de 20 milliards d'euros.\n\nLe nombre exact d'enfants concernés par cette première tranche de distribution n'est pas précisé par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/musk-e-spacex-doam-us-20-bilhoes-a-contas-de-investimento-criadas-por-trump-para-criancas.shtml"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-american-children"
+    },
+    {
+     "nom": "mendocinobeacon.com",
+     "url": "https://mendocinobeacon.com/2026/12/21/trump-accounts-spacex-stock"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/crlyy43184q7o"
+    }
+   ],
+   "premiere_parution": "2026-12-21T19:58:44Z",
+   "suite_de": null,
+   "mots": 316,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-22-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "SpaceX tente un double rattrapage des deux étages du Starship",
+   "chapeau": "La société SpaceX a lancé sa fusée Starship depuis le Texas le lundi 21 décembre 2026 afin de récupérer ses deux étages lors de la même mission. L'entreprise a réussi à rattraper le propulseur inférieur peu après le décollage, tandis que le retour du vaisseau est prévu mardi.",
+   "corps": "La fusée Starship a décollé lundi après-midi de sa base située au Texas, selon Bloomberg le 22 décembre 2026. Le vol, qui constitue le seizième essai intégré de l'engin selon le Spiegel le 22 décembre 2026, transporte vingt-quatre satellites Starlink d'après France 24 le 22 décembre 2026.\n\nEnviron six minutes après le départ, les bras métalliques du pas de tir ont capturé l'étage inférieur, nommé Super Heavy, ainsi que le rapportent France 24 et Al Jazeera le 22 décembre 2026. Un premier essai prévu la veille avait été annulé en raison de fuites de carburant sur les équipements au sol, selon The Hindu le 22 décembre 2026.\n\nLe vaisseau doit maintenant déployer ses satellites et accomplir plusieurs orbites avant un retour sur Terre programmé pour le mardi après-midi 22 décembre 2026, d'après Bloomberg. Si cette manœuvre réussit, elle permettra de récupérer l'intégralité du lanceur au cours du même vol pour la première fois, selon la Folha de S.Paulo le 20 décembre 2026.\n\n## Ce que disent les sources\n\nLe Monde indique le 22 décembre 2026 que l'entreprise avait échoué en novembre à rattraper le premier étage tout en réussissant à récupérer le deuxième. Le Figaro du 20 décembre 2026 et The Straits Times du 22 décembre 2026 rapportent à l'inverse que c'est le second étage qui avait été rattrapé pour la première fois le mois dernier.\n\nCertains détails sur la chronologie précise du vol restent encore à préciser.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/societes/une-premiere-mondiale-spacex-va-de-nouveau-tenter-de-rattraper-les-deux-etages-de-sa-megafusee-starship-20261220"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ciencia/2026/12/spacex-tentara-novamente-recuperacao-completa-do-foguete-starship.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/spacex-launches-16th-starship-aiming-for-first-tower-catch-of-entire-vehicle"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cqg77970yn5lo"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html"
+    }
+   ],
+   "premiere_parution": "2026-12-20T10:12:29Z",
+   "suite_de": null,
+   "mots": 286,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-22-culture-001",
+   "rubrique": "culture",
+   "format": "breve",
+   "titre": "La Chine annule des projections de Dune Troisieme partie suite a des propos sur le dalaï-lama",
+   "chapeau": "Les autorités chinoises ont annulé les avant-premières du film Dune Troisieme partie en Chine en décembre 2026. Cette décision fait suite à des déclarations de la costumière Jacqueline West concernant les tenues du personnage principal.",
+   "corps": "Les projections en avant-première du long-métrage Dune Troisieme partie ont été annulées en Chine. Le Financial Times a rapporté le 19 décembre 2026 ces annulations, liées à une interview de la costumière Jacqueline West.\n\nLa créatrice a déclaré que les vêtements portés par le protagoniste du film s'inspiraient des habits du dalaï-lama. Le régime chinois considère ce chef spirituel comme un séparatiste impliqué dans des activités antichinoises, selon les informations de Libération publiées le 21 décembre 2026.\n\nLe journal Der Spiegel a indiqué le 19 décembre 2026 que les événements officiels ont d'abord été décommandés sous le motif officiel d'ajustements dans le programme. Les articles de presse mentionnent ensuite des tensions politiques.\n\nAl Jazeera a précisé le 19 décembre 2026 que les billets pour la sortie nationale du film restent en vente malgré l'annulation des séances en avance. Le Figaro a rappelé le 21 décembre 2026 que la sortie officielle est prévue le 31 décembre 2026 en Chine continentale.\n\n## Ce que disent les sources\n\nLe Financial Times et Le Monde mentionnent l'existence d'interviews de la cheffe costumière expliquant ses choix vestimentaires. Le Figaro et Libération rapportent les accusations officielles de Pékin concernant des activités séparatistes. Der Spiegel évoque une communication initiale officielle invoquant des modifications de programmation.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/kultur/kino/dune-3-china-sagt-filmpremieren-von-dune-3-wohl-wegen-kommentar-zu-dalai-lama-ab-a-7fe52004-52b0-442b-8956-e7b2857174ec"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/cinema/chine-la-premiere-de-dune-3-annulee-apres-une-reference-au-dalai-lama-pekin-evoque-des-activites-antichinoises-20261221"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/21/en-chine-la-sortie-du-film-dune-troisieme-partie-compromise-a-cause-d-une-reference-au-dalai-lama_6824058_3210.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/culture/cinema/la-sortie-du-nouveau-dune-menacee-en-chine-a-cause-dun-costume-inspire-du-dalai-lama-20261221_XVYVTQBS3VGKXGRIN4XCDG6EWQ"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://f5.folha.uol.com.br/cinema-e-series/2026/12/china-cancela-pre-estreia-de-duna-parte-tres-apos-polemica-envolvendo-dalai-lama.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html"
+    }
+   ],
+   "premiere_parution": "2026-12-19T07:38:52Z",
+   "suite_de": null,
+   "mots": 242,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-22-monde-001",
+  "2026-12-22-monde-002",
+  "2026-12-22-monde-003",
+  "2026-12-22-culture-001",
+  "2026-12-22-monde-004",
+  "2026-12-22-monde-005"
+ ]
+}

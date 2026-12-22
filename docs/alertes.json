@@ -1,6 +1,126 @@
 {
- "maj": "2026-12-20T21:43:19Z",
+ "maj": "2026-12-22T00:43:35Z",
  "alertes": [
+  {
+   "id": "2026-12-22-alerte-01",
+   "date": "2026-12-22",
+   "publiee_a": "2026-12-22T00:37:44Z",
+   "titre": "Le Congrès américain approuve des restrictions sur les puces d'intelligence artificielle",
+   "texte": "Le Congrès des États-Unis a adopté mardi 22 décembre 2026 un ensemble de mesures durcissant les exportations de composants d'intelligence artificielle vers la Chine. Le texte attend désormais la signature du président Donald Trump pour entrer en application.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-21/congress-passes-bills-to-curb-china-s-access-to-ai-chips-video"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/ckq66r34m9z0o"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
+    }
+   ],
+   "cluster": "cccb22d912178772",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+    "https://bbc.co.uk/news/articles/ckq66r34m9z0o",
+    "https://bbc.co.uk/news/articles/cqp88nw0nxyyo",
+    "https://bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+    "https://bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
+    "https://bloomberg.com/news/articles/2026-12-21/how-china-can-hit-back-at-us-over-incoming-ai-chip-restrictions",
+    "https://bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video",
+    "https://bloomberg.com/news/videos/2026-12-21/congress-passes-bills-to-curb-china-s-access-to-ai-chips-video",
+    "https://bloomberg.com/news/videos/2026-12-21/house-expects-to-pass-chip-export-control-bill-video",
+    "https://bloomberg.com/news/videos/2026-12-21/new-ai-chip-export-controls-pass-us-senate-video",
+    "https://bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video",
+    "https://dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss",
+    "https://ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+    "https://straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
+    "https://straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+    "https://wdsu.com/article/congress-ai-export-controls-nvidia-lutnick/74754906",
+    "https://wlky.com/article/congress-ai-export-controls-nvidia-lutnick/74754906",
+    "https://wlwt.com/article/congress-ai-export-controls-nvidia-lutnick/74754906",
+    "https://wpbf.com/article/congress-ai-export-controls-nvidia-lutnick/74754906",
+    "https://wtae.com/article/congress-ai-export-controls-nvidia-lutnick/74754906"
+   ]
+  },
+  {
+   "id": "2026-12-22-alerte-02",
+   "date": "2026-12-22",
+   "publiee_a": "2026-12-22T00:43:35Z",
+   "titre": "La societe SpaceX lance Starship pour rattraper ses deux etages",
+   "texte": "La societe SpaceX a lance sa fusee Starship lundi 21 decembre 2026 depuis le Texas selon France 24 et Bloomberg. L etage inferieur a ete rattrape sur le pas de tir par des bras metalliques d apres ces memes sources.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ciencia/2026/12/spacex-tentara-novamente-recuperacao-completa-do-foguete-starship.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/spacex-launches-16th-starship-aiming-for-first-tower-catch-of-entire-vehicle"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cqg77970yn5lo"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73"
+    }
+   ],
+   "cluster": "7449050c0d5f284d",
+   "urls": [
+    "https://bbc.co.uk/news/videos/cqg77970yn5lo",
+    "https://bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+    "https://bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
+    "https://bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
+    "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
+    "https://france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
+    "https://lefigaro.fr/societes/une-premiere-mondiale-spacex-va-de-nouveau-tenter-de-rattraper-les-deux-etages-de-sa-megafusee-starship-20261220",
+    "https://spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73",
+    "https://spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0",
+    "https://straitstimes.com/world/united-states/spacex-delays-attempt-at-double-catch-of-starship-rocket",
+    "https://straitstimes.com/world/united-states/spacex-launches-16th-starship-aiming-for-first-tower-catch-of-entire-vehicle",
+    "https://thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+    "https://thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+    "https://thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+    "https://www1.folha.uol.com.br/ciencia/2026/12/spacex-tentara-novamente-recuperacao-completa-do-foguete-starship.shtml"
+   ]
+  },
   {
    "id": "2026-12-21-alerte-01",
    "date": "2026-12-21",
@@ -1192,135 +1312,6 @@
     "https://nrc.nl/nieuws/2026/12/15/de-russische-president-poetin-spreekt-wereldleiders-toe-op-g20-maar-luistert-niet-naar-hun-antwoord-a4943822",
     "https://rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine",
     "https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-14-alerte-02",
-   "date": "2026-12-14",
-   "publiee_a": "2026-12-14T14:13:09Z",
-   "titre": "Kevin Escoffier condamne a deux ans de prison avec sursis",
-   "texte": "Le tribunal de Lorient a condamne lundi 14 decembre 2026 le navigateur Kevin Escoffier a deux ans de prison avec sursis pour agressions sexuelles. Le skipper recoit egalement une interdiction de competition selon La Croix et franceinfo du 14 decembre 2026, tandis que Le Figaro mentionne quatre plaignantes et que L'Equipe precise le jugement de Lorient ce lundi 14 decembre 2026.",
-   "sources": [
-    {
-     "nom": "L'Équipe",
-     "url": "https://lequipe.fr/Voile/Actualites/Kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles/1750884"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/faits-divers/le-navigateur-kevin-escoffier-condamne-a-2-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/sport/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-des-agressions-sexuelles-sur-deux-femmes_8328771.html"
-    }
-   ],
-   "cluster": "0e06e817b40f9dc1",
-   "urls": [
-    "https://franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-des-agressions-sexuelles-sur-deux-femmes_8328771.html",
-    "https://la-croix.com/sport/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214",
-    "https://lefigaro.fr/faits-divers/le-navigateur-kevin-escoffier-condamne-a-2-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214",
-    "https://lemonde.fr/societe/article/2026/12/14/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles_6821564_3224.html",
-    "https://lequipe.fr/Voile/Actualites/Kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles/1750884",
-    "https://liberation.fr/societe/police-justice/jugement-attendu-lundi-apres-midi-pour-kevin-escoffier-poursuivi-pour-agressions-sexuelles-20261214_G2FA333DTREPTIAMXD5QDZRYWQ"
-   ]
-  },
-  {
-   "id": "2026-12-14-alerte-03",
-   "date": "2026-12-14",
-   "publiee_a": "2026-12-14T14:16:11Z",
-   "titre": "Israël valide une commission d'enquête sur les attaques du sept octobre",
-   "texte": "Le gouvernement israélien dirigé par Gadi Eisenkot a voté lundi 14 décembre 2026 à Jérusalem la création d'une commission d'enquête indépendante. Cette instance examinera les défaillances de sécurité liées aux attaques menées par le Hamas le 7 octobre 2023.",
-   "sources": [
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/moyen-orient/israel-une-commission-denquete-sur-le-7-octobre-en-passe-detre-approuvee-par-le-nouveau-premier-ministre-eisenkot-20261214_WNLKCCVCWJC4PBMX2FE4OPWXNU"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/israel-le-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre-20261214"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/video/2026/12/14/israel-un-premier-pas-gadi-eisenkot-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821559_3210.html"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
-    }
-   ],
-   "cluster": "8bec0ee3d56086fb",
-   "urls": [
-    "https://abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html",
-    "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-    "https://france24.com/fr/moyen-orient/20261214-isra%C3%ABl-gadi-eisenkot-lance-commission-enqu%C3%AAte-7-octobre",
-    "https://france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre",
-    "https://franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-qu-il-approuvera-lundi-la-creation-de-la-commission-d-enquete-sur-le-7-octobre_8327700.html",
-    "https://la-croix.com/international/israel-le-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre-20261214",
-    "https://lemonde.fr/guerre-au-proche-orient/article/2026/12/14/israel-le-nouveau-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821550_6325529.html",
-    "https://lemonde.fr/international/video/2026/12/14/israel-un-premier-pas-gadi-eisenkot-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821559_3210.html",
-    "https://liberation.fr/international/moyen-orient/israel-une-commission-denquete-sur-le-7-octobre-en-passe-detre-approuvee-par-le-nouveau-premier-ministre-eisenkot-20261214_WNLKCCVCWJC4PBMX2FE4OPWXNU",
-    "https://rfi.fr/fr/moyen-orient/20261214-isra%C3%ABl-le-gouvernement-approuve-une-commission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
-    "https://spiegel.de/ausland/israel-gadi-eisenkot-kuendigt-einrichtung-von-untersuchungskommission-zum-7-oktober-2023-an-a-c1a28b57-8631-405b-bac7-d2ad404832f0",
-    "https://spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc",
-    "https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-14-alerte-01",
-   "date": "2026-12-14",
-   "publiee_a": "2026-12-13T21:40:37Z",
-   "titre": "Andy Burnham interpellerait Vladimir Poutine lors du sommet du G20",
-   "texte": "Le Premier ministre britannique Andy Burnham a annoncé son intention de rester en séance pour dénoncer l'invasion de l'Ukraine si Vladimir Poutine intervient par vidéoconférence au sommet du G20 à Miami. Le dirigeant s'est exprimé devant la presse dimanche 13 décembre 2026.",
-   "sources": [
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/burnham-will-use-g20-presidency-to-tell-moscow-hard-truths-uk-official"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump"
-    },
-    {
-     "nom": "Politico Europe",
-     "url": "https://politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cmwy0zje01glo"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1"
-    }
-   ],
-   "cluster": "b45a6caab8290434",
-   "urls": [
-    "https://bbc.co.uk/news/articles/cmwy0zje01glo",
-    "https://bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump",
-    "https://ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
-    "https://politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20",
-    "https://straitstimes.com/world/europe/burnham-will-use-g20-presidency-to-tell-moscow-hard-truths-uk-official",
-    "https://straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20"
    ]
   }
  ]

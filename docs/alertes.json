@@ -1,6 +1,87 @@
 {
- "maj": "2026-12-22T00:43:35Z",
+ "maj": "2026-12-22T10:26:00Z",
  "alertes": [
+  {
+   "id": "2026-12-22-alerte-03",
+   "date": "2026-12-22",
+   "publiee_a": "2026-12-22T10:26:00Z",
+   "titre": "Emmanuel Macron visite les troupes françaises au Liban avant la fin du mandat de la Finul",
+   "texte": "Le président français Emmanuel Macron s'est rendu au Liban lundi 21 décembre 2026 pour visiter les Casques bleus français de la Finul, dont le mandat s'achève fin décembre. Il a demandé le déploiement d'une nouvelle mission multinationale pour soutenir l'armée libanaise.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/frances-macron-to-visit-french-un-troops-deployed-in-south-lebanon"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/au-liban-la-faillite-du-en-meme-temps-diplomatique-demmanuel-macron-20261221_OCKMBB5L4ZC5ZMKCTJVPZBHXDU"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul"
+    }
+   ],
+   "cluster": "f7aae902648a8545",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
+    "https://france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+    "https://france24.com/fr/moyen-orient/20261221-au-liban-emmanuel-macron-f%C3%AAte-no%C3%ABl-avec-les-casques-bleus-et-pr%C3%A9pare-leur-succession",
+    "https://france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran",
+    "https://france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+    "https://france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+    "https://france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul",
+    "https://france24.com/fr/vid%C3%A9o/20261221-macron-attendu-au-liban-pour-f%C3%AAter-no%C3%ABl-aux-c%C3%B4t%C3%A9s-des-casques-bleus-fran%C3%A7ais",
+    "https://france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+    "https://franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+    "https://franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html",
+    "https://franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html",
+    "https://franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
+    "https://franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html",
+    "https://franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html",
+    "https://franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html",
+    "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+    "https://franceinfo.fr/replay-radio/l-edito-politique/edito-le-dernier-repas-noel-d-emmanuel-macron-avec-les-troupes_8314698.html",
+    "https://franceinfo.fr/societe/armee-securite-defense/ce-qui-va-se-passer-demain-on-n-en-sait-rien-au-sud-liban-le-depart-des-casques-bleus-en-2027-inquiete-la-population_8338712.html",
+    "https://la-croix.com/a-vif/en-visite-au-liban-emmanuel-macron-defend-l-influence-de-la-france-au-proche-orient-20261221",
+    "https://la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221",
+    "https://la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222",
+    "https://la-croix.com/international/emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-au-liban-20261221",
+    "https://la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220",
+    "https://la-croix.com/politique/emmanuel-macron-et-les-armees-du-choc-des-cultures-a-l-apaisement-20261221",
+    "https://lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221",
+    "https://lefigaro.fr/international/liban-emmanuel-macron-se-rendra-aupres-des-troupes-francaises-lundi-20261220",
+    "https://lefigaro.fr/international/veste-treillis-revue-militaire-reunion-de-mission-les-images-de-la-visite-d-emmanuel-macron-aupres-des-casques-bleus-francais-au-liban-20261221",
+    "https://lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
+    "https://lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
+    "https://lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html",
+    "https://lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+    "https://lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
+    "https://liberation.fr/international/moyen-orient/au-liban-la-faillite-du-en-meme-temps-diplomatique-demmanuel-macron-20261221_OCKMBB5L4ZC5ZMKCTJVPZBHXDU",
+    "https://rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul",
+    "https://rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+    "https://straitstimes.com/world/europe/frances-macron-to-visit-french-un-troops-deployed-in-south-lebanon"
+   ]
+  },
   {
    "id": "2026-12-22-alerte-01",
    "date": "2026-12-22",

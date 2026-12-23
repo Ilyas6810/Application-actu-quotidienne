@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-23",
+ "genere_a": "2026-12-23T06:45:37Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-23-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Premier ministre israélien Gadi Eisenkot a rencontré Donald Trump en Floride",
+   "chapeau": "Le chef du gouvernement israélien Gadi Eisenkot s'est entretenu avec le président américain Donald Trump le mardi 22 décembre 2026 à Mar-a-Lago, en Floride. Cette première visite à l'étranger du nouveau dirigeant israélien visait à échanger sur les dossiers iranien, syrien, libanais et gazaoui ainsi que sur l'aide militaire américaine.",
+   "corps": "Le président des États-Unis Donald Trump a reçu le chef du gouvernement israélien Gadi Eisenkot dans sa résidence privée de Mar-a-Lago, en Floride, pour leur premier entretien officiel en face-à-face. Les deux dirigeants s'étaient déjà rencontrés la veille au même endroit pour entamer leurs discussions bilatérales.\n\nCe voyage aux États-Unis constitue le tout premier déplacement international de Gadi Eisenkot depuis sa prise de fonction. Le nouveau Premier ministre a accédé à la tête du pouvoir israélien après avoir évincé l'ancien chef de gouvernement Benjamin Netanyahou le 10 décembre 2026. Cet entretien marque également la première fois, au cours de ses deux mandats présidentiels, que Donald Trump s'entretient avec un Premier ministre israélien autre que Benjamin Netanyahou.\n\nÀ l'issue de leurs échanges du mardi 22 décembre 2026, Donald Trump a qualifié l'entretien de discussion fertile. De son côté, Gadi Eisenkot a décrit le président américain comme le meilleur ami d'Israël. Les deux responsables politiques ont cherché à établir un terrain d'entente alors que la relation entre les deux nations apparaissait fragilisée. Le chef d'État américain souhaite faire de son nouvel interlocuteur un partenaire susceptible de s'aligner davantage sur la diplomatie américaine au Moyen-Orient que son prédécesseur.\n\nL'ordre du jour des échanges portait en priorité sur la sécurité régionale et sur le conflit avec l'Iran. Les discussions ont également abordé le plan de paix pour la bande de Gaza et la situation humanitaire et politique dans ce territoire. Les deux dirigeants ont traité des dispositions sécuritaires relatives à la Syrie ainsi qu'au Liban.\n\nLa question du maintien du soutien financier et stratégique des États-Unis a également été soulevée. Interrogé par le journal Haaretz sur le maintien de l'aide militaire américaine à Israël, Donald Trump a déclaré qu'il aborderait ce sujet directement avec le Premier ministre israélien lors de leurs entretiens.\n\nEn marge de ce sommet binationale, l'ancien Premier ministre Benjamin Netanyahou est intervenu publiquement. Il a accusé Gadi Eisenkot d'avoir bloqué une frappe militaire d'envergure contre l'Iran, alors que cette opération avait été préalablement validée sous son propre mandat.\n\nIl manque des précisions sur les décisions concrètes adoptées à l'issue de cette rencontre concernant l'aide militaire et le plan de paix.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-22/ty-article/.premium/eisenkot-to-meet-trump-with-iran-gaza-and-u-s-aid-on-the-table/000001a2-9f73-da91-afeb-ffff04bc0000"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-22/trump-eisenkot-set-for-mar-a-lago-talks-tonight-video"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmn003y2p407o"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/new-israel-pm-meets-trump-as-iran-looms"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/trump-and-israel-s-eisenkot-meet-in-first-face-to-face-talks"
+    }
+   ],
+   "premiere_parution": "2026-12-21T05:00:00Z",
+   "suite_de": "2026-12-22-monde-002",
+   "mots": 409,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Nouvelles manifestations en Israël contre le gouvernement du Premier ministre Eisenkot",
+   "chapeau": "Plusieurs milliers de manifestants se sont rassemblés en Israël pour protester contre le gouvernement du Premier ministre Gadi Eisenkot. Ces rassemblements ont entraîné des heurts avec les forces de l'ordre et des blocages de routes, dans un contexte de tensions politiques accrues.",
+   "corps": "Après un rassemblement marqué par des violences à Tel-Aviv le samedi 19 décembre 2026, les manifestations se poursuivent en Israël. Selon la police, 43 officiers ont été blessés et 45 personnes ont été interpellées lors de cette journée du 20 décembre 2026 (The Straits Times, 20 décembre 2026). Les manifestants, partisans de l'ancien dirigeant Benyamin Nétanyahou, ont bloqué une autoroute majeure et allumé des feux (NPR, 20 décembre 2026).\n\nLe Premier ministre Gadi Eisenkot a réagi en déclarant que son administration ne cédera pas face aux troubles. Il a affirmé que l'utilisation de la violence pour faire avancer un agenda politique constitue un acte dangereux, selon ses propos rapportés le 20 décembre 2026 (The Hindu). De son côté, Benyamin Nétanyahou a appelé à poursuivre la mobilisation pour faire tomber le gouvernement en place (wcti12.com, 20 décembre 2026).\n\nFace à cette situation, le président israélien a rencontré le Premier ministre ainsi que Benyamin Nétanyahou afin de condamner les violences commises lors des rassemblements (The Hindu, 21 décembre 2026). Les protestations contre le gouvernement se sont prolongées les jours suivants, comme l'attestent les mobilisations constatées à Ashdod le 23 décembre 2026 (Al Jazeera, 23 décembre 2026).\n\nCertaines sources décrivent les protestations comme un mouvement de masse des partisans de droite (Bloomberg, 20 décembre 2026), tandis que d'autres soulignent la présence de participants aux slogans hostiles (Haaretz, 20 décembre 2026).\n\nIl manque des précisions sur l'identité exacte de l'ensemble des personnes interpellées lors des affrontements.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-20/ty-article/.premium/eisenkot-condemns-tel-aviv-riots-as-golan-brands-it-netanyahus-intifada/000001a2-9298-dbce-a3e2-f3fc197b0000"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece"
+    },
+    {
+     "nom": "wesh.com",
+     "url": "https://wesh.com/article/israels-prime-minister-condemns-tel-aviv-protest/74752344"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-20T06:27:11Z",
+   "suite_de": "2026-12-21-monde-003",
+   "mots": 285,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La Chine critique les nouvelles restrictions américaines sur l'exportation de puces informatiques",
+   "chapeau": "Le gouvernement chinois a vivement critiqué les restrictions sur l'exportation de puces adoptées le lundi 21 décembre 2026 par le Congrès américain. Cette décision intervient à la suite d'un scandale impliquant le fabricant Nvidia.",
+   "corps": "Après l'adoption par le Congrès américain, le lundi 21 décembre 2026, de mesures visant à limiter l'accès de la Chine aux composants électroniques avancés, Pékin a qualifié ces dispositions de fautives. Selon Deutsche Welle le 22 décembre 2026, la Chine a qualifié ces mesures d'inacceptables, tandis que des responsables européens et néerlandais ont également exprimé des réserves sur cette décision.\n\nLe président américain Donald Trump a déclaré le mercredi 23 décembre 2026, selon Bloomberg, qu'il examinait le texte législatif transmis pour promulgation, sans confirmer immédiatement s'il allait le signer. Cette législation fait suite aux auditions du dirigeant de l'entreprise Nvidia, Jensen Huang, devant le Congrès au sujet du contournement des interdictions d'exportation vers la Chine, d'après les informations diffusées par The Hindu le 22 décembre 2026.\n\nLes mesures adoptées prévoient un renforcement de la surveillance du Congrès sur l'exportation de ces composants électroniques essentiels au secteur de l'intelligence artificielle. Les entreprises concernées devront assurer un suivi précis de certains types de puces, selon Al Jazeera le 22 décembre 2026. L'Union européenne et les Pays-Bas ont partagé des critiques concernant ces restrictions, d'après Deutsche Welle le 22 décembre 2026.\n\nL'élément manquant concerne la réaction détaillée des autres partenaires internationaux face à cette escalade des contrôles à l'exportation.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-20T13:31:00Z",
+   "suite_de": "2026-12-22-monde-001",
+   "mots": 240,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le Congres des Etats-Unis adopte des restrictions sur les puces electroniques",
+   "chapeau": "Le Parlement americain a valide une legislation pour limiter la vente de semi-conducteurs avances vers la Chine suite a une affaire concernant Nvidia. Les textes ont ete approuves par le Senat et la Chambre des representants les 20 et 21 decembre 2026.",
+   "corps": "Le Congres des Etats-Unis a vote des mesures pour encadrer la vente de puces electroniques avancees. Ces composants servent au developpement de l'intelligence artificielle, qui regroupe les technologies permettant aux machines de simuler l'intelligence humaine.\n\nLe Senat a valide trois projets de loi le dimanche 20 decembre 2026 (Folha de S.Paulo, 20/12/2026). La Chambre des representants a ensuite adopte le texte le lundi 21 decembre 2026 par 331 voix contre 0 (Folha de S.Paulo, 22/12/2026). Le texte a ete transmis au president Donald Trump pour promulgation (Folha de S.Paulo, 22/12/2026).\n\nLa legislation impose l'installation de systemes de geolocalisation sur ces composants (NPR, 22/12/2026). Elle restreint egalement la vente de materiel servant a fabriquer ces puces (NPR, 22/12/2026). Ces decisions surviennent apres une affaire impliqueisant l'entreprise Nvidia et son dirigeant Jensen Huang (Folha de S.Paulo, 22/12/2026).\n\nLes autorites chinoises ont critique ces mesures (Der Spiegel, 22/12/2026). Pekin accuse Washington de contraindre d'autres pays a accepter une reglementation arbitraire (El Pais, 22/12/2026). Les elus republicains americains affirment refuser que la Chine s'approprie la technologie nationale (El Pais, 22/12/2026). Des preoccupations existent egalement en Europe, au Japon et en Inde (openthemagazine.com, 22/12/2026).",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80"
+    },
+    {
+     "nom": "openthemagazine.com",
+     "url": "https://openthemagazine.com/world/explained-us-congress-targets-chinas-ai-chips-why-are-nvidia-and-americas-own-allies-worried"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/congreso-impulsa-endurecimiento-restricciones-exportaciones-chips-china-20261221190655-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-20T19:37:00Z",
+   "suite_de": null,
+   "mots": 256,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le gouvernement américain vend le siège de la Croix-Rouge à Donald Trump",
+   "chapeau": "L'administration américaine a accepté de céder le siège de la Croix-Rouge américaine à la fondation de la bibliothèque présidentielle de Donald Trump. Cette transaction immobilière à Washington suscite de vives réactions de la part de l'organisation humanitaire et des élus démocrates le lundi 21 décembre 2026.",
+   "corps": "Le président des États-Unis Donald Trump a confirmé le mardi 22 décembre 2026 que le gouvernement fédéral a signé un contrat pour vendre l'ensemble immobilier situé à Washington. Ce bâtiment abrite le siège de la Croix-Rouge américaine.\n\nLe chef de l'État a indiqué que ce site servira de bureaux annexes pour la Maison-Blanche selon Bloomberg le 22 décembre 2026. L'organisation humanitaire a qualifié cette transaction de décevante selon The Straits Times le 22 décembre 2026.\n\nDes législateurs démocrates ont contesté la base légale de cette vente selon The Straits Times le 22 décembre 2026. Ils qualifient cette opération d'illégale et promettent de la bloquer selon NPR le 22 décembre 2026.\n\n## Ce que disent les sources\n\nLe prix de vente s'élève à 25 millions de dollars selon Bloomberg le 22 décembre 2026, alors que la propriété a été évaluée à 111 millions de dollars selon la même source à la même date. L'administration Trump affirme qu'elle a respecté la loi selon BBC News le 23 décembre 2026.\n\nCertains éléments manquent pour connaître l'ensemble des modalités juridiques de la vente.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-government-deal-would-sell-red-cross-hq-to-trump-foundation-media"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+    },
+    {
+     "nom": "midutahradio.com",
+     "url": "https://midutahradio.com/news/national-news/trump-administrations-deal-to-sell-red-cross-hq-to-presidents-library-for-25m-sparks-backlash"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cmd66qw0wdjdo"
+    }
+   ],
+   "premiere_parution": "2026-12-22T01:45:00Z",
+   "suite_de": null,
+   "mots": 224,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Donald Trump et Gadi Eisenkot écartent tout plan immédiat contre l'Iran",
+   "chapeau": "Le président américain Donald Trump et le nouveau premier ministre israélien Gadi Eisenkot se sont rencontrés mardi 22 décembre 2026 en Floride. À l'issue de cet entretien, le dirigeant américain a indiqué que les deux pays ne prévoyaient pas d'action militaire immédiate contre l'Iran.",
+   "corps": "Lors de leur première réunion bilatérale à Mar-a-Lago, le président américain Donald Trump a déclaré mardi 23 décembre 2026 (Le Figaro, 23/12/2026 à 04:19) qu'aucun plan militaire immédiat ne visait l'Iran. Le nouveau premier ministre israélien Gadi Eisenkot a qualifié le président américain de meilleur ami d'Israël au cours de cette même journée (franceinfo, 23/12/2026 à 09:36).\n\nLe président américain a affirmé que l'Iran se trouvait en position de faiblesse sur les plans militaire et économique, selon NPR le 23/12/2026 à 10:11. Il a également déclaré que Washington cesserait son aide annuelle, d'après le Financial Times le 23/12/2026 à 04:45.\n\n## Ce que disent les sources\n\nLe président américain Donald Trump soutient que les Israéliens n'attendent plus de financements de la part des États-Unis, selon Haaretz le 23/12/2026 à 09:03. Le premier ministre israélien Gadi Eisenkot conteste cette version et affirme que la question de l'aide militaire n'a pas été abordée lors de leur entretien, d'après le même média le 23/12/2026 à 09:03.\n\nPar ailleurs, Haaretz indique le 23/12/2026 à 09:03 que les États-Unis ont accepté la proposition israélienne de créer une équipe conjointe chargée de coordonner la stratégie concernant l'Iran.\n\nCertaines précisions sur la teneur exacte des discussions budgétaires et stratégiques manquent dans les rapports officiels.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-22T15:29:44Z",
+   "suite_de": "2026-12-22-monde-002",
+   "mots": 271,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Des attaques russes frappent l'Ukraine avant une trêve de Noël",
+   "chapeau": "Des frappes russes ont touché Kiev et d'autres villes ukrainiennes dans la nuit du 22 au 23 décembre 2026, à l'approche d'un cessez-le-feu. Ces actions ont causé des victimes et endommagé des infrastructures.",
+   "corps": "Les forces russes ont lancé des missiles balistiques et des drones contre la capitale ukrainienne ainsi que sur d'autres régions. Ces opérations surviennent à deux jours de la mise en place d'un cessez-le-feu de vacances dans le conflit qui dure depuis près de cinq ans.\n\nDans la ville de Zaporizhzhia, les bombardements ont fait des victimes et des blessés, parmi lesquels un enfant, selon le service étatique des urgences ukrainien cité par Deutsche Welle le 23 décembre 2026. L'Ukraine a également intensifié ses actions contre des ponts et a annoncé le lancement d'un nouveau missile balistique de fabrication nationale, d'après BBC News le 23 décembre 2026. De son côté, la Russie a confirmé avoir mené une frappe d'envergure, selon Deutsche Welle le 23 décembre 2026. La trêve envisagée comprend une série de cessez-le-feu de 48 heures.\n\n## Ce que disent les sources\n\nLe nombre de victimes varie selon les médias. The Straits Times indique au moins 12 morts et des dizaines de blessés d'après des officiels le 22 décembre 2026. Al Jazeera et Deutsche Welle avancent le chiffre d'un mort à Kiev et de six morts à Zaporizhzhia le 23 décembre 2026. BBC News mentionne pour sa part au moins sept personnes tuées le 23 décembre 2026. Bloomberg précise que la trêve est parrainée par le président américain Donald Trump le 23 décembre 2026.\n\nCertains détails concernant les bilans humains complets manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/russian-attacks-on-kyiv-hit-apartment-buildings-injure-two"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cre33wvjq8qno"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "bordermail.com.au",
+     "url": "https://bordermail.com.au/story/9413426/russian-forces-attack-kyiv-with-ballistic-missiles"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-23/russia-mounts-massive-attack-on-kyiv-a-day-before-holiday-truce"
+    }
+   ],
+   "premiere_parution": "2026-12-22T17:51:12Z",
+   "suite_de": null,
+   "mots": 268,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-sciences-001",
+   "rubrique": "sciences",
+   "format": "breve",
+   "titre": "SpaceX recupere les deux etages de sa fusee Starship au Texas",
+   "chapeau": "La societe SpaceX a pose le vaisseau Starship sur sa base du Texas le mardi 22 decembre 2026. L'entreprise acheve ainsi la recuperation integrale des deux elements d'un lanceur orbital au cours de la meme mission.",
+   "corps": "Apres avoir capture le propulseur inferieur au decollage lundi, l'entreprise a recupere l'etage superieur sur le site de tir mardi 22 decembre 2026, selon Bloomberg.\n\nKate Tice, responsable chez SpaceX, precise le mardi 22 decembre 2026 qu'il s'agit d'une premiere recuperation complete d'un systeme de vol orbital. Clayton Swope, directeur adjoint au Center for Strategic and International Studies, indique le mardi 22 decembre 2026 que cette reutilisabilite integrale pourrait baisser le cout d'acces a l'orbite terrestre.\n\nRob Meyerson, ancien dirigeant d'entreprise, estime le mardi 22 decembre 2026 que cette reussite aide les futures missions lunaires.\n\nUn element manque pour determiner l'impact precis de cette operation sur le calendrier des futurs lancements.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cq988yn96773o"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket"
+    }
+   ],
+   "premiere_parution": "2026-12-20T12:07:13Z",
+   "suite_de": "2026-12-22-monde-005",
+   "mots": 147,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-sport-001",
+   "rubrique": "sport",
+   "format": "breve",
+   "titre": "Six professionnels de santé condamnés pour la mort de Diego Maradona",
+   "chapeau": "La justice argentine a condamné mardi 22 décembre six membres de l'équipe médicale à des peines de prison pour le décès de Diego Maradona. Le tribunal de San Isidro a rendu son verdict après un procès concernant les négligences liées à la mort du footballeur en 2020.",
+   "corps": "Un tribunal de San Isidro, près de Buenos Aires, a prononcé des peines de prison allant de trois à dix ans pour six professionnels de santé impliqués dans le suivi médical de Diego Maradona. L'ancien médecin du joueur, Leopoldo Luque, a écopé de dix ans d'emprisonnement selon La Croix (22/12/2026 à 23:26). Les autres membres de l'équipe médicale ont reçu des peines diverses pour leur responsabilité dans le décès de la légende argentine.\n\nDiego Maradona est décédé le 25 novembre 2020 à l'âge de 60 ans des suites d'une crise cardiaque, selon les informations rapportées par le Corriere della Sera (22/12/2026 à 22:33) et NRC (22/12/2026 à 21:35). L'enquête a mis en évidence une insuffisance des soins prodigués au sportif durant les deux semaines précédant sa disparition, d'après L'Équipe (23/12/2026 à 03:10).\n\nLes avocats de la défense ont annoncé que l'ensemble des six condamnés feront appel de cette décision judiciaire, d'après Le Figaro (23/12/2026 à 01:04).\n\n## Ce que disent les sources\n\nCertaines sources comme La Croix (22/12/2026 à 23:26) et Le Figaro (23/12/2026 à 01:04) mentionnent six professionnels de santé condamnés, tandis que d'autres dépêches, notamment Al Jazeera (23/12/2026 à 01:34), ciblent principalement trois membres de l'équipe médicale.\n\nLe montant exact de toutes les peines individuelles n'est pas détaillé de manière identique par l'ensemble des sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/mort-de-maradona-trois-professionnels-de-sante-ecopent-de-8-a-10-ans-de-prison-20261222"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/sports/football/proces-de-la-mort-de-maradona-les-six-professionnels-de-sante-condamnes-annoncent-qu-ils-feront-appel-20261222"
+    },
+    {
+     "nom": "L'Équipe",
+     "url": "https://lequipe.fr/Football/Article/-c-est-pour-diego-qui-regarde-depuis-le-ciel-l-emotion-et-la-satisfaction-en-argentine-apres-les-peines-de-prison-prononcees-au-proces-de-la-mort-de-maradona/1752786"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/esporte/2026/12/quem-e-quem-na-equipe-medica-condenada-pela-morte-de-maradona.shtml"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/proces-maradona-la-justice-rend-son-verdict-sur-les-responsabilites-dans-la-mort-de-dieu-20261222_FCGH5IQ72NEJDPZLITZHFGEFKY"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/22/leden-uit-het-medisch-team-van-argentijnse-voetballegende-maradona-veroordeeld-tot-celstraffen-voor-doodslag-a4944470"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/sport/sei-condannati-per-la-morte-di-maradona-la-lettura-della-sentenza/7923c35a-2315-4497-9ba3-f391d6dc5xlk"
+    }
+   ],
+   "premiere_parution": "2026-12-21T21:56:21Z",
+   "suite_de": null,
+   "mots": 287,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-23-culture-001",
+   "rubrique": "culture",
+   "format": "breve",
+   "titre": "L'acteur et realisateur americain Clint Eastwood est mort a 96 ans",
+   "chapeau": "L'acteur et realisateur Clint Eastwood est mort le mardi 22 decembre 2026 a l'age de 96 ans en Californie. Sa disparition a ete confirmee le meme jour par son entourage professionnel.",
+   "corps": "Clint Eastwood a participe a 118 films au cours de sa carriere selon le journal Folha de S.Paulo du 23 decembre 2026. Il s'est fait connaitre grace aux westerns de Sergio Leone et a des roles de policier d'apres les informations publiees par Liberation le 23 decembre 2026.\n\nIl a egalement realise de nombreux films et a remporte cinq prix Oscar selon le Corriere della Sera du 23 decembre 2026. Parmi ses oeuvres notables figurent Impitoyable et Million Dollar Baby d'apres Le Monde du 23 decembre 2026.\n\nLes funerailles se derouleront en forme privee d'apres le Corriere della Sera du 23 decembre 2026.\n\n## Ce que disent les sources\n\nLe journal Al Jazeera indique le 23 decembre 2026 que Clint Eastwood est mort de causes naturelles dans son ranch en Californie. Les autres sources mentionnent son deces en Californie sans preciser la cause exacte, a l'image de Folha de S.Paulo le 23 decembre 2026 qui precise que la cause n'a pas ete divulguee par le porte-parole de la famille.\n\nLa duree exacte de sa carriere artistique n'est pas precisee de maniere identique par l'ensemble des sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/relembre-filmes-essenciais-de-clint-eastwood-morto-aos-96-anos-como-ator-e-diretor.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/culture/cinema/mort-de-clint-eastwood-bon-brut-et-geant-20261223_36FL2O3QMFBPZJJ36JVOVEPODM"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/spettacoli/26_dicembre_23/clint-eastwood-morto-anni-7c2b9cf3-79b6-4dfb-a790-3476fe2bcxlk.shtml"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-nom-synonyme-de-cinema-homme-au-talent-remarquable-suivez-les-hommages-a-la-legende-du-septieme-art_6824844_3246.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/kultur/kino/clint-eastwood-ist-tot-der-glorreiche-halunke-bilder-einer-legende-a-b3688c1f-705f-4a71-bbb7-a6e0f5fa1469"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmeww1742pv7o"
+    }
+   ],
+   "premiere_parution": "2026-12-23T01:00:00Z",
+   "suite_de": null,
+   "mots": 218,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-23-geopolitique-001",
+  "2026-12-23-monde-001",
+  "2026-12-23-culture-001",
+  "2026-12-23-sport-001",
+  "2026-12-23-monde-002",
+  "2026-12-23-sciences-001",
+  "2026-12-23-geopolitique-002",
+  "2026-12-23-monde-003"
+ ]
+}

@@ -1,6 +1,140 @@
 {
- "maj": "2026-12-22T10:26:00Z",
+ "maj": "2026-12-23T01:28:50Z",
  "alertes": [
+  {
+   "id": "2026-12-23-alerte-01",
+   "date": "2026-12-23",
+   "publiee_a": "2026-12-23T01:27:45Z",
+   "titre": "Donald Trump écarte toute action militaire immédiate contre l'Iran",
+   "texte": "Le président américain Donald Trump a affirmé mardi ne préparer aucune offensive imminente visant l'Iran. Il s'exprimait en Floride à la suite d'un échange avec le Premier ministre israélien Gadi Eisenkot.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261222-apr%C3%A8s-sa-rencontre-avec-eisenkot-trump-minimise-les-chances-d-une-nouvelle-offensive-contre-l-iran"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-23/ty-article/.premium/trump-says-no-immediate-plans-for-attack-in-iran-after-meeting-eisenkot/000001a2-a003-dcd0-adbf-bc176b020000"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml"
+    }
+   ],
+   "cluster": "11ed4599e830dd3f",
+   "urls": [
+    "https://bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
+    "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
+    "https://france24.com/fr/moyen-orient/20261222-apr%C3%A8s-sa-rencontre-avec-eisenkot-trump-minimise-les-chances-d-une-nouvelle-offensive-contre-l-iran",
+    "https://ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+    "https://haaretz.com/us-news/2026-12-23/ty-article/.premium/trump-says-no-immediate-plans-for-attack-in-iran-after-meeting-eisenkot/000001a2-a003-dcd0-adbf-bc176b020000",
+    "https://lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+    "https://straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
+    "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml",
+    "https://yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html"
+   ]
+  },
+  {
+   "id": "2026-12-23-alerte-02",
+   "date": "2026-12-23",
+   "publiee_a": "2026-12-23T01:28:50Z",
+   "titre": "Donald Trump reçoit le Premier ministre israélien Gadi Eisenkot en Floride",
+   "texte": "Le président américain Donald Trump a accueilli le nouveau chef du gouvernement israélien Gadi Eisenkot dans sa résidence de Floride ce mardi. Les deux dirigeants ont tenu leur premier entretien officiel afin d'aborder la question iranienne.",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmn003y2p407o"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/new-israel-pm-meets-trump-as-iran-looms"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/trump-and-israel-s-eisenkot-meet-in-first-face-to-face-talks"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+    }
+   ],
+   "cluster": "30ae9a61af7fea9d",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
+    "https://aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm",
+    "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump",
+    "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump",
+    "https://asia.nikkei.com/politics/international-relations/trump-and-israel-s-eisenkot-meet-in-first-face-to-face-talks",
+    "https://bbc.co.uk/news/articles/cmn003y2p407o",
+    "https://bbc.com/news/articles/cmn003y2p407o",
+    "https://bloomberg.com/news/articles/2026-12-21/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security",
+    "https://bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-at-mar-a-lago-video",
+    "https://bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
+    "https://bloomberg.com/news/videos/2026-12-22/miller-expects-successful-eisenkot-trump-meeting-video",
+    "https://bloomberg.com/news/videos/2026-12-22/trump-eisenkot-set-for-mar-a-lago-talks-tonight-video",
+    "https://bloomberg.com/news/videos/2026-12-22/trump-eisenkot-set-to-discuss-iran-regional-security-video",
+    "https://dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+    "https://france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+    "https://france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+    "https://france24.com/fr/vid%C3%A9o/20261222-isra%C3%ABl-eisenkot-va-rencontrer-donald-trump-pour-la-premi%C3%A8re-fois-%C3%A0-mar-a-lago",
+    "https://france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+    "https://franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html",
+    "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html",
+    "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html",
+    "https://ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b?syn-25a6b1a6=1",
+    "https://haaretz.com/us-news/2026-12-22/ty-article/.premium/eisenkot-to-meet-trump-with-iran-gaza-and-u-s-aid-on-the-table/000001a2-9f73-da91-afeb-ffff04bc0000",
+    "https://la-croix.com/international/israel-etats-unis-gadi-eisenkot-chez-donald-trump-une-visite-express-pour-s-apprivoiser-20261221",
+    "https://lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222",
+    "https://lefigaro.fr/international/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-ce-mardi-aux-etats-unis-20261222",
+    "https://lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
+    "https://liberation.fr/international/amerique/eisenkot-nest-pas-aux-antipodes-de-netanyahou-avec-le-nouveau-gouvernement-quel-avenir-pour-lalliance-israelo-americaine-20261222_RPP4IFO4IBGFFOX6AVYCQLYCLM",
+    "https://liberation.fr/international/moyen-orient/laustere-gadi-eisenkot-recu-par-donald-trump-sous-les-ors-de-mar-a-lago-20261222_PHBYQHOAVRGEDOTS7J2LTB5PHA",
+    "https://rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons",
+    "https://rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
+    "https://straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+    "https://straitstimes.com/world/united-states/new-israel-pm-meets-trump-as-iran-looms",
+    "https://thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+    "https://thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+    "https://wdtimes.com/news/national/ap-news-summary-at-2-03-a-m-est/article_355fc444-9bc7-5831-a438-dfaed2b63c2d.html"
+   ]
+  },
   {
    "id": "2026-12-22-alerte-03",
    "date": "2026-12-22",
@@ -1228,171 +1362,6 @@
     "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16?evenement=1b8cf51e14",
     "https://haaretz.com/israel-news/2026-12-16/ty-article/.premium/two-un-peacekeepers-killed-by-accidental-idf-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
     "https://straitstimes.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports"
-   ]
-  },
-  {
-   "id": "2026-12-15-alerte-01",
-   "date": "2026-12-15",
-   "publiee_a": "2026-12-15T12:04:03Z",
-   "titre": "Les États-Unis et l'Inde signent un accord commercial bilatéral",
-   "texte": "Le président américain Donald Trump et le premier ministre indien Narendra Modi ont officialisé un accord commercial le lundi 14 décembre 2026 à Miami. Cet engagement vise un volume d'échanges de 500 milliards de dollars d'ici 2030.",
-   "sources": [
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/trump-signs-trade-deal-with-india-says-it-is-worth-us500-billion"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/les-etats-unis-et-l-inde-signent-un-accord-commercial-au-g20-20261215"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-15/us-india-trade-deal-confronts-lingering-distrust-video"
-    },
-    {
-     "nom": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
-    }
-   ],
-   "cluster": "8713f24303911b7d",
-   "urls": [
-    "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
-    "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister",
-    "https://bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20",
-    "https://bloomberg.com/news/articles/2026-12-14/trump-tells-g20-leaders-he-ll-sign-trade-agreement-with-india",
-    "https://bloomberg.com/news/articles/2026-12-15/trump-s-trade-truce-with-india-brings-relief-but-new-doubts",
-    "https://bloomberg.com/news/videos/2026-12-15/us-india-trade-deal-confronts-lingering-distrust-video",
-    "https://dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14?evenement=a2564fb593",
-    "https://franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html",
-    "https://la-croix.com/les-etats-unis-et-l-inde-signent-un-accord-commercial-au-g20-20261215",
-    "https://lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html",
-    "https://news.webindia123.com/news/Articles/World/20261214/4532646.html",
-    "https://reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14",
-    "https://straitstimes.com/world/united-states/trump-signs-trade-deal-with-india-says-it-is-worth-us500-billion",
-    "https://thehindu.com/news/international/donald-trump-says-us-to-sign-trade-deal-with-india/article71815553.ece",
-    "https://thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
-    "https://thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
-    "https://thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece"
-   ]
-  },
-  {
-   "id": "2026-12-15-alerte-02",
-   "date": "2026-12-15",
-   "publiee_a": "2026-12-15T12:10:19Z",
-   "titre": "La Russie et l'Ukraine entament un échange de prisonniers inédit",
-   "texte": "La Russie et l'Ukraine débutent ce mardi 15 décembre 2026 un échange de prisonniers en Biélorussie. Les opérations doivent se dérouler sur deux jours.",
-   "sources": [
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/bielorrusia-anuncia-mayor-intercambio-prisioneros-rusia-ucrania-20261215103013-nt.html"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-15/ukraine-and-russia-to-begin-biggest-pow-swap-since-2022-invasion"
-    },
-    {
-     "nom": "bordermail.com.au",
-     "url": "https://bordermail.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html"
-    }
-   ],
-   "cluster": "45993f435edf6e6e",
-   "urls": [
-    "https://abc.es/internacional/bielorrusia-anuncia-mayor-intercambio-prisioneros-rusia-ucrania-20261215103013-nt.html",
-    "https://bloomberg.com/news/articles/2026-12-15/ukraine-and-russia-to-begin-biggest-pow-swap-since-2022-invasion",
-    "https://bordermail.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap",
-    "https://dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
-    "https://straitstimes.com/world/europe/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days"
-   ]
-  },
-  {
-   "id": "2026-12-15-alerte-03",
-   "date": "2026-12-15",
-   "publiee_a": "2026-12-15T12:12:08Z",
-   "titre": "Vladimir Poutine intervient au sommet du G20 à Miami",
-   "texte": "Le président russe Vladimir Poutine s'est exprimé par visioconférence devant les dirigeants du G20 réunis à Miami, lundi 14 décembre 2026. Les représentants des nations européennes ont immédiatement répliqué aux propos du chef d'État sur le conflit ukrainien.",
-   "sources": [
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine"
-    },
-    {
-     "nom": "NRC",
-     "url": "https://nrc.nl/nieuws/2026/12/15/de-russische-president-poetin-spreekt-wereldleiders-toe-op-g20-maar-luistert-niet-naar-hun-antwoord-a4943822"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/g20/g20-en-floride-l-objectif-de-poutine-etait-de-se-replacer-au-centre-du-jeu-international-et-c-est-en-bonne-partie-une-mission-accomplie-constate-l-essayiste-romuald-sciora_8330109.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/sommet-du-g20-a-miami-la-russie-au-cour-des-divisions-d-un-monde-fracture-et-sans-arbitre-20261215"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215"
-    }
-   ],
-   "cluster": "3943cb0f3b516126",
-   "urls": [
-    "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261215-le-kremlin-cherche-t-il-une-confrontation-avec-l-otan",
-    "https://france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
-    "https://franceinfo.fr/monde/g20/g20-en-floride-l-objectif-de-poutine-etait-de-se-replacer-au-centre-du-jeu-international-et-c-est-en-bonne-partie-une-mission-accomplie-constate-l-essayiste-romuald-sciora_8330109.html",
-    "https://franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html",
-    "https://franceinfo.fr/replay-radio/ca-dit-quoi/mort-de-raoni-poutine-vs-europe-au-g20-et-fin-de-la-2g-ca-dit-quoi-ce-mardi-15-decembre_8320812.html",
-    "https://la-croix.com/international/sommet-du-g20-a-miami-la-russie-au-cour-des-divisions-d-un-monde-fracture-et-sans-arbitre-20261215",
-    "https://la-croix.com/international/ukraine-russie-jour-1755-point-conflit-ukrainien-poutine-aujourdhui-20261214",
-    "https://lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214",
-    "https://lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215",
-    "https://lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
-    "https://lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html",
-    "https://lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html",
-    "https://liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4",
-    "https://nrc.nl/nieuws/2026/12/14/jetten-europese-leiders-geven-poetin-heel-duidelijk-weerwoord-als-hij-inbelt-bij-g20-a4943787",
-    "https://nrc.nl/nieuws/2026/12/15/de-russische-president-poetin-spreekt-wereldleiders-toe-op-g20-maar-luistert-niet-naar-hun-antwoord-a4943822",
-    "https://rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine",
-    "https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml"
    ]
   }
  ]

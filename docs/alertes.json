@@ -1,6 +1,65 @@
 {
- "maj": "2026-12-23T10:08:44Z",
+ "maj": "2026-12-24T01:38:49Z",
  "alertes": [
+  {
+   "id": "2026-12-24-alerte-01",
+   "date": "2026-12-24",
+   "publiee_a": "2026-12-24T01:38:49Z",
+   "titre": "Les États-Unis et la Chine prolongent leur trêve douanière jusqu'au 10 juillet",
+   "texte": "Le secrétaire américain au Trésor Scott Bessent a annoncé la prolongation pour six mois de la trêve commerciale entre Washington et Pékin, repoussant l'échéance au 10 juillet. Cette décision du 23 décembre 2026 vise à éviter des perturbations économiques pendant la négociation sur les droits de douane.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eeuu-china-prorrogan-seis-meses-tregua-arancelaria-20261223224140-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
+    }
+   ],
+   "cluster": "00288b05d7cb7b57",
+   "urls": [
+    "https://abc.es/internacional/eeuu-china-prorrogan-seis-meses-tregua-arancelaria-20261223224140-nt.html",
+    "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+    "https://bbc.co.uk/news/articles/cwr55m6j35r9o",
+    "https://bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+    "https://bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+    "https://bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+    "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+    "https://france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+    "https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+    "https://lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+    "https://rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+    "https://straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+    "https://thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+    "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
+   ]
+  },
   {
    "id": "2026-12-23-alerte-03",
    "date": "2026-12-23",
@@ -1237,192 +1296,6 @@
     "https://wflanews.iheart.com/content/2026-12-16-google-to-pay-1-billion-to-settle-ftc-case-over-ai-chatbot",
     "https://wncw.org/2026-12-16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
     "https://wxpr.org/2026-12-16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
-   ]
-  },
-  {
-   "id": "2026-12-16-alerte-01",
-   "date": "2026-12-16",
-   "publiee_a": "2026-12-16T17:22:12Z",
-   "titre": "La famille de Ginette Kolinka assistera à l'hommage national aux Invalides",
-   "texte": "Les proches de Ginette Kolinka confirment leur présence à la cérémonie organisée jeudi 17 décembre aux Invalides, à Paris. Ils maintiennent ce déplacement malgré la participation contestée d'élus du Rassemblement national.",
-   "sources": [
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/a-vif/hommage-national-a-ginette-kolinka-l-ironie-de-lhistoire-20261216"
-    }
-   ],
-   "cluster": "1845f9f9b42c8c32",
-   "urls": [
-    "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
-    "https://france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261216-hommage-%C3%A0-ginette-kolinka-les-limites-de-la-d%C3%A9diabolisation-du-rn",
-    "https://france24.com/fr/france/20261214-hommage-national-ginette-kolinka-presence-rassemblement-national-polemique-extreme-droite",
-    "https://france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
-    "https://france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-    "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille",
-    "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
-    "https://france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-    "https://franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html",
-    "https://franceinfo.fr/politique/front-national/le-rn-sera-present-a-l-hommage-national-de-ginette-kolinka_8330235.html",
-    "https://franceinfo.fr/politique/hommage-a-ginette-kolinka-monsieur-macron-devrait-surtout-reflechir-a-sa-responsabilite-directe-dans-le-retour-de-l-antisemitisme-repond-jean-philippe-tanguy-au-president_8331462.html",
-    "https://franceinfo.fr/politique/la-famille-de-ginette-kolinka-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-national-preside-par-emmanuel-macron_8329149.html",
-    "https://franceinfo.fr/politique/temoignage-ce-serait-vraiment-un-outrage-a-sa-memoire-la-belle-fille-de-ginette-kolinka-se-dit-fermement-opposee-a-la-presence-du-rn-a-l-hommage-national_8329257.html",
-    "https://franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-le-rn-a-t-il-sa-place-a-l-hommage-a-ginette-kolinka_8331372.html",
-    "https://franceinfo.fr/replay-radio/8h30-fauvelle-dely/le-rn-present-a-l-hommage-national-a-ginette-kolinka-antisemitisme-presidentielle-le-8h30-franceinfo-de-haim-korsia_8310270.html",
-    "https://franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/edito-ginette-kolinka-pourquoi-le-rn-veut-il-s-imposer-a-l-hommage-national_8331924.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/ginette-kolinka-un-hommage-au-c-ur-de-la-polemique_8330325.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-il-faut-respecter-les-volontes-de-la-famille-estime-gerard-larcher-au-sujet-de-la-presence-du-rn_8331501.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-devrait-faire-un-pas-de-retrait-estime-le-grand-rabbin-de-france-qui-appelle-a-respecter-la-volonte-de-la-famille_8331486.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-est-un-non-respect-a-la-memoire-et-a-la-dignite-reagit-le-petit-fils-des-resistants-raymond-et-lucie-aubrac_8330298.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/si-j-ai-ete-deportee-c-est-bien-parce-qu-elle-etait-au-pouvoir-ce-que-disait-ginette-kolinka-a-propos-de-l-extreme-droite_8329965.html",
-    "https://franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
-    "https://la-croix.com/a-vif/hommage-national-a-ginette-kolinka-l-ironie-de-lhistoire-20261216",
-    "https://la-croix.com/politique/hommage-a-ginette-kolinka-ce-que-la-rescapee-des-camps-disait-du-rn-20261215",
-    "https://la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-    "https://la-croix.com/societe/hommage-national-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-du-rn-20261214",
-    "https://lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
-    "https://lefigaro.fr/actualite-france/mort-de-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-prevu-jeudi-a-paris-20261214",
-    "https://lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216",
-    "https://lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
-    "https://lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215",
-    "https://lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216",
-    "https://lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215",
-    "https://lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216",
-    "https://lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html",
-    "https://lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html",
-    "https://lemonde.fr/politique/article/2026/12/14/hommage-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rassemblement-national_6821612_823448.html",
-    "https://lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
-    "https://lemonde.fr/politique/article/2026/12/16/hommage-national-a-ginette-kolinka-le-grand-rabbin-de-france-appelle-le-rn-qui-maintient-sa-presence-a-faire-un-pas-de-retrait_6822170_823448.html",
-    "https://lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html",
-    "https://lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
-    "https://liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI",
-    "https://liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM",
-    "https://liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU",
-    "https://liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4",
-    "https://liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M",
-    "https://liberation.fr/politique/le-rn-simpose-malgre-tout-a-la-ceremonie-en-lhonneur-de-ginette-kolinka-la-famille-pouvait-decliner-un-hommage-national-20261215_ECRBKIO3SRDNRNW6QLGUQJ225Y",
-    "https://liberation.fr/politique/les-proches-de-ginette-kolinka-sopposent-a-la-venue-du-rn-a-lhommage-national-20261214_HOJDL5QZSJBONAPFJB2M2N6BEQ",
-    "https://liberation.fr/societe/hommage-national-pour-ginette-kolinka-comme-pour-pengo-bossio-wangi-le-dernier-mot-devrait-toujours-revenir-aux-familles-20261215_VV4F4YWHW5DCZHRMSEBJG4QB5U",
-    "https://liberation.fr/societe/michel-wieviorka-sociologue-la-presence-du-rn-a-cette-ceremonie-est-en-totale-contradiction-avec-ce-qua-ete-lexistence-de-ginette-kolinka-20261215_LU66ZYUDZVGUTAPV3ZJ7QL2V3A",
-    "https://rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
-    "https://tvmag.lefigaro.fr/programme-tv/actu-tele/hommage-national-a-ginette-kolinka-ou-et-a-quelle-heure-suivre-la-ceremonie-en-direct-20261216"
-   ]
-  },
-  {
-   "id": "2026-12-16-alerte-02",
-   "date": "2026-12-16",
-   "publiee_a": "2026-12-16T17:22:57Z",
-   "titre": "Emmanuel Macron affirme le soutien de la France à l'Ukraine",
-   "texte": "Emmanuel Macron a reçu Volodymyr Zelensky ce mercredi 16 décembre à Paris. Le chef de l'État français a soutenu la volonté de paix de l'Ukraine face aux déclarations de Donald Trump.",
-   "sources": [
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/macron-backs-zelenskiy-in-rebuke-to-trump-touts-anti-ballistic-missile-progress"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216"
-    }
-   ],
-   "cluster": "7842b2177ca8172e",
-   "urls": [
-    "https://france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump",
-    "https://france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html",
-    "https://la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216",
-    "https://lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
-    "https://rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
-    "https://straitstimes.com/world/europe/macron-backs-zelenskiy-in-rebuke-to-trump-touts-anti-ballistic-missile-progress"
-   ]
-  },
-  {
-   "id": "2026-12-16-alerte-03",
-   "date": "2026-12-16",
-   "publiee_a": "2026-12-16T17:25:41Z",
-   "titre": "Deux casques bleus népalais tués par des tirs israéliens en Syrie",
-   "texte": "Deux casques bleus népalais sont morts le mercredi 16 décembre 2026 dans le sud de la Syrie après le tir d'un obus israélien sur une installation des Nations unies. L'armée israélienne a déclaré avoir touché ce bâtiment par erreur.",
-   "sources": [
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/israel-news/2026-12-16/ty-article/.premium/two-un-peacekeepers-killed-by-accidental-idf-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-16/israel-accidently-kills-two-nepalese-un-peacekeepers-in-syria"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c6j9mkke711no"
-    }
-   ],
-   "cluster": "108416a2280e5150",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
-    "https://aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers",
-    "https://aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2",
-    "https://bbc.co.uk/news/articles/c6j9mkke711no",
-    "https://bloomberg.com/news/articles/2026-12-16/israel-accidently-kills-two-nepalese-un-peacekeepers-in-syria",
-    "https://dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16?evenement=1b8cf51e14",
-    "https://haaretz.com/israel-news/2026-12-16/ty-article/.premium/two-un-peacekeepers-killed-by-accidental-idf-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
-    "https://straitstimes.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports"
    ]
   }
  ]

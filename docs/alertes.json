@@ -1,6 +1,108 @@
 {
- "maj": "2026-12-24T01:38:49Z",
+ "maj": "2026-12-24T10:27:29Z",
  "alertes": [
+  {
+   "id": "2026-12-24-alerte-02",
+   "date": "2026-12-24",
+   "publiee_a": "2026-12-24T10:25:11Z",
+   "titre": "Une trêve de quarante-huit heures débute entre l'Ukraine et la Russie",
+   "texte": "La Russie et l'Ukraine appliquent un cessez-le-feu de deux jours depuis le 24 décembre 2026 sur le front ukrainien. Cet accord négocié avec Washington prévoit l'arrêt des combats pour les célébrations de Noël.",
+   "sources": [
+    {
+     "nom": "ONU Info",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1160060"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4"
+    }
+   ],
+   "cluster": "14ad648855f9d352",
+   "urls": [
+    "https://ata.gov.al/2026/12/24/ukraine-fillon-i-pari-nga-tri-armepushimet-ne-luften-me-rusine",
+    "https://france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+    "https://france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
+    "https://france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
+    "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
+    "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/les-treves-ont-elles-ete-respectees-entre-l-ukraine-et-la-russie-depuis-le-debut-de-la-guerre_8341274.html",
+    "https://franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html",
+    "https://la-croix.com/international/guerre-en-ukraine-l-espoir-fragile-que-la-treve-de-noel-soit-prolongee-20261223",
+    "https://la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224",
+    "https://la-croix.com/societe/des-tranchees-de-1914-a-l-ukraine-comment-est-nee-la-tradition-de-la-treve-de-noel-20261223",
+    "https://lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224",
+    "https://lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224",
+    "https://lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
+    "https://lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html",
+    "https://lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html",
+    "https://liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4",
+    "https://news.un.org/feed/view/fr/story/2026/12/1160060",
+    "https://rfi.fr/fr/podcasts/revue-de-presse-internationale/20261224-%C3%A0-la-une-la-tr%C3%AAve-de-no%C3%ABl-entre-l-ukraine-et-la-russie-sera-t-elle-respect%C3%A9e"
+   ]
+  },
+  {
+   "id": "2026-12-24-alerte-03",
+   "date": "2026-12-24",
+   "publiee_a": "2026-12-24T10:27:29Z",
+   "titre": "Une jumelle de trois mois est morte défenestrée à Pantin",
+   "texte": "Un homme a jeté mercredi 23 décembre deux bébés du troisième étage d'un immeuble à Pantin. Le parquet de Bobigny a annoncé jeudi la mort de l'une des sœurs.",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/l-une-des-jumelles-de-3-mois-defenestrees-a-pantin-est-decedee-mercredi-soir_8342546.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/societe/bebes-defenestres-a-pantin-une-des-jumelles-de-trois-mois-est-decedee-20261224"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html"
+    }
+   ],
+   "cluster": "b204bc5a1ad2fe72",
+   "urls": [
+    "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-est-choquees-deux-bebes-de-3-mois-jetes-du-3e-etage-d-un-immeuble-a-pantin-le-suspect-place-en-garde-a-vue-3470960.html",
+    "https://franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html",
+    "https://franceinfo.fr/faits-divers/l-une-des-jumelles-de-3-mois-defenestrees-a-pantin-est-decedee-mercredi-soir_8342546.html",
+    "https://franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html",
+    "https://la-croix.com/societe/bebes-defenestres-a-pantin-une-des-jumelles-de-trois-mois-est-decedee-20261224",
+    "https://lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224",
+    "https://lefigaro.fr/faits-divers/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-leur-pronostic-vital-engage-20261223",
+    "https://lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
+    "https://liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY"
+   ]
+  },
   {
    "id": "2026-12-24-alerte-01",
    "date": "2026-12-24",

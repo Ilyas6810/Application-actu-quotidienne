@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-24",
+ "genere_a": "2026-12-24T06:56:38Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-24-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Jimmy Lai se trouve hospitalisé à Hong Kong pendant sa détention",
+   "chapeau": "L'ancien dirigeant de presse Jimmy Lai a rejoint un établissement hospitalier à Hong Kong le mardi 22 décembre 2026. L'homme d'affaires subit actuellement une peine de réclusion criminelle sur le territoire hongkongais.",
+   "corps": "Le quotidien local Ming Pao a révélé le transfert de Jimmy Lai vers un centre médical. Des sources gouvernementales britanniques citées par le Financial Times ont confirmé cette admission le 23 décembre 2026. L'homme d'affaires purge une peine de prison à la suite d'un jugement rendu par la justice hongkongaise.\n\nLe militant prodémocratie se trouve au Queen Mary Hospital. Cet établissement de soins se situe sur l'île de Hong Kong. Les médias du territoire ont mentionné cette localisation précise. Les services administratifs et les autorités locales gardent le silence sur cet événement selon Der Spiegel.\n\nJimmy Lai a reçu une condamnation à vingt ans de prison en février 2026, rappellent The Straits Times le 23 décembre 2026 à 08:30 et franceinfo le 23 décembre 2026 à 12:36. Les juges ont retenu contre lui l'infraction de collusion avec des puissances extérieures. Le tribunal a également sanctionné la diffusion de textes séditieux. Ces écrits incitaient à la rébellion contre l'ordre établi. La justice a appliqué les règles d'une loi sur la sécurité nationale. Le pouvoir central de Pékin a instauré ce texte juridique à Hong Kong durant l'année 2020. Jimmy Lai demeure incarcéré depuis cette même année 2020 d'après Der Spiegel.\n\nLe gouvernement des États-Unis est intervenu publiquement après l'annonce de ce transfert médical. Les autorités de Washington réclament la libération conditionnelle du détenu pour des raisons humanitaires. Les représentants américains demandent l'élargissement de l'ancien propriétaire de journaux en raison de son état physique. Jimmy Lai a atteint l'âge de 79 ans selon La Croix et Libération le 22 et le 23 décembre 2026. Les membres de son entourage signalaient un affaiblissement continu de sa condition corporelle depuis plusieurs mois d'après Libération.\n\nLe gouvernement de Pékin a réagi officiellement à ces demandes internationales. Les autorités chinoises affirment que des entités étrangères exploitent le cas de Jimmy Lai. Le ministère chinois considère cette démarche comme une manœuvre extérieure. Le pouvoir central rejette les pressions diplomatiques formulées autour du dossier médical du détenu.\n\n## Ce que disent les sources\n\nLe quotidien Ming Pao s'appuie sur deux sources internes pour annoncer l'hospitalisation dès le 22 décembre 2026. Le journal Financial Times fonde son information sur des confidences de membres de l'administration du Royaume-Uni. Le journal allemand Der Spiegel note pour sa part que les administrations de la région ne publient aucune déclaration sur cette admission.\n\nAucune source ne précise la maladie exacte ni le motif médical qui justifie l'entrée de Jimmy Lai à l'hôpital.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/hong-kong-media-tycoon-jimmy-lai-hospitalised-local-media"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/hong-kong-l-ex-magnat-des-medias-jimmy-lai-hospitalise-media-local-20261222"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/chine/hong-kong/les-etats-unis-demandent-la-liberation-humanitaire-de-l-ex-magnat-des-medias-jimmy-lai-hospitalise-apres-avoir-ete-condamne-a-20-ans-de-prison-a-hong-kong_8340989.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/asie-pacifique/hongkong-jimmy-lai-figure-du-mouvement-prodemocratie-condamne-a-vingt-ans-de-prison-est-hospitalise-20261222_MUS5W3267VDRHI2I5IT5BKJ2MU"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai/article71850085.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6"
+    }
+   ],
+   "premiere_parution": "2026-12-22T03:30:00Z",
+   "suite_de": null,
+   "mots": 442,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-24-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Donald Trump et Gadi Eisenkot écartent une attaque immédiate contre l'Iran",
+   "chapeau": "Le président des États-Unis Donald Trump et le Premier ministre israélien Gadi Eisenkot se sont rencontrés le mardi 22 décembre 2026 en Floride. Les deux dirigeants ont affirmé n'avoir aucun plan immédiat d'action militaire contre l'Iran à l'issue de leurs discussions dans la résidence de Mar-a-Lago.",
+   "corps": "Lors d'un entretien de plus d'une heure organisé le mardi 22 décembre 2026 dans sa propriété de Mar-a-Lago en Floride, le président américain Donald Trump a reçu le nouveau Premier ministre israélien Gadi Eisenkot. Cette rencontre constituait leur premier face-à-face depuis l'éviction de l'ancien Premier ministre israélien Benjamin Netanyahu. À la suite de cet échange, Donald Trump a déclaré à la presse qu'aucune attaque militaire contre l'Iran n'était programmée dans l'immédiat par les deux nations. Le président des États-Unis a précisé que Washington et Tel-Aviv observeraient l'évolution de la situation avant de prendre de nouvelles décisions.\n\nAu cours de cet échange diplomatique, les deux chefs d'État ont affiché une proximité sur les questions régionales au Moyen-Orient. Donald Trump a qualifié Gadi Eisenkot de grand guerrier. Le dirigeant américain a indiqué qu'il se trouvait sur la même longueur d'onde que le nouveau Premier ministre israélien concernant l'approche stratégique envers le gouvernement iranien. Pourtant, Donald Trump avait soutenu Benjamin Netanyahu lors des élections israéliennes du mois d'octobre 2026. De son côté, Gadi Eisenkot a qualifié le président américain de meilleur ami d'Israël.\n\nLes gouvernements américain et israélien continuent d'évaluer les différentes options stratégiques à leur disposition concernant l'Iran. Les déclarations de Donald Trump signalent toutefois que l'administration américaine n'accordera pas un soutien automatique à l'ensemble des objectifs fixes par le gouvernement israélien. Les États du golfe Persique, qui ont subi des conséquences économiques lourdes lors des précédents conflits armés dans la région, défendent leurs propres priorités diplomatiques et sécuritaires.\n\n## Ce que disent les sources\n\nLes informations transmises par les médias anglophones divergent sur la question du maintien du soutien financier américain à destination de l'État hébreu. Le quotidien britannique Financial Times, dans un article publié le 23 décembre 2026 à 13h39 UTC+4, indique que Donald Trump a confirmé la fin de l'aide financière annuelle accordée par Washington à Israël. À l'opposé, le réseau de radiodiffusion américain NPR, dans une publication datée du 23 décembre 2026 à 13h41 UTC+4, affirme que la question du maintien ou de la suppression de l'aide militaire américaine à Israël n'a pas été tranchée lors de cet entretien et demeure non résolue.\n\nLes détails complets relatifs à l'ordre du jour exact des négociations de Mar-a-Lago et aux conditions financières de la coopération militaire future n'ont pas été communiqués par les autorités diplomatiques.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-23/trump-meets-eisenkot-says-no-immediate-plan-to-hit-iran-video"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/donald-trump-usa-und-israel-haben-fuer-iran-keinen-unmittelbaren-plan-a-e52f0983-26dc-4fa7-a466-2d09bb9cebb8"
+    }
+   ],
+   "premiere_parution": "2026-12-22T15:29:44Z",
+   "suite_de": "2026-12-23-geopolitique-001",
+   "mots": 432,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-24-economie-001",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Les Etats-Unis et la Chine prolongent leur treve commerciale pour six mois",
+   "chapeau": "Les Gouvernements des Etats-Unis et de la Chine ont conclu un accord pour prolonger leur trêve douanière de six mois. Le secrétaire américain au Trésor Scott Bessent a officialisé cette décision mercredi 23 décembre 2026 à Washington.",
+   "corps": "Les deux gouvernements suspendent l'application de leurs surtaxes douanières réciproques jusqu'au 10 juillet 2027. Le représentant américain au commerce Jamieson Greer participe également à la mise en œuvre de ce report. Le responsable du Trésor Scott Bessent a déclaré que cette mesure vise à éviter des perturbations économiques tout en rebâtissant les filières industrielles stratégiques. Le président américain Donald Trump a approuvé la reconduction de cet accord.\n\nCette entente prolonge le pacte conclu à Busan par les deux pays en octobre 2025. Cette décision initiale faisait suite à un conflit commercial déclenché au mois d'avril 2025 par l'administration américaine. Washington avait alors augmenté les taxes prélevées sur les produits importés depuis le territoire chinois.\n\nMalgré la reconduction du gel des tarifs douaniers, des différends subsistent entre Washington et Pékin. Le Congrès américain a adopté une législation visant les importations de véhicules chinois. Les parlementaires américains ont aussi voté un texte encadrant les exportations de composants électroniques destinés à l'intelligence artificielle. Ces composants électroniques sont des puces informatiques avancées assurant le fonctionnement des programmes informatiques complexes.\n\nLe texte voté par le Parlement américain attend la signature du président Donald Trump pour entrer en vigueur. Le gouvernement chinois a exprimé des critiques face à ces nouvelles restrictions sur les technologies informatiques.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/eeuu-china-prorrogan-seis-meses-tregua-arancelaria-20261223224140-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-23T12:00:00Z",
+   "suite_de": null,
+   "mots": 246,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-24-geopolitique-001",
+  "2026-12-24-monde-001",
+  "2026-12-24-economie-001"
+ ]
+}

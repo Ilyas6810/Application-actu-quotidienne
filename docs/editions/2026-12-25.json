@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-25",
+ "genere_a": "2026-12-25T07:10:46Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-25-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Des tempêtes de neige et de pluie perturbent les déplacements aux États-Unis",
+   "chapeau": "Des intempéries hivernales touchent l'ensemble des États-Unis depuis le mardi 22 décembre 2026 à l'occasion des fêtes de fin d'année. De fortes chutes de neige, des pluies et des vents provoquent des annulations de vols et des fermetures de routes dans plusieurs régions.",
+   "corps": "Le Nord-Ouest du Pacifique a subi d'importantes chutes de neige dès le mardi 22 décembre 2026. Selon Al Jazeera à 13h26 le même jour, ces conditions météorologiques ont entraîné des coupures de courant pour des centaines de milliers d'habitants à Seattle. Des centaines de vols ont été annulés au début de cette période de déplacements.\n\nLa tempête s'est ensuite déplacée vers l'est du pays. La BBC a rapporté le mardi 22 décembre 2026 à 23h30 que le système météorologique apportait d'abondantes précipitations, de la neige et des risques d'inondations éclair dans plusieurs États américains. La BBC a confirmé le mercredi 23 décembre 2026 à 16h54 la progression de ces perturbations à la veille du réveillon.\n\nDans le Midwest américain, le temps s'est dégradé le mercredi 23 décembre 2026. Selon Eldorado News et la Northwest Arkansas Democrat-Gazette le jeudi 24 décembre 2026, la neige tombée en abondance et poussée par le vent a forcé les autorités à fermer des autoroutes et des routes, notamment autour de Des Moines dans l'Iowa. Cette journée était présentée comme la plus chargée de la saison pour les transports.\n\nLe trafic aérien a enregistré des perturbations sur tout le territoire. NPR a signalé le mercredi 23 décembre 2026 à 21h19 que plus de 7 000 vols avaient subi des retards en fin d'après-midi. Le jeudi 24 décembre 2026, la côte Est a été atteinte à son tour. The Straits Times a indiqué le jeudi 24 décembre 2026 à 23h31 que la pluie et le vent ont perturbé les vols à New York et dans d'autres villes lors du réveillon de Noël.\n\nSelon les données de FlightAware citées par The Hindu le vendredi 25 décembre 2026 à 09h13, les compagnies aériennes ont enregistré plus de 7 400 retards de vols sur l'ensemble du réseau américain pour la seule journée du jeudi 24 décembre 2026 à 22h30 heure de l'Est. Le même bilan comptabilise 749 annulations de vols pour cette même journée. Deutsche Welle a également confirmé le vendredi 25 décembre 2026 à 01h31 l'interruption ou le retard de milliers de liaisons aériennes.\n\nLes sources ne précisent pas la durée exacte des coupures d'électricité survenues à Seattle ni le nombre total de voyageurs affectés sur les routes.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cvwyy98zn3yeo"
+    },
+    {
+     "nom": "ghanamma.com",
+     "url": "https://ghanamma.com/2026/12/23/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel-3"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+    },
+    {
+     "nom": "eldoradonews.com",
+     "url": "https://eldoradonews.com/news/2026/dec/23/snow-and-heavy-rains-are-making-a-mess-of"
+    },
+    {
+     "nom": "nwaonline.com",
+     "url": "https://nwaonline.com/news/2026/dec/24/snow-heavy-rains-make-mess-of-christmas-travel"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-22T09:26:52Z",
+   "suite_de": null,
+   "mots": 412,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-25-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump annonce l'approbation de restrictions sur les puces électroniques",
+   "chapeau": "Le président des États-Unis Donald Trump a déclaré le 24 décembre 2026 qu'il signerait la loi votée par le Congrès restreignant les exportations de semi-conducteurs vers la Chine. Cette décision adoptée à Washington relance les tensions commerciales avec Pékin qui menace d'appliquer des contre-mesures ciblées.",
+   "corps": "Le président américain Donald Trump a annoncé la veille de Noël son intention de valider le texte législatif limitant l'accès de la Chine aux puces d'intelligence artificielle. La proposition de loi avait été adoptée à l'unanimité par le Congrès des États-Unis. Le texte encadre strictement la fourniture de semi-conducteurs haut de gamme et étend les interdictions américaines aux équipements de fabrication de puces produits par les pays alliés.\n\nCette décision intervient après plusieurs jours d'hésitations au sein de l'exécutif américain. Le 23 décembre 2026, Donald Trump avait d'abord affirmé examiner le texte avant de laisser entendre qu'il pourrait y apposer son veto. Le chef d'État cherchait alors à éviter une dégradation des relations directes avec le gouvernement chinois. Le président américain a finalement confirmé la signature du texte tout en reconnaissant que cette initiative générerait de multiples difficultés dans le cadre de la trêve commerciale bilatérale.\n\nLes autorités chinoises ont rapidement réagi à cette annonce officielle. L'ambassade de Chine aux États-Unis a accusé le gouvernement américain de transformer les échanges commerciaux en arme stratégique. Les diplomates chinois ont affirmé que Pékin appliquerait des ripostes fermes pour défendre ses intérêts économiques. Le gouvernement chinois envisage notamment d'établir ses propres limitations sur l'exportation de ressources stratégiques.\n\nLes mesures d'encadrement s'inscrivent dans une stratégie américaine établie depuis plusieurs années. Washington s'efforce de bloquer l'accès de Pékin aux puces les plus avancées et de freiner la production autonome chinoise. Les États-Unis collaborent avec leurs alliés internationaux pour restreindre les ventes de machines spécialisées destinées à l'impression des circuits microscopiques sur les tranches de silicium.\n\nLes analystes économiques soulignent les risques d'une escalade industrielle entre les deux puissances. Sarah Kunst, fondatrice et associée générale du fonds Cleo Capital, a indiqué le 23 décembre 2026 sur la chaîne Bloomberg Surveillance qu'une réplique chinoise axée sur la baisse des exportations de terres rares créerait de légers désordres majeurs pour les chaînes d'approvisionnement mondiales.\n\nDes informations précises concernant le calendrier exact de la promulgation présidentielle et la liste détaillée des équipements visés par les sanctions manquent dans les déclarations officielles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-22/us-chip-curbs-how-trump-congress-are-tightening-limits-on-exports-to-china"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "933thedrive.com",
+     "url": "https://933thedrive.com/2026/12/24/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30"
+    }
+   ],
+   "premiere_parution": "2026-12-22T18:42:57Z",
+   "suite_de": null,
+   "mots": 387,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-25-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La justice néerlandaise interdit la vente des lunettes connectées de Meta",
+   "chapeau": "Le tribunal d'Amsterdam aux Pays-Bas a ordonné le jeudi 24 décembre 2026 la suspension immédiate des ventes de lunettes connectées produites par l'entreprise Meta Platforms Inc. La juridiction estime que ces appareils équipés d'une caméra et d'une intelligence artificielle constituent une menace inacceptable pour la vie privée des citoyens.",
+   "corps": "Le tribunal d'Amsterdam a rendu une décision interdisant la commercialisation des lunettes intelligentes de Meta sur le territoire néerlandais. Les juges imposent l'arrêt de la distribution de ces appareils équipés d'une caméra et de technologies d'intelligence artificielle. En cas de non-respect de cette injonction, la société américaine s'expose à une amende de 100 000 euros par jour d'infraction, selon les informations publiées par le journal Der Spiegel le 24 décembre 2026 à 16h10.\n\nLa justice des Pays-Bas justifie cette interdiction par les risques disproportionnés que ces dispositifs font peser sur le respect de la vie privée. Le tribunal souligne que l'apparence discrète de l'objet facilite la réalisation d'enregistrements vidéo à l'insu des personnes filmées. Les juges ont estimé que le signal lumineux composé d'un voyant LED présente une efficacité insuffisante pour avertir l'entourage lors du déclenchement des captures. Selon la décision de justice, la présence de ces produits dans l'espace public contraint la population à se méfier de toute personne portant des lunettes d'apparence ordinaire.\n\nCette interdiction de vente constitue la mesure la plus stricte prononcée en Europe contre le déploiement de ces équipements visuels, selon le quotidien Le Figaro le 24 décembre 2026 à 20h20.\n\nL'entreprise américaine Meta a réagi à ce jugement en annonçant son intention de faire appel. La société soutient que la décision repose sur une analyse erronée de ses produits et des mécanismes de protection de la vie privée qu'elle a intégrés à ses appareils, d'après les éléments rapportés par la BBC le 24 décembre 2026 à 20h40.\n\nLes éléments d'information transmis ne précisent pas la date d'examen de la procédure d'appel ni le nombre exact d'exemplaires de lunettes déjà vendus sur le marché néerlandais.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/24/rechter-verbiedt-de-verkoop-van-meta-bril-in-een-baanbrekende-uitspraak-a4944595"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/dutch-court-bans-sales-of-meta-smartglasses"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/aux-pays-bas-la-justice-interdit-la-vente-des-lunettes-connectees-de-meta-20261224"
+    }
+   ],
+   "premiere_parution": "2026-12-24T11:26:59Z",
+   "suite_de": null,
+   "mots": 329,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-25-monde-001",
+  "2026-12-25-monde-002",
+  "2026-12-25-monde-003"
+ ]
+}

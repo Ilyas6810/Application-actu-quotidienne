@@ -1,6 +1,63 @@
 {
- "maj": "2026-12-24T10:27:29Z",
+ "maj": "2026-12-25T10:35:58Z",
  "alertes": [
+  {
+   "id": "2026-12-25-alerte-01",
+   "date": "2026-12-25",
+   "publiee_a": "2026-12-25T10:35:58Z",
+   "titre": "La nouvelle série Harry Potter sort ce vendredi sur HBO Max",
+   "texte": "La plateforme HBO Max diffuse la nouvelle série adaptée des romans Harry Potter ce vendredi 25 décembre 2026. Cette diffusion relance les débats parmi le public au sujet des prises de position de l'autrice J.K. Rowling.",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/25/in-de-nieuwe-harry-potter-is-er-meer-ruimte-voor-het-sociale-verkeer-en-de-merkwaardigheden-van-het-kostschoolleven-a4943610"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI"
+    }
+   ],
+   "cluster": "a9e98eab6981109b",
+   "urls": [
+    "https://abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html",
+    "https://corriere.it/spettacoli/cinema-serie-tv/26_dicembre_24/harry-potter-domani-il-debutto-della-serie-fra-atmosfere-piu-dark-diversity-e-dettagli-anni-90-da-scoprire-73c3d886-d33c-4c2c-bf71-c8fcff88axlk.shtml",
+    "https://franceinfo.fr/culture/livres/harry-potter/elle-a-fait-de-harry-potter-une-figure-clivante-l-encombrante-j-k-rowling-va-t-elle-gacher-la-formule-magique-de-la-serie_8331570.html",
+    "https://franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html",
+    "https://lefigaro.fr/conso/picard-legami-pandora-avant-la-sortie-de-la-serie-comment-la-folie-harry-potter-s-invite-dans-tous-les-rayons-20261225",
+    "https://lefigaro.fr/culture/toujours-poursuivie-par-la-cancel-culture-j-k-rowling-persiste-signe-et-gagne-20261224",
+    "https://liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI",
+    "https://nrc.nl/nieuws/2026/12/25/in-de-nieuwe-harry-potter-is-er-meer-ruimte-voor-het-sociale-verkeer-en-de-merkwaardigheden-van-het-kostschoolleven-a4943610",
+    "https://rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
+    "https://spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa",
+    "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225",
+    "https://tvmag.lefigaro.fr/programme-tv/series/harry-potter-dans-les-secrets-de-la-nouvelle-formule-magique-de-la-serie-pharaonique-de-hbo-max-20261224",
+    "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
+   ]
+  },
   {
    "id": "2026-12-24-alerte-02",
    "date": "2026-12-24",
@@ -1237,167 +1294,6 @@
     "https://thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
     "https://thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
     "https://thehindu.com/news/national/west-bengal/west-bengal-mine-blast-pm-modi-condoles-loss-of-lives-announces-ex-gratia/article71825423.ece"
-   ]
-  },
-  {
-   "id": "2026-12-17-alerte-02",
-   "date": "2026-12-17",
-   "publiee_a": "2026-12-17T05:55:28Z",
-   "titre": "Donald Trump oppose son veto à une loi sur Jeffrey Epstein",
-   "texte": "Le président américain Donald Trump a mis son veto mercredi 16 décembre 2026 à une loi votée par le Congrès. Ce texte visait à contraindre le ministère de la Justice à rendre publics des documents supplémentaires concernant le criminel sexuel Jeffrey Epstein.",
-   "sources": [
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/c6x2wvzz2ez1o"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/trump-vetoes-new-bill-requiring-release-of-epstein-files"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4"
-    },
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/26_dicembre_17/usa-trump-mette-il-veto-alla-pubblicazione-degli-epstein-files-d3bdaac4-b5e2-4517-9c7d-61e13948exlk.shtml"
-    },
-    {
-     "nom": "NPR",
-     "url": "https://npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
-    }
-   ],
-   "cluster": "7cc9b260f667aeab",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation",
-    "https://aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
-    "https://bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-    "https://bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files",
-    "https://corriere.it/esteri/26_dicembre_17/usa-trump-mette-il-veto-alla-pubblicazione-degli-epstein-files-d3bdaac4-b5e2-4517-9c7d-61e13948exlk.shtml",
-    "https://krgv.com/news/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency",
-    "https://lemonde.fr/international/article/2026/12/16/affaire-epstein-une-loi-sur-la-transparence-entrera-en-vigueur-a-minuit-aux-etats-unis-sauf-si-donald-trump-y-met-son-veto_6822250_3210.html",
-    "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
-    "https://nacion.com/el-mundo/a-ultima-hora-trump-veta-ley-que-obligaria-a/XN3CQU5LZVFQ3P5A6PHGZFKYPY/story",
-    "https://npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-    "https://spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4",
-    "https://straitstimes.com/world/new-epstein-files-law-set-to-take-effect-at-midnight-without-trump-action",
-    "https://straitstimes.com/world/trump-vetoes-new-bill-requiring-release-of-epstein-files",
-    "https://theepochtimes.com/us/trump-vetoes-epstein-records-bill-after-its-passage-by-congress-6137302",
-    "https://timesofindia.indiatimes.com/world/us/terrible-for-republicans-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms",
-    "https://wdsu.com/article/trump-vetoes-epstein-files-bill/74727798",
-    "https://wiky.com/2026/12/16/trump-vetoes-new-bill-requiring-release-of-epstein-files"
-   ]
-  },
-  {
-   "id": "2026-12-17-alerte-03",
-   "date": "2026-12-17",
-   "publiee_a": "2026-12-17T05:57:48Z",
-   "titre": "Des puces Nvidia d'une valeur de 200 millions de dollars retrouvées en Californie",
-   "texte": "Les forces de l'ordre américaines ont arrêté deux hommes au début du mois de décembre 2026 près de Los Angeles. Ils ont découvert des composants informatiques volés dans des camions, estimés à 200 millions de dollars par Deutsche Welle le 17 décembre 2026.",
-   "sources": [
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/nvidia-chips-worth-us200-million-found-in-stolen-big-rig-trucks"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/panorama/nvidia-chips-im-wert-von-200-millionen-dollar-in-gestohlenem-lkw-sichergestellt-a-968f0bfd-47b5-46b9-98c9-fd21544b0a85"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/secteur/high-tech/plus-de-200-millions-de-dollars-de-puces-nvidia-volees-sont-retrouvees-par-la-police-en-californie-20261217"
-    }
-   ],
-   "cluster": "f2d3687f5239064b",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase",
-    "https://dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss",
-    "https://lefigaro.fr/secteur/high-tech/plus-de-200-millions-de-dollars-de-puces-nvidia-volees-sont-retrouvees-par-la-police-en-californie-20261217",
-    "https://spiegel.de/panorama/nvidia-chips-im-wert-von-200-millionen-dollar-in-gestohlenem-lkw-sichergestellt-a-968f0bfd-47b5-46b9-98c9-fd21544b0a85",
-    "https://straitstimes.com/world/united-states/nvidia-chips-worth-us200-million-found-in-stolen-big-rig-trucks",
-    "https://thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
-   ]
-  },
-  {
-   "id": "2026-12-17-alerte-01",
-   "date": "2026-12-17",
-   "publiee_a": "2026-12-17T00:10:32Z",
-   "titre": "Google verse un milliard de dollars pour clore un litige",
-   "texte": "Google a conclu un accord d'un milliard de dollars avec l'agence américaine de protection des consommateurs. L'entreprise californienne autorise désormais les écoles des États-Unis à désactiver ses outils d'intelligence artificielle.",
-   "sources": [
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cr782p8756ggo"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://c-level.folha.uol.com.br/ia/2026/12/google-volta-atras-e-concorda-em-permitir-que-escolas-usem-aplicativo-de-busca-sem-ia.shtml"
-    },
-    {
-     "nom": "NPR",
-     "url": "https://npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b"
-    }
-   ],
-   "cluster": "688b51a96cc5c0e2",
-   "urls": [
-    "https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
-    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
-    "https://bbc.co.uk/news/articles/cr782p8756ggo",
-    "https://bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
-    "https://c-level.folha.uol.com.br/ia/2026/12/google-volta-atras-e-concorda-em-permitir-que-escolas-usem-aplicativo-de-busca-sem-ia.shtml",
-    "https://france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
-    "https://ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
-    "https://npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
-    "https://npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-    "https://spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b",
-    "https://straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features",
-    "https://wflanews.iheart.com/content/2026-12-16-google-to-pay-1-billion-to-settle-ftc-case-over-ai-chatbot",
-    "https://wncw.org/2026-12-16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-    "https://wxpr.org/2026-12-16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
    ]
   }
  ]

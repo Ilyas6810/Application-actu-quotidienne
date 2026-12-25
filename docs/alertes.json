@@ -1,6 +1,58 @@
 {
- "maj": "2026-12-25T10:35:58Z",
+ "maj": "2026-12-25T18:46:28Z",
  "alertes": [
+  {
+   "id": "2026-12-25-alerte-02",
+   "date": "2026-12-25",
+   "publiee_a": "2026-12-25T18:46:28Z",
+   "titre": "Helsinki convoque le représentant russe après la destruction d'un missile",
+   "texte": "La ministre finlandaise des Affaires étrangères a convoqué l'ambassadeur russe à Helsinki le vendredi 25 décembre 2026. Cette démarche fait suite à la destruction mercredi d'un engin identifié par le gouvernement finlandais comme un missile de croisière russe armé.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
+    }
+   ],
+   "cluster": "9f33d3bfe4db4d9e",
+   "urls": [
+    "https://abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html",
+    "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+    "https://france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+    "https://france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+    "https://france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
+    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
+    "https://franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html",
+    "https://lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
+    "https://lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+    "https://lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html",
+    "https://liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY",
+    "https://rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs"
+   ]
+  },
   {
    "id": "2026-12-25-alerte-01",
    "date": "2026-12-25",

@@ -1,6 +1,101 @@
 {
- "maj": "2026-12-26T01:12:32Z",
+ "maj": "2026-12-26T10:13:41Z",
  "alertes": [
+  {
+   "id": "2026-12-26-alerte-02",
+   "date": "2026-12-26",
+   "publiee_a": "2026-12-26T10:04:53Z",
+   "titre": "Cinquante-six militaires tchadiens tués dans une attaque de Boko Haram",
+   "texte": "L'armée tchadienne a annoncé le 26 décembre 2026 la mort de 56 militaires et 145 blessés lors d'une attaque du groupe Boko Haram dans la région du lac Tchad. L'institution militaire affirme également ce même jour avoir tué plus de 200 combattants insurgés pendant les combats.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/flash-actu/au-tchad-56-militaires-ont-ete-tues-et-145-blesses-dans-des-combats-avec-boko-haram-20261226"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm700e9dg8xwo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "cluster": "9206a4ec8431563b",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+    "https://bbc.co.uk/news/articles/cm700e9dg8xwo",
+    "https://dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-xml-mrss",
+    "https://lefigaro.fr/flash-actu/au-tchad-56-militaires-ont-ete-tues-et-145-blesses-dans-des-combats-avec-boko-haram-20261226",
+    "https://lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+    "https://liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY",
+    "https://spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360",
+    "https://straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
+   ]
+  },
+  {
+   "id": "2026-12-26-alerte-03",
+   "date": "2026-12-26",
+   "publiee_a": "2026-12-26T10:13:41Z",
+   "titre": "Un incendie dans une maison de retraite fait quatorze morts au Brésil",
+   "texte": "Un incendie a touché un établissement pour personnes âgées à Porto Belo, dans l'État de Santa Catarina, entre le 25 et le 26 décembre 2026. Le sinistre a provoqué la mort d'au moins quatorze personnes et fait plusieurs blessés.",
+   "sources": [
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "cluster": "276bac5fb5cd1d4f",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+    "https://bbc.co.uk/news/articles/cmy5530nvexxo",
+    "https://dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25?evenement=546db0a6c1",
+    "https://lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
+    "https://reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26",
+    "https://thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece"
+   ]
+  },
   {
    "id": "2026-12-26-alerte-01",
    "date": "2026-12-26",

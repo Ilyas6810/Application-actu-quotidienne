@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-26",
+ "genere_a": "2026-12-26T06:51:30Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-26-monde-001",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Meta fait appel de l'interdiction de ses lunettes connectées aux Pays-Bas",
+   "chapeau": "L'entreprise technologique américaine Meta a annoncé son intention d'interjeter appel contre la décision de la justice néerlandaise interdisant la vente de ses lunettes connectées aux Pays-Bas le jeudi 24 décembre 2026. Le groupe américain conteste le jugement du tribunal d'Amsterdam qui estime que ces équipements munis d'une caméra menacent la vie privée des citoyens.",
+   "corps": "La justice néerlandaise a ordonné le jeudi 24 décembre 2026 la suspension immédiate de la commercialisation des lunettes intelligentes de Meta Platforms Inc. sur son territoire.\n\nL'entreprise américaine a réagi en annonçant qu'elle formulait un recours contre cet arrêt. Meta déclare que la sentence repose sur une évaluation incorrecte de ses produits et des dispositifs de protection de la vie privée intégrés aux appareils.\n\nLe tribunal d'Amsterdam fonde son jugement sur plusieurs caractéristiques techniques. La juridiction pointe l'apparence ordinaire du matériel et l'efficacité limitée du voyant lumineux LED. Selon les juges néerlandais, ces éléments facilitent la prise de photos ou de vidéos à l'insu des personnes présentes. La justice estime que cette situation contraint les citoyens à se méfier de toute paire de lunettes d'apparence normale.\n\nLes juges qualifient d'inacceptable le risque représenté par ces appareils dotés d'une caméra et d'une intelligence artificielle. Le jugement constitue la mesure la plus stricte adoptée sur le territoire européen contre l'expansion de ce type d'équipement. D'autres États du continent européen pourraient adopter des décisions similaires.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands"
+    },
+    {
+     "nom": "Politico Europe",
+     "url": "https://politico.eu/article/dutch-court-bans-sales-of-meta-smartglasses"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/aux-pays-bas-la-justice-interdit-la-vente-des-lunettes-connectees-de-meta-20261224"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    }
+   ],
+   "premiere_parution": "2026-12-24T11:26:59Z",
+   "suite_de": "2026-12-25-monde-003",
+   "mots": 226,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-26-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Charles III alerte sur les technologies lors de son allocution de Noël",
+   "chapeau": "Le roi Charles III a prononcé son allocution annuelle de Noël le 25 décembre 2026 depuis le Royaume-Uni. Le monarque a invité le public à préserver les valeurs humaines face à l'essor des nouvelles technologies.",
+   "corps": "Le souverain britannique a diffusé son traditionnel message destiné au Royaume-Uni ainsi qu'aux nations du Commonwealth. Cette prise de parole publique a porté sur les mutations techniques contemporaines. Le monarque a insisté sur la nécessité de conserver la bienveillance et le dévouement envers autrui dans une période marquée par des innovations rapides.\n\nDurant son intervention, le chef d'État a rappelé que l'attention portée aux autres distingue les êtres humains des machines. Selon ses propos, les outils modernes possèdent la capacité de modifier la société selon des modalités difficiles à concevoir. Il a averti les citoyens contre le risque de voir ces mécanismes masquer les qualités propres à l'humanité.\n\nLe souverain a précisé qu'aucun programme informatique ne peut égaler ou recréer les principes moraux de l'être humain. Il a engagé chacun à maintenir les liens de fraternité au sein de la collectivité. Pour appuyer son propos, il a souligné le devoir de préserver la sensibilité intérieure propre aux personnes.\n\nLe roi a également évoqué les éventuels préjudices liés aux évolutions techniques. Il a appelé à la vigilance face aux transformations engendrées par les systèmes d'intelligence artificielle, qui désignent des logiciels imitant les facultés humaines. Le message a ainsi placé l'entraide au cœur des réponses à apporter aux changements en cours.\n\nL'enregistrement de cette prise de parole s'est déroulé dans le domaine privé de Highgrove. Ce choix de lieu constitue une rupture par rapport aux usages habituels de la couronne pour cette diffusion solennelle.\n\n## Ce que disent les sources\n\nLes médias présentent des indications différentes au sujet du jour de la semaine correspondant au 25 décembre 2026. Lethbridgeherald.com et franceinfo indiquent une diffusion le vendredi 25 décembre 2026. Le journal La Croix rapporte pour sa part que le discours s'est tenu le mercredi 25 décembre 2026.\n\nLa durée exacte de l'enregistrement et la liste exhaustive des pays de rediffusion ne figurent pas dans les sources transmises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/king-charles-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cmjrr240nz4wo"
+    },
+    {
+     "nom": "lethbridgeherald.com",
+     "url": "https://lethbridgeherald.com/entertainment/entertainment-news/2026/12/25/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/le-roi-charles-iii-appelle-a-ne-pas-laisser-l-ia-eclipser-notre-humanite-20261225"
+    },
+    {
+     "nom": "adevarul.ro",
+     "url": "https://adevarul.ro/stiri-externe/europa/regele-charles-avertisment-despre-noile-2581790.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message"
+    }
+   ],
+   "premiere_parution": "2026-12-25T11:52:20Z",
+   "suite_de": null,
+   "mots": 350,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-26-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Des tirs de missiles visent Kiev après la fin de la trêve de Noël",
+   "chapeau": "La capitale ukrainienne a subi des tirs de missiles balistiques russes dans la nuit du vendredi 25 au samedi 26 décembre 2026. Cette attaque est survenue à Kiev une heure après l'expiration d'un cessez-le-feu de Noël de quarante-huit heures.",
+   "corps": "Le maire de Kiev, Vitali Klitschko, a signalé une offensive nocturne sur la capitale ukrainienne via le réseau Telegram. Les détonations ont retenti environ soixante minutes après le terme officiel de la pause des combats. L'élu local a immédiatement demandé à la population civile de gagner les abris souterrains pour se protéger.\n\nLes projectiles employés lors de cette opération sont des engins balistiques, une catégorie d'armes autopropulsées à trajectoire en cloche. Vitali Klitschko a précisé qu'une installation liée aux infrastructures de la ville a subi un impact direct au cours du bombardement. Selon le journal The Hindu le 26 décembre 2026 à 06:56, au moins deux explosions distinctes ont été entendues de part et d'autre de minuit, soit vers 22 heures selon le temps universel coordonné.\n\nCette offensive marque l'achèvement de la première des trois périodes de cessez-le-feu négociées pour les fêtes de fin d'année. L'accord initial prévoyait une suspension bilatérale des hostilités d'une durée de quarante-huit heures. Selon les données de Bloomberg publiées le 26 décembre 2026 à 05:32, le président des États-Unis Donald Trump a servi d'intermédiaire pour établir cette trêve. L'accord prévoyait une expiration vendredi soir à 22 heures et une minute, heure de Paris, selon les éléments rapportés par Le Monde le 26 décembre 2026 à 04:08.\n\nLe déroulement de cette trêve a fait l'objet de contestations tout au long de sa mise en œuvre. Les autorités russes et les représentants ukrainiens ont tous deux affirmé que la partie adverse avait enfreint les termes de la suspension des combats au cours de ces deux jours. Moscou a par la suite rejeté les demandes visant à prolonger cette accalmie sur le terrain, d'après les informations diffusées par Al Jazeera le 26 décembre 2026 à 04:15.\n\nLe bilan humain de ces tirs de missiles et l'ampleur précise des dégâts matériels sur l'infrastructure touchée ne sont pas indiqués par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.net/news/2026/12/26/%D9%87%D8%AC%D9%88%D9%85-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A-%D8%B9%D9%84%D9%89-%D9%83%D9%8A%D9%8A%D9%81-%D8%B9%D9%82%D8%A8-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html"
+    }
+   ],
+   "premiere_parution": "2026-12-25T23:14:00Z",
+   "suite_de": null,
+   "mots": 355,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-26-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "La Finlande annonce l'interception d'un engin militaire attribuable à la Russie",
+   "chapeau": "Les forces armées finlandaises ont abattu un engin volant au-dessus de leur territoire national le mercredi 23 décembre 2026. L'incident s'est produit dans le secteur central du pays nordique à la suite du franchissement de la frontière orientale.",
+   "corps": "Les autorités finlandaises ont détecté le 23 décembre 2026 la pénétration d'un objet non identifié dans leur espace aérien. Des avions de chasse de l'armée de l'air ont détruit cet engin. Dans un premier temps, les responsables gouvernementaux n'ont pas précisé l'origine de la frappe ni la provenance exacte du projectile.\n\nLe président finlandais Alexander Stubb a apporté des précisions le vendredi 25 décembre 2026. Le chef de l'État a déclaré qu'il s'agissait très probablement d'un missile de croisière russe armé d'explosifs. Il a identifié le projectile comme un modèle Kh-101. Cet armement sert régulièrement dans le cadre du conflit en Ukraine.\n\nAlexander Stubb a indiqué lors d'une conférence de presse qu'aucun élément ne permet d'affirmer que cette action visait délibérément la Finlande. Le gouvernement finlandais a convoqué l'ambassadeur de Russie à Helsinki après cette incursion. Le ministère de la Défense finlandais a également signalé une nouvelle violation suspectée de son espace aérien. Cet autre événement implique un avion militaire russe au-dessus du golfe de Finlande près de la ville de Porvoo.\n\nPlusieurs organisations et gouvernements étrangers ont réagi à cet événement. Le secrétaire général de l'Organisation du traité de l'atlantique nord (OTAN) Mark Rutte a exprimé sa solidarité avec le gouvernement finlandais. Le Royaume-Uni a également affirmé son soutien à la Finlande. Le gouvernement ukrainien a proposé son aide dans le cadre de l'enquête. Les investigations des autorités finlandaises se poursuivent.\n\nLa réaction officielle des autorités russes n'est pas précisée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw200m0pekdro"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/finland-says-object-it-shot-down-was-a-russian-cruise-missile"
+    },
+    {
+     "nom": "winknews.com",
+     "url": "https://winknews.com/news/international/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/article_df25c5aa-a44a-4864-8c2a-7bb3c79d97da.html"
+    },
+    {
+     "nom": "wimbledonguardian.co.uk",
+     "url": "https://wimbledonguardian.co.uk/news/national/26847490.uk-expresses-solidarity-finland-airspace-violated-russian-missile"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "mymotherlode.com",
+     "url": "https://mymotherlode.com/news/world/11414747/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile.html"
+    }
+   ],
+   "premiere_parution": "2026-12-23T16:54:36Z",
+   "suite_de": null,
+   "mots": 279,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-26-culture-001",
+   "rubrique": "culture",
+   "format": "breve",
+   "titre": "Le monde du cinéma rend hommage à Clint Eastwood après sa disparition",
+   "chapeau": "Les acteurs, réalisateurs et médias du monde entier ont multiplié les célébrations pour saluer la mémoire du cinéaste Clint Eastwood, mort le 22 décembre 2026 à son domicile en Californie. Sa famille a annoncé l'organisation de funérailles dans un cadre privé.",
+   "corps": "L'acteur et réalisateur américain Clint Eastwood est décédé le 22 décembre 2026 à l'âge de 96 ans dans sa propriété de Carmel. Les réactions à son décès ont rapidement afflué de toute l'industrie du cinéma. Le réalisateur Martin Scorsese a souligné la place unique occupée par le cinéaste dans l'histoire du septième art. D'autres figures de Hollywood, comme le réalisateur Steven Spielberg, l'acteur Arnold Schwarzenegger ainsi que l'ancien président américain Donald Trump, ont également exprimé leurs hommages.\n\nLa presse internationale a largement couvert la disparition de l'artiste. La majorité des quotidiens britanniques a dédié sa première page à sa mémoire. De nombreux professionnels ont rappelé le parcours singulier de ce comédien d'abord écarté par les studios hollywoodiens. Sa carrière a pris un tournant décisif en Europe en 1964 grâce à son rôle dans le film \"Pour une poignée de dollars\" sous la direction de Sergio Leone. Ce long-métrage a installé son image de cow-boy silencieux et a lancé le genre du western spaghetti.\n\nAu fil d'une filmographie comptant plus de cent productions, l'artiste s'est distingué par ses succès en tant que réalisateur. Il a remporté l'Oscar du meilleur réalisateur et celui du meilleur film pour \"Impitoyable\" puis pour \"Million Dollar Baby\". Les observateurs ont également mis en avant la présence du sport dans son œuvre à travers plusieurs films centrés sur la boxe, le rugby ou les Jeux olympiques. Le spécialiste du cinéma Denis Dupont-Fauville a pour sa part analysé les thématiques spirituelles présentes dans ses réalisations, bien que Clint Eastwood se soit tenu à distance de toute appartenance religieuse.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/culture/2026-12-23/clint-eastwood-hollywood-hero-and-tough-guy-dies-at-96.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/spettacoli/26_dicembre_23/clint-eastwood-morto-anni-7c2b9cf3-79b6-4dfb-a790-3476fe2bcxlk.shtml"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://f5.folha.uol.com.br/celebridades/2026/12/famosos-lamentam-morte-de-clint-eastwood-e-celebram-legado-do-ator-e-diretor.shtml"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/culture/live/2026/12/23/mort-de-clint-eastwood-un-geant-du-cinema-americain-salue-par-de-nombreux-hommages_6824844_3246.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/religion/pere-denis-dupont-fauville-j-ai-parfois-le-sentiment-que-clint-eastwood-aurait-tellement-aime-croire-en-dieu-20261223"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm1jjr0825w9o"
+    }
+   ],
+   "premiere_parution": "2026-12-23T06:37:00Z",
+   "suite_de": "2026-12-23-culture-001",
+   "mots": 301,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-26-culture-001",
+  "2026-12-26-monde-001",
+  "2026-12-26-geopolitique-001",
+  "2026-12-26-geopolitique-002",
+  "2026-12-26-monde-002"
+ ]
+}

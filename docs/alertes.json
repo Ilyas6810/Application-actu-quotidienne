@@ -1,6 +1,39 @@
 {
- "maj": "2026-12-25T18:46:28Z",
+ "maj": "2026-12-26T01:12:32Z",
  "alertes": [
+  {
+   "id": "2026-12-26-alerte-01",
+   "date": "2026-12-26",
+   "publiee_a": "2026-12-26T01:12:32Z",
+   "titre": "La Russie vise Kiev avec des missiles après la trêve de Noël",
+   "texte": "Des missiles russes ont frappé Kiev tôt le samedi 26 décembre 2026, selon le maire Vitali Klitschko. Cette offensive survient environ une heure après l'expiration du cessez-le-feu de quarante-huit heures.",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
+    }
+   ],
+   "cluster": "4210f7fa78f85d91",
+   "urls": [
+    "https://bbc.co.uk/news/articles/cqlyyvv34eydo",
+    "https://lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html",
+    "https://straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
+    "https://straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends",
+    "https://thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
+   ]
+  },
   {
    "id": "2026-12-25-alerte-02",
    "date": "2026-12-25",
@@ -1188,164 +1221,6 @@
     "https://lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
     "https://liberation.fr/economie/social/manifestation-du-19-decembre-la-prefecture-interdit-le-parcours-propose-par-la-cgt-et-impose-un-rassemblement-statique-20261217_BNJCGSN4F5DE3BGXMMREGX2WFA",
     "https://liberation.fr/politique/imposition-dun-rassemblement-statique-le-19-decembre-le-trauma-du-17-octobre-nexcuse-pas-tout-20261217_AURAVCDRTVDOHH4VRKOHOID3LI"
-   ]
-  },
-  {
-   "id": "2026-12-18-alerte-01",
-   "date": "2026-12-18",
-   "publiee_a": "2026-12-18T09:40:15Z",
-   "titre": "Les forces ukrainiennes ont attaqué le pont reliant la Russie à la Crimée",
-   "texte": "Les forces armées ukrainiennes ont visé le pont reliant la Russie à la péninsule de Crimée le vendredi 18 décembre 2026. Le représentant désigné par Moscou a déclaré que la circulation routière est interrompue sur cet axe.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/ucrania-ataca-nuevo-puente-crimea-deja-tres-20261218083259-nt.html"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY"
-    },
-    {
-     "nom": "Politico Europe",
-     "url": "https://politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cvglrr7804rro"
-    }
-   ],
-   "cluster": "2aee2c28e2358695",
-   "urls": [
-    "https://abc.es/internacional/ucrania-ataca-nuevo-puente-crimea-deja-tres-20261218083259-nt.html",
-    "https://bbc.co.uk/news/articles/cvglrr7804rro",
-    "https://bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-    "https://france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html",
-    "https://la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218",
-    "https://lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
-    "https://liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY",
-    "https://politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
-    "https://rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
-    "https://spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526",
-    "https://straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
-   ]
-  },
-  {
-   "id": "2026-12-18-alerte-02",
-   "date": "2026-12-18",
-   "publiee_a": "2026-12-18T09:40:46Z",
-   "titre": "Le chanteur et compositeur français William Sheller est mort à 80 ans",
-   "texte": "Le musicien William Sheller est mort pendant son sommeil jeudi 17 décembre 2026 à l'âge de 80 ans dans le Loiret. Sa fille Johanna Hand a annoncé ce décès vendredi 18 décembre 2026 sur les réseaux sociaux.",
-   "sources": [
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/culture/mort-de-william-sheller-chanteur-et-interprete-d-un-homme-heureux-20261218"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html"
-    }
-   ],
-   "cluster": "0fe1b1b6a00e76d9",
-   "urls": [
-    "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/william-sheller-et-les-filles-de-l-aurore-un-titre-phare-inspire-par-une-nuit-de-tournee-a-lyon-3468299.html",
-    "https://franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html",
-    "https://la-croix.com/culture/mort-de-william-sheller-chanteur-et-interprete-d-un-homme-heureux-20261218",
-    "https://lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218",
-    "https://lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
-    "https://liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE",
-    "https://rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans"
-   ]
-  },
-  {
-   "id": "2026-12-18-alerte-03",
-   "date": "2026-12-18",
-   "publiee_a": "2026-12-18T09:40:52Z",
-   "titre": "Une explosion dans une mine de charbon tue quarante-deux ouvriers en Inde",
-   "texte": "Une explosion de gaz survenue dans la mine d'Asansol, dans l'est de l'Inde, a causé la mort de quarante-deux ouvriers selon les bilans diffusés le 18 décembre 2026. Les équipes de secours tentent d'atteindre les travailleurs toujours bloqués sous terre malgré la présence de gaz toxiques.",
-   "sources": [
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-17/india-mine-blast-leaves-rescuers-battling-toxic-gases-video"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.com/news/articles/c9zr55xdvexlo"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/asia/south-asia/rescuers-battle-toxic-gases-as-survival-hopes-fade-in-india-coal-mine-36-killed"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-xml-mrss"
-    }
-   ],
-   "cluster": "22303afc8517e4c0",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
-    "https://aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
-    "https://aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
-    "https://aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18",
-    "https://bbc.com/news/articles/c9zr55xdvexlo",
-    "https://bloomberg.com/news/videos/2026-12-17/india-mine-blast-leaves-rescuers-battling-toxic-gases-video",
-    "https://dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-xml-mrss",
-    "https://dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-xml-mrss",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16?evenement=08e0069319",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16?evenement=43e8455bd8",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17?evenement=261e9934a4",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17?evenement=2945a2d3a1",
-    "https://straitstimes.com/asia/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort",
-    "https://straitstimes.com/asia/south-asia/four-bodies-found-inside-indian-coal-mine-as-rescue-operations-continue",
-    "https://straitstimes.com/asia/south-asia/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing",
-    "https://straitstimes.com/asia/south-asia/rescuers-battle-toxic-gases-as-survival-hopes-fade-in-india-coal-mine-36-killed",
-    "https://straitstimes.com/asia/what-is-hampering-indias-rescue-effort-after-deadly-coal-mine-blast",
-    "https://thehindu.com/news/national/west-bengal/15-more-bodies-located-in-the-chinakuri-mine-toll-rises-to-33/article71826204.ece",
-    "https://thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-    "https://thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-    "https://thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-    "https://thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
-    "https://thehindu.com/news/national/west-bengal/west-bengal-mine-blast-pm-modi-condoles-loss-of-lives-announces-ex-gratia/article71825423.ece"
    ]
   }
  ]

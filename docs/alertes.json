@@ -1,6 +1,67 @@
 {
- "maj": "2026-12-27T05:53:07Z",
+ "maj": "2026-12-27T19:49:53Z",
  "alertes": [
+  {
+   "id": "2026-12-27-alerte-03",
+   "date": "2026-12-27",
+   "publiee_a": "2026-12-27T19:49:53Z",
+   "titre": "Donald Trump accroît la présence militaire américaine près des côtes de Cuba",
+   "texte": "Les États-Unis renforcent leur présence militaire maritime et aérienne près de Cuba le 27 décembre 2026. Le président Donald Trump évoque une possible intervention armée, tandis que des parlementaires américains rappellent la nécessité d'obtenir l'accord du Congrès.",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6vggln8l99do"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/27/meer-signalen-voor-amerikaanse-militaire-actie-tegen-cuba-na-oorlogsschepen-ook-tankvliegtuigen-in-de-regio-a4944663"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba"
+    }
+   ],
+   "cluster": "8e81df8ac84c986f",
+   "urls": [
+    "https://abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+    "https://aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+    "https://aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+    "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+    "https://argentinastar.com/news/279527135/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-military-action",
+    "https://bbc.co.uk/news/articles/c6vggln8l99do",
+    "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+    "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
+    "https://ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+    "https://jamaicantimes.com/news/279527135/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-military-action",
+    "https://mundiario.com/internacional/congreso-ee-uu-lanza-advertencia-trump-amenazas-intervenir-cuba/20261226195814460734.html",
+    "https://nrc.nl/nieuws/2026/12/27/meer-signalen-voor-amerikaanse-militaire-actie-tegen-cuba-na-oorlogsschepen-ook-tankvliegtuigen-in-de-regio-a4944663",
+    "https://openthemagazine.com/world/is-a-us-attack-on-cuba-imminent-what-trumps-military-build-up-tells-us",
+    "https://russiaherald.com/news/279527135/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-military-action",
+    "https://spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183",
+    "https://straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+    "https://straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba"
+   ]
+  },
   {
    "id": "2026-12-27-alerte-01",
    "date": "2026-12-27",

@@ -1,6 +1,107 @@
 {
- "maj": "2026-12-26T10:13:41Z",
+ "maj": "2026-12-27T05:53:07Z",
  "alertes": [
+  {
+   "id": "2026-12-27-alerte-01",
+   "date": "2026-12-27",
+   "publiee_a": "2026-12-27T05:48:19Z",
+   "titre": "Le Hezbollah confirme la mort de son chef militaire près de Beyrouth",
+   "texte": "Le mouvement Hezbollah a confirmé la mort de son chef militaire Bilal Abou Issa, survenue lors d'une frappe aérienne israélienne au sud de Beyrouth samedi 26 décembre 2026. L'armée israélienne avait déclaré avoir visé ce responsable dans la zone de Dohat al-Hoss afin de supprimer une menace immédiate.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/primer-golpe-efecto-eisenkot-eliminar-beirut-jefe-20261227002216-nt.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece"
+    }
+   ],
+   "cluster": "139a93a581b863be",
+   "urls": [
+    "https://abc.es/internacional/primer-golpe-efecto-eisenkot-eliminar-beirut-jefe-20261227002216-nt.html",
+    "https://abc23.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+    "https://aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+    "https://aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+    "https://aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon",
+    "https://aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2",
+    "https://bbc.co.uk/news/articles/cw5yy4l24873o",
+    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26?evenement=0a4634d987",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26?evenement=89a36e05f3",
+    "https://foxbaltimore.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+    "https://haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
+    "https://herefordtimes.com/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+    "https://krcgtv.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+    "https://lefigaro.fr/international/guerre-au-moyen-orient-un-haut-responsable-militaire-du-hezbollah-vise-par-l-armee-israelienne-20261226",
+    "https://lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+    "https://lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+    "https://midweekherald.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+    "https://mynbc5.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550",
+    "https://news.at/politik/israel-hochrangiges-hisbollah-mitglied-im-libanon-getotet",
+    "https://peeblesshirenews.com/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+    "https://reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26",
+    "https://rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+    "https://richmondandtwickenhamtimes.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+    "https://spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a",
+    "https://straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member",
+    "https://suedtirolnews.it/politik/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet",
+    "https://thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+    "https://traunsteiner-tagblatt.de/nachrichten_artikel,-erstmals-seit-monaten-greift-israel-wieder-nahe-beirut-an-_arid,1033563.html",
+    "https://wlky.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550"
+   ]
+  },
+  {
+   "id": "2026-12-27-alerte-02",
+   "date": "2026-12-27",
+   "publiee_a": "2026-12-27T05:53:07Z",
+   "titre": "Mouvement de foule mortel à Yaoundé avant un concert de rap",
+   "texte": "Un mouvement de foule a provoqué la mort de plusieurs spectateurs samedi 26 décembre au stade militaire de Yaoundé. Le drame s'est produit avant le spectacle prévu du rappeur français Tiakola.",
+   "sources": [
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro"
+    }
+   ],
+   "cluster": "13d4cc48ecd4c62a",
+   "urls": [
+    "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+    "https://lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
+    "https://rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola"
+   ]
+  },
   {
    "id": "2026-12-26-alerte-02",
    "date": "2026-12-26",
@@ -1149,173 +1250,6 @@
     "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
     "https://spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8",
     "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
-   ]
-  },
-  {
-   "id": "2026-12-19-alerte-01",
-   "date": "2026-12-19",
-   "publiee_a": "2026-12-18T22:05:12Z",
-   "titre": "Luigi Mangione écope de trente-cinq ans de prison à New York",
-   "texte": "Un tribunal fédéral de New York a condamné Luigi Mangione à trente-cinq ans de réclusion vendredi 18 décembre 2026. La justice le sanctionne pour la traque et la mort du dirigeant d'assurance santé Brian Thompson.",
-   "sources": [
-    {
-     "nom": "Corriere della Sera",
-     "url": "https://corriere.it/esteri/26_dicembre_18/luigi-mangione-sentenza-stalking-processo-omicidio-brian-thompson-4dea6828-e7f5-4cb7-a39c-755f85d1exlk.shtml"
-    },
-    {
-     "nom": "El País",
-     "url": "https://english.elpais.com/usa/2026-12-18/luigi-mangione-sentenced-to-35-years-for-the-death-of-unitedhealthcare-ceo.html"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/meurtre-du-pdg-de-unitedhealthcare-luigi-mangione-condamne-a-35-ans-de-prison-20261218"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-18/mangione-sentenced-to-35-years-in-prison-video"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html"
-    }
-   ],
-   "cluster": "37fa85249a064dbb",
-   "urls": [
-    "https://abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
-    "https://abcnews4.com/news/nation-world/luigi-mangione-faces-sentencing-on-federal-charges-in-unitedhealthcare-ceo-brian-thompson-killing-shooting-new-york-manhattan-2024-back-pain-health-insurance-25-to-life-state-murder-charges",
-    "https://aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing",
-    "https://aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect",
-    "https://bbc.co.uk/news/articles/cm3eglnlvn8po",
-    "https://bloomberg.com/news/videos/2026-12-18/mangione-sentenced-to-35-years-in-prison-video",
-    "https://cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom",
-    "https://corriere.it/esteri/26_dicembre_18/luigi-mangione-sentenza-stalking-processo-omicidio-brian-thompson-4dea6828-e7f5-4cb7-a39c-755f85d1exlk.shtml",
-    "https://dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18?evenement=adda470ea7",
-    "https://english.elpais.com/usa/2026-12-18/luigi-mangione-sentenced-to-35-years-for-the-death-of-unitedhealthcare-ceo.html",
-    "https://fox17.com/news/nation-world/luigi-mangione-faces-sentencing-on-federal-charges-in-unitedhealthcare-ceo-brian-thompson-killing-shooting-new-york-manhattan-2024-back-pain-health-insurance-25-to-life-state-murder-charges",
-    "https://franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html",
-    "https://franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html",
-    "https://ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-    "https://jacarandafm.com/news/news/mangione-faces-sentencing-over-killing-of-us-health",
-    "https://lefigaro.fr/international/meurtre-du-patron-d-assurance-brian-thompson-a-new-york-luigi-mangione-fixe-sur-sa-peine-ce-vendredi-20261218",
-    "https://lefigaro.fr/international/meurtre-du-pdg-de-unitedhealthcare-luigi-mangione-condamne-a-35-ans-de-prison-20261218",
-    "https://lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
-    "https://liberation.fr/international/amerique/meurtre-dun-patron-dassurance-a-new-york-luigi-mangione-fixe-sur-sa-peine-vendredi-20261217_SDPGTZAF2ZHDZP4466FC3BCKNU",
-    "https://newsday.com/news/new-york/crime/ceo-killing-luigi-mangione-sentence-crt4s8a4",
-    "https://reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
-    "https://rfi.fr/fr/podcasts/journal-d-ha%C3%AFti-et-des-am%C3%A9riques/20261218-%C3%A9tats-unis-qui-sont-les-soutiens-de-luigi-mangione",
-    "https://spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05",
-    "https://straitstimes.com/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
-    "https://straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing",
-    "https://thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
-    "https://wclk.com/2026-12-18/ahead-of-luigi-mangiones-sentencing-brian-thompsons-family-voices-sorrow-and-loss",
-    "https://wiky.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case",
-    "https://www1.folha.uol.com.br/mercado/2026/12/pena-contra-luigi-mangione-por-matar-ceo-sera-anunciada-nesta-sexta-promotoria-pede-prisao-perpetua.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-19-alerte-02",
-   "date": "2026-12-19",
-   "publiee_a": "2026-12-18T22:06:26Z",
-   "titre": "L'Assemblée nationale valide les budgets 2027 de l'État et de la Sécurité sociale",
-   "texte": "Les députés ont définitivement adopté les budgets 2027 de l'État et de la Sécurité sociale le vendredi 18 décembre à Paris. Cette issue fait suite au rejet des quatre dernières motions de censure déposées par la gauche contre le gouvernement de Sébastien Lecornu.",
-   "sources": [
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html"
-    }
-   ],
-   "cluster": "46ef6c4a67e4c494",
-   "urls": [
-    "https://france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
-    "https://france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-    "https://france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
-    "https://france24.com/fr/vid%C3%A9o/20261218-france-le-moment-du-vote-final-sur-le-budget-apr%C3%A8s-sept-recours-%C3%A0-l-article-49-3",
-    "https://franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html",
-    "https://franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html",
-    "https://la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218",
-    "https://lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
-    "https://lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218",
-    "https://lefigaro.fr/politique/budget-lecornu-active-les-deux-derniers-49-3-pour-son-adoption-avant-2027-20261216",
-    "https://lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
-    "https://lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
-    "https://liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY",
-    "https://liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE",
-    "https://rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
-   ]
-  },
-  {
-   "id": "2026-12-19-alerte-03",
-   "date": "2026-12-19",
-   "publiee_a": "2026-12-18T22:08:14Z",
-   "titre": "La justice valide l'interdiction du défilé parisien prévu ce samedi",
-   "texte": "Le tribunal administratif a rejeté la contestation des organisateurs concernant le parcours entre République et Nation à Paris ce 19 décembre. La préfecture de police maintient l'obligation de tenir un rassemblement immobile sur le cours de Vincennes.",
-   "sources": [
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/actualite-france/manifestation-du-19-decembre-decouvrez-en-carte-le-parcours-du-cortege-parisien-20261217"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/politique/imposition-dun-rassemblement-statique-le-19-decembre-le-trauma-du-17-octobre-nexcuse-pas-tout-20261217_AURAVCDRTVDOHH4VRKOHOID3LI"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre"
-    }
-   ],
-   "cluster": "31648939d9afc60f",
-   "urls": [
-    "https://france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
-    "https://franceinfo.fr/societe/manifestations/la-cgt-n-y-sera-pas-reagit-le-co-secretaire-general-du-syndicat-a-paris-a-propos-du-rassemblement-statique-organise-cours-de-vincennes_8335782.html",
-    "https://franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html",
-    "https://lefigaro.fr/actualite-france/manifestation-du-19-decembre-decouvrez-en-carte-le-parcours-du-cortege-parisien-20261217",
-    "https://lefigaro.fr/flash-actu/manifestation-du-19-decembre-le-recours-des-organisateurs-au-sujet-du-trace-a-ete-rejete-par-la-justice-20261218",
-    "https://lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
-    "https://liberation.fr/economie/social/manifestation-du-19-decembre-la-prefecture-interdit-le-parcours-propose-par-la-cgt-et-impose-un-rassemblement-statique-20261217_BNJCGSN4F5DE3BGXMMREGX2WFA",
-    "https://liberation.fr/politique/imposition-dun-rassemblement-statique-le-19-decembre-le-trauma-du-17-octobre-nexcuse-pas-tout-20261217_AURAVCDRTVDOHH4VRKOHOID3LI"
    ]
   }
  ]

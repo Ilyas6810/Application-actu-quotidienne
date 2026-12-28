@@ -1,6 +1,243 @@
 {
- "maj": "2026-12-27T19:49:53Z",
+ "maj": "2026-12-28T11:42:10Z",
  "alertes": [
+  {
+   "id": "2026-12-28-alerte-01",
+   "date": "2026-12-28",
+   "publiee_a": "2026-12-28T11:35:03Z",
+   "titre": "Les États-Unis mènent des frappes aériennes contre des installations militaires à Cuba",
+   "texte": "Les forces armées américaines ont bombardé un site militaire à La Havane lundi 28 décembre 2026. Le président Donald Trump affirme avoir visé un programme de drones, tandis que le gouvernement cubain dénonce une violation du droit international.",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuba-video"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/28/nx-s1-6088731/morning-news-brief"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-28/cuban-government-condemns-us-attack-homeland-or-death.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/us-strikes-on-cuba-what-we-know-so-far"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm1wweylqrpvo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/trump-administration/us-strikes-cuba-trump-says-targeting-military-facilities"
+    }
+   ],
+   "cluster": "06445d7cf718fd57",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+    "https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+    "https://aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba",
+    "https://asia.nikkei.com/spotlight/trump-administration/us-strikes-cuba-trump-says-targeting-military-facilities",
+    "https://bbc.co.uk/news/articles/ckz66p2x3lzeo",
+    "https://bbc.co.uk/news/articles/cm1wweylqrpvo",
+    "https://bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+    "https://bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
+    "https://bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuba-video",
+    "https://bristolpost.co.uk/news/uk-world-news/donald-trump-claims-launched-precision-11294510",
+    "https://businesstimes.com.sg/international/global/trump-says-us-struck-cuba-how-decades-tensions-led-moment",
+    "https://caribbeanherald.com/news/279529218/trump-says-us-strike-on-cuba-successful-offensive-weapons-destroyed",
+    "https://dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28?evenement=fbe1686601",
+    "https://english.elpais.com/international/2026-12-28/cuban-government-condemns-us-attack-homeland-or-death.html",
+    "https://english.elpais.com/usa/2026-12-28/trump-says-us-has-launched-attack-on-cuba.html",
+    "https://english.news.cn/20261228/87e7d7f01ba64a5380fe3ffa0840aad0/c.html",
+    "https://ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+    "https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+    "https://haaretz.com/us-news/2026-12-28/ty-article/trump-says-u-s-struck-cuban-military-facility-in-havana/000001a2-bb83-dcd0-adbf-bf97f9de0000",
+    "https://impartialreporter.com/news/national/26849104.trump-says-us-launched-strikes-cubas-drone-missile-programme",
+    "https://impartialreporter.com/news/national/26849207.donald-trump-says-us-launched-precision-strike-cuba",
+    "https://independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
+    "https://keighleynews.co.uk/news/national/26849207.donald-trump-says-us-launched-precision-strike-cuba",
+    "https://nigerianeye.com/2026/12/us-launches-precision-strike-against.html",
+    "https://npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+    "https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "https://nypost.com/2026/12/28/us-news/cubas-government-put-out-a-statement-condemning-the-attack-as-an-act-that-violates-international-law-and-the-islands-sovereignty",
+    "https://straitstimes.com/world/europe/cuban-envoy-to-spain-condemns-us-strike-says-cuba-will-defend-itself",
+    "https://straitstimes.com/world/south-africa-condemns-us-military-strikes-against-cuba-foreign-ministry-says",
+    "https://straitstimes.com/world/trump-says-us-struck-military-targets-in-cuba-destroyed-weapons",
+    "https://straitstimes.com/world/united-states/strike-on-cuba-completely-successful-trump",
+    "https://straitstimes.com/world/us-strikes-on-cuba-what-we-know-so-far",
+    "https://straitstimes.com/world/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump",
+    "https://thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+    "https://thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+   ]
+  },
+  {
+   "id": "2026-12-28-alerte-02",
+   "date": "2026-12-28",
+   "publiee_a": "2026-12-28T11:37:58Z",
+   "titre": "L'ancienne Première ministre Sheikh Hasina se voit refuser l'entrée au Bangladesh",
+   "texte": "Les autorités du Bangladesh ont bloqué l'ancienne Première ministre Sheikh Hasina à un poste-frontière terrestre ce lundi 28 décembre 2026. L'ex-dirigeante exilée en Inde a tenté de regagner son pays d'origine.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/south-asia/sheikh-hasina-unlikely-to-attempt-another-return-to-bangladesh-until-government-changes-son-says"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/bangladesch-ex-regierungschefin-sheikh-hasina-scheitert-mit-rueckkehr-in-heimatland-a-b58db175-6751-49ab-a21c-9abebf1a41db"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cm755z9y31plo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece"
+    },
+    {
+     "nom": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country"
+    }
+   ],
+   "cluster": "040d33a40b8cf24f",
+   "urls": [
+    "https://2lt.com.au/sheikh-hasina-faces-death-sentence-as-return-plan-raises-tensions",
+    "https://afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor",
+    "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+    "https://aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+    "https://aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+    "https://aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border",
+    "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country",
+    "https://bbc.co.uk/news/articles/cm755z9y31plo",
+    "https://bbc.com/news/live/ckjwwdlvpxzyt",
+    "https://bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+    "https://bloomberg.com/news/articles/2026-12-28/bangladesh-pm-sheikh-hasina-petrapole-benapole-border-awami-league",
+    "https://clevelandstar.com/news/279526567/bangladesh-tightens-border-security-ahead-of-sheikh-hasina-s-return",
+    "https://countytimes.co.uk/news/national/26849090.bangladeshs-ousted-prime-minister-turned-away-border",
+    "https://dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475",
+    "https://dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-xml-mrss",
+    "https://dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27?evenement=f5e3783ea1",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28?evenement=06e3175efa",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28?evenement=6aca7c365d",
+    "https://france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+    "https://france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+    "https://france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
+    "https://france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+    "https://france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
+    "https://franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html",
+    "https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+    "https://ghanamma.com/2026/12/28/ousted-bangladesh-pm-sheikh-hasina-plans-return-from-exile-despite-death-sentence-2",
+    "https://ianslive.in/millions-will-shield-hasina-on-return-ex-fm-exclusive-interview--20261227075702",
+    "https://idahopress.com/news/world/bangladesh-bars-former-prime-minister-sheikh-hasina-s-return-as-deadly-violence-erupts/article_9565b830-b17e-5c44-bf46-106391c08a3a.html",
+    "https://la-croix.com/international/le-bangladesh-en-ebullition-a-la-veille-du-retour-annonce-de-sheikh-hasina-20261227",
+    "https://lemonde.fr/flux-video-immersif/video/2026/12/26/au-bangladesh-le-retour-de-l-ancienne-premiere-ministre-sheikh-hasina-ravive-des-tensions_6825517_6717263.html",
+    "https://lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+    "https://lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+    "https://news-gazette.com/news/nation-world/bangladesh-bars-former-prime-minister-sheikh-hasina-s-return-as-deadly-violence-erupts/article_e8fa99b5-6099-566e-bbc7-570a8ed8cc2c.html",
+    "https://news-gazette.com/news/nation-world/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/article_ecf62e42-2ec5-5158-a5f9-69bb83f2b689.html",
+    "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile",
+    "https://orissapost.com/sheikh-hasina-to-arrive-in-kolkata-sunday-security-tightened-along-india-bangladesh-border",
+    "https://rfi.fr/fr/asie-pacifique/20261225-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-rentrera-par-la-fronti%C3%A8re-terrestre-lundi-28-d%C3%A9cembre-dit-son-parti",
+    "https://rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
+    "https://rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e",
+    "https://rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+    "https://rockymounttelegram.com/news/world/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/article_3edfe9c3-2f86-509d-be53-410b945a16d4.html",
+    "https://spiegel.de/ausland/bangladesch-ex-regierungschefin-sheikh-hasina-scheitert-mit-rueckkehr-in-heimatland-a-b58db175-6751-49ab-a21c-9abebf1a41db",
+    "https://straitstimes.com/asia/indian-state-promises-security-for-sheikh-hasinas-planned-bangladesh-return",
+    "https://straitstimes.com/asia/sheikh-hasina-bangladeshs-ousted-pm-plans-to-return-home-despite-death-sentence",
+    "https://straitstimes.com/asia/south-asia/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence",
+    "https://straitstimes.com/asia/south-asia/hundreds-rally-near-india-border-for-hasinas-planned-return-to-bangladesh",
+    "https://straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
+    "https://straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+    "https://straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-will-be-arrested-immediately-if-she-returns-chief-prosecutor",
+    "https://straitstimes.com/asia/south-asia/sheikh-hasina-unlikely-to-attempt-another-return-to-bangladesh-until-government-changes-son-says",
+    "https://thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece",
+    "https://thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+    "https://thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece",
+    "https://thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+    "https://thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+    "https://thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+    "https://thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-live-updates-december-28-2026/article71863153.ece",
+    "https://thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+    "https://thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
+    "https://thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+    "https://thehindu.com/news/national/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71864223.ece",
+    "https://thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+    "https://thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+    "https://tribuneindia.com/news/india/sheikh-hasina-to-arrive-in-kolkata-on-sunday-security-tightened-along-india-bangladesh-border",
+    "https://wdtimes.com/news/world/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/article_a2b622b5-982f-55ec-a432-3103c79dbb4d.html",
+    "https://wral.com/news/ap/5cd12-bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country",
+    "https://wsbradio.com/news/world/bangladeshs-ousted/YZW5AZCSBUYDHOCHWC6IJXM7XQ"
+   ]
+  },
+  {
+   "id": "2026-12-28-alerte-03",
+   "date": "2026-12-28",
+   "publiee_a": "2026-12-28T11:42:10Z",
+   "titre": "Un immeuble s'effondre à Leverkusen en Allemagne faisant un mort",
+   "texte": "Un bâtiment d'habitation s'est écroulé lundi 28 décembre 2026 au matin à Leverkusen, dans l'ouest de l'Allemagne. Les autorités locales et les secours recensent au moins un mort et recherchent une dizaine de personnes disparues dans les décombres.",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/28/appartementencomplex-leverkusen-ingestort-een-dode-en-meerdere-vermisten-a4944700"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/derrumbe-edificio-alemania-deja-muerto-diez-desaparecidos-20261228103914-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html"
+    },
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28?evenement=d41cf65a1a"
+    }
+   ],
+   "cluster": "5441026633885ca1",
+   "urls": [
+    "https://abc.es/internacional/derrumbe-edificio-alemania-deja-muerto-diez-desaparecidos-20261228103914-nt.html",
+    "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+    "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28?evenement=d41cf65a1a",
+    "https://franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html",
+    "https://lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+    "https://nrc.nl/nieuws/2026/12/28/appartementencomplex-leverkusen-ingestort-een-dode-en-meerdere-vermisten-a4944700"
+   ]
+  },
   {
    "id": "2026-12-27-alerte-03",
    "date": "2026-12-27",
@@ -1147,170 +1384,6 @@
     "https://video.corriere.it/esteri/a-beirut-migliaia-di-sostenitori-di-hezbollah-in-piazza-contro-il-governo-tensioni-tra-manifestanti-e-forze-di-sicurezza/aecfbe45-9f23-4944-a64f-89df5b8c3xlk",
     "https://wnmufm.org/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
     "https://www1.folha.uol.com.br/mundo/2026/12/milhares-vao-as-ruas-em-beirute-em-ato-pro-hezbollah-ao-menos-2-morrem.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-20-alerte-02",
-   "date": "2026-12-20",
-   "publiee_a": "2026-12-20T12:18:03Z",
-   "titre": "JD Vance subit des huées lors d'un rassemblement en Arizona",
-   "texte": "Le vice-président des États-Unis JD Vance a été hué à Phoenix lors d'un rassemblement conservateur samedi 19 décembre. Des participants ont interrompu son intervention publique devant l'organisation Turning Point USA.",
-   "sources": [
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/jd-vance-buhrufe-der-republikaner-jugend-beim-america-fest-a-987d5cb4-6bb7-43f0-a93f-e2f740171cbf"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece"
-    },
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/us-news/2026-12-20/ty-article/.premium/jd-vance-booed-by-young-conservatives-despite-sidestepping-iran-war-in-speech/000001a2-9227-d329-a1a6-bbaf23ec0000"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/amerique/pourquoi-ne-ramenez-vous-pas-vos-fesses-ici-jd-vance-interrompu-et-chahute-lors-dun-discours-en-arizona-20261220_XUMAMFF5BBCJ3CDKSU37IX2QCY"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-xml-mrss"
-    }
-   ],
-   "cluster": "9a959a2ba4b6e25c",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
-    "https://aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona",
-    "https://bbc.co.uk/news/articles/c933g3k08dd7o",
-    "https://cbs4local.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
-    "https://dorsetecho.co.uk/news/national/26832948.vance-booed-bids-rally-support-midterm-losses",
-    "https://dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/us/2026-12-19/abucheos-al-vicepresidente-jd-vance-en-una-conferencia-conservadora.html",
-    "https://fox11online.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
-    "https://foxrochester.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
-    "https://franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html",
-    "https://ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-    "https://haaretz.com/us-news/2026-12-20/ty-article/.premium/jd-vance-booed-by-young-conservatives-despite-sidestepping-iran-war-in-speech/000001a2-9227-d329-a1a6-bbaf23ec0000",
-    "https://hngnews.com/nation_world/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm/article_fbe289a0-5773-5e05-ad71-0e5aa0733904.html",
-    "https://impartialreporter.com/news/national/26832948.vance-booed-bids-rally-support-midterm-losses",
-    "https://koreaherald.com/article/10975079",
-    "https://ktul.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
-    "https://liberation.fr/international/amerique/pourquoi-ne-ramenez-vous-pas-vos-fesses-ici-jd-vance-interrompu-et-chahute-lors-dun-discours-en-arizona-20261220_XUMAMFF5BBCJ3CDKSU37IX2QCY",
-    "https://midmichigannow.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event",
-    "https://rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
-    "https://rockymounttelegram.com/news/national/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm/article_9b11fc98-077f-56b0-bc64-3980cb01944d.html",
-    "https://rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance",
-    "https://spiegel.de/ausland/jd-vance-buhrufe-der-republikaner-jugend-beim-america-fest-a-987d5cb4-6bb7-43f0-a93f-e2f740171cbf",
-    "https://straitstimes.com/world/united-states/us-v-p-vance-jeered-during-speech-at-conservative-conference",
-    "https://straitstimes.com/world/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-losses",
-    "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece",
-    "https://wtov9.com/news/nation-world/never-vance-chants-disrupt-vice-presidents-speech-at-turning-point-usa-event"
-   ]
-  },
-  {
-   "id": "2026-12-20-alerte-03",
-   "date": "2026-12-20",
-   "publiee_a": "2026-12-20T12:19:30Z",
-   "titre": "La Jordanie exécute les auteurs d'une attaque meurtrière contre une église",
-   "texte": "Les autorités jordaniennes ont exécuté dimanche neuf condamnés, dont trois hommes jugés coupables d'une fusillade dans un édifice chrétien du gouvernorat de Karak. Cet assaut mené en octobre avait provoqué la mort de neuf personnes.",
-   "sources": [
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/middle-east/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
-    },
-    {
-     "nom": "Xinhua",
-     "url": "https://english.news.cn/20261220/d5e0ed7c4608436db4ee1d77d2794cbf/c.html"
-    },
-    {
-     "nom": "clickondetroit.com",
-     "url": "https://clickondetroit.com/news/world/2026/12/20/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html"
-    },
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/middle-east-news/2026-12-20/ty-article/jordan-executes-three-men-over-church-attack-that-left-nine-dead/000001a2-92c1-dbce-a3e2-f3edf8cd0000"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cw144zz42exeo"
-    }
-   ],
-   "cluster": "3748df838489f620",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
-    "https://bbc.co.uk/news/articles/cw144zz42exeo",
-    "https://clickondetroit.com/news/world/2026/12/20/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news",
-    "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
-    "https://english.news.cn/20261220/d5e0ed7c4608436db4ee1d77d2794cbf/c.html",
-    "https://haaretz.com/middle-east-news/2026-12-20/ty-article/jordan-executes-three-men-over-church-attack-that-left-nine-dead/000001a2-92c1-dbce-a3e2-f3edf8cd0000",
-    "https://straitstimes.com/world/middle-east/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says",
-    "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-20-alerte-01",
-   "date": "2026-12-20",
-   "publiee_a": "2026-12-19T21:21:38Z",
-   "titre": "Washington soupçonne Moscou dans l'explosion d'une usine en Serbie",
-   "texte": "Les services de renseignement américains attribuent à des agents russes les déflagrations survenues dans une fabrique d'explosifs en Serbie, a rapporté la presse samedi 19 décembre 2026. L'événement survenu le 12 décembre a provoqué la mort d'au moins quatorze personnes dans la ville de Baric.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/eeuu-apunta-agentes-rusos-autores-explosiones-mortales-20261219213641-nt.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
-    }
-   ],
-   "cluster": "10d85f2290581e31",
-   "urls": [
-    "https://abc.es/internacional/eeuu-apunta-agentes-rusos-autores-explosiones-mortales-20261219213641-nt.html",
-    "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
-    "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
-    "https://lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
-    "https://spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8",
-    "https://straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports"
    ]
   }
  ]

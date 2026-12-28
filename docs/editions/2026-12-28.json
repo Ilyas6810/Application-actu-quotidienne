@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-28",
+ "genere_a": "2026-12-28T07:41:47Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-28-monde-001",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Radomir Saicic est élu président de la Serbie après le scrutin",
+   "chapeau": "Le professeur de chimie Radomir Saicic a remporté l'élection présidentielle en Serbie ce dimanche 27 décembre. Le candidat soutenu par la Liste étudiante accède à la présidence dès le premier tour.",
+   "corps": "Radomir Saicic, âgé de 65 ans, a été élu président de la Serbie. Il est issu de la Liste étudiante, un mouvement social qui avait déjà remporté les élections législatives en octobre 2026. Ce scrutin présidentiel s'est déroulé dans un contexte de participation électorale faible, estimée à environ 33 % par plusieurs sources (NRC, 28/12/2026 ; Le Monde, 28/12/2026). Le nouveau président, qui n'avait pas d'expérience politique préalable, succède à une période marquée par la domination de l'ancien dirigeant Aleksandar Vucic.\n\nLa victoire de Radomir Saicic intervient après la défaite électorale d'Aleksandar Vucic lors des législatives d'octobre. Ce dernier avait quitté son poste de président pour se présenter au poste de Premier ministre, sans succès. Le scrutin présidentiel de ce dimanche a également été marqué par le boycott du principal parti d'opposition, selon ABC (28/12/2026).\n\n## Ce que disent les sources\n\nLes estimations du score de Radomir Saicic varient légèrement. Le Monde (28/12/2026) indique un résultat préliminaire de 86,6 %. Franceinfo (28/12/2026) rapporte un score de 84,75 %. La Croix (28/12/2026) mentionne près de 85 %. D'autres sources comme NRC (28/12/2026), Corriere della Sera (28/12/2026) et El País (28/12/2026) évoquent un score supérieur à 80 %. Par ailleurs, Le Figaro (28/12/2026) qualifie le nouveau président de nationaliste orthodoxe, une caractéristique non mentionnée par les autres sources.\n\nLes sources ne précisent pas la date exacte de la fin du mandat présidentiel précédent ni les détails complets du processus de dépouillement.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/27/radomir-saicic-van-studentenlijst-hoogstwaarschijnlijk-nieuwe-president-van-servie-wint-met-ruim-tachtig-procent-van-de-stemmen-a4944683"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/en-serbie-le-candidat-radomir-saicic-scelle-la-victoire-de-la-liste-etudiante-20261227_AJHMU4VBXRF4XMV7X4DGQ57VYQ"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/wahl-in-serbien-radomir-saicic-wird-neuer-praesident-a-084734a0-cd50-498f-b938-c8d7cb1c8a4d"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_27/trionfa-il-candidato-degli-studenti-saicic-nuovo-presidente-in-serbia-0450acfd-ba6d-46ad-91c3-b757c8493xlk.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-27T06:01:48Z",
+   "suite_de": null,
+   "mots": 285,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-28-monde-002",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La Serbie élit son président après un scrutin marqué par la tension",
+   "chapeau": "Les électeurs serbes ont voté dimanche 27 décembre 2026 pour désigner leur nouveau chef de l'État. Ce scrutin fait suite à des explosions dans une usine d'armement qui ont pesé sur la campagne.",
+   "corps": "Les bureaux de vote ont ouvert à 07h00 pour accueillir les électeurs selon ABC (27/12/2026 à 21:26). Le mouvement étudiant et sa liste figurent parmi les favoris du scrutin après les élections législatives d'octobre (La Croix, 27/12/2026 à 11:00). Trois candidats se présentent face aux électeurs selon Reuters (27/12/2026 à 16:00).\n\nLe scrutin se déroule dans un climat marqué par des explosions survenues dans une usine le 12 décembre 2026 (France 24, 27/12/2026 à 20:14). Ces incidents ont provoqué la mort de vingt personnes (France 24, 27/12/2026 à 20:14) et fait 1 800 blessés selon la BBC (28/12/2026 à 07:10).\n\n## Ce que disent les sources\n\nBloomberg (28/12/2026 à 00:12) et Deutsche Welle (28/12/2026 à 00:31) annoncent la victoire du candidat soutenu par le mouvement étudiant, Radomir Saicic. Le Corriere della Sera (27/12/2026 à 13:37) indique de son côté que l'ancien président Vucic a boycotté le scrutin.\n\nLes sources ne précisent pas le taux final de participation.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/election-presidentielle-en-serbie-le-mouvement-des-etudiants-favori-mais-sous-pression-20261225"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/serbia-seggi-aperti-per-le-presidenziali-a-belgrado/80f19abd-a485-4b2b-8970-e15447f1bxlk"
+    },
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions"
+    }
+   ],
+   "premiere_parution": "2026-12-25T08:03:14Z",
+   "suite_de": "2026-12-27-monde-008",
+   "mots": 216,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-28-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump refuse de signer la loi restreignant l'exportation de puces",
+   "chapeau": "Le président américain Donald Trump a annoncé dimanche 27 décembre 2026 à Washington qu'il ne signerait pas le projet de loi limitant les ventes de microprocesseurs vers la Chine. Le chef d'État laisse toutefois ce texte de régulation commerciale entrer en vigueur sans son paraphe officiel.",
+   "corps": "Cette décision marque un changement de position par rapport à sa déclaration du 24 décembre 2026. Le président américain avait affirmé trois jours plus tôt qu'il validerait ce texte législatif.\n\nLe texte s'intitule loi de modernisation des contrôles à l'exportation de 2026. Cette législation vise à restreindre l'accès des adversaires étrangers aux technologies américaines avancées. Le projet de loi encadre spécifiquement les semi-conducteurs, des composants électroniques pour l'informatique. Il cible aussi les puces d'intelligence artificielle, des circuits intégrés pour calculs avancés.\n\nDonald Trump a motivé son refus d'apposer sa signature par plusieurs arguments critiques envers le texte. Le président a qualifié la mesure de mauvaise et dangereuse pour la sécurité nationale des États-Unis. Il a déclaré que cette loi constitue une initiative hostile et insultante envers la Chine. Le chef d'État a affirmé que ces restrictions risquent de détériorer les relations diplomatiques entre Washington et Pékin. Il a ajouté que la loi jugée inutile pourrait inciter la Chine à réduire sa dépendance envers les technologies fabriquées aux États-Unis.\n\nLe droit américain permet à un projet de loi adopté par le Congrès de devenir effectif sans la signature du président. Donald Trump choisit d'utiliser cette possibilité réglementaire. Le 25 décembre 2026, la radio publique NPR rapportait que le président prévoyait d'utiliser son pouvoir discrétionnaire pour déterminer la liste des puces autorisées à la vente.\n\nCette séquence s'inscrit dans le contexte des échanges commerciaux entre les deux plus grandes économies mondiales. La décision présidentielle intervient après l'annonce initiale de la promulgation de la loi le 24 décembre 2026.\n\nDes informations précises manquent sur la date exacte d'entrée en vigueur de la loi et sur l'usage futur du pouvoir discrétionnaire présidentiel.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-25T08:54:51Z",
+   "suite_de": "2026-12-27-monde-004",
+   "mots": 324,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-28-monde-001",
+  "2026-12-28-monde-002",
+  "2026-12-28-monde-003"
+ ]
+}

@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-28T22:31:20Z",
+ "maj": "2026-12-29T07:11:28Z",
  "alertes": [
+  {
+   "id": "2026-12-29-alerte-02",
+   "date": "2026-12-29",
+   "publiee_a": "2026-12-29T07:11:28Z",
+   "titre": "Le ministre chinois des Affaires étrangères salue les relations bilatérales",
+   "texte": "Le ministre chinois des Affaires étrangères Wang Yi a qualifié l'année écoulée de remarquable pour les liens entre la Chine et les États-Unis. Il s'est exprimé le 29 décembre 2026.",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/chinese-foreign-minister-wang-yi-hails-historic-year-in-us-ties"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+    }
+   ],
+   "cluster": "32e0de79b52486d2",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
+    "https://straitstimes.com/asia/east-asia/chinese-foreign-minister-wang-yi-hails-historic-year-in-us-ties",
+    "https://thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece"
+   ]
+  },
   {
    "id": "2026-12-29-alerte-01",
    "date": "2026-12-29",

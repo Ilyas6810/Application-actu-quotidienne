@@ -1,0 +1,1181 @@
+{
+ "date": "2026-12-29",
+ "genere_a": "2026-12-29T07:57:42Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-29-monde-001",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le secrétaire d'Etat américain Marco Rubio orchestre une offensive contre Cuba",
+   "chapeau": "Les Etats-Unis ont mené des frappes aériennes contre La Havane dans la nuit de dimanche à lundi, sous la direction du secrétaire d'Etat Marco Rubio. Cette opération marque un tournant dans la politique de Washington envers le gouvernement cubain.",
+   "corps": "Le secrétaire d'Etat américain Marco Rubio pilote la stratégie des Etats-Unis face à Cuba, marquée par des frappes aériennes menées dans la nuit du dimanche 27 au lundi 28 décembre 2026 selon Libération du 29 décembre 2026. L'administration américaine maintient la pression sur le système politique en place à La Havane.\n\nMarco Rubio a affirmé le 28 décembre 2026, d'après eju.tv, que des responsables locaux mesurent l'échec du modèle économique et politique actuel. Il estime que ces acteurs peuvent négocier une transition avec Washington.\n\nDe son côté, l'ambassadeur américain Mike Waltz a déclaré le 29 décembre 2026, relayé par 24-ore.com, que l'ensemble des options demeure envisageable pendant que les autorités américaines préparent les suites de leur intervention.\n\n## Ce que disent les sources\n\nLe journal Libération indique le 29 décembre 2026 que ces frappes font suite à des mois de pression économique contre le territoire cubain. Le magazine Der Spiegel rapporte le 29 décembre 2026 que le président cubain appelle ses concitoyens à la résistance et que la présidente mexicaine critique cette offensive. Le même média ajoute que le secrétaire général de l'Organisation des Nations unies, António Guterres, qualifie les frappes aériennes de violation du droit international, ensemble des règles juridiques régissant les Etats.\n\nCertains détails concernant les discussions prévues entre le secrétaire d'Etat américain et les autorités cubaines le mardi 29 décembre 2026 manquent dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "eju.tv",
+     "url": "https://eju.tv/2026/12/marco-rubio-exigio-el-inicio-de-un-cambio-politico-en-cuba-tras-la-operacion-en-la-habana-el-proceso-debe-comenzar"
+    },
+    {
+     "nom": "24-ore.com",
+     "url": "https://24-ore.com/rubio-bisedon-te-marten-zyrtaret-kubane-waltz-opsionet-ne-tryeze"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/top-us-diplomat-marco-rubio-a-central-figure-in-cuba-strikes"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/etats-unis-marco-rubio-lhomme-qui-reve-dabattre-le-regime-cubain-20261229_Z3WIOOUBCJATZC23AJ5COWP6BU"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/marco-rubio-le-consul-d-amerique-latine-qui-se-revait-president-de-cuba-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-28T00:00:00Z",
+   "suite_de": null,
+   "mots": 268,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "La réaction internationale face aux frappes américaines sur Cuba",
+   "chapeau": "Les frappes aériennes menées par les États-Unis contre le port de La Havane lundi 28 décembre 2026 suscitent de vives réactions diplomatiques à travers le monde. De nombreuses nations condamnent cette intervention tandis que d'autres l'appuient, provoquant des divisions en Amérique latine et en Europe.",
+   "corps": "Le gouvernement des États-Unis a ordonné une opération militaire dans le port de La Havane dans la nuit du dimanche 27 au lundi 28 décembre 2026, selon le journal espagnol El País du 29 décembre 2026. L'administration américaine justifie cette offensive par une menace sur sa sécurité nationale et présente des images d'armements que le régime cubain fabriquait, d'après le quotidien ABC du 28 décembre 2026.\n\nEn réponse, des milliers de personnes ont manifesté dans la capitale cubaine pour rejeter cette agression, comme le rapporte El País du 29 décembre 2026. L'ambassadeur de Cuba au Brésil, Victor Manuel Cairo, a qualifié les États-Unis de agresseur et a affirmé que son pays ripostera, selon Folha de S.Paulo le 29 décembre 2026.\n\nLe président brésilien Luiz Inácio Lula da Silva a adressé une lettre ouverte au Conseil de sécurité de l'ONU le 28 décembre 2026 pour réclamer une intervention, soutenant la demande de Cuba de discuter des attaques lors d'une réunion d'urgence, d'après Folha de S.Paulo le 29 décembre 2026. Le président de la Chambre des députés du Brésil, Hugo Motta, a également réprouvé l'action militaire le 28 décembre 2026, selon Folha de S.Paulo à la même date. La présidente du Mexique, Claudia Sheinbaum, a rejeté l'incursion le 28 décembre 2026, selon ABC à la même date.\n\n## Ce que disent les sources\n\nPlusieurs pays condamnent l'opération. La France, l'Espagne, la Russie, la Chine, l'Allemagne et le Royaume-Uni estiment que les frappes constituent une violation du droit international, selon Deutsche Welle le 28 décembre 2026 et ABC le même jour.\n\nD'autres acteurs soutiennent l'offensive. La Colombie et des dirigeants de droite comme le président argentin Javier Milei appuient l'action de Washington, d'après Deutsche Welle le 28 décembre 2026 et Folha de S.Paulo le 29 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/uk/udari-ssa-po-kubi-viklikali-hvilu-miznarodnogo-zasudzenna/a-80307361"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/ataque-eeuu-cuba-divide-mandatarios-iberoamerica-20261228151036-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/presidente-da-camara-condena-ataque-dos-eua-a-cuba.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-28/las-protestas-en-el-mundo-por-el-ataque-de-estados-unidos-a-cuba-en-imagenes.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/29/de-aanval-van-de-vs-op-cuba-legt-de-verdeeldheid-in-latijns-amerika-bloot-a4944761"
+    }
+   ],
+   "premiere_parution": "2026-12-28T00:00:00Z",
+   "suite_de": null,
+   "mots": 342,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Radomir Saicic remporte l'élection présidentielle en Serbie dès le premier tour",
+   "chapeau": "Le professeur de chimie Radomir Saicic a gagné l'élection présidentielle en Serbie dimanche 27 décembre 2026. Le candidat soutenu par la Liste étudiante dirige désormais le pays après un scrutin marqué par de faibles taux de participation.",
+   "corps": "Radomir Saicic, âgé de 65 ans, a accédé à la présidence serbe à l'issue du scrutin organisé dimanche 27 décembre 2026. La BBC indique le 28 décembre 2026 qu'une explosion dans une usine d'armement, survenue plus tôt dans le mois, a fait 20 morts et 1 800 blessés. France 24 précise le même jour que la participation s'est établie autour de 33 %. La Croix rapporte le 28 décembre 2026 que le nouveau président a recueilli près de 85 % des voix. Franceinfo mentionne le 28 décembre 2026 un score de 84,75 %. France 24 indique le 28 décembre 2026 un pourcentage de 86,6 %.\n\nCe scrutin fait suite à des explosions dans une usine d'armement qui ont pesé sur la campagne.\n\n## Ce que disent les sources\n\nLe Figaro présente le 28 décembre 2026 le vainqueur comme un nationaliste orthodoxe. Al Jazeera le qualifie le même jour de candidat anticorruption.\n\nCertaines données chiffrées relatives aux résultats précis du scrutin varient selon les médias consultés le 28 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw2447qzr0vro"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions-20261226"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/radomir-saicic-candidat-de-la-liste-etudiante-elu-president-de-la-serbie-au-premier-tour_8346698.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-26T09:58:19Z",
+   "suite_de": "2026-12-28-monde-002",
+   "mots": 203,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Une tempête provoque des morts sur la côte Est américaine",
+   "chapeau": "Une tempête a frappé la côte Est des États-Unis lundi 29 décembre 2026, entraînant des décès et des coupures d'électricité. Cet événement climatique a également perturbé les transports aériens et routiers de la région.",
+   "corps": "Une tempête a traversé la côte Est des États-Unis le lundi 29 décembre 2026 en provoquant des chutes de pluie et de neige. Les intempéries ont abattu des arbres et des câbles électriques.\n\nSelon The Hindu, Al Jazeera et NPR du 29 décembre 2026, trois personnes ont perdu la vie à cause de chutes d'arbres. Deux victimes se trouvaient dans une zone rurale de l'État de Virginie, tandis que la troisième se trouvait dans une voiture en banlieue de New York.\n\nDeutsche Welle indique le 29 décembre 2026 que plus de 1 750 vols ont été annulés. Près de 700 000 foyers et entreprises ont perdu l'accès à l'électricité.\n\nNPR signale le 29 décembre 2026 qu'un autre système de tempête doit arriver mardi dans le nord de la Californie.\n\nCertaines informations manquent pour dresser un bilan complet et définitif des dégâts matériels.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+    }
+   ],
+   "premiere_parution": "2026-12-29T03:13:37Z",
+   "suite_de": null,
+   "mots": 176,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Effondrement d un immeuble residentiel a Leverkusen en Allemagne",
+   "chapeau": "Un immeuble de quatre etages s est effondre tot le lundi 28 decembre 2026 a Leverkusen en Allemagne. Les secours recherchent activement les personnes portees disparues sous les decombres.",
+   "corps": "Un batiment residentiel situe dans le district d Alkenrath a Leverkusen s est effondre au cours de la matinee du lundi 28 decembre 2026 (sources [1], [6], [7]). Environ 300 secouristes participent aux operations de recherche dans les decombres (sources [2], [3]). Plusieurs personnes ont ete sorties vivantes des ruines selon les premiers bilans (sources [6], [9]).\n\nLe maire de Leverkusen a declare le lundi 28 decembre 2026 qu aucune information n est disponible concernant l origine de l evenement (source [6]). Les autorites locales estiment a seize le nombre de personnes qui se trouvaient a l interieur au moment de la chute selon les informations publiees le mardi 29 decembre 2026 (source [10]).\n\n## Ce que disent les sources\n\nLe nombre de victimes differe selon les publications. Le lundi 28 decembre 2026, les premiers rapports font etat d un mort (sources [1], [2], [4], [7], [8]) tandis que d autres en mentionnent deux (sources [3], [5], [9]). Le mardi 29 decembre 2026, le bilan de deux morts est repris (sources [10], [11]). Concernant les personnes recherchees, les sources evoquent une dizaine de disparus le lundi 28 decembre 2026 (sources [6], [7], [8], [9]) avant de reduire ce nombre a six le mardi 29 decembre 2026 (source [12]).",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/28/appartementencomplex-leverkusen-ingestort-een-dode-en-meerdere-vermisten-a4944700"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/one-dead-four-injured-after-apartment-building-collapses-in-western-germany"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/derrumbe-edificio-alemania-deja-muerto-diez-desaparecidos-20261228103914-nt.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+    }
+   ],
+   "premiere_parution": "2026-12-28T08:25:24Z",
+   "suite_de": null,
+   "mots": 236,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-006",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump accuse Cuba de financer les manifestations du Minnesota",
+   "chapeau": "Le président américain Donald Trump accuse Cuba de financer les manifestations et les troubles liés au mouvement Black Lives Matter dans l'État du Minnesota. Cette déclaration ravive des accusations inspirées de la période de la Guerre froide contre les groupes civiques selon The Straits Times du 29 décembre 2026 à 06:26.",
+   "corps": "Le président des États-Unis, Donald Trump, a imputé à Cuba le financement de protestations et de troubles sociaux dans le Minnesota. Cette information a été rapportée par Al Jazeera le 29 décembre 2026 à 04:18.\n\nLe chef de l'État n'a fourni aucun détail pour étayer ses propos. Il a par le passé souvent ciblé le Minnesota, État dirigé par les démocrates, avec des discours qualifiés de raciaux par ses détracteurs. Il a également qualifié certains opposants nationaux de radicaux et de communistes, d'après The Hindu du 29 décembre 2026 à 10:57.\n\n## Ce que disent les sources\n\nAl Jazeera mentionne, le 29 décembre 2026 à 04:18, les accusations directes du président américain contre Cuba concernant le financement des manifestations Black Lives Matter dans le Minnesota. The Straits Times indique, le 29 décembre 2026 à 06:26, que ces propos rappellent les accusations de la Guerre froide visant les groupes de défense des droits civiques, les responsables de ces organisations qualifiant ces allégations d'infondées. The Hindu précise, le 29 décembre 2026 à 10:57, l'absence de précisions de la part de Donald Trump et rappelle ses antécédents de rhétorique envers le Minnesota et ses opposants politiques.\n\nCertains détails concernant les réactions précises du gouvernement cubain manquent dans les sources fournies.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-29T00:18:06Z",
+   "suite_de": null,
+   "mots": 263,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-007",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Les forces armées des Etats-Unis mènent un bombardement contre Cuba",
+   "chapeau": "Les Etats-Unis ont mené un bombardement aérien contre Cuba le lundi 28 décembre 2026. Cette opération militaire constitue la première attaque de ce type depuis plus de soixante ans selon le journal Folha de S.Paulo.",
+   "corps": "L'administration américaine dirigée par Donald Trump a ordonné cette offensive aérienne. D'après le journal Folha de S.Paulo du 28 décembre 2026, l'opération a impliqué quatre chasseurs avancés et trente-deux bombes guidées, durant une heure et vingt-trois minutes. Le président des Etats-Unis a qualifié l'action d'attaque chirurgicale, ajoutant qu'aucun autre bombardement n'était prévu pour le moment, sauf si Cuba décidait de se défendre.\n\nCe bombardement s'inscrit dans une suite de tensions régionales. Selon Folha de S.Paulo du 29 décembre 2026, l'année a été marquée par un blocage du ravitaillement en pétrole et par l'inculpation de l'ancien dirigeant cubain Raúl Castro. Le journal qualifie cette situation de point culminant d'une escalade politique.\n\n## Ce que disent les sources\n\nPour le journal El País du 28 décembre 2026, le bombardement constitue une violation de la souveraineté cubaine sans justification juridique. Le journal Folha de S.Paulo du 29 décembre 2026 affirme également que l'action viole le droit international. À l'inverse, l'homme politique Albert Rivera déclare, selon ABC le 28 décembre 2026, que le gouvernement cubain a favorisé l'instauration du communisme aux côtés de l'Iran et de la Chine.\n\nCertaines informations précises sur les dégâts matériels exacts commis sur le sol cubain manquent dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/recreo/albert-rivera-contundente-sobre-ataque-estados-unidos-20261228115020-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-a-cuba-testa-reacoes-de-aliados-e-adversarios.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html"
+    }
+   ],
+   "premiere_parution": "2026-12-28T05:30:00Z",
+   "suite_de": null,
+   "mots": 239,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Bousculade mortelle avant un concert du rappeur Tiakola au Cameroun",
+   "chapeau": "Vingt et une personnes ont perdu la vie et trente et une autres ont été blessées lors d'une bousculade à l'entrée d'un stade à Yaoundé. Le drame s'est produit samedi 26 décembre 2026 avant la prestation du rappeur français Tiakola.",
+   "corps": "Un mouvement de foule s'est produit le samedi 26 décembre 2026 devant le stade militaire Ngoa-Ekelle de Yaoundé, au Cameroun. Des milliers de spectateurs s'étaient rassemblés pour assister à la représentation du rappeur français Tiakola. Selon un bilan officiel, vingt et une personnes sont décédées et trente et une autres ont été blessées.\n\nLe ministère de la Communication du Cameroun a indiqué que les organisateurs de l'événement ont été placés en détention le lundi 28 décembre 2026. Un ministre camerounais a déclaré que le nombre de spectateurs arrivés sur place dépassait la capacité d'accueil du site. Les premiers éléments de l'enquête et les témoignages de participants évoquent également la vente d'un nombre excessif de billets, ainsi que des tensions autour des accès.\n\nÀ la suite de cet événement, le rappeur Tiakola a décidé d'annuler le reste de sa tournée en Afrique, après une précédente représentation marquée par des problèmes d'organisation en Côte d'Ivoire.\n\n## Ce que disent les sources\n\nLa majorité des sources, dont La Croix le 27 décembre 2026 et France 24 le 28 décembre 2026, font état de vingt et une personnes tuées et de trente et une personnes blessées. Le Figaro du 28 décembre 2026 mentionne pour sa part au moins neuf décès dans son résumé, tandis que d'autres médias rapportent plus d'une vingtaine de morts sans chiffres précis pour les blessés.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/27/21-doden-door-verdrukking-bij-concert-van-franse-rapper-tiakola-in-kameroen-a4944678"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c3n0019vj08do"
+    }
+   ],
+   "premiere_parution": "2026-12-26T12:00:00Z",
+   "suite_de": null,
+   "mots": 264,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-009",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump annonce un décret pour interdire les transferts d'argent vers la Somalie",
+   "chapeau": "Le président américain Donald Trump a déclaré le dimanche 27 décembre 2026 qu'il signerait un décret pour bloquer l'envoi d'argent depuis les États-Unis vers la Somalie. Cette mesure vise à empêcher le transfert de fonds perçus illégalement par des immigrés somaliens.",
+   "corps": "Le président américain Donald Trump a annoncé son intention de signer un décret présidentiel. Ce texte doit interdire les transferts de fonds, appelés transferts d'argent ou envois de fonds, depuis les États-Unis vers la Somalie.\n\nSelon Bloomberg le 27 décembre 2026 à 21:11, le dirigeant américain justifie cette décision par la volonté de bloquer l'envoi d'argent issu de la fraude sociale vers ce pays d'Afrique. The Straits Times indique le même jour à 21:55 que Donald Trump affirme, sans apporter de preuves, que ces sommes parviennent à des criminels et à des combattants. Al Jazeera précise le 28 décembre 2026 à 00:45 que le président accuse les immigrés somaliens d'envoyer des fonds volés à des groupes armés locaux.\n\nBBC News rapporte le 28 décembre 2026 à 01:44 que la Somalie reçoit environ deux milliards de dollars par an grâce à sa diaspora. RFI indique le 29 décembre 2026 à 02:11 que de nombreux Somaliens dépendent de ces ressources financières et que cette annonce provoque des préoccupations à Mogadiscio.\n\nCertaines informations manquent pour connaître la date exacte de la signature du décret présidentiel.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece"
+    },
+    {
+     "nom": "fredericknewspost.com",
+     "url": "https://fredericknewspost.com/public/ap/trump-targets-somali-remittances-in-new-national-security-move/article_f7733d38-d5b0-52bb-9306-9f5cbd89f7be.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cqm223kp3py8o"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie"
+    }
+   ],
+   "premiere_parution": "2026-12-27T17:11:06Z",
+   "suite_de": null,
+   "mots": 228,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump qualifie Taïwan de territoire chinois dans une publication",
+   "chapeau": "Le président américain Donald Trump a désigné Taïwan comme faisant partie de la Chine le dimanche 27 décembre 2026 sur un réseau social. Le ministère taïwanais des Affaires étrangères a rejeté ces déclarations le lendemain.",
+   "corps": "Le président américain Donald Trump a publié un message sur son réseau Truth Social le dimanche 27 décembre 2026 (RFI, 28/12/2026 à 17:30). Dans cette publication, il critique un projet de loi visant à limiter l'exportation de puces électroniques avancées, des composants électroniques servant àcalculer, vers la Chine (The Straits Times, 28/12/2026 à 08:18 ; Folha de S.Paulo, 28/12/2026 à 11:54). Il qualifie l'île de partie intégrante de la Chine (The Straits Times, 28/12/2026 à 08:18). Selon le média américain Axios, relayé par The Hindu le 28/12/2026 à 13:10, le président américain a également averti des parlementaires républicains en affirmant que ce texte pourrait provoquer un conflit avec Pékin et mener àune invasion de l'île.\n\nLe ministère taïwanais des Affaires étrangères a vivement réagi le lundi 28 décembre 2026 en qualifiant ces propos de mensongers et erronés (Le Figaro, 28/12/2026 à 10:32 ; Al Jazeera, 28/12/2026 à 13:06). L'institution insiste sur le fait que l'identité de l'île est distincte de celle de la Chine (Al Jazeera, 28/12/2026 à 13:06). Ces déclarations suscitent des inquiétudes à Taïwan quant àun éventuel changement de la politique américaine (RFI, 28/12/2026 à 17:30 ; The Straits Times, 29/12/2026 à 07:34). Il s'agit de la seconde fois depuis un entretien avec Xi Jinping mi-décembre que le président américain associe explicitement l'île à la Chine (RFI, 28/12/2026 à 17:30).",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/taiwan-denonce-les-propos-mensongers-de-donald-trump-sur-une-potentielle-invasion-chinoise-20261228"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine"
+    }
+   ],
+   "premiere_parution": "2026-12-28T04:18:06Z",
+   "suite_de": null,
+   "mots": 288,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La diaspora cubaine de Miami célèbre les frappes américaines",
+   "chapeau": "Plusieurs centaines de personnes se sont rassemblées lundi 28 décembre 2026 à Miami, aux États-Unis, pour fêter les frappes militaires menées par Washington contre une base militaire à Cuba. La communauté exilée demande la chute du gouvernement en place sur l'île.",
+   "corps": "Des centaines de membres de la diaspora cubaine ont investi les rues du quartier de Little Havana, notamment devant le restaurant Versailles, avant l'aube du lundi 28 décembre 2026 selon El País et The Straits Times. Les participants ont agité des drapeaux cubains et américains, tout en entonnant l'hymne national de Cuba selon The Straits Times du 28 décembre 2026.\n\nLa foule a également chanté le titre Patria y Vida, qui sert d'hymne aux opposants au pouvoir cubain d'après Folha de S.Paulo le 29 décembre 2026. Des slogans favorables au président américain Donald Trump et au secrétaire d'État Marco Rubio ont retenti le long de la Calle Ocho d'après Bloomberg et France 24 le 28 décembre 2026.\n\nSylvia Iriondo, une figure de l'exil à Miami, a estimé le 29 décembre 2026 dans ABC que la population cubaine se rapproche de la liberté après ce bombardement d'installations militaires ordonné par Donald Trump dans la nuit de dimanche à lundi.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-28/cuban-exiles-in-miami-celebrate-us-attack-the-dictatorship-must-go-now.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/miamis-little-havana-erupts-in-celebration-after-us-strikes-on-cuba"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/cubanos-de-little-havana-em-miami-celebram-ataque-a-ilha-e-agradecem-trump.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-28/-viva-marco-rubio-chants-ring-across-miami-s-cuban-exile-haven"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261229-%C3%A0-miami-la-diaspora-cubaine-se-r%C3%A9jouit"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/exilio-cubano-miami-respalda-ataque-busca-liderar-20261229013806-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-28T12:00:56Z",
+   "suite_de": null,
+   "mots": 200,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-001",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Fermeture définitive du grand magasin parisien le BHV après 170 ans",
+   "chapeau": "Le Bazar de l'Hôtel de Ville et sa succursale de Parly 2 ont baissé le rideau définitivement dimanche 27 décembre 2026 à 19 heures. Cette décision met un terme à 170 ans d'activité pour ces établissements situés à Paris et dans les Yvelines.",
+   "corps": "Le magasin principal, implanté rue de Rivoli dans le quartier du Marais, ainsi que l'antenne de Parly 2 dans les Yvelines, ont cessé leurs activités le dimanche 27 décembre 2026 à 19 heures selon Le Monde du 27 décembre 2026. L'établissement était ouvert depuis 1856.\n\nSelon Franceinfo du 28 décembre 2026, cette cessation d'activités entraîne le licenciement de 650 salariés. L'enseigne avait connu des difficultés financières durant plusieurs années.\n\nLes clients et les salariés ont exprimé des regrets lors de cette dernière journée d'ouverture. Les rayons présentaient un aspect dégarni selon Libération du 27 décembre 2026.\n\n## Ce que disent les sources\n\nFranceinfo indique le 28 décembre 2026 que l'entreprise a été placée en liquidation judiciaire faute de repreneur. Le Figaro rapporte pour sa part le 27 décembre 2026 que l'offre du dernier repreneur potentiel a été rejetée le 18 décembre 2026. Franceinfo mentionne également le 27 décembre 2026 qu'un partenariat avec la plateforme Shein a accéléré la baisse de fréquentation.\n\nCertaines informations précisant le nombre exact de repreneurs écartés font défaut dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/bazar-no-more-historic-paris-department-store-bhv-shuts-for-good"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c60rrq5gnxpro"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/ils-nous-ont-abandonnes-clap-de-fin-pour-le-bhv-apres-170-ans-dhistoire-20261227_6JV57YM37BGJ3JC6BSUOICQUXM"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/flash-actu/c-est-un-desastre-ca-me-brise-le-coeur-a-paris-le-bhv-a-vecu-son-dernier-jour-d-existence-20261227"
+    }
+   ],
+   "premiere_parution": "2026-12-27T03:25:36Z",
+   "suite_de": null,
+   "mots": 217,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Des manifestants brûlent un drapeau américain à Paris et au Brésil",
+   "chapeau": "Des rassemblements de soutien à Cuba ont eu lieu lundi 28 décembre à Paris, Brasília et São Paulo. Les participants ont brûlé un drapeau des États-Unis lors de ces manifestations.",
+   "corps": "À Paris, des manifestants se sont réunis place de la République lundi 28 décembre au soir pour exprimer leur soutien à Cuba. Durant ce rassemblement, un drapeau américain a été incendié. Cette action survient après des frappes menées par Washington sur le port de La Havane durant la nuit, selon franceinfo (29/12/2026).\n\nAu Brésil, des mouvements sociaux ont organisé des manifestations similaires devant les représentations diplomatiques américaines à Brasília et à São Paulo le même jour. Les participants ont également brûlé un drapeau des États-Unis devant l'ambassade à Brasília, d'après le journal Folha de S.Paulo (28/12/2026).\n\nCertains détails sur le nombre de participants à ces rassemblements manquent dans les sources consultées.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/apoiadores-de-cuba-queimam-bandeira-dos-eua-em-frente-a-embaixada-americana-em-brasilia.shtml"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html"
+    }
+   ],
+   "premiere_parution": "2026-12-28T17:13:00Z",
+   "suite_de": null,
+   "mots": 146,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-003",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Un corps retrouvé dans le canal de la Marne au Rhin",
+   "chapeau": "Les autorités ont repêché un corps lundi 28 décembre dans le canal de la Marne au Rhin, en Meurthe-et-Moselle. Ce corps correspond très probablement à celui de Joy Valentin, une adolescente de quinze ans disparue depuis la nuit du 23 au 24 décembre.",
+   "corps": "L'adolescente avait quitté son domicile de Bauzemont dans des circonstances inconnues. Les enquêteurs ont concentré leurs recherches sur le canal traversant la commune. Ils ont découvert la trottinette, le téléphone et la cigarette électronique de la mineure dans l'eau.\n\nLes autorités ont entrepris de vider une portion de quatre kilomètres du canal entre deux écluses pour faciliter les fouilles. Un drone a permis de localiser le corps, selon franceinfo (28/12/2026, 23:33).\n\nLe parquet de Nancy privilégie la thèse de l'accident, selon Le Monde (28/12/2026, 18:03). Le procureur adjoint Amaury Lacôte a indiqué que l'identité de la victime reste à confirmer formellement. Les médecins légistes réalisent une autopsie ce mardi 29 décembre pour confirmer l'identité et déterminer les causes du décès, d'après franceinfo (28/12/2026, 18:45).",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/disparition-de-joy-valentin-un-corps-a-ete-retrouve-20261228"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-26T09:32:41Z",
+   "suite_de": "2026-12-27-france-003",
+   "mots": 176,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-004",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "François Hollande évoque une participation à la campagne présidentielle de 2027",
+   "chapeau": "L'ancien président François Hollande a déclaré le 27 décembre 2026 son intention de participer à la campagne présidentielle de 2027. Il n'a toutefois pas officialisé sa candidature à l'élection.",
+   "corps": "François Hollande a exprimé sa volonté de s'impliquer dans le scrutin présidentiel lors d'un entretien accordé à Paris Match le 27 décembre 2026. L'ancien chef de l'État a affirmé qu'il ne pouvait pas rester spectateur de la situation politique actuelle. Il a précisé qu'il se tenait en réserve de la République sans détailler la nature exacte de son engagement futur.\n\nCette prise de parole intervient alors que Raphaël Glucksmann, candidat investi par le Parti socialiste, peine à progresser dans les intentions de vote. Selon Le Figaro du 28 décembre 2026, le candidat socialiste reste éloigné d'une qualification pour le second tour de l'élection.\n\n## Ce que disent les sources\n\nLe Monde et Libération rapportent les propos de François Hollande sur sa volonté de participer au débat électoral sans confirmer une candidature formelle. Le Figaro souligne l'impact de cette intervention sur la campagne de Raphaël Glucksmann.\n\nLe programme politique précis de François Hollande pour cette échéance électorale n'est pas connu.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-toujours-en-quete-d-un-sursaut-pour-dissiper-l-ombre-de-francois-hollande-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-28T14:27:14Z",
+   "suite_de": null,
+   "mots": 187,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-005",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Une enfant décède après une chute dans un manège à La Grande-Motte",
+   "chapeau": "Une fillette est décédée dimanche 27 décembre 2026 à La Grande-Motte, dans l'Hérault, après une chute survenue dans une attraction foraine. Le parquet de Montpellier a ouvert une enquête pour homicide involontaire.",
+   "corps": "L'accident a eu lieu aux alentours de midi. La victime, qui se trouvait avec ses grands-parents, a chuté d'une nacelle alors que le manège était en fonctionnement. Les secours ont transporté l'enfant par hélicoptère vers le centre hospitalier universitaire de Montpellier, où elle a succombé à ses blessures.\n\nLe parquet de Montpellier a placé en garde à vue le propriétaire de l'attraction ainsi que la personne chargée de la sécurité sur place.\n\n## Ce que disent les sources\n\nLes sources divergent sur l'âge de la victime. Le Monde (27/12/2026) et Le Figaro (27/12/2026) indiquent que l'enfant était âgée de six ans. Les articles de franceinfo (27/12/2026 et 28/12/2026) mentionnent une fillette de sept ans. Concernant les circonstances, Le Monde (27/12/2026) précise que l'enfant est tombée sur les rails, tandis que Le Figaro (27/12/2026) et franceinfo (27/12/2026) évoquent une chute depuis une nacelle.\n\nLe nom de la victime n'est pas mentionné dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/27/une-fille-de-6-ans-est-morte-dans-un-accident-de-manege-dans-l-herault_6825901_3224.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/herault-une-fillette-de-six-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html"
+    }
+   ],
+   "premiere_parution": "2026-12-27T18:09:08Z",
+   "suite_de": null,
+   "mots": 199,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-006",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Kylian Mbappé et Ester Expósito séjournent aux Maldives pour les fêtes",
+   "chapeau": "Le footballeur Kylian Mbappé et l'actrice Ester Expósito passent leurs vacances de fin d'année aux Maldives. Le couple séjourne dans un établissement hôtelier de luxe de l'archipel.",
+   "corps": "Le joueur du Real Madrid, âgé de 28 ans, et la comédienne de 26 ans ont rejoint les Maldives après avoir célébré Noël avec leurs familles respectives. Ils profitent de la pause hivernale du championnat espagnol pour effectuer ce séjour.\n\nLe couple réside au sein du complexe hôtelier SO/ Maldives. Selon le journal brésilien Folha de S.Paulo (29/12/2026), le coût journalier de certaines villas dans cet établissement dépasse les 2 000 euros.\n\nKylian Mbappé a publié une photographie en compagnie d'Ester Expósito sur les réseaux sociaux, marquant ainsi leur première apparition publique officielle en tant que couple depuis le début de leur relation il y a neuf mois, rapporte le média espagnol ABC (28/12/2026).\n\nCertains détails sur la durée précise de leur séjour manquent.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/gente/vacaciones-lujo-mbappe-ester-exposito-maldivas-dormitorio-20261228103920-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://f5.folha.uol.com.br/celebridades/2026/12/mbappe-e-ester-exposito-passam-reveillon-em-resort-nas-maldivas.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-28T09:39:20Z",
+   "suite_de": null,
+   "mots": 156,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-france-007",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "David Lisnard progresse dans les sondages pour la présidentielle 2027",
+   "chapeau": "Le maire de Cannes David Lisnard s'impose comme un candidat en progression à trois mois du premier tour de l'élection présidentielle. Il figure désormais en troisième position dans les intentions de vote derrière Marine Le Pen et Jean-Luc Mélenchon.",
+   "corps": "À un peu plus de trois mois du premier tour, fixé au 11 avril 2027, le paysage électoral évolue. Le candidat du mouvement Nouvelle Énergie, David Lisnard, confirme sa place d'outsider dans les enquêtes d'opinion selon RFI (28/12/2026). Il devance désormais d'autres prétendants, tandis qu'Édouard Philippe enregistre une baisse de ses intentions de vote.\n\nLe maire de Cannes élargit sa base de soutiens au-delà de son propre mouvement politique. Il rassemble des réseaux libéraux ainsi que des élus du parti Les Républicains qui ne soutiennent pas Bruno Retailleau, rapporte La Croix (28/12/2026). Le candidat doit désormais confirmer cette dynamique lors du mois de janvier 2027.\n\nDans un entretien accordé à la revue Le Grand Continent, David Lisnard a exposé ses intentions pour un éventuel mandat présidentiel. Il reste toutefois à préciser le détail de son programme pour les électeurs.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-28T14:45:05Z",
+   "suite_de": null,
+   "mots": 182,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les forces armées américaines mènent des frappes militaires sur La Havane",
+   "chapeau": "Les forces armées des États-Unis ont bombardé des infrastructures militaires situées dans le port de La Havane le lundi 28 décembre 2026. Le président Donald Trump a motivé cette opération par la préservation des intérêts sécuritaires de son pays.",
+   "corps": "Le président Donald Trump a rendu public le déroulement d'une action militaire ciblée menée par les États-Unis sur le territoire cubain. Les tirs ont visé le port de La Havane au cours de la journée du lundi 28 décembre 2026. L'opération a touché un chantier naval ainsi que des zones d'entreposage de matériel de guerre.\n\nSelon les éléments diffusés par franceinfo le 29 décembre 2026 à 11 h 30, les forces américaines ont utilisé 32 bombes au cours de cette offensive sur les installations portuaires cubaines. Le Figaro a rapporté le 29 décembre 2026 à 9 h 47 la présence présumée de 300 engins téléguidés de fabrication russe et iranienne dans le complexe pris pour cible. Ces équipements non pilotés sont désignés sous le terme technique d'aéronefs sans équipage à bord.\n\nDonald Trump a affirmé que l'assaut a détruit la totalité des armes offensives présentes sur l'île. Il a déclaré que cette manœuvre répondait à la détention d'armes par les autorités de Cuba. Le chef d'État américain a prévenu que toute réplique entraînerait une riposte d'une puissance supérieure. Il a également invité les dirigeants cubains à négocier, tout en affirmant que les objectifs militaires n'étaient pas totalement achevés. Le gouvernement des États-Unis exerce aussi des pressions pour obtenir le départ du régime en place.\n\nLe président cubain Miguel Díaz-Canel a réfuté les motifs invoqués par Washington. Le chef d'État a qualifié les arguments avancés de mensongers. Il a rejeté l'affirmation selon laquelle son pays détiendrait des moyens militaires capables de frapper le territoire américain. Miguel Díaz-Canel a refusé d'ouvrir des discussions avec Washington. Il a affirmé sa volonté d'empêcher une montée de la confrontation, tout en maintenant que Cuba assurera sa défense. Les autorités cubaines ont sollicité l'intervention de l'Organisation des Nations unies.\n\nLe Conseil de sécurité des Nations unies s'est réuni en urgence pour examiner la crise. Les gouvernements de Paris, Berlin et Londres ont demandé le respect des règles juridiques internationales sans condamner nommément l'attaque américaine. Les exécutifs russe et chinois ont dénoncé l'intervention armée conduite par Washington.\n\n## Ce que disent les sources\n\nLes sources présentent deux versions divergentes de la position de Donald Trump quant à la poursuite des opérations militaires. RFI, dans son édition du 29 décembre 2026 à 8 h 53, indique que le président des États-Unis a déclaré ne pas prévoir d'autres frappes si Cuba ne répond pas militairement. À l'opposé, le Corriere della Sera, dans son édition du 29 décembre 2026 à 11 h 28, rapporte les propos de Donald Trump affirmant que le travail n'est pas terminé et que les États-Unis sont prêts à aller jusqu'au bout.\n\nLe bilan humain de ces frappes aériennes sur La Havane n'est pas précisé par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.com/mundo/watch/cv988380jre2o"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/trump-exibe-seu-arbitrio-em-ataque-injustificavel-a-cuba.shtml"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/29/wat-wil-trump-bereiken-met-zijn-aanval-op-cuba-a4944792"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-27T14:33:57Z",
+   "suite_de": null,
+   "mots": 490,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Vladimir Poutine admet qu'un missile russe a traversé la Finlande",
+   "chapeau": "Le président russe Vladimir Poutine a reconnu lundi 28 décembre 2026 la responsabilité de son pays dans l'intrusion d'un missile de croisière dans l'espace aérien finlandais intervenue le 23 décembre. Lors d'un entretien téléphonique avec son homologue finlandais Alexander Stubb, le dirigeant russe a attribué cet incident à une défaillance technique.",
+   "corps": "Le président russe Vladimir Poutine a téléphoné au président finlandais Alexander Stubb le lundi 28 décembre 2026, selon les informations de Le Monde du 28 décembre 2026. Vladimir Poutine a présenté ses excuses à la Finlande pour cette intrusion aérienne. Le missile en question avait été abattu par l'armée finlandaise le 23 décembre 2026 au-dessus d'une zone boisée.\n\nLe président russe a qualifié l'événement de défaillance technique et d'incident involontaire, d'après Al Jazeera le 28 décembre 2026. Le président finlandais Alexander Stubb a souligné la gravité de la situation lors de cet échange téléphonique. Il a prévenu son homologue qu'une telle situation ne devait plus se reproduire, selon franceinfo le 28 décembre 2026. Une enquête est toujours en cours en Finlande pour déterminer les circonstances exactes de l'événement.\n\nParallèlement, des frappes russes ont touché l'Ukraine le même jour, faisant huit morts selon Al Jazeera le 28 décembre 2026 et trois morts à Zaporijjia selon La Croix le 28 décembre 2026. L'Otan et les pays de l'Union européenne avaient condamné l'intrusion du projectile le 28 décembre 2026 d'après franceinfo.\n\nCertains détails manquent concernant les conclusions définitives de l'enquête menée par les autorités finlandaises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/missile-abattu-en-finlande-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-defaillance-technique-20261228_YAKI6NGM75DTHNU7EAOPUJPNSU"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/ukraine-russie-jour-1769-point-conflit-ukrainien-poutine-aujourdhui-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-27T06:05:21Z",
+   "suite_de": null,
+   "mots": 243,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Les Etats-Unis mènent une frappe militaire contre Cuba à la Havane",
+   "chapeau": "Le président américain Donald Trump a ordonné des frappes aériennes contre des installations militaires à Cuba le lundi 28 décembre 2026. Cette opération survient dans un contexte de tensions accrues entre Washington et La Havane.",
+   "corps": "Le président américain Donald Trump a annoncé le lundi 28 décembre 2026 que l'armée américaine a mené une frappe de précision contre le port de La Havane. Selon le dirigeant américain, l'opération a détruit des installations liées au programme de drones et de missiles ainsi qu'un chantier naval. Donald Trump a affirmé que ces infrastructures constituaient une menace pour la sécurité nationale des Etats-Unis. Il a également mis en garde contre de nouvelles attaques si Cuba décidait de riposter.\n\nDu côté cubain, le président Miguel Diaz-Canel a qualifié l'attaque d'agression impérialiste et d'action injustifiée. Les autorités de La Havane ont rompu leurs liens avec les Etats-Unis à la suite de cette intervention militaire. Des rassemblements contre les Etats-Unis ont débuté dans la capitale cubaine.\n\n## Ce que disent les sources\n\nConcernant les intentions et les conséquences, les sources rapportent des versions différentes. D'après Xinhua le 28 décembre 2026 et Haaretz le 28 décembre 2026, Donald Trump assure que les armes offensives ont été totalement détruites et que l'opération est un succès complet. En revanche, Bloomberg indique le 29 décembre 2026 que des experts de la défense mettent en doute l'affirmation selon laquelle le programme de drones cubain représentait un danger sérieux pour les Etats-Unis. Concernant la réaction cubaine, The Hindu rapporte le 29 décembre 2026 que le président Miguel Diaz-Canel suggère qu'il n'y aura pas de mouvement de représailles, tandis qu'Al Jazeera mentionne le 29 décembre 2026 que le dirigeant affirme que son gouvernement ne fera aucune concession malgré la pression.\n\nLes sources ne précisent pas le nombre exact de victimes de cette frappe.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Xinhua",
+     "url": "https://english.news.cn/20261228/87e7d7f01ba64a5380fe3ffa0840aad0/c.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/cm0llzyw4p6wo"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/us-strikes-on-cuba-signal-a-new-pre-emptive-military-doctrine-against-drones"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-28/ty-article/trump-u-s-strikes-in-cuba-a-complete-success-warns-of-further-attacks/000001a2-bd13-dcd0-adbf-bd17a0cf0000"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/usa/2026-12-28/trump-says-us-has-launched-attack-on-cuba.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
+    }
+   ],
+   "premiere_parution": "2026-12-28T01:15:00Z",
+   "suite_de": null,
+   "mots": 298,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les Etats-Unis mènent des frappes aériennes contre une installation militaire cubaine",
+   "chapeau": "Le président des Etats-Unis Donald Trump a ordonné des frappes aériennes le lundi 28 décembre 2026 contre une installation militaire et un chantier naval à Cuba. Le dirigeant américain justifie cette intervention par l'existence d'un programme d'armes menaçant la sécurité intérieure de son pays.",
+   "corps": "Les forces armées américaines ont réalisé des frappes de précision le lundi 28 décembre 2026 selon Deutsche Welle. Le président américain Donald Trump a affirmé que ces opérations visaient à détruire des armes offensives et un site de drones. Il a déclaré le même jour que Cuba constituait une menace directe pour le territoire américain, d'après Bloomberg et Al Jazeera.\n\nLe gouvernement cubain a rejeté ces accusations, affirmant que le pays ne représentait aucun danger pour les Etats-Unis ou pour une autre nation, selon des déclarations rapportées par Deutsche Welle le 28 décembre 2026. Le président cubain Miguel Díaz-Canel a insisté sur le fait que son pays ne capitulerait pas, d'après NPR le 28 décembre 2026. Des restrictions énergétiques sévères et des sanctions accrues avaient déjà détérioré les relations bilatérales avant ces événements, selon NPR le 28 décembre 2026.\n\nLe Conseil de sécurité des Nations unies doit tenir une réunion d'urgence concernant Cuba, selon The Hindu le 29 décembre 2026. Des manifestations ont éclaté en Europe et des alliés américains appellent à la retenue, d'après The Hindu et The Straits Times le 29 décembre 2026. Le président américain a indiqué qu'il était préparé à dialoguer avec les dirigeants cubains tout en affirmant que les Etats-Unis n'en avaient pas fini, selon El País le 28 décembre 2026.\n\n## Ce que disent les sources\n\nLe président américain Donald Trump affirme que Cuba développait un programme d'armes et de drones représentant une menace directe pour les Etats-Unis, selon ses déclarations du 28 décembre 2026 rapportées par Bloomberg et Al Jazeera.\n\nLe gouvernement cubain conteste ces accusations et soutient que l'île ne constitue aucune menace pour le territoire américain ou un autre Etat, d'après Deutsche Welle le 28 décembre 2026.\n\nDes parlementaires démocrates et des experts indépendants remettent en question la réalité de cette menace et doutent de la capacité militaire de Cuba à frapper les Etats-Unis, selon The Straits Times et BBC News le 29 décembre 2026.\n\nLe nombre exact de victimes et l'évaluation précise des dégâts matériels causés par les frappes ne sont pas mentionnés dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-28/gauging-the-threat-of-cuba-s-military-capabilities-video"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-gives-shifting-justifications-for-cuba-strikes"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-28/trump-renews-threat-against-cuban-regime-were-not-finished.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/video-verticali/trump-minaccia-ancora-cuba/34304f48-d689-43e0-94c1-5dcb9eb05xlk"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6d99q3lgje4o"
+    }
+   ],
+   "premiere_parution": "2026-12-26T16:39:26Z",
+   "suite_de": null,
+   "mots": 389,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-geopolitique-005",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Les Etats Unis justifient une attaque contre Cuba par des drones",
+   "chapeau": "L'administration américaine a mené une frappe militaire contre La Havane le lundi 28 décembre 2026. Le gouvernement des Etats-Unis affirme que le programme de drones cubain menaçait sa sécurité nationale.",
+   "corps": "Le chef du Pentagone, Pete Hegseth, a annoncé le lundi 28 décembre 2026 que les forces américaines ont lancé une attaque de précision contre un chantier naval à La Havane. Selon le gouvernement américain, cette opération a détruit de l'armement offensif. Le président Donald Trump a déclaré que l'île disposait d'un arsenal sophistiqué de drones et de missiles.\n\nPour appuyer ces déclarations, Washington a publié des photographies montrant des engins aériens sans pilote et de petits navires d'attaque. Le président américain a affirmé que ces appareils pourraient atteindre les côtes américaines en quelques minutes et que Cuba est devenue une base d'appui pour les adversaires de Washington.\n\n## Ce que disent les sources\n\nD'un côté, le gouvernement américain et le chef du Pentagone, Pete Hegseth, soutiennent que le programme militaire cubain représentait une menace sérieuse pour la sécurité des Etats-Unis, selon les déclarations publiées le lundi 28 décembre 2026.\n\nD'un autre côté, plusieurs experts militaires, des analystes et des ex-fonctionnaires consultés par différents médias estiment que les images présentées ne montrent pas d'armement capable de menacer le territoire américain. Jeffrey Lewis, de l'Foreign Policy Research Institute, a qualifié ces engins de rudimentaires le lundi 28 décembre 2026. D'autres analystes qualifient le programme de modeste et facile à intercepter.\n\nCertains éléments manquent pour confirmer la provenance exacte des images diffusées par le Pentagone.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/gobierno-trump-publica-imagenes-drones-cubanos-justificar-20261228094409-nt.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-28/analysis-of-the-arsenal-the-us-cited-to-justify-its-attack-on-cuba-a-large-naval-drone-and-a-handful-of-low-cost-uavs.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/28/waren-cubaanse-drones-een-bedreiging-voor-de-vs-het-ziet-er-allemaal-nogal-wat-provisorisch-uit-a4944755"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/trump-i-droni-di-cuba-potrebbero-raggiungere-le-nostre-coste-in-pochi-minuti/b5617698-dee2-4635-9685-29604eec1xlk"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/nao-esta-claro-se-programa-de-drones-de-cuba-poderia-ameacar-eua-dizem-especialistas.shtml"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-28/signs-cubans-willing-to-talk-brig-gen-mark-kimmitt-video"
+    }
+   ],
+   "premiere_parution": "2026-12-27T15:26:04Z",
+   "suite_de": null,
+   "mots": 251,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-geopolitique-006",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Plusieurs nations condamnent les frappes militaires américaines menées à Cuba",
+   "chapeau": "Les États-Unis ont mené une frappe militaire contre une installation à Cuba dans la nuit de dimanche à lundi 28 décembre 2026. Plusieurs dirigeants internationaux et organisations ont réagi à cette opération.",
+   "corps": "Le secrétaire général des Nations unies, António Guterres, a qualifié cette intervention armée de violation du droit international, selon l'ONU Info le 28 décembre 2026. Il a demandé la désescalade, la retenue et le dialogue entre Washington et La Havane, d'après The Straits Times le 28 décembre 2026.\n\nLe ministère cubain des Communications a exigé le respect de la souveraineté nationale et a affirmé que l'attaque contre une installation militaire contrevient au droit international, d'après El País le 28 décembre 2026.\n\nLe président français Emmanuel Macron a qualifié les frappes de violation du droit international et a incité les États-Unis à faire preuve de retenue, selon The Straits Times le 28 décembre 2026.\n\nLa Chine a exprimé son opposition à l'action militaire américaine et a jugé qu'elle violait le droit international, tout en indiquant que ses relations bilatérales avec Washington demeuraient stables, d'après Bloomberg et The Straits Times les 28 et 29 décembre 2026.\n\nLe Kremlin a qualifié l'opération américaine d'agression non motivée et non provoquée, selon ABC le 28 décembre 2026. Un conseiller international du Kremlin, Yuri Ushakov, a déclaré que la Russie examinerait les détails de l'attaque avant de statuer sur sa réaction, d'après la même source.\n\nLa Commission européenne a indiqué suivre la situation de près et a appelé à une retenue maximale, à une désescalade rapide ainsi qu'au respect du droit international, le 28 décembre 2026.\n\nCertaines sources rapportent une condamnation générale de la part de puissances régionales comme le Mexique et le Brésil, ainsi que des critiques de démocrates du Congrès américain soulignant une infraction aux lois nationales et internationales, selon NPR le 28 décembre 2026 et Al Jazeera le 29 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-28/cuban-government-condemns-us-attack-homeland-or-death.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/kremlin-tacha-agresion-ataque-eeuu-cuba-descarta-20261228104431-nt.html"
+    },
+    {
+     "nom": "ONU Info",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-chama-ataque-a-cuba-de-pretexto-para-derrubar-regime-e-china-condena-ofensiva-dos-eua.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+    },
+    {
+     "nom": "Commission européenne",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+    }
+   ],
+   "premiere_parution": "2026-12-28T09:40:08Z",
+   "suite_de": null,
+   "mots": 310,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-economie-001",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Les États-Unis autorisent l'usage d'appellations fromagères protégées en Europe",
+   "chapeau": "Le président Donald Trump a promulgué le 23 décembre 2026 une loi agricole permettant aux industriels américains d'utiliser des noms de produits protégés en Europe. Cette mesure concerne notamment le brie, le camembert et le parmesan destinés à l'exportation.",
+   "corps": "La nouvelle législation américaine, connue sous le nom de Farm Bill, autorise les producteurs des États-Unis à fabriquer et à exporter des denrées alimentaires sous des appellations jusqu'ici réservées aux produits européens. Cette décision cible des produits bénéficiant d'une Appellation d'Origine Protégée (AOP), un label garantissant l'origine géographique et le savoir-faire d'un produit. Outre les fromages comme le brie, le camembert ou la feta, la mesure touche également d'autres produits comme le jambon de la Forêt-Noire.\n\nCette initiative commerciale vise à promouvoir les exportations américaines vers les pays tiers. Washington qualifie les labels européens de protectionnistes, relançant ainsi un différend commercial vieux de vingt ans entre les États-Unis et l'Union européenne sur la propriété intellectuelle des produits alimentaires.\n\nLa promulgation de ce texte le 23 décembre 2026 suscite des inquiétudes parmi les producteurs français. Ces derniers craignent une concurrence accrue sur les marchés internationaux de la part de produits américains portant des noms similaires à leurs spécialités locales. Les professionnels du secteur s'interrogent sur l'impact de cette législation sur la valeur et la reconnaissance de leurs produits à l'étranger.\n\n## Ce que disent les sources\n\nLes sources s'accordent sur la promulgation du Farm Bill le 23 décembre 2026 par Donald Trump. Elles convergent également sur le fait que cette loi autorise l'exportation de produits américains sous des appellations protégées en Europe, telles que le brie, le camembert, le parmesan ou la feta. Les sources ne précisent pas les mesures de rétorsion ou les recours juridiques que l'Union européenne envisage de mettre en place en réponse à cette législation.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/guerre-du-fromage-les-aop-europeennes-menacees-par-des-copies-made-in-usa-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-26T22:34:24Z",
+   "suite_de": null,
+   "mots": 296,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-economie-002",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "La reprise du trafic sur le RER B reste toujours indéterminée",
+   "chapeau": "La RATP maintient l'interruption du trafic ferroviaire entre les gares d'Antony et du Guichet. Cette suspension fait suite à un incendie survenu le 19 décembre à Massy-Palaiseau.",
+   "corps": "La circulation des trains sur cette portion du RER B demeure suspendue, comme c'est le cas depuis le 19 décembre. La RATP a confirmé, le 26 décembre, que le retour à la normale ne pourrait pas intervenir en début de semaine prochaine, contrairement à une hypothèse initiale qui envisageait une reprise au 28 décembre.\n\nLes sept gares situées dans les Hauts-de-Seine et en Essonne restent donc non desservies par le train. L'opérateur de transport ne communique aucune date précise pour le rétablissement du service, en raison de l'ampleur des dégâts causés par le sinistre. Les usagers ne disposeront pas de trains sur ce tronçon durant toute la semaine en cours, selon les informations disponibles au 28 décembre.\n\nCertains éléments techniques concernant la nature exacte des réparations en cours manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rer-b-la-reprise-du-trafic-entre-antony-et-le-guichet-reportee-les-usagers-devront-encore-patienter-3471980.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/societes/rer-b-le-trafic-ne-reprendra-pas-cette-semaine-la-date-du-retour-a-la-normale-reste-inconnue-20261228"
+    }
+   ],
+   "premiere_parution": "2026-12-26T18:40:51Z",
+   "suite_de": "2026-12-27-economie-002",
+   "mots": 160,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-economie-003",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Les marchés boursiers asiatiques progressent malgré les frappes américaines sur Cuba",
+   "chapeau": "Les places boursières en Asie ont enregistré une hausse ce mardi 29 décembre 2026. Les investisseurs ont ignoré les tensions liées aux récentes frappes militaires américaines sur Cuba.",
+   "corps": "Les indices boursiers au Japon, en Corée du Sud, à Taïwan et à Hong Kong ont progressé lors de la séance du 29 décembre 2026. Cette tendance à la hausse s'est également observée sur les contrats à terme du Nasdaq, un indice boursier américain concentré sur les entreprises technologiques.\n\nLes investisseurs ont écarté les inquiétudes concernant les restrictions américaines sur l'exportation de puces électroniques, des composants essentiels pour les appareils informatiques. Parallèlement, le marché des obligations du Trésor américain, qui représente la dette de l'État, a connu une baisse de valeur selon Bloomberg le 29 décembre 2026 à 02:17.\n\nCertaines informations sur les conséquences économiques précises des frappes sur Cuba manquent dans les sources consultées.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+    }
+   ],
+   "premiere_parution": "2026-12-28T22:17:00Z",
+   "suite_de": null,
+   "mots": 144,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-economie-004",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Le budget 2027 impose un choix entre APL et avantage fiscal",
+   "chapeau": "Le gouvernement français a adopté une mesure budgétaire pour 2027 concernant les étudiants. Les familles aisées devront désormais choisir entre percevoir les aides au logement ou conserver un avantage fiscal lié à leurs enfants.",
+   "corps": "Cette nouvelle règle interdit le cumul entre l'aide personnalisée au logement (APL), une allocation pour payer le loyer, et les avantages fiscaux liés à l'impôt sur le revenu. Le gouvernement cible les foyers où les parents disposent d'un revenu d'au moins 30 000 euros par part fiscale, selon franceinfo le 29 décembre 2026.\n\nCette disposition concerne 173 000 étudiants à la rentrée 2027, d'après franceinfo le 29 décembre 2026. L'exécutif prévoit une économie d'environ 60 millions d'euros grâce à cette réforme, selon la même source. Le calcul de l'APL pour les étudiants reste indépendant des revenus parentaux, précise La Croix le 28 décembre 2026.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/economie/budget-2027-les-familles-aisees-devront-choisir-entre-les-apl-et-le-rattachement-fiscal-de-leurs-enfants-etudiants-20261228"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html"
+    }
+   ],
+   "premiere_parution": "2026-12-28T17:17:06Z",
+   "suite_de": null,
+   "mots": 138,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-tech-001",
+   "rubrique": "tech",
+   "format": "standard",
+   "titre": "Singapour inculpe l'entreprise Megaspeed pour transfert illégal de puces Nvidia",
+   "chapeau": "Les autorités judiciaires de Singapour ont officiellement inculpé la société Megaspeed International ce lundi 28 décembre 2026. L'entreprise est accusée d'avoir transféré illégalement des composants informatiques de haute performance vers la Chine en violation des contrôles américains.",
+   "corps": "La justice singapourienne a engagé des poursuites pénales contre Megaspeed International. Cette décision marque une étape dans l'enquête internationale sur le détournement de puces électroniques destinées à l'intelligence artificielle. Les procureurs locaux reprochent à la société d'avoir facilité l'exportation de matériel technologique vers la Chine. Ces opérations contourneraient les restrictions imposées par les États-Unis sur les technologies sensibles.\n\nSingapour devient ainsi la première juridiction, c'est-à-dire le premier territoire judiciaire, à engager des poursuites pénales contre Megaspeed (Al Jazeera, 28/12/2026). Cette action fait suite à une enquête sur les activités de la société. Selon les informations disponibles, l'inculpation porte sur le transfert illicite de 576 serveurs informatiques (RFI, 28/12/2026). Ces serveurs sont des machines puissantes traitant des données. La valeur totale de ce matériel est estimée à près de 162 millions de dollars (RFI, 28/12/2026). Les autorités singapouriennes ont inculpé l'entreprise pour des infractions financières liées à ces transferts (Folha de S.Paulo, 28/12/2026). La justice a accordé à la société un délai de huit semaines avant la prochaine audience (Bloomberg, 28/12/2026).\n\nLes États-Unis ont imposé des contrôles stricts sur l'exportation de ces technologies vers la Chine. Ces mesures visent à limiter l'accès de Pékin aux outils de calcul les plus performants. Les autorités américaines mènent des investigations sur Megaspeed depuis 2024 pour des violations potentielles de ces règles (The Hindu, 28/12/2026). Les serveurs en question contiennent des puces Nvidia. Ces composants électroniques gèrent les calculs nécessaires à l'intelligence artificielle.\n\nL'affaire implique également Alice Huang, une ancienne dirigeante de Megaspeed. Elle a quitté ses fonctions au sein de l'entreprise en novembre 2023 (Le Monde, 28/12/2026). Les services de renseignement américains soupçonnent cette femme d'être une espionne travaillant pour le compte de la Chine (Le Monde, 28/12/2026). Son nom apparaît dans les médias en raison d'une relation personnelle avec Jensen Huang, le directeur général de Nvidia (BBC, 28/12/2026 ; Le Monde, 28/12/2026).\n\nLa date précise de la prochaine audience judiciaire n'a pas été communiquée.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/singapura-acusa-megaspeed-de-crimes-financeiros.shtml"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/nvidia/l-entreprise-megaspeed-inculpee-d-infractions-financieres-a-singapour_8346620.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html"
+    }
+   ],
+   "premiere_parution": "2026-12-28T02:29:38Z",
+   "suite_de": null,
+   "mots": 378,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-29-tech-002",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "La multiplication des cyberattaques marque l'année 2026 en France",
+   "chapeau": "Les intrusions informatiques ont touché de nombreux secteurs en France tout au long de l'année 2026. Des banques aux institutions, les vols de données se sont multipliés avec l'aide de nouveaux outils.",
+   "corps": "Le secteur bancaire européen a subi une hausse des incidents informatiques en 2026. La Banque centrale européenne rapporte que le nombre de signalements a doublé cette année, entraînant parfois des blocages de comptes ou de paiements. Une responsable de l'institution recommande de conserver de l'argent liquide pour pallier ces interruptions.\n\nParallèlement, la Grande Loge de France a confirmé avoir été victime d'un piratage informatique. Le groupe LunarisSec revendique l'accès à 37 000 documents contenant des informations personnelles. Les intrusions ont également visé des écoles, des hôpitaux et des services fiscaux. Des objets connectés, comme les réfrigérateurs, ont aussi été ciblés.\n\nL'usage de l'intelligence artificielle facilite désormais ces actes de piratage. Cette technologie permet à des personnes moins expérimentées, parfois des adolescents, de mener des cyberattaques. Les systèmes de défense peinent à s'adapter à cette augmentation des menaces.\n\nIl manque des précisions sur l'ampleur exacte du piratage subi par la Grande Loge de France.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/replay-radio/ca-dit-quoi/les-cyberattaques-en-2026-ca-dit-quoi_8339180.html"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261228-banques-pourquoi-les-cyberattaques-se-multiplient-elles-en-europe"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/serie-de-cyberattaques-les-francs-macons-de-la-grande-loge-de-france-a-leur-tour-victimes-dun-piratage-20261228_YRXVBXGMKJCRHMNDQT7MN62HAE"
+    }
+   ],
+   "premiere_parution": "2026-12-28T07:00:01Z",
+   "suite_de": null,
+   "mots": 185,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-29-geopolitique-001",
+  "2026-12-29-geopolitique-002",
+  "2026-12-29-geopolitique-003",
+  "2026-12-29-geopolitique-004",
+  "2026-12-29-geopolitique-005",
+  "2026-12-29-geopolitique-006",
+  "2026-12-29-monde-001"
+ ]
+}

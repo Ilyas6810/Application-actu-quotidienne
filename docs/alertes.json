@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-30T17:17:27Z",
+ "maj": "2026-12-30T23:41:19Z",
  "alertes": [
+  {
+   "id": "2026-12-31-alerte-01",
+   "date": "2026-12-31",
+   "publiee_a": "2026-12-30T23:41:19Z",
+   "titre": "Sabrina Roubache quitte ses fonctions au sein du gouvernement français",
+   "texte": "La responsable de l'apprentissage a remis son départ au président de la République mercredi à Paris. Cette décision prend effet ce jeudi, selon les déclarations des proches du chef de l'État.",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+    }
+   ],
+   "cluster": "0086e233d3a1f9cf",
+   "urls": [
+    "https://franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
+    "https://lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230",
+    "https://lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+   ]
+  },
   {
    "id": "2026-12-30-alerte-02",
    "date": "2026-12-30",
@@ -1031,201 +1058,6 @@
     "https://straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
     "https://thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
     "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-23-alerte-03",
-   "date": "2026-12-23",
-   "publiee_a": "2026-12-23T10:08:44Z",
-   "titre": "Bombardements russes nocturnes en Ukraine avant une trêve de Noël",
-   "texte": "Des frappes russes ont touché l'Ukraine dans la nuit de mardi à mercredi 23 décembre 2026, faisant au moins dix morts selon Le Monde. Ces attaques surviennent quelques heures avant le début d'un cessez-le-feu.",
-   "sources": [
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-un-mort-a-kiev-dans-une-attaque-de-missiles-plus-de-800-drones-ukrainiens-abattus-par-la-russie-avant-la-treve-de-noel_6823647_3210.html"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/guerre-en-ukraine-la-russie-a-abattu-852-drones-ukrainiens-dans-la-nuit-quelques-heures-avant-la-treve-de-noel-20261223"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/guerre-en-ukraine-dix-morts-dans-des-bombardements-russes-a-quelques-heures-de-la-treve-de-noel-20261223_CICXWQ745JBRRKDFZISZIFTCVA"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
-    }
-   ],
-   "cluster": "25dc0ef5186e7f5d",
-   "urls": [
-    "https://abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
-    "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
-    "https://france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
-    "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
-    "https://france24.com/fr/vid%C3%A9o/20261223-la-russie-frappe-kiev-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-a-abattu-852-drones-ukrainiens-a-quelques-heures-de-l-entree-en-vigueur-de-la-treve-de-noel_8341088.html",
-    "https://la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223",
-    "https://lefigaro.fr/flash-actu/guerre-en-ukraine-attaque-de-missiles-balistiques-russes-en-cours-sur-kiev-20261222",
-    "https://lefigaro.fr/international/guerre-en-ukraine-la-russie-a-abattu-852-drones-ukrainiens-dans-la-nuit-quelques-heures-avant-la-treve-de-noel-20261223",
-    "https://lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
-    "https://lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-un-mort-a-kiev-dans-une-attaque-de-missiles-plus-de-800-drones-ukrainiens-abattus-par-la-russie-avant-la-treve-de-noel_6823647_3210.html",
-    "https://liberation.fr/international/europe/guerre-en-ukraine-dix-morts-dans-des-bombardements-russes-a-quelques-heures-de-la-treve-de-noel-20261223_CICXWQ745JBRRKDFZISZIFTCVA",
-    "https://rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
-    "https://rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
-    "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261223-tr%C3%AAve-de-no%C3%ABl-en-ukraine-par-la-russie-on-sait-qu-on-ne-peut-pas-croire-moscou"
-   ]
-  },
-  {
-   "id": "2026-12-23-alerte-01",
-   "date": "2026-12-23",
-   "publiee_a": "2026-12-23T01:27:45Z",
-   "titre": "Donald Trump écarte toute action militaire immédiate contre l'Iran",
-   "texte": "Le président américain Donald Trump a affirmé mardi ne préparer aucune offensive imminente visant l'Iran. Il s'exprimait en Floride à la suite d'un échange avec le Premier ministre israélien Gadi Eisenkot.",
-   "sources": [
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/moyen-orient/20261222-apr%C3%A8s-sa-rencontre-avec-eisenkot-trump-minimise-les-chances-d-une-nouvelle-offensive-contre-l-iran"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot"
-    },
-    {
-     "nom": "Haaretz",
-     "url": "https://haaretz.com/us-news/2026-12-23/ty-article/.premium/trump-says-no-immediate-plans-for-attack-in-iran-after-meeting-eisenkot/000001a2-a003-dcd0-adbf-bc176b020000"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223"
-    },
-    {
-     "nom": "Financial Times",
-     "url": "https://ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran"
-    },
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml"
-    }
-   ],
-   "cluster": "11ed4599e830dd3f",
-   "urls": [
-    "https://bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
-    "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
-    "https://france24.com/fr/moyen-orient/20261222-apr%C3%A8s-sa-rencontre-avec-eisenkot-trump-minimise-les-chances-d-une-nouvelle-offensive-contre-l-iran",
-    "https://ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-    "https://haaretz.com/us-news/2026-12-23/ty-article/.premium/trump-says-no-immediate-plans-for-attack-in-iran-after-meeting-eisenkot/000001a2-a003-dcd0-adbf-bc176b020000",
-    "https://lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
-    "https://straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
-    "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml",
-    "https://yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html"
-   ]
-  },
-  {
-   "id": "2026-12-23-alerte-02",
-   "date": "2026-12-23",
-   "publiee_a": "2026-12-23T01:28:50Z",
-   "titre": "Donald Trump reçoit le Premier ministre israélien Gadi Eisenkot en Floride",
-   "texte": "Le président américain Donald Trump a accueilli le nouveau chef du gouvernement israélien Gadi Eisenkot dans sa résidence de Floride ce mardi. Les deux dirigeants ont tenu leur premier entretien officiel afin d'aborder la question iranienne.",
-   "sources": [
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cmn003y2p407o"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html"
-    },
-    {
-     "nom": "Deutsche Welle",
-     "url": "https://dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-xml-mrss"
-    },
-    {
-     "nom": "The Straits Times",
-     "url": "https://straitstimes.com/world/united-states/new-israel-pm-meets-trump-as-iran-looms"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons"
-    },
-    {
-     "nom": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/trump-and-israel-s-eisenkot-meet-in-first-face-to-face-talks"
-    },
-    {
-     "nom": "The Hindu",
-     "url": "https://thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
-    }
-   ],
-   "cluster": "30ae9a61af7fea9d",
-   "urls": [
-    "https://aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
-    "https://aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm",
-    "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump",
-    "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump",
-    "https://asia.nikkei.com/politics/international-relations/trump-and-israel-s-eisenkot-meet-in-first-face-to-face-talks",
-    "https://bbc.co.uk/news/articles/cmn003y2p407o",
-    "https://bbc.com/news/articles/cmn003y2p407o",
-    "https://bloomberg.com/news/articles/2026-12-21/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security",
-    "https://bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-at-mar-a-lago-video",
-    "https://bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
-    "https://bloomberg.com/news/videos/2026-12-22/miller-expects-successful-eisenkot-trump-meeting-video",
-    "https://bloomberg.com/news/videos/2026-12-22/trump-eisenkot-set-for-mar-a-lago-talks-tonight-video",
-    "https://bloomberg.com/news/videos/2026-12-22/trump-eisenkot-set-to-discuss-iran-regional-security-video",
-    "https://dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-xml-mrss",
-    "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-    "https://france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
-    "https://france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
-    "https://france24.com/fr/vid%C3%A9o/20261222-isra%C3%ABl-eisenkot-va-rencontrer-donald-trump-pour-la-premi%C3%A8re-fois-%C3%A0-mar-a-lago",
-    "https://france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
-    "https://franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html",
-    "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html",
-    "https://franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html",
-    "https://ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b?syn-25a6b1a6=1",
-    "https://haaretz.com/us-news/2026-12-22/ty-article/.premium/eisenkot-to-meet-trump-with-iran-gaza-and-u-s-aid-on-the-table/000001a2-9f73-da91-afeb-ffff04bc0000",
-    "https://la-croix.com/international/israel-etats-unis-gadi-eisenkot-chez-donald-trump-une-visite-express-pour-s-apprivoiser-20261221",
-    "https://lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222",
-    "https://lefigaro.fr/international/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-ce-mardi-aux-etats-unis-20261222",
-    "https://lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
-    "https://liberation.fr/international/amerique/eisenkot-nest-pas-aux-antipodes-de-netanyahou-avec-le-nouveau-gouvernement-quel-avenir-pour-lalliance-israelo-americaine-20261222_RPP4IFO4IBGFFOX6AVYCQLYCLM",
-    "https://liberation.fr/international/moyen-orient/laustere-gadi-eisenkot-recu-par-donald-trump-sous-les-ors-de-mar-a-lago-20261222_PHBYQHOAVRGEDOTS7J2LTB5PHA",
-    "https://rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons",
-    "https://rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
-    "https://straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-    "https://straitstimes.com/world/united-states/new-israel-pm-meets-trump-as-iran-looms",
-    "https://thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-    "https://thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-    "https://wdtimes.com/news/national/ap-news-summary-at-2-03-a-m-est/article_355fc444-9bc7-5831-a438-dfaed2b63c2d.html"
    ]
   }
  ]

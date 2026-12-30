@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-30",
+ "genere_a": "2026-12-30T07:23:36Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-30-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Marco Rubio dialogue avec le petit-fils de Raúl Castro après les frappes",
+   "chapeau": "Le secrétaire d'Etat américain Marco Rubio a téléphoné lundi 28 décembre 2026 à Raúl Guillermo Rodríguez Castro à La Havane. Le responsable américain a proposé une négociation politique tout en menaçant de relancer des frappes si le gouvernement cubain ne coopère pas.",
+   "corps": "Cette conversation téléphonique survient après les frappes aériennes menées par les Etats-Unis contre La Havane dans la nuit du dimanche 27 au lundi 28 décembre 2026. L'information sur cet appel entre Marco Rubio et le petit-fils du général Raúl Castro a été divulguée par The New York Times puis confirmée par Bloomberg le 30 décembre 2026. Selon une source informée citée par Bloomberg le 30 décembre 2026, le représentant américain a répété que Washington souhaite un accord politique, mais réitérera ses attaques militaires si les dirigeants cubains refusent la coopération.\n\nLe secrétaire d'Etat américain a déclaré que le peuple cubain doit choisir lui-même son gouvernement. Il a indiqué que des responsables au sein de l'appareil d'Etat cubain reconnaissent l'échec du système actuel. Marco Rubio considère que ces dirigeants peuvent devenir des interlocuteurs pour engager une transformation politique de l'île. Cette démarche marque un changement d'orientation après les menaces de prise de contrôle de Cuba formulées par le président Donald Trump.\n\nLa législation américaine impose des limites strictes à toute négociation sur la transition politique à Cuba. Même si le président Miguel Díaz-Canel quittait son poste, la loi américaine interdirait à Donald Trump de lever l'embargo en reconnaissant un gouvernement provisoire si un membre de la famille Castro y conservait des fonctions. Le Congrès des Etats-Unis a inscrit dans la loi l'exclusion nominative de deux dirigeants cubains de tout gouvernement de transition.\n\nMarco Rubio cumule les fonctions de secrétaire d'Etat et de conseiller à la sécurité nationale. Il dirige la politique américaine en Amérique latine après plusieurs mois de pression économique contre La Havane. Fils d'immigrés cubains et issu de l'exil anticastriste de Miami, il mène une ligne dure face au régime communiste. Sa stratégie actuelle et son engagement sur le dossier cubain s'inscrivent dans sa trajectoire politique, alors qu'une éventuelle candidature à l'élection présidentielle de 2028 est évoquée.\n\nLes détails complets du contenu des échanges téléphoniques n'ont pas été rendus publics par les autorités américaines ou cubaines.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "eju.tv",
+     "url": "https://eju.tv/2026/12/marco-rubio-exigio-el-inicio-de-un-cambio-politico-en-cuba-tras-la-operacion-en-la-habana-el-proceso-debe-comenzar"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/etats-unis-marco-rubio-lhomme-qui-reve-dabattre-le-regime-cubain-20261229_Z3WIOOUBCJATZC23AJ5COWP6BU"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/marco-rubio-le-consul-d-amerique-latine-qui-se-revait-president-de-cuba-20261228"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba"
+    },
+    {
+     "nom": "cubaheadlines.com",
+     "url": "https://cubaheadlines.com/articles/349565"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-29/rubio-spoke-to-castro-family-member-after-strikes-on-cuba"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/ley-interpone-plan-trump-repetir-cuba-operacion-20261230011500-nt.html"
+    }
+   ],
+   "premiere_parution": "2026-12-28T00:00:00Z",
+   "suite_de": "2026-12-29-monde-001",
+   "mots": 369,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-30-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Les États-Unis menacent de nouvelles frappes contre Cuba après le bombardement du port de La Havane",
+   "chapeau": "Le président américain Donald Trump a affirmé son intention de mener de nouvelles attaques contre Cuba si l'île continue de développer des équipements militaires. En réponse à cette opération au port de La Havane, le Secrétaire général de l'ONU Antonio Guterres et plusieurs dirigeants internationaux ont dénoncé une action contraire au droit international.",
+   "corps": "Les armées des États-Unis ont bombardé des infrastructures militaires au port de La Havane le lundi 28 décembre 2026 pour préserver leurs intérêts sécuritaires. Donald Trump a soutenu que cette intervention ciblait des installations de fabrication et de stockage de drones. Le président américain a affirmé que l'opération militaire était un succès complet et s'est dit ouvert à des discussions sur une période très limitée.\n\nLe gouvernement cubain par la voix du président Miguel Díaz-Canel a immédiatement écarté l'idée d'un dialogue sous la pression militaire. Les autorités de La Havane démentent détenir des armes capables d'atteindre le territoire des États-Unis et qualifient les accusations américaines de prétextes. Le gouvernement de l'île demande à l'Organisation des Nations unies d'assurer sa protection tout en affirmant chercher à éviter l'escalation du conflit.\n\nLe Secrétaire général des Nations unies a qualifié cette intervention militaire de violation du droit international. À la demande de la Chine et de la Russie, le Conseil de sécurité de l'ONU a planifié une séance de crise. Moscou et Pékin ont exprimé leur soutien politique à La Havane tout en dénonçant l'usage de la force. À l'inverse, le président de la Colombie a manifesté son appui aux opérations conduites par Washington.\n\nPlusieurs analystes et experts ont contesté la réalité de la menace cubaine. Ils décrivent un matériel militaire cubain vétuste composé d'équipements de défense secondaires et de drones modifiés. D'autres observateurs ont souligné la possibilité de nouvelles frappes américaines sur des stations d'écoute, des bases aériennes ou d'autres installations de l'île.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-analisa-ataque-de-trump-a-cuba-e-perspectivas-para-a-crise.shtml"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/29/de-derde-epsteinoorlog-a4944794"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-29/us-attack-ushers-in-a-period-of-uncertainty-for-the-cuban-regime.html"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/estados-unidos-ataca-cuba-directo-ultima-hora-20261228084630-di.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/diktat-de-la-force-contre-cuba-et-programme-imperialiste-la-communaute-internationale-condamne-lagression-des-etats-unis-20261228_2N6WPP3V3JABZETTCNPWBYTX2M"
+    },
+    {
+     "nom": "ONU Info",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1160078"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261229-%C3%A9tats-unis-quelles-r%C3%A8gles-encadrent-l-action-am%C3%A9ricaine-%C3%A0-cuba"
+    }
+   ],
+   "premiere_parution": "2026-12-27T14:33:57Z",
+   "suite_de": "2026-12-29-geopolitique-001",
+   "mots": 304,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-30-geopolitique-001",
+  "2026-12-30-monde-001"
+ ]
+}

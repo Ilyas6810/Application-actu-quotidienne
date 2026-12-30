@@ -1,6 +1,106 @@
 {
- "maj": "2026-12-29T23:43:25Z",
+ "maj": "2026-12-30T17:17:27Z",
  "alertes": [
+  {
+   "id": "2026-12-30-alerte-02",
+   "date": "2026-12-30",
+   "publiee_a": "2026-12-30T17:12:30Z",
+   "titre": "Le directeur général de Kering s'excuse après des propos polémiques",
+   "texte": "Le directeur général du groupe Kering, Luca de Meo, a présenté ses excuses ce mercredi 30 décembre 2026 sur le réseau LinkedIn. Cette prise de parole fait suite à la fuite de remarques comparant les clients fortunés de la marque Gucci à des vaches à traire.",
+   "sources": [
+    {
+     "nom": "irishnews.com",
+     "url": "https://irishnews.com/news/uk/milk-them-like-cows-gucci-owners-shares-drop-after-remarks-by-top-boss-J3YQJMPYYRNALA2OYVO3QY4TGI"
+    },
+    {
+     "nom": "westernadvocate.com.au",
+     "url": "https://westernadvocate.com.au/story/9415504/milk-them-like-cows-gucci-pays-for-fashion-faux-pas"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/moda-business/26_dicembre_30/gucci-de-meo-si-scusa-per-le-frasi-sui-dipendenti-mi-sono-spinto-oltre-il-dovuto-b9d5be8e-d382-438b-99e2-739d83ec6xlk.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/economia/ceo-kering-gucci-disculpa-tras-comparar-clientes-20261230172158-nt.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c68jj04n48meo"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video"
+    }
+   ],
+   "cluster": "7abfd4b581fbc8b6",
+   "urls": [
+    "https://abc.es/economia/ceo-kering-gucci-disculpa-tras-comparar-clientes-20261230172158-nt.html",
+    "https://bbc.co.uk/news/articles/c68jj04n48meo",
+    "https://bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
+    "https://corriere.it/economia/moda-business/26_dicembre_30/gucci-de-meo-si-scusa-per-le-frasi-sui-dipendenti-mi-sono-spinto-oltre-il-dovuto-b9d5be8e-d382-438b-99e2-739d83ec6xlk.shtml",
+    "https://dissexpress.co.uk/national/boss-of-gucci-owner-apologises-after-calling-wealthy-customers-crazies-176043",
+    "https://dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-xml-mrss",
+    "https://ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+    "https://irishnews.com/news/uk/milk-them-like-cows-gucci-owners-shares-drop-after-remarks-by-top-boss-J3YQJMPYYRNALA2OYVO3QY4TGI",
+    "https://westernadvocate.com.au/story/9415504/milk-them-like-cows-gucci-pays-for-fashion-faux-pas"
+   ]
+  },
+  {
+   "id": "2026-12-30-alerte-03",
+   "date": "2026-12-30",
+   "publiee_a": "2026-12-30T17:17:27Z",
+   "titre": "Les Émirats arabes unis renvoient en procès un copilote de Flydubai",
+   "texte": "Les Émirats arabes unis ont ordonné le renvoi devant la justice d'un copilote omanais de la compagnie Flydubai ce mercredi 30 décembre 2026. La justice accuse cet homme d'avoir tenté de faire écraser un avion à destination d'Israël en septembre.",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-security/2026-12-30/ty-article/flydubai-co-pilot-faces-terror-charges-over-plot-to-crash-plane-into-ben-gurion/000001a2-c63b-da8c-a9e3-deff26840000"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/ckwyydy89njyo"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/attaque-sur-le-vol-de-flydubai-les-emirats-ordonnent-le-proces-du-copilote-pour-tentative-dattentat-suicide-en-israel-20261230_ZDVG6C24KFF5FHLJAKHND6Q5RI"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-30/flydubai-co-pilot-to-face-uae-trial-on-hijacking-terror-charges"
+    }
+   ],
+   "cluster": "0e63b2fd4185d42f",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking",
+    "https://bbc.co.uk/news/articles/ckwyydy89njyo",
+    "https://bloomberg.com/news/articles/2026-12-30/flydubai-co-pilot-to-face-uae-trial-on-hijacking-terror-charges",
+    "https://ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
+    "https://haaretz.com/israel-news/israel-security/2026-12-30/ty-article/flydubai-co-pilot-faces-terror-charges-over-plot-to-crash-plane-into-ben-gurion/000001a2-c63b-da8c-a9e3-deff26840000",
+    "https://liberation.fr/international/moyen-orient/attaque-sur-le-vol-de-flydubai-les-emirats-ordonnent-le-proces-du-copilote-pour-tentative-dattentat-suicide-en-israel-20261230_ZDVG6C24KFF5FHLJAKHND6Q5RI",
+    "https://straitstimes.com/world/middle-east/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel"
+   ]
+  },
   {
    "id": "2026-12-30-alerte-01",
    "date": "2026-12-30",

@@ -1,6 +1,93 @@
 {
- "maj": "2026-12-30T23:41:19Z",
+ "maj": "2026-12-31T17:19:34Z",
  "alertes": [
+  {
+   "id": "2026-12-31-alerte-02",
+   "date": "2026-12-31",
+   "publiee_a": "2026-12-31T17:17:10Z",
+   "titre": "Strasbourg : un homme interpellé après des cris dans la cathédrale",
+   "texte": "Les forces de l'ordre ont arrêté un individu à Strasbourg jeudi 31 décembre 2026. Ce dernier a provoqué l'évacuation de la cathédrale après y avoir proféré des menaces religieuses.",
+   "sources": [
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/religion/cathedrale-de-strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-20261231"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-plusieurs-rues-de-la-ville-evacuees-20261231"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/un-uomo-grida-allah-akbar-in-cattedrale-a-strasburgo-e-mette-in-fuga-i-fedeli-il-momento-dell-evacuazione-in-un-video/0b12447b-cd3a-45f4-97d4-0c8389710xlk"
+    }
+   ],
+   "cluster": "66f1ca5a427a0524",
+   "urls": [
+    "https://franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html",
+    "https://la-croix.com/religion/cathedrale-de-strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-20261231",
+    "https://lefigaro.fr/faits-divers/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-plusieurs-rues-de-la-ville-evacuees-20261231",
+    "https://lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
+    "https://video.corriere.it/esteri/un-uomo-grida-allah-akbar-in-cattedrale-a-strasburgo-e-mette-in-fuga-i-fedeli-il-momento-dell-evacuazione-in-un-video/0b12447b-cd3a-45f4-97d4-0c8389710xlk"
+   ]
+  },
+  {
+   "id": "2026-12-31-alerte-03",
+   "date": "2026-12-31",
+   "publiee_a": "2026-12-31T17:19:34Z",
+   "titre": "Cuba libère le dissident Manuel Cuesta Morua sous assignation à résidence",
+   "texte": "Les autorités cubaines ont libéré le dissident Manuel Cuesta Morua mercredi 30 décembre 2026 à La Havane. Son organisation a annoncé jeudi sa mise sous surveillance à domicile avec interdiction de sortie et de visite.",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/cuba-le-dissident-politique-manuel-cuesta-morua-arrete-denonce-un-collectif-d-opposition-20261228"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/cuba-le-dissident-manuel-cuesta-arrete-a-la-suite-des-frappes-americaines-a-ete-libere-20261231"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/regime-de-cuba-muda-detencao-de-lider-opositor-para-prisao-domiciliar-apos-ataques-dos-eua.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says"
+    }
+   ],
+   "cluster": "57ba7605c50102be",
+   "urls": [
+    "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html",
+    "https://la-croix.com/international/cuba-le-dissident-manuel-cuesta-arrete-a-la-suite-des-frappes-americaines-a-ete-libere-20261231",
+    "https://lefigaro.fr/international/cuba-le-dissident-politique-manuel-cuesta-morua-arrete-denonce-un-collectif-d-opposition-20261228",
+    "https://lemonde.fr/international/article/2026/12/29/cuba-manuel-cuesta-figure-de-la-dissidence-arrete-apres-les-bombardements-americains-selon-son-organisation_6826262_3210.html",
+    "https://lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html",
+    "https://spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd",
+    "https://spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9",
+    "https://straitstimes.com/world/cuba-arrests-dissident-hours-after-us-attack-activist-group-says",
+    "https://straitstimes.com/world/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says",
+    "https://www1.folha.uol.com.br/mundo/2026/12/regime-de-cuba-muda-detencao-de-lider-opositor-para-prisao-domiciliar-apos-ataques-dos-eua.shtml"
+   ]
+  },
   {
    "id": "2026-12-31-alerte-01",
    "date": "2026-12-31",

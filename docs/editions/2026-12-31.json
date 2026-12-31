@@ -1,0 +1,1398 @@
+{
+ "date": "2026-12-31",
+ "genere_a": "2026-12-31T07:26:25Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-31-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Marco Rubio accentue la pression diplomatique et militaire contre le pouvoir cubain",
+   "chapeau": "Le secrétaire d'Etat américain Marco Rubio a présenté les objectifs de Washington envers Cuba après des frappes militaires menées sur l'île dans la nuit du 27 au 28 décembre 2026. Le chef de la diplomatie des Etats-Unis propose l'organisation d'un scrutin libre à La Havane tout en maintenant une politique de fermeté face aux dirigeants en place.",
+   "corps": "Après un premier contact téléphonique le 28 décembre 2026 avec Raúl Guillermo Rodríguez Castro pour engager des pourparlers sous la menace de nouvelles attaques, le chef de la diplomatie des Etats-Unis précise les desseins de l'administration américaine. Marco Rubio dirige les choix stratégiques de Washington envers Cuba. Le responsable cumule les fonctions de secrétaire d'Etat et de conseiller à la sécurité nationale, une double charge qui lui confère la direction de la politique régionale en Amérique latine.\n\nLe responsable américain a publiquement détaillé la trajectoire souhaitée pour La Havane. Le représentant des Etats-Unis a affirmé que son pays souhaite voir l'île caribéenne adopter une organisation calquée sur l'Argentine ou le Salvador. Il a précisé que les citoyens cubains doivent choisir eux-mêmes leur exécutif par la voie des urnes. Cette position marque un écart avec les propos de Donald Trump, le chef de l'Etat américain ayant évoqué auparavant une possible prise de contrôle directe de l'île par Washington.\n\nCette stratégie intervient après une longue phase de pressions économiques contre l'Etat caribéen. L'offensive militaire de la fin décembre 2026 a visé des installations sur l'île. Le secrétaire d'Etat a défendu publiquement la légitimité de ces tirs au nom de la protection des intérêts des Etats-Unis. Selon les informations rapportées par El País le 29 décembre 2026 à 08:30, Marco Rubio soutient le principe d'une opération armée ciblée, conçue sans déploiement terrestre étendu.\n\nLa réaction du pouvoir de La Havane a été formulée par Miguel Díaz-Canel. Le président cubain a pris la parole sur les ondes de la radio nationale pour dénoncer les attaques et rejeter toute capitulation face au gouvernement de Washington. Le dirigeant caribéen a également attaqué les réseaux d'exilés cubains établis en Floride autour de Marco Rubio. Miguel Díaz-Canel a publiquement qualifié ce milieu d'organisation mafieuse lors de cette allocution.\n\nLa presse internationale relève que cette action militaire et diplomatique s'inscrit dans un engagement personnel ancien. Fils d'immigrés cubains partis de l'île en 1956 selon franceinfo le 31 décembre 2026 à 10:06, Marco Rubio a bâti son parcours politique sur l'anticommunisme et la chute de la direction castriste. Les commentateurs de presse soulignent que la gestion de ce dossier influe sur l'avenir du ministre américain. Plusieurs observateurs pointent que le rôle central du chef de la diplomatie américaine dans cette opération pourrait affecter ses chances lors de la future élection présidentielle prévue en 2028 aux Etats-Unis.\n\n## Ce que disent les sources\n\nSur les conséquences de cette crise pour l'avenir politique du secrétaire d'Etat, le Financial Times le 30 décembre 2026 à 09:00 et la Folha de S.Paulo le 30 décembre 2026 à 18:48 indiquent que l'intervention militaire risque de perturber ou de compromettre une candidature à l'élection présidentielle de 2028. A l'inverse, La Croix affirme le 30 décembre 2026 à 10:20 que Marco Rubio apparaît comme un successeur potentiel de Donald Trump et qu'il pourrait devenir le nouvel homme fort de Cuba au terme de ces frappes.\n\nLes sources ne fournissent pas de bilan humain ni de données matérielles précises relatives aux frappes militaires du 28 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/etats-unis-marco-rubio-lhomme-qui-reve-dabattre-le-regime-cubain-20261229_Z3WIOOUBCJATZC23AJ5COWP6BU"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/marco-rubio-le-consul-d-amerique-latine-qui-se-revait-president-de-cuba-20261228"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba"
+    },
+    {
+     "nom": "meganoticias.mx",
+     "url": "https://meganoticias.mx/cdmx/noticia/queremos-que-cuba-sea-como-argentina-o-el-salvador-marco-rubio/802479"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/frappes-americaines-a-cuba-la-revanche-de-marco-rubio-l-imperialisme-en-etendard-20261229"
+    }
+   ],
+   "premiere_parution": "2026-12-29T04:30:01Z",
+   "suite_de": "2026-12-30-monde-001",
+   "mots": 571,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump intensifie sa pression sur Cuba après de récentes frappes",
+   "chapeau": "Le gouvernement américain tente d'imposer une transition politique aux dirigeants cubains à La Havane après de récentes attaques militaires. Cette initiative menée par Donald Trump intervient à la fin du mois de décembre 2026 dans un contexte de fortes tensions économiques bilatérales.",
+   "corps": "Cette offensive diplomatique et militaire succède à un échange téléphonique tenu le 28 décembre 2026 entre le secrétaire d'Etat américain Marco Rubio et Raúl Guillermo Rodríguez Castro.\n\nL'administration de Donald Trump cherche à obtenir des concessions majeures du gouvernement cubain. Selon des informations du quotidien américain USA Today rapportées par Le Figaro le 30 décembre 2026, Donald Trump a ordonné les frappes militaires après le refus de La Havane de privatiser des secteurs stratégiques de son économie nationale. Les autorités de Washington réclamaient ces privatisations depuis plusieurs mois sans obtenir gain de cause. Les actions militaires récentes visent ainsi à débloquer une année entière de discussions infructueuses avec les responsables de l'île, comme le relève El País le 30 décembre 2026.\n\nLa stratégie de Washington applique des mesures destinées à isoler économiquement le pouvoir cubain. Le Financial Times indique le 30 décembre 2026 que le gouvernement américain cherche à rompre les liens économiques liant Cuba à d'autres nations. L'objectif consiste à attirer plus étroitement l'économie de La Havane dans l'orbite des Etats-Unis. Cette pression économique s'ajoute aux contraintes issues de la capture antérieure de Nicolás Maduro au Venezuela, événement qui a ouvert une nouvelle période d'exigences américaines directes sur Cuba d'après laopinion.com le 29 décembre 2026.\n\nLa Maison Blanche envisage de reproduire à La Havane le processus de transition politique imposé au Venezuela. Plusieurs analystes et médias soulignent toutefois les obstacles propres à la situation cubaine. Le Corriere della Sera rapporte le 29 décembre 2026 l'avertissement d'un ancien concepteur de la politique d'ouverture de Barack Obama. Cet expert pointe les risques d'une tentative de déstabilisation de l'île en raison de l'appareil de renseignement cubain et des structures de contrôle interne. Al Jazeera indique également le 31 décembre 2026 que l'exécutif américain rencontrera des difficultés objectives pour appliquer le scénario vénézuélien sur le territoire cubain. France 24 note de son côté le 30 décembre 2026 que malgré des ressemblances entre les deux dossiers, les résultats obtenus à Cuba pourraient être différents de ceux constatés à Caracas.\n\nDes contraintes juridiques américaines encadrent en outre les démarches diplomatiques de Donald Trump. Le journal espagnol ABC précise le 30 décembre 2026 qu'une loi votée par le Congrès des Etats-Unis bloque le projet présidentiel. Selon ce texte de loi, Donald Trump ne peut pas suspendre l'embargo commercial américain. Ce terme désigne l'interdiction légale des échanges économiques. La loi interdit cette levée même en cas de départ du président Miguel Díaz-Canel si un membre de la famille Castro participe au nouveau pouvoir. Le Parlement américain a expressément désigné et exclu deux personnalités cubaines de tout gouvernement de transition reconnu par les Etats-Unis.\n\nCe dossier présente également un enjeu politique intérieur pour les dirigeants américains. El País mentionne le 29 décembre 2026 que Donald Trump a besoin d'inscrire un succès durable à son bilan international. Le quotidien espagnol ajoute que le secrétaire d'Etat Marco Rubio ne peut pas se permettre un échec dans cette négociation cubaine. Pendant que Washington recherche un résultat politique clair, le gouvernement cubain tente d'assurer le maintien de ses structures dirigeantes actuelles.\n\nLes détails complets sur la réponse officielle des autorités cubaines aux exigences économiques américaines ne sont pas connus.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-29/cuba-the-trophy-trump-needs-and-rubio-cannot-afford-to-lose.html"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/oriente-occidente-federico-rampini/26_dicembre_29/cuba-non-e-il-venezuela-ecco-perche-tra-spie-e-strutture-di-controllo-la-strategia-del-regime-change-potrebbe-fallire-e6cb1cc6-fe7a-455e-9375-67f97d16bxlk.shtml"
+    },
+    {
+     "nom": "laopinion.com",
+     "url": "https://laopinion.com/2026/12/29/por-que-a-trump-le-sera-dificil-replicar-en-cuba-el-modelo-de-venezuela"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/ley-interpone-plan-trump-repetir-cuba-operacion-20261230011500-nt.html"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/trump-aurait-ordonne-les-frappes-sur-cuba-apres-le-refus-du-regime-de-privatiser-des-pans-entiers-de-son-economie-selon-usa-today-20261230"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela"
+    }
+   ],
+   "premiere_parution": "2026-12-29T12:25:23Z",
+   "suite_de": "2026-12-30-monde-001",
+   "mots": 570,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump réunit ses conseillers et étudie des frappes contre l'Iran",
+   "chapeau": "Le président des États-Unis Donald Trump a rassemblé ses principaux conseillers de sécurité mercredi en Floride pour évaluer de potentielles opérations militaires contre l'Iran. Des médias internationaux ont rapporté ces délibérations jeudi 31 décembre 2026 alors qu'aucune décision finale n'est encore arrêtée.",
+   "corps": "Donald Trump a convié les cadres de son administration à Mar-a-Lago, son lieu de villégiature en Floride, dans la soirée du mercredi 30 décembre 2026. La rencontre a rassemblé les responsables de la sécurité nationale. Selon des informations relayées par le site Axios, le vice-président américain JD Vance ainsi que Marco Rubio, chargé des affaires étrangères, figuraient parmi les participants.\n\nCette concertation intervient dans un contexte de tensions persistantes avec l'Iran. Le journal The New York Times, cité par The Hindu le 31 décembre 2026 à 05:38, indique que les autorités américaines expriment leur agacement face aux assauts répétés contre des navires dans le détroit d'Ormuz. Le détroit d'Ormuz désigne un passage maritime stratégique resserré. Les responsables de Washington déplorent également le silence persistant du pouvoir iranien devant les propositions de pourparlers diplomatiques. Ces discussions visaient à trouver une issue à un conflit armé long de dix mois, selon le quotidien indien le 31 décembre 2026.\n\nDes représentants gouvernementaux américains et israéliens ont confirmé que la Maison-Blanche étudie la relance d'opérations d'envergure, selon les éléments rapportés par le journal Folha de S.Paulo. Les attaques aériennes potentielles pourraient intervenir dans les prochains jours, d'après les médias roumains et américains. Toutefois, les chaînes d'information CBS et les publications d'Axios soulignent que Donald Trump n'a validé aucun plan d'action définitif au cours de cette session de travail.\n\nL'éventualité de ces raids traduit une réorientation récente de la position présidentielle. Une semaine plus tôt, Donald Trump assurait au chef du gouvernement d'Israël qu'il n'envisageait pas une reprise immédiate des hostilités contre la République islamique, rapporte la presse roumaine le 31 décembre 2026 à 04:00. De plus, ces débats stratégiques font suite à une offensive militaire américaine conduite récemment contre un site situé à Cuba, comme le rappelle le journal ABC.\n\n## Ce que disent les sources\n\nLe site The Straits Times suggère que les discussions de Mar-a-Lago ont aussi pu porter sur Cuba. Pour leur part, les autres médias focalisent exclusivement leurs comptes rendus sur des projets d'interventions visant le territoire iranien.\n\nLa cible exacte des éventuelles frappes et le calendrier opérationnel retenu par le commandement américain ne sont pas précisés par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say"
+    },
+    {
+     "nom": "ziare.com",
+     "url": "https://ziare.com/donald-trump/noi-atacuri-iran-premier-israel-2056572"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/trump-sopesa-reavivar-pulso-iran-nuevos-ataques-20261231024336-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion"
+    },
+    {
+     "nom": "iefimerida.gr",
+     "url": "https://iefimerida.gr/kosmos/tramp-exetazei-neo-kyma-sarotikon-bombardismon-sto-iran"
+    }
+   ],
+   "premiere_parution": "2026-12-30T22:21:25Z",
+   "suite_de": null,
+   "mots": 404,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-004",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre",
+   "chapeau": "En Israël, l'ancien Premier ministre Benyamin Nétanyahou refuse de vacancer le logement de fonction étatique destiné au chef du gouvernement à Jérusalem à la fin du mois de décembre 2026. Son successeur Gadi Eisenkot se trouve contraint de loger temporairement dans un établissement hôtelier.",
+   "corps": "La passation de pouvoir au sommet de l'appareil d'État israélien donne lieu à un différend d'ordre immobilier entre l'ancien et le nouveau chef du gouvernement. Benyamin Nétanyahou a quitté la tête du pouvoir après des élections et a rejoint les rangs de l'opposition parlementaire, après avoir dirigé le pays pendant près de deux décennies. Un accord préalable fixait au 10 janvier la libération de la résidence temporaire mise à disposition par les autorités publiques. Malgré cet arrangement initial, le dirigeant du party Likoud demeure dans les lieux réservés à son successeur.\n\nLe logement actuellement occupé servait de domicile provisoire à Benyamin Nétanyahou pendant la réalisation d'un chantier de rénovation sur le complexe officiel principal de Jérusalem. Le bureau du Premier ministre orchestre les interventions de réhabilitation sur ce bâtiment gouvernemental central. La résidence de remplacement devait revenir de droit au nouveau Premier ministre dès son entrée en fonction. Faute d'accès à ce bâtiment public hébergeant toujours son prédécesseur, Gadi Eisenkot dort actuellement dans une chambre d'hôtel.\n\nPour justifier ce refus de déménager, Benyamin Nétanyahou met en avant l'exécution de travaux de sécurisation présentés comme indispensables au sein de son domicile privé. L'ancien dirigeant affirme ne pas pouvoir réintégrer sa propriété personnelle sans la finalisation complète de ces aménagements de protection. Cette situation rappelle un épisode de tensions similaires survenu lors d'un précédent départ de fonction de Benyamin Nétanyahou au cours de l'année 2021.\n\n## Ce que disent les sources\n\nSelon le journal allemand Der Spiegel le 29 décembre 2026 à 22:24, des voix critiques contestent la nature des aménagements invoqués par l'ancien chef du gouvernement. Ces observateurs affirment qu'il s'agit de simples réparations cosmétiques sans rapport avec des impératifs de sécurité.\n\nSur la date exacte de la prise de fonction du nouveau dirigeant, la publication espagnole ABC indique le 31 décembre 2026 à 00:04 que l'investiture de Gadi Eisenkot est intervenue un mois plus tôt. De son côté, le quotidien brésilien Folha de S.Paulo mentionne le 31 décembre 2026 à 06:00 un délai d'environ trois semaines depuis la prise de poste du nouveau Premier ministre.\n\nLes sources ne précisent pas la date d'achèvement prévue pour le chantier de la résidence privée de Benyamin Nétanyahou.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/netanyahu-refuses-to-vacate-state-owned-prime-ministers-residence/000001a2-be0c-d02c-affb-bf0e918e0000"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/israel-benjamin-netanjahu-will-staatsresidenz-fuer-nachfolger-gadi-eisenkot-vorerst-nicht-raeumen-a-8b03e257-b613-4a0c-bdcb-d05db1633457"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/moyen-orient/netanyahou-refuse-de-quitter-son-logement-de-fonction-de-premier-ministre-einsenkot-contraint-de-dormir-a-lhotel-20261229_BBHTRIA2YFCETFMZQORSG4ZSLM"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/former-israeli-pm-netanyahu-refuses-to-vacate-official-residence/article71871515.ece"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20261230-en-isra%C3%ABl-benyamin-netanyahu-refuse-de-quitter-la-r%C3%A9sidence-du-premier-ministre-%C3%A0-j%C3%A9rusalem"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/en-israel-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-eisenkot-loge-a-l-hotel-20261230"
+    }
+   ],
+   "premiere_parution": "2026-12-28T19:42:18Z",
+   "suite_de": null,
+   "mots": 411,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un rapport parlementaire du Nouveau-Mexique pointe des défaillances institutionnelles sur le ranch d'Epstein",
+   "chapeau": "La commission d'enquête de la législature du Nouveau-Mexique a publié son rapport final le 30 décembre 2026 sur la propriété de Jeffrey Epstein. Le document de 332 pages détaille les failles policières et politiques ayant empêché les investigations sur ce ranch isolé entre 1994 et 2010.",
+   "corps": "La commission parlementaire locale a étudié les activités du délinquant sexuel Jeffrey Epstein au sein du ranch Zorro. Selon le document officiel, au moins neuf femmes et jeunes filles y ont subi des agressions entre 1994 et 2010. Les résidences du criminel à New York ou Palm Beach avaient fait l'objet d'examens judiciaires plus précoces, contrairement à ce domaine situé dans le Nouveau-Mexique.\n\nLe rapport relève plusieurs signalements négligés par les forces de l'ordre. En 2011, la détective Deborah Anaya a visité la propriété et a remarqué une jeune personne qu'elle estimait mineure en train de lui servir un verre d'eau, sans que cela ne déclenche d'enquête formelle. Les employés du ranch ont affirmé avoir vu passer de jeunes femmes mais déclarent n'avoir pas perçu de signaux d'alerte ou pensé qu'elles étaient mineures. L'usage d'accords de confidentialité et l'isolement du site ont également contribué au secret des activités.\n\nLe document pointe des défaillances sociétales et des manquements institutionnels. La commission mentionne des liens entre le propriétaire du ranch et d'anciennes figures politiques comme Bill Clinton et Bill Richardson. Face à ces constats, les parlementaires de l'État demandent des modifications législatives afin d'aider les victimes d'agressions à obtenir justice. Le rapport n'indique pas si de nouvelles poursuites judiciaires sont engagées à ce jour.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/new-mexico-epstein-report-exposes-missed-chances-to-investigate-abuse"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    },
+    {
+     "nom": "ktep.org",
+     "url": "https://ktep.org/atc-wesaturday-wesunday/2026-12-30/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch"
+    },
+    {
+     "nom": "kfoxtv.com",
+     "url": "https://kfoxtv.com/news/nation-world/a-remote-ranch-signed-ndas-and-missed-warnings-epstein-report-details-alleged-abuse"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece"
+    },
+    {
+     "nom": "inquirer.com",
+     "url": "https://inquirer.com/news/nation-world/jeffrey-epstein-new-mexico-ranch-depositions-20261230.html"
+    },
+    {
+     "nom": "ghanamma.com",
+     "url": "https://ghanamma.com/2026/12/31/institutional-failure-allowed-for-epstein-abuse-at-new-mexico-ranch-new-report-shows-14"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico"
+    }
+   ],
+   "premiere_parution": "2026-12-30T21:50:20Z",
+   "suite_de": null,
+   "mots": 258,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-006",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Une tempête hivernale frappe la Californie avec de fortes pluies",
+   "chapeau": "Une tempête touche la Californie avec des pluies importantes, des vents forts et de la neige en montagne. Cet épisode perturbe les déplacements et les célébrations selon les prévisions publiées entre le 30 et le 31 décembre 2026.",
+   "corps": "Une série de tempêtes se dirige vers la Californie pour apporter plusieurs jours de précipitations et de neige d'après NPR le 30 décembre 2026. La tempête provoque des conditions de blizzard et des inondations dans l'État selon The Straits Times le 30 décembre 2026.\n\nLa tempête frappe la Californie avec des vents violents et un fort surf côtier d'après NPR le 30 décembre 2026. L'eau inonde les rues et submerge des véhicules selon la BBC le 31 décembre 2026.\n\nLes prévisionnistes annoncent la poursuite des intempéries pour les prochains jours d'après NPR le 30 décembre 2026. Cette situation perturbe les voyages et les célébrations du Nouvel An selon la BBC le 31 décembre 2026.\n\nCertains détails précis sur les hauteurs de neige et les volumes de pluie manquent dans les sources fournies.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/c8wyy7er7zxdo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions"
+    }
+   ],
+   "premiere_parution": "2026-12-30T06:06:05Z",
+   "suite_de": null,
+   "mots": 170,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-007",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un garçon de onze ans devient le chef bouddhiste mongol",
+   "chapeau": "Un enfant de onze ans a été intronisé chef spirituel du bouddhisme en Mongolie le mardi 29 décembre 2026. Cette cérémonie organisée à Oulan Bator suscite des tensions diplomatiques avec la Chine.",
+   "corps": "Un garçon de onze ans a pris place sur le trône spirituel du bouddhisme mongol le mardi 29 décembre 2026 en Mongolie, selon les informations de Libération du 29 décembre 2026. L'enfant, dont l'identité publique est A. Altannar selon Deutsche Welle du 29 décembre 2026, est né aux États-Unis, d'après franceinfo du 30 décembre 2026. Il a été reconnu comme la réincarnation du Bogd, qui est la plus haute figure spirituelle de cette religion dans le pays, d'après franceinfo du 30 décembre 2026.\n\nLe dalaï-lama a validé cette désignation, selon les données de franceinfo du 30 décembre 2026. Le chef tibétain avait reconnu le garçon en 2023, d'après Libération du 29 décembre 2026. Le gouvernement chinois conteste cette démarche, selon les indications de Libération du 29 décembre 2026.\n\nPékin considère le dalaï-lama comme un séparatiste, d'après Libération du 29 décembre 2026. Les autorités chinoises ont averti la Mongolie au sujet de cette élévation, selon le Financial Times du 30 décembre 2026. La cérémonie s'est déroulée en l'absence de représentants du gouvernement mongol, selon le Corriere della Sera du 30 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/asie-pacifique/un-garcon-de-11-ans-intronise-chef-spirituel-du-bouddhisme-mongol-ce-qui-ne-plait-pas-a-la-chine-20261229_RESSMVBWO5E4XKE2VL4RXPJSW4"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_30/la-nuova-guida-dei-buddhisti-in-mongolia-ha-11-anni-e-fa-arrabbiare-la-cina-7f32d8a5-76cb-493a-b6f9-95a2591b9xlk.shtml"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/religion/un-enfant-de-11-ans-intronise-leader-spirituel-bouddhiste-en-mongolie_8349983.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-29/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader.html"
+    }
+   ],
+   "premiere_parution": "2026-12-29T07:45:00Z",
+   "suite_de": null,
+   "mots": 213,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Pékin dénonce le projet américain de restriction sur les puces électroniques",
+   "chapeau": "Le gouvernement chinois a accusé Taïwan de trahir ses propres intérêts après la validation américaine d'un texte encadrant l'exportation de puces électroniques, mercredi 30 décembre 2026. Cette législation américaine restreint la vente de semi-conducteurs, des composants essentiels de micro-informatique, vers la Chine.",
+   "corps": "Cette réaction de Pékin intervient après la publication de déclarations du président américain Donald Trump sur les réseaux sociaux. Le président des États-Unis avait qualifié l'île de Taïwan de territoire chinois le dimanche 27 décembre 2026, provoquant le rejet des autorités taïwanaises le lendemain.\n\nLe pouvoir chinois s'oppose formellement au nouveau projet de loi des États-Unis. Les autorités chinoises affirment que ce texte perturbe la chaîne d'approvisionnement mondiale du secteur microélectronique. Pékin prévient qu'il appliquera des ripostes si le gouvernement américain met en œuvre ces nouvelles mesures juridiques.\n\nDe son côté, Donald Trump a fait savoir qu'il laisserait le projet de loi entrer en vigueur sans apposer sa signature. Le président américain a soutenu sur ses réseaux sociaux que ces restrictions d'exportation risquent de provoquer une invasion militaire de Taïwan par la Chine, un événement qu'il juge inéluctable dans ce contexte réglementaire.\n\nÀ Taipei, les responsables observent avec inquiétude l'évolution du discours de Washington. Les propos répétvariable du chef d'État américain rompent avec la posture observée par les gouvernements des États-Unis depuis cinquante ans sur la question de la souveraineté de l'île.\n\nLes déclarations du dirigeant américain constituent la toile de fond du discours annuel du président chinois Xi Jinping, prévu ce jeudi 31 décembre 2026. Les analystes observent cette prise de parole pour déterminer si le gouvernement chinois compte accentuer ses revendications territoriales sur l'île dans les prochains mois.\n\nLes sources ne précisent pas la date exacte de mise en œuvre des contre-mesures chinoises ni le contenu détaillé du discours annuel du président chinois.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/taiwan-donald-trump-continue-de-donner-des-gages-aux-revendications-de-la-chine-20261229"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/usa-und-china-im-schatten-seines-kuba-angriffs-verraet-donald-trump-taiwan-a-f403dbf4-8061-4950-975d-eae94acac28a"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-video"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/east-asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill"
+    }
+   ],
+   "premiere_parution": "2026-12-28T07:54:00Z",
+   "suite_de": "2026-12-29-monde-010",
+   "mots": 297,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-009",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un juge fédéral qualifie d inconstitutionnel l accès payant aux messages présidentiels",
+   "chapeau": "Un magistrat new-yorkais a estimé le 30 décembre 2026 que le système payant de la plateforme Truth Social méconnaissait la loi suprême. Le dispositif permettait à des investisseurs d obtenir en avance les publications du président américain Donald Trump.",
+   "corps": "Un juge fédéral a statué le 30 décembre 2026 sur le service payant mis en place par la plateforme Truth Social. D après les informations diffusées par Fox News le 30 décembre 2026, le magistrat J. Paul Oetken a rendu cette décision. Cette offre tarifaire s élevait à 100 000 dollars par mois selon le Financial Times du 30 décembre 2026.\n\nCe mécanisme permettait à des sociétés financières de Wall Street de recevoir en priorité les messages du président Donald Trump d après l Associated Press repris par KTVO le 30 décembre 2026. Le juge a estimé que cette pratique contrevenait aux droits garantis par le Premier amendement selon Fox News le 30 décembre 2026. Deux structures médiatiques avaient introduit un recours judiciaire contre cette organisation selon The Straits Times le 30 décembre 2026.\n\nPour fonder sa décision, le magistrat a mentionné une jurisprudence ancienne concernant le monopole d information d après The Hindu le 30 décembre 2026. Le texte de référence datait de quarante ans selon la même source. L entreprise Trump Media commercialisait cette formule d accès rapide selon WVTM13 le 30 décembre 2026.\n\nCertains éléments factuels précis manquent dans les dépêches pour déterminer la suite judiciaire exacte de ce dossier.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional"
+    },
+    {
+     "nom": "foxnews.com",
+     "url": "https://foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
+    },
+    {
+     "nom": "ktvo.com",
+     "url": "https://ktvo.com/news/nation-world/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/article_214b48f4-dfc2-5590-b429-3968d3464792.html"
+    },
+    {
+     "nom": "nvdaily.com",
+     "url": "https://nvdaily.com/associated_press_national/judge-says-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/article_862b6e92-cf5c-5803-a6cf-3d8edaea9f5f.html"
+    },
+    {
+     "nom": "wvtm13.com",
+     "url": "https://wvtm13.com/article/judge-trump-media-early-access-plan-president-posts-likely-unconstitutional/74813249"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung-a-b5970762-fda0-479b-93f7-924e8cfb5ed0"
+    }
+   ],
+   "premiere_parution": "2026-12-29T23:02:55Z",
+   "suite_de": null,
+   "mots": 242,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-010",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Le president americain Donald Trump interdit les vehicules chinois",
+   "chapeau": "Le president des Etats-Unis Donald Trump a signe une loi interdisant la vente de vehicules chinois sur le marche americain. Cette mesure cree une nouvelle tension economique entre les deux puissances malgre une recente trve commerciale.",
+   "corps": "Le president americain Donald Trump a signe un texte legislatif interdisant les voitures en provenance de Chine sur le territoire des Etats-Unis le jeudi 31 decembre 2026 selon Bloomberg. Cette interdiction doit s'appliquer au moins jusqu'en 2042 d'apres The Hindu du 31 decembre 2026.\n\nLes parlementaires americains estiment que les constructeurs automobiles chinois risquent de capturer une part importante du marche local d'apres The Hindu du 31 decembre 2026. Ils avancent la fermeture d'usines et un risque pour la securite nationale car les vehicules collectent des donnees sur les conducteurs americains selon la meme source.\n\nCette action constitue l'une des plus importantes mesures menees par Washington dans l'industrie automobile depuis plusieurs decennies d'apres BBC News du 31 decembre 2026. Elle intervient alors que les deux pays ont recemment valide une prolongation de six mois de leur trve commerciale d'apres Bloomberg du 31 decembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cr622xg3x9z9o"
+    }
+   ],
+   "premiere_parution": "2026-12-31T03:54:11Z",
+   "suite_de": null,
+   "mots": 180,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-monde-011",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La Turquie retire de son territoire les systèmes de défense russes S-400",
+   "chapeau": "Le ministère turc de la Défense a annoncé le retrait des systèmes de défense antiaérienne russes S-400 du territoire national, mercredi 30 décembre 2026. Cette décision vise à apaiser les tensions avec Washington et pourrait faciliter l'acquisition d'avions de chasse américains.",
+   "corps": "La Turquie a communiqué aux États-Unis le départ de son armement russe, selon le quotidien El País le 30 décembre 2026. L'acquisition initiale de ces équipements en 2017 avait entraîné des sanctions américaines et l'exclusion du pays du programme d'appareils de combat F-35, d'après France 24 le 30 décembre 2026.\n\nCe retrait est susceptible de permettre à Ankara de récupérer six avions de combat F-35 achetés par le passé mais jamais livrés, selon The Hindu le 30 décembre 2026. RFI indique le 30 décembre 2026 que cette mesure rétablit également les relations diplomatiques avec les partenaires de l'Otan.\n\n## Ce que disent les sources\n\nLa destination finale des équipements diverge selon les publications. D'après El País le 30 décembre 2026, diverses sources évoquent un transfert vers l'Indonésie. De son côté, Deutsche Welle rapporte le 30 décembre 2026 que l'exécutif turc n'a pas précisé la nouvelle localisation des dispositifs d'armement.\n\nCertaines informations précises sur le lieu exact de stockage des équipements font défaut.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-territoire-20261230"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/turkey-removes-russian-s-400-air-defence-systems-from-country"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-30T09:01:00Z",
+   "suite_de": null,
+   "mots": 202,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-001",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Emmanuel Macron prononce jeudi sa derniere allocution de fin d'annee",
+   "chapeau": "Emmanuel Macron s'exprime jeudi 31 decembre 2026 pour ses derniers vœux présidentiels aux Français depuis l'Élysée. Le chef de l'État doit aborder la fin de son second mandat à quatre mois de son départ.",
+   "corps": "Le président de la République prononce jeudi soir sa dixième et dernière allocution du Nouvel An. Cette intervention télévisée marque la fin d'une décennie au pouvoir pour le chef de l'État.\n\nL'allocution doit permettre à Emmanuel Macron de défendre le bilan de ses deux mandats successifs. À l'âge de quarante-neuf ans, le président sortant prépare également son avenir politique après son départ de la présidence, selon les informations de franceinfo du 30 décembre 2026.\n\nDe nombreux observateurs s'interrogent sur la survie du macronisme et sur l'héritage politique laissé après dix années d'exercice du pouvoir. Le chef de l'État quittera ses fonctions dans quatre mois.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/politique/derniers-voux-presidentiels-en-2006-jacques-chirac-alertait-contre-les-apprentis-sorciers-de-l-extremisme-20261229"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230"
+    }
+   ],
+   "premiere_parution": "2026-12-28T13:50:16Z",
+   "suite_de": null,
+   "mots": 138,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-002",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Assassinat de Joseph Menconi, figure du banditisme corse, dans le centre de Cannes",
+   "chapeau": "Joseph Menconi, connu comme une figure du milieu criminel corse, a perdu la vie mardi 29 décembre 2026 à Cannes dans les Alpes Maritimes. L'agression s'est déroulée en fin d'après-midi au volant d'un véhicule.",
+   "corps": "Un individu âgé de soixante et un ans a été tué par armes à feu le mardi 29 décembre 2026 vers dix sept heures dans une rue centrale de Cannes, selon les informations du Figaro du mercredi 30 décembre 2026. La victime se trouvait assise à la place du conducteur lors des faits. Un passager présent à bord de l'automobile a également subi des blessures et a reçu des soins hospitaliers sous surveillance policière d'après le même journal à la même date.\n\nLes services de police ont appréhendé un suspect peu de temps après les faits, d'après les déclarations du procureur de la République de Grasse rapportées par France Info le mardi 29 décembre 2026. Une procédure judiciaire pour meurtre prémédité en structure criminelle a ensuite été confiée à la juridiction interrégionale spécialisée de Marseille, d'après France Info le mercredi 30 décembre 2026. L'homme visé possédait des antécédents judiciaires et des condamnations multiples, selon France Info le mercredi 30 décembre 2026.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/faits-divers/meurtres/joseph-menconi-figure-du-grand-banditisme-corse-a-ete-abattu-en-pleine-rue-a-cannes_8348930.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes-20261229"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c64ggenxepklo"
+    }
+   ],
+   "premiere_parution": "2026-12-29T17:55:48Z",
+   "suite_de": null,
+   "mots": 195,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-003",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Des cyberattaques visent les sites de l'Assemblée nationale et des élections",
+   "chapeau": "Les portails internet de l'Assemblée nationale et des élections législatives ont subi une cyberattaque dans la nuit de mardi à mercredi. Cette intrusion a rendu ces plateformes inaccessibles.",
+   "corps": "Dans la nuit du mardi 29 au mercredi 30 décembre 2026, les sites web de l'Assemblée nationale et du portail des élections législatives ont été la cible d'une cyberattaque. Selon le site spécialisé FrenchBreaches le 30 décembre 2026, l'attaque prend la forme d'un « défaçage », une technique qui modifie la page d'accueil avec un message. Les deux pages sont restées inaccessibles au cours de la journée.\n\nUne enquête a débuté sous l'autorité du parquet de Paris, par l'intermédiaire de sa section spécialisée dans la cybercriminalité, d'après Libération le 30 décembre 2026. Le site FrenchBreaches indique le même jour que l'auteur présumé serait le même que celui impliqué dans le piratage de la direction générale des finances publiques, survenu dans la nuit du 23 au 24 décembre 2026. L'individu s'exprimant sous le pseudonyme de 0xRuby déclare le 30 décembre 2026 à franceinfo avoir agi pour des motifs financiers et ludiques, tout en affirmant détenir des millions de lignes de données.\n\nL'identité exacte du pirate et l'ampleur précise des données dérobées ne sont pas encore totalement établies par les autorités.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/societe/le-site-de-l-assemblee-nationale-inaccessible-apres-une-cyberattaque-20261230"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-449-incidents-recenses-par-le-site-frenchbreaches-en-decembre-plus-du-double-par-rapport-a-novembre_8349764.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU"
+    }
+   ],
+   "premiere_parution": "2026-12-30T07:05:04Z",
+   "suite_de": null,
+   "mots": 205,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-004",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Un important trafiquant de drogue libéré par erreur est recherché",
+   "chapeau": "Mouez Kattoursi, condamné pour trafic de stupéfiants, a quitté la prison de Condé-sur-Sarthe le 10 décembre 2026 à la suite d'une erreur de procédure. Il est introuvable depuis la fin du mois de décembre.",
+   "corps": "Le ministère de la Justice qualifie ces faits d'incompréhensibles selon Le Figaro du 31 décembre 2026. L'homme purgeait une peine de douze ans de prison en récidive et était incarcéré dans un quartier de haute sécurité.\n\nUne erreur de calendrier dans la gestion des délais de détention a permis sa remise en liberté sous bracelet électronique. Son boîtier électronique a cessé d'émettre le 24 décembre 2026, d'après franceinfo du 29 décembre 2026. Un mandat d'arrêt a été émis à son encontre.\n\nL'Union syndicale de la magistrature indique que la complexité des règles de procédure peut engendrer des erreurs, selon franceinfo du 29 décembre 2026. Un haut magistrat interrogé par Libération le même jour évoque un système de gestion artisanal manquant d'un outil d'alerte permanent.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/societe/justice/narcotrafiquant-libere-apres-une-erreur-de-juges-les-regles-de-procedure-sont-complexes-et-peuvent-etre-sources-d-erreurs-estime-l-union-syndicale-de-la-magistrature_8348618.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/societe/police-justice/narcotrafiquant-libere-a-cause-dune-faute-de-calendrier-cest-du-bricolage-on-manque-dun-outil-integre-qui-delivre-un-systeme-dalerte-permanent-20261229_BYXWLV2XCNHHNJJAVC6QBQFMEY"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html"
+    }
+   ],
+   "premiere_parution": "2026-12-29T09:13:32Z",
+   "suite_de": null,
+   "mots": 158,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-005",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Les prefets interdisent les mortiers d artifice pour les fetes",
+   "chapeau": "Les autorites multiplient les interdictions de vente de materiel pyrotechnique pour les celebrations de fin d annee. Le Monde indique le 31 decembre 2026 que ces mesures visent a prevenir les risques de tirs de projectiles.",
+   "corps": "Plusieurs arretes prefectoraux interdisent la vente et le transport d engins pyrotechniques avant les celebrations. Le Monde precise le 31 decembre 2026 que ces objets sont regulierement detournes pour servir de projectiles contre les forces de securite.\n\nLa loi Ripost, adoptee le 21 juillet 2026 selon la meme source, alourdit les peines encourues. Les autorites rencontrent toutefois des difficultes pour surveiller les commandes effectuees sur des sites internet etrangers.\n\nParallelement, franceinfo signale le 31 decembre 2026 qu un syndicat de police en Allemagne demande l arret des feux d artifice individuels pour le Nouvel An via une petition.\n\nCertaines informations sur l application concrete de ces mesures manquent dans les sources consultees.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/societe/article/2026/12/31/les-mortiers-d-artifice-crainte-grandissante-des-autorites-pour-des-fetes-de-fin-d-annee_6826848_3224.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/allemagne/en-allemagne-une-petition-pour-interdire-les-feux-d-artifice-prives-pendant-le-nouvel-an-recolte-plus-de-trois-millions-de-signatures_8350208.html"
+    }
+   ],
+   "premiere_parution": "2026-12-31T05:00:24Z",
+   "suite_de": null,
+   "mots": 148,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-006",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "Six departements places en vigilance orange face a la tempete Eric",
+   "chapeau": "Météo-France place six départements en vigilance orange pour vent ou pluie-inondation ce mercredi 31 décembre 2026. La tempete Eric doit toucher l'ouest et le sud-ouest du pays dès le vendredi suivant.",
+   "corps": "La societe Predict Services annonce des rafales atteignant 130 km/h selon franceinfo le 31 décembre 2026 à 00:44. Météo-France prévoit l'arrivee des premiers vents au lever du jour à l'ouest et des pluies importantes dans le sud-ouest vers la mi-journée d'après Le Monde le 31 décembre 2026 à 09:55.\n\nLes services météorologiques annoncent des pointes de 90 à 110 km/h dans les terres. Les zones côtières de Bretagne et de Normandie subissent des rafales jusqu'à 130 km/h associées à de fortes vagues selon franceinfo le 31 décembre 2026 à 10:17.\n\nCertaines informations sur l'impact précis de la tempête manquent encore.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html"
+    }
+   ],
+   "premiere_parution": "2026-12-30T20:44:27Z",
+   "suite_de": null,
+   "mots": 137,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-007",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "La ministre deleguee chargee de l apprentissage quitte ses fonctions gouvernementales",
+   "chapeau": "Sabrina Roubache a remis sa demission au president de la Republique mercredi 30 decembre 2026. Son depart du gouvernement prend effet jeudi 31 decembre 2026.",
+   "corps": "La ministre deleguee chargee de l apprentissage, Sabrina Roubache, a communique sa lettre de depart au chef de l etat mercredi 30 decembre 2026 selon Le Figaro (31/12/2026 à 02:09) et Le Monde (31/12/2026 à 02:15). L entourage d Emmanuel Macron a officialise l information jeudi 31 decembre 2026 d apres franceinfo (31/12/2026 à 01:52).\n\nDans son courrier de demission, la membre du gouvernement exprime sa gratitude envers Emmanuel Macron pour le soutien apporte durant une decennie. Elle indique reprendre ses activites professionnelles dans le secteur prive ainsi que ses engagements familiaux d apres Le Figaro (31/12/2026 à 02:09) et Le Monde (31/12/2026 à 02:15).\n\nLe Monde (31/12/2026 à 02:15) evoque un possible remaniement gouvernemental dans les semaines a venir. Certains details relatifs aux motivations exactes de ce depart ne figurent pas dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+    }
+   ],
+   "premiere_parution": "2026-12-30T21:52:46Z",
+   "suite_de": null,
+   "mots": 178,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-france-008",
+   "rubrique": "france",
+   "format": "breve",
+   "titre": "L'avancement du scrutin présidentiel de 2027 prolonge la transition politique",
+   "chapeau": "Les dates de l'élection présidentielle de 2027 fixées aux 11 et 25 avril modifient le calendrier institutionnel français. Le Rassemblement national demande une réduction du délai séparant le vote de la passation de pouvoir.",
+   "corps": "L'avancement du scrutin d'une semaine crée un délai de dix-huit jours entre le second tour et la prise de fonctions officielle du nouveau président selon franceinfo le 31 décembre 2026. Le journal Le Monde indique le 30 décembre 2026 que cette modification engendre des difficultés logistiques et allonge la période de transition pour le successeur d'Emmanuel Macron.\n\nCe délai prolongé suscite des réactions politiques. Le Rassemblement national juge cette période trop longue d'après franceinfo le 31 décembre 2026. Le parti demande qu'Emmanuel Macron quitte l'Élysée dès l'élection de son successeur.\n\nCertaines précisions manquent concernant la date exacte de la passation de pouvoir.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html"
+    }
+   ],
+   "premiere_parution": "2026-12-30T04:30:10Z",
+   "suite_de": null,
+   "mots": 136,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les États-Unis menacent Cuba de nouvelles actions militaires après les frappes",
+   "chapeau": "Le président américain Donald Trump a affirmé sa disposition à frapper de nouveau Cuba après les bombardements conduits sur le port de La Havane. Le gouvernement cubain de Miguel Díaz-Canel refuse pour sa part tout échange sous la contrainte militaire.",
+   "corps": "Après le bombardement mené par l'armée américaine contre une installation portuaire de La Havane dans la nuit du 27 au 28 décembre 2026, Washington maintient ses avertissements envers les autorités cubaines.\n\nDonald Trump a déclaré que l'armée des États-Unis est prête à intervenir une nouvelle fois si la situation l'exige. Le président américain affirme rester ouvert à des discussions avec le pouvoir cubain. Le président cubain Miguel Díaz-Canel rejette cette proposition de dialogue. Les dirigeants cubains affirment qu'ils défendront leur territoire face aux incursions étrangères. Le pouvoir à La Havane qualifie l'attaque américaine de manœuvre prétexte.\n\nLe ministère américain de la Défense justifie l'opération militaire par la présence de drones cubains jugés dangereux pour la sécurité du territoire des États-Unis. Le Pentagone soutient également que la Chine exploite les installations de l'île pour collecter des renseignements sur les activités militaires et civiles américaines. Les frappes ont visé des dépôts de matériel aérien sans pilote ainsi qu'un chantier naval situé dans la zone portuaire de la capitale cubaine. Donald Trump a qualifié cette intervention de succès intégral.\n\nPlusieurs observateurs et spécialistes militaires examinent l'état réel des capacités de défense de l'île. L'armée cubaine possède un matériel ancien et dispose de ressources financières restreintes. Des experts cités dans la presse estiment que les drones cubains se limitent à des fabrications artisanales. Les autorités de Washington soupçonnent pourtant Cuba d'abriter des armes plus avancées ainsi que des installations de surveillance électronique.\n\n## Ce que disent les sources\n\nLe journal USA Today, cité le 29 décembre 2026 à 04:00 par Deutsche Welle, affirme que la décision militaire découle de l'échec de pourparlers confidentiels. Selon ce média, l'administration de Donald Trump cherchait à obtenir des parts dans des actifs publics cubains, en particulier dans le secteur de l'énergie.\n\nLa politiste Marie-Cécile Naves, dans une tribune publiée par Le Monde le 29 décembre 2026 à 21:00, avance une explication différente. Elle estime que Donald Trump a ordonné cette action par dépit face au blocage de la situation en Iran et pour renforcer son image personnelle sur la scène internationale.\n\nLe quotidien néerlandais NRC formule une troisième hypothèse le 29 décembre 2026 à 12:58. Le journal lie cette intervention à une volonté de créer une diversion politique, en comparant cette décision aux pratiques passées de Ronald Reagan et de Bill Clinton.\n\nLe bilan humain exact de l'attaque sur les installations portuaires de La Havane n'est pas précisé par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/en-direct-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba-annonce-donald-trump-20261228_66G4PTGA3JHCJCWPYF5QLQ7ZRE"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/ru/usa-today-ataka-ssa-svazana-s-zelaniem-polucit-aktivy-kuby/a-80317339"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-analisa-ataque-de-trump-a-cuba-e-perspectivas-para-a-crise.shtml"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2026/12/29/de-derde-epsteinoorlog-a4944794"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/frappes-sur-la-havane-l-arsenal-cubain-est-il-vraiment-dangereux-pour-les-usa-20261229"
+    }
+   ],
+   "premiere_parution": "2026-12-28T07:19:29Z",
+   "suite_de": "2026-12-30-geopolitique-001",
+   "mots": 445,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Donald Trump affirme dialoguer avec Cuba mais La Havane dément",
+   "chapeau": "Le président américain Donald Trump a annoncé mardi 29 décembre 2026 à Mar-a-Lago la tenue d'échanges avec des représentants cubains. Le gouvernement de La Havane a contesté l'existence de ces pourparlers et a dénoncé l'intervention militaire menée par les Etats-Unis.",
+   "corps": "Les Etats-Unis ont bombardé des cibles à La Havane dans la nuit du 27 au 28 décembre 2026 sous la direction du secrétaire d'Etat Marco Rubio.\n\nDonald Trump a organisé un dîner le mardi 29 décembre 2026 dans sa résidence de Mar-a-Lago en Floride. Le président américain a rassemblé les dirigeants d'Amérique latine qui participent à la coalition du Bouclier des Amériques. Cette alliance réunit des partenaires régionaux sous la conduite de Washington. Le président républicain a déclaré devant ses invités que Marco Rubio menait des entretiens très favorables avec des responsables de l'île. Donald Trump n'a pas communiqué les noms de ses interlocuteurs.\n\nLe secrétaire d'Etat Marco Rubio s'est également exprimé au cours de ce rassemblement en Floride. Le chef de la diplomatie a indiqué que Washington voulait encourager une transition vers un système démocratique à Cuba. Le responsable a jugé inacceptable la situation actuelle où la population cubaine ne peut pas désigner ses propres dirigeants. Le gouvernement américain a affirmé qu'il ne comptait pas prendre le contrôle direct de l'île des Caraïbes. La Maison Blanche a justifié ses bombardements en affirmant que Cuba représentait une menace militaire directe et développait des armes offensives.\n\n## Ce que disent les sources\n\nDonald Trump et le gouvernement des Etats-Unis affirment que des discussions quotidiennes se déroulent entre Marco Rubio et des responsables cubains, d'après les informations rapportées par Deutsche Welle le 30 décembre 2026 à 04:30 et Libération le 30 décembre 2026 à 10:32.\n\nLe gouvernement cubain dément la tenue du moindre échange formel ou pourparler avec Washington, selon Al Jazeera le 30 décembre 2026 à 09:30 et Der Spiegel le 31 décembre 2026 à 07:21. Les autorités cubaines indiquent qu'elles refusent de négocier sous la contrainte militaire et réfutent le développement d'armes offensives sur leur sol.\n\nL'attaque aérienne sur des installations du port de La Havane a provoqué plusieurs réactions diplomatiques. Le secrétaire général des Nations unies António Guterres a condamné cette action militaire lors d'une session du Conseil de sécurité. Le représentant de l'ONU a qualifié l'opération de violation du droit international. Lors de la même réunion, la délégation cubaine a accusé Washington de lancer un conflit dépourvu de sens aux retombées incalculables. L'Union européenne a fait part de son inquiétude au sujet des frappes sans formuler de condamnation officielle. Le président russe Vladimir Poutine a également abordé le sujet de ces attaques au cours d'un appel téléphonique avec Donald Trump.\n\nLes alliés latino-américains réunis à Mar-a-Lago ont montré des positions partagées sur l'intervention militaire américaine. Plusieurs participants ont refusé d'apporter un soutien sans réserve à Donald Trump. La rencontre a mis en évidence les désaccords entre les capitales de la région face à la stratégie de Washington.\n\nL'identité des interlocuteurs cubains évoqués par l'exécutif américain reste non précisée par les sources.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/de/usa-melden-gespr%C3%A4che-mit-kuba-nach-milit%C3%A4rschlag/a-80318572"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/des-discussions-extremement-bonnes-trump-evoque-des-pourparlers-avec-cuba-apres-les-frappes-sur-la-havane-20261230_EROJW7R5QVDATCMP5Y6J62KI2Y"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-sur-cuba-de-nombreuses-incertitudes-sur-les-discussions-entre-washington-et-la-havane_8349917.html"
+    }
+   ],
+   "premiere_parution": "2026-12-29T02:10:00Z",
+   "suite_de": "2026-12-29-monde-001",
+   "mots": 506,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Moscou annonce de possibles pourparlers avec Kyiv en janvier",
+   "chapeau": "Le Kremlin a évoqué l'organisation d'une nouvelle session de négociations de paix entre la Russie et l'Ukraine à Abou Dhabi en janvier. Cette annonce fait suite à un échange téléphonique entre Vladimir Poutine et Donald Trump le 30 décembre 2026.",
+   "corps": "Moscou et Washington préparent une reprise des discussions diplomatiques sur le conflit ukrainien. Le conseiller diplomatique du Kremlin, Iouri Ouchakov, a déclaré le 30 décembre 2026 qu'un nouveau cycle de négociations pourrait se dérouler le mois prochain. Ces pourparlers se tiendraient sous la coordination des États-Unis.\n\nLa ville d'Abou Dhabi est pressentie pour accueillir cette session de travail. Un premier cycle sous médiation américaine avait déjà eu lieu dans cette même ville en novembre 2026. Cette rencontre initiale n'avait produit aucune avancée concrète. Les combats s'étaient poursuivis sur le terrain.\n\nCette perspective de négociation découle d'un entretien téléphonique entre le président russe Vladimir Poutine et le président américain Donald Trump. La conversation a duré environ 40 minutes selon franceinfo le 31 décembre 2026 à 11 h 03. Au cours de cet échange, Vladimir Poutine a indiqué à son homologue américain qu'il souhaite un règlement global du conflit plutôt qu'une simple pause dans les hostilités.\n\nEn parallèle, les belligérants ont procédé à de nouveaux échanges de prisonniers de guerre. Les deux parties préparent également une courte trêve sur le front à l'occasion du Nouvel An.\n\nLes autorités ukrainiennes et l'administration américaine n'ont pas encore communiqué les dates précises ni les délégations pour ces pourparlers à Abou Dhabi.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-30/russia-touts-new-round-of-peace-talks-with-kyiv-after-trump-call"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/article71874046.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html"
+    }
+   ],
+   "premiere_parution": "2026-12-30T16:54:36Z",
+   "suite_de": null,
+   "mots": 246,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "La Russie et l'Ukraine procèdent à un échange massif de prisonniers",
+   "chapeau": "La Russie et l'Ukraine ont entamé un échange de 1 400 prisonniers de guerre entre le 30 et le 31 décembre 2026. Cette opération s'est déroulée en Biélorussie, peu avant l'entrée en vigueur d'un cessez-le-feu pour les fêtes de fin d'année.",
+   "corps": "Le processus d'échange a débuté le mercredi 30 décembre 2026. Les deux pays ont libéré 350 prisonniers chacun lors de cette première phase, selon les informations rapportées par le ministère russe de la Défense et diverses agences de presse. L'opération totale prévoit le transfert de 1 400 personnes au cours de ces deux journées. Il s'agit de la conclusion d'un accord plus large portant sur 3 400 individus, présenté comme le plus important depuis le début du conflit il y a près de cinq ans.\n\nLes autorités russes et ukrainiennes ont maintenu ces échanges malgré la poursuite des hostilités. Des bombardements à longue portée ont été signalés par les deux camps quelques heures avant le début des transferts. À Zaporijjia, des attaques russes ont causé la mort de trois personnes le 29 décembre 2026, selon Al Jazeera. Un cessez-le-feu temporaire a pris effet le 31 décembre 2026, au lendemain de la première phase de l'échange.\n\n## Ce que disent les sources\n\nLe ministère russe de la Défense et plusieurs sources médiatiques, dont l'agence Xinhua et le portail Wikipédia, confirment l'échange de 350 prisonniers de chaque côté le 30 décembre 2026. Le journal The Hindu précise que cet accord a été négocié avec l'aide des États-Unis lors de pourparlers tenus à Abou Dabi en novembre 2026. Le nombre total de prisonniers concernés par l'accord global est cité comme étant de 3 400 par The Straits Times et de 3 404 par The Hindu.\n\nLe détail précis du nombre de prisonniers libérés lors de la seconde journée de l'échange, le 31 décembre, n'est pas mentionné dans les sources fournies.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/russia-ukraine-to-exchange-1400-prisoners-of-war-on-december-30-to-31"
+    },
+    {
+     "nom": "newindianexpress.com",
+     "url": "https://newindianexpress.com/world/2026/Dec/30/russia-ukraine-begin-prisoner-swap-despite-barrages-and-before-brief-ceasefire-begins"
+    },
+    {
+     "nom": "panow.com",
+     "url": "https://panow.com/2026/12/30/russia-and-ukraine-begin-final-stage-of-their-largest-prisoner-of-war-swap-russian-media-say"
+    },
+    {
+     "nom": "thetottenhamindependent.co.uk",
+     "url": "https://thetottenhamindependent.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap"
+    },
+    {
+     "nom": "Xinhua",
+     "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+    },
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30?evenement=652cd77991"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-29T13:11:16Z",
+   "suite_de": null,
+   "mots": 307,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-geopolitique-005",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Vladimir Poutine reconnaît la responsabilité russe dans l'intrusion d'un missile finlandais",
+   "chapeau": "Le président russe Vladimir Poutine a admis lundi 28 décembre 2026 qu'un missile de croisière russe a violé l'espace aérien finlandais le 23 décembre. Lors d'un entretien téléphonique avec son homologue Alexander Stubb, le dirigeant russe a attribué cet incident à une défaillance technique.",
+   "corps": "Le missile, identifié comme un Kh-101, a pénétré le territoire finlandais le 23 décembre 2026 avant d'être intercepté et abattu par des chasseurs finlandais au-dessus d'une zone forestière. Selon les informations rapportées par La Croix le 30 décembre 2026, l'engin se dirigeait vers un dépôt de munitions et a été neutralisé deux minutes avant l'impact potentiel.\n\nLe président russe a présenté ses excuses au chef de l'État finlandais lors de leur échange téléphonique, qualifiant l'événement d'incident involontaire. Vladimir Poutine a assuré à Alexander Stubb qu'il mettrait tout en œuvre pour éviter la répétition d'un tel événement. Le président finlandais a qualifié cette démarche d'excuses de rare de la part du dirigeant russe.\n\nPar la suite, Vladimir Poutine a précisé à des journalistes russes que ce modèle de missile peut être équipé d'une ogive nucléaire, c'est-à-dire une charge explosive atomique. Les autorités finlandaises et l'OTAN ont renforcé la surveillance de leur espace aérien à la suite de cet événement.\n\n## Ce que disent les sources\n\nLes sources convergent sur le fait que Vladimir Poutine a reconnu la responsabilité russe et a invoqué une défaillance technique. Toutefois, les détails sur la trajectoire du missile varient : La Croix (30/12/2026) indique que le missile se dirigeait vers un dépôt de munitions, tandis que d'autres sources comme The Hindu (28/12/2026) et France 24 (29/12/2026) mentionnent simplement une intrusion dans l'espace aérien sans préciser la cible visée.\n\nLe contenu exact de l'échange téléphonique entre les deux chefs d'État n'est pas intégralement documenté.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/europe/20261229-pourquoi-vladimir-poutine-reconnu-missiles-franchi-fronti%C3%A8re-otan"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/putin-atribuye-misil-ruso-entro-finlandia-error-20261229121937-nt.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/c64gg0w0x2j3o"
+    }
+   ],
+   "premiere_parution": "2026-12-28T10:45:32Z",
+   "suite_de": "2026-12-29-geopolitique-002",
+   "mots": 295,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-economie-001",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Le responsable de l'intelligence artificielle chez Microsoft anticipe des incidents technologiques",
+   "chapeau": "Mustafa Suleyman, dirigeant de la division intelligence artificielle chez Microsoft, a publié ses prévisions pour l'année 2027. Il anticipe des avancées médicales ainsi que des risques liés à des systèmes autonomes incontrôlés.",
+   "corps": "Le responsable de la branche intelligence artificielle de Microsoft prévoit une année 2027 marquée par des événements technologiques significatifs. Dans ses prédictions, Mustafa Suleyman évoque la survenue d'un incident majeur impliquant une intelligence artificielle agissant de manière autonome. Il anticipe également une cyberattaque ciblant des infrastructures essentielles. Selon lui, ces événements pourraient contraindre les dirigeants mondiaux à s'accorder sur une suspension temporaire du développement de ces technologies.\n\nParallèlement à ces risques, le dirigeant souligne des perspectives positives dans le domaine de la santé. Il annonce des percées médicales importantes pour l'année à venir. Le document publié par le responsable de Microsoft contient au total quinze prédictions sur l'évolution du secteur de l'intelligence artificielle pour 2027.\n\nCertaines précisions sur la nature exacte des quinze prédictions mentionnées par Le Figaro manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/des-ia-de-plus-en-plus-incontrolables-des-robots-humanoides-par-milliers-des-percees-medicales-majeures-les-15-predictions-de-microsoft-pour-2027-20261230"
+    }
+   ],
+   "premiere_parution": "2026-12-30T23:33:00Z",
+   "suite_de": null,
+   "mots": 165,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-economie-002",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Les États-Unis visent les ressources de nickel et cobalt cubaines",
+   "chapeau": "Des discussions économiques avancent concernant l'exploitation des mines de nickel et de cobalt situées à Cuba. Ces tractations interviennent après des frappes américaines sur le port de La Havane.",
+   "corps": "Le sous-sol cubain contient des réserves de nickel et de cobalt, des métaux nécessaires à la fabrication de batteries et d'autres technologies. Selon France 24, des négociations progressent pour permettre à un investisseur proche de Donald Trump d'accéder à la mine de Moa, située dans l'est de l'île. Cette perspective suscite des interrogations sur les motivations réelles des récentes opérations militaires américaines contre le pays.\n\nLes médias internationaux soulignent le lien potentiel entre ces intérêts économiques et la stratégie de Washington. Al Jazeera rapporte que Donald Trump évoque la possibilité de reproduire à Cuba le modèle d'investissement appliqué au Venezuela, où les États-Unis ont généré des revenus importants. Franceinfo note que ces ressources minières constituent des éléments stratégiques pour l'administration américaine.\n\n## Ce que disent les sources\n\nFrance 24 affirme que des tractations économiques sont en cours depuis plusieurs mois pour favoriser un investisseur proche de Donald Trump. Franceinfo et Al Jazeera présentent ces ressources comme des motivations possibles derrière les frappes américaines, sans confirmer l'existence d'un accord final ou d'une stratégie officielle déjà actée.\n\nLes détails précis sur l'identité de l'investisseur et les termes exacts des contrats potentiels manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261229-comment-%C3%A9tats-unis-cherchent-apprprier-nickel-cuba"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/des-metaux-essentiels-le-nickel-et-cobalt-les-autres-motivations-de-donald-trump-pour-cibler-cuba_8348705.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next"
+    }
+   ],
+   "premiere_parution": "2026-12-29T17:43:10Z",
+   "suite_de": null,
+   "mots": 222,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-economie-003",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "Plusieurs personnalités du monde de la culture sont décédées en 2026",
+   "chapeau": "De nombreuses figures du cinéma, de la musique et de la politique sont mortes au cours de l'année 2026. Les médias français publient ce jeudi 31 décembre des rétrospectives sur ces disparitions.",
+   "corps": "L'année 2026 a été marquée par le décès de plusieurs personnalités influentes dans les domaines de la culture et de la vie publique. Les listes publiées par les médias nationaux incluent des acteurs, des musiciens et des responsables politiques. Parmi les noms cités figurent Nathalie Baye, Clint Eastwood et Dolly Parton.\n\n## Ce que disent les sources\n\nFranceinfo mentionne les décès de David Hockney, Catherine Ringer et Nathalie Baye. Le Monde cite Nathalie Baye, Lionel Jospin, Dolly Parton et Clint Eastwood. Le Figaro évoque Clint Eastwood, Nathalie Baye, Chuck Norris et Dolly Parton.\n\nLa liste exhaustive des personnalités décédées en 2026 n'est pas précisée dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/culture/david-hockney-catherine-ringer-nathalie-baye-les-grandes-figures-de-la-culture-qui-nous-ont-quittes-en-2026_8309343.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/culture/clint-eastwood-nathalie-baye-chuck-norris-dolly-parton-ces-artistes-disparus-en-2026-20261231"
+    }
+   ],
+   "premiere_parution": "2026-12-31T05:00:02Z",
+   "suite_de": null,
+   "mots": 139,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-economie-004",
+   "rubrique": "economie",
+   "format": "breve",
+   "titre": "La demande mondiale de lait écrémé en poudre augmente fortement",
+   "chapeau": "Le marché du lait écrémé en poudre connaît une croissance rapide ce jeudi 31 décembre 2026. Cette tendance mondiale résulte d'un intérêt accru des consommateurs pour les régimes alimentaires riches en protéines.",
+   "corps": "Le lait écrémé en poudre, autrefois considéré comme un produit laitier secondaire, devient une matière première agricole très recherchée. Les industriels observent une hausse de la demande liée aux habitudes de consommation axées sur la remise en forme et la nutrition sportive.\n\nLes acteurs du secteur agroalimentaire adaptent leurs stratégies pour répondre à cet appétit pour les protéines. Ce produit, autrefois jugé peu attractif, intègre désormais de nombreuses préparations alimentaires destinées aux sportifs et aux personnes soucieuses de leur équilibre nutritionnel. Les marchés internationaux réagissent à ce changement d'habitudes alimentaires, transformant la valeur commerciale de cette denrée laitière.\n\nLes sources consultées s'accordent sur l'impact de la tendance protéinée sur le marché du lait écrémé en poudre. Bloomberg et Folha de S.Paulo confirment simultanément, le 31 décembre 2026, que cet ingrédient laitier est devenu une commodité agricole majeure en raison de cette demande croissante.\n\nCertaines précisions sur les volumes exacts de production ou les zones géographiques les plus touchées par cette hausse de la demande ne sont pas disponibles dans les sources fournies.",
+   "niveau_de_confiance": "partiel",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/agro/2026/12/febre-da-proteina-impulsiona-demanda-por-leite-em-po-desnatado-produto-lacteo-antes-pouco-valorizado.shtml"
+    }
+   ],
+   "premiere_parution": "2026-12-30T20:00:00Z",
+   "suite_de": null,
+   "mots": 205,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-tech-001",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Google signale le vol du code de son intelligence artificielle Gemini",
+   "chapeau": "L'entreprise Google a révélé une intrusion informatique survenue les 24 et 25 décembre 2026 dans un espace de test en ligne. Un individu non identifié a dérobé des éléments de programmation liés à ses systèmes d'intelligence artificielle Gemini 4.",
+   "corps": "La maison mère de la société technologique a déclaré cet événement dans la catégorie officielle des incidents de cybersécurité notables. L'attaque informatique ciblait deux versions spécifiques de ses technologies internes, désignées sous les noms de Gemini 4 Hydrogen et Gemini 4 Carbon.\n\nLe pirate a utilisé une faille liée aux identifiants de connexion d'un membre du personnel de l'entreprise. Cet accès lui a permis de pénétrer dans un environnement de test isolé hébergé sur des serveurs distants. Depuis cet espace, l'auteur de l'attaque a récupéré des reproductions du code source des deux programmes d'intelligence artificielle.\n\nL'entreprise collabore actuellement avec la police fédérale américaine, le Federal Bureau of Investigation, afin de retrouver le responsable de cette action illégale. La société affirme que les données personnelles de ses utilisateurs demeurent protégées et n'ont pas subi d'atteinte durant cet événement.\n\nCe fait technique s'inscrit au milieu d'une série d'attaques informatiques dirigées contre les créateurs de grands modèles logiciels. Plusieurs spécialistes du secteur ont exprimé leur inquiétude face aux répercussions potentielles de cette diffusion non autorisée, demandant à l'entreprise d'apporter davantage de détails sur la nature précise de la brèche.\n\n## Ce que disent les sources\n\nfranceinfo désigne le second modèle sous le nom francisé de Gemini 4 Charbon dans sa publication du 30 décembre 2026 à 02 h 55. Les autres médias, notamment The Hindu le 30 décembre 2026 à 03 h 22 et Bloomberg le 31 décembre 2026 à 00 h 23, emploient l'appellation anglophone Gemini 4 Carbon pour cette même technologie.\n\nL'identité du pirate, la méthode précise de détection de la brèche et l'éventuelle soustraction des données d'apprentissage des modèles ne sont pas précisées par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    },
+    {
+     "nom": "The Register",
+     "url": "https://theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/tecnologia/26_dicembre_30/google-rubato-a-natale-il-codice-di-due-modelli-dell-intelligenza-artificiale-gemini-indaga-l-fbi-8e7088d3-b9f4-4caf-bf00-a3534a402xlk.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo"
+    }
+   ],
+   "premiere_parution": "2026-12-29T15:07:53Z",
+   "suite_de": null,
+   "mots": 314,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-tech-002",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Les agences américaines alertent sur les risques de l'intelligence artificielle",
+   "chapeau": "Des agences gouvernementales américaines ont averti mercredi que les progrès de l'intelligence artificielle menacent les systèmes de chiffrement actuels. Elles demandent aux entreprises de renforcer leurs défenses numériques pour protéger les données des utilisateurs.",
+   "corps": "Le chiffrement, qui consiste à rendre des données illisibles pour les protéger, fait l'objet d'une nouvelle mise en garde. Selon les autorités américaines, les avancées de l'intelligence artificielle pourraient permettre de briser les technologies qui sécurisent actuellement l'accès à internet.\n\nLa National Security Agency (NSA) souligne que des percées mathématiques réalisées par des modèles d'intelligence artificielle de premier plan pourraient compromettre la sécurité des échanges numériques. Cette technologie est pourtant au cœur du fonctionnement quotidien d'internet pour les particuliers comme pour les entreprises.\n\nFace à cette menace, le gouvernement américain exhorte les organisations à accélérer la mise à jour de leurs systèmes de sécurité. L'objectif est de remplacer les normes de chiffrement actuelles par des solutions plus robustes face aux capacités de calcul de l'intelligence artificielle.\n\nCe domaine, autrefois considéré comme une spécialité mathématique restreinte, devient une priorité stratégique. Les agences fédérales insistent sur la nécessité d'une transition rapide pour éviter une vulnérabilité généralisée des infrastructures numériques.\n\nCertaines informations techniques précisant les délais de mise en œuvre recommandés pour ces nouvelles normes de chiffrement manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "channel3000.com",
+     "url": "https://channel3000.com/news/consumer/ai-advances-could-weaken-internet-encryption-us-agencies-warn/article_af70250f-7356-5214-b942-dcb0d673cd11.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/ai-threatens-encryption-standards-in-wide-use-by-businesses-us-national-security-agency-warns"
+    },
+    {
+     "nom": "bnnbloomberg.ca",
+     "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/31/ai-advances-could-weaken-internet-encryption-us-agencies-warn"
+    }
+   ],
+   "premiere_parution": "2026-12-30T11:00:00Z",
+   "suite_de": null,
+   "mots": 213,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-tech-003",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Elon Musk et Anthropic règlent leur différend sur l'usage de données",
+   "chapeau": "Elon Musk a annoncé le rétablissement de l'accès de SpaceX et Tesla aux modèles d'intelligence artificielle d'Anthropic. Cette décision intervient après une période de tensions concernant l'utilisation de ces technologies par les ingénieurs des entreprises du milliardaire.",
+   "corps": "Elon Musk a confirmé le 30 décembre 2026 que SpaceX et Tesla ont retrouvé un accès aux outils d'Anthropic. Le dirigeant a minimisé l'usage des exemples de codage issus d'Anthropic pour entraîner Grok, le système d'intelligence artificielle de ses entreprises. Il a qualifié cette utilisation de quantité négligeable par rapport aux 130 000 milliards de jetons, unités de données traitées par les systèmes, utilisés pour le développement de Grok (The Hindu, 31/12/2026).\n\n## Ce que disent les sources\n\nLes versions diffèrent sur la nature et la responsabilité de l'interruption des services. Bloomberg (30/12/2026) rapporte qu'Elon Musk conteste les informations du New York Times selon lesquelles ses entreprises auraient été privées d'accès pour usage inapproprié. Le Figaro (31/12/2026) indique que des ingénieurs de SpaceX et Tesla ont utilisé le modèle Claude d'Anthropic pour entraîner Grok pendant plus d'un an, une pratique interdite par Anthropic. The Straits Times (30/12/2026) mentionne qu'Elon Musk affirme avoir lui-même coupé l'accès à cause d'un désaccord sur des données corrompues. Der Spiegel (31/12/2026) évoque une coupure temporaire et mentionne l'existence possible d'un accord à long terme entre les deux parties.\n\nCertains détails sur les termes précis de l'accord de rétablissement de l'accès manquent.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/spacex-et-tesla-prives-d-acces-aux-ia-d-anthropic-apres-leur-utilisation-clandestine-par-des-ingenieurs-20261230"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-30T15:58:50Z",
+   "suite_de": null,
+   "mots": 242,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-tech-004",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Snap accepte de verser des indemnités pour la sécurité des mineurs",
+   "chapeau": "La société Snap Inc. a conclu un accord financier avec plusieurs autorités américaines le 30 décembre 2026. L'entreprise modifie également le fonctionnement de son application Snapchat pour les adolescents.",
+   "corps": "Snap Inc. a accepté de verser jusqu'à 500 millions de dollars pour clore des poursuites judiciaires engagées par des procureurs généraux aux États-Unis. Cet accord met fin à des plaintes déposées par 33 États, quatre territoires et le district de Columbia, selon The Straits Times le 30 décembre 2026. Les autorités accusaient l'entreprise d'avoir conçu son application pour créer une dépendance chez les jeunes utilisateurs et d'avoir induit le public en erreur sur la sécurité de la plateforme, rapporte Folha de S.Paulo le 30 décembre 2026.\n\nEn contrepartie de cet accord, Snap Inc. s'engage à mettre en place des mesures de protection pour les utilisateurs âgés de 13 à 17 ans sur une période de dix ans, précise Folha de S.Paulo le 30 décembre 2026. Ces nouvelles fonctionnalités incluent des limites quotidiennes de temps d'écran et des outils de contrôle parental renforcés, indique la BBC le 30 décembre 2026.\n\n## Ce que disent les sources\n\nBloomberg, The Straits Times, Folha de S.Paulo, la BBC, Al Jazeera et Deutsche Welle indiquent que le montant de l'accord peut atteindre 500 millions de dollars. The Hindu, dans son édition du 30 décembre 2026, mentionne un montant de 350 millions de dollars.\n\nLa durée exacte de mise en œuvre des mesures de sécurité n'est pas précisée par l'ensemble des sources.",
+   "niveau_de_confiance": "conteste",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/snapchat-parent-settles-with-us-states-over-claims-of-harm-to-teen-mental-health"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/snap-pagara-ate-us-500-milhoes-em-acordo-nos-eua-sobre-danos-a-seguranca-de-adolescentes.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwm22x8rrjvgo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/sci-tech/technology/snap-to-pay-us-states-350-million-strengthen-teen-safety-measures-on-snapchat/article71874069.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-30T14:27:24Z",
+   "suite_de": null,
+   "mots": 247,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-tech-005",
+   "rubrique": "tech",
+   "format": "breve",
+   "titre": "Cinq dirigeants de la tech auditionnés au Congrès sur l'intelligence artificielle",
+   "chapeau": "Les dirigeants de Meta, OpenAI, Anthropic, SpaceX et Alphabet témoigneront le 9 février devant le Congrès américain. Cette audition portera sur la sécurité et la régulation de l'intelligence artificielle.",
+   "corps": "Le Congrès américain a convoqué cinq responsables de grandes entreprises technologiques pour une audition prévue le 9 février. Mark Zuckerberg (Meta), Sam Altman (OpenAI), Dario Amodei (Anthropic), Elon Musk (SpaceX) et Sundar Pichai (Alphabet) devront s'exprimer devant les élus. Cette séance constitue l'un des premiers tests majeurs pour la nouvelle majorité démocrate au sein de la chambre législative.\n\nL'objectif de cette rencontre consiste à débattre des enjeux liés à la sécurité et aux limites de l'intelligence artificielle. Les parlementaires souhaitent recueillir les avis de ces dirigeants sur la régulation de ce secteur en pleine évolution. Certains de ces responsables ont d'ailleurs déjà sollicité une surveillance accrue de leur industrie par les autorités américaines.\n\nCette audition intervient dans un contexte de préoccupations croissantes concernant la rapidité du développement de l'intelligence artificielle. Les entreprises américaines font face à une pression concurrentielle pour devancer leurs rivaux, notamment chinois.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/secteur/high-tech/mark-zuckerberg-sam-altman-elon-musk-les-patrons-de-la-tech-convoques-au-congres-americain-sur-la-regulation-de-l-ia-20261229"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/elon-musk-mark-zuckerberg-sam-altman-to-face-us-congress-ai-hearing"
+    },
+    {
+     "nom": "theoaklandpress.com",
+     "url": "https://theoaklandpress.com/2026/12/29/congress-testimony-anthropic-google-meta-open-ai-sapcex"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html"
+    }
+   ],
+   "premiere_parution": "2026-12-29T16:03:02Z",
+   "suite_de": null,
+   "mots": 174,
+   "modele": "gemini-3.1-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2026-12-31-culture-001",
+   "rubrique": "culture",
+   "format": "breve",
+   "titre": "Le directeur général de Kering présente des excuses après des propos polémiques",
+   "chapeau": "Le directeur général du groupe Kering Luca de Meo a présenté ses excuses mercredi 30 décembre 2026 après la diffusion d'enregistrements internes relatifs à la maison Gucci. Le dirigeant s'est exprimé sur les réseaux sociaux suite à la fuite de ses déclarations concernant la clientèle et le personnel.",
+   "corps": "Luca de Meo dirige le groupe français Kering, société mère de la marque italienne Gucci. Le responsable a diffusé un message vidéo sur le réseau social LinkedIn pour exprimer ses regrets. Il a qualifié ses propres déclarations de déplacées.\n\nL'affaire a débuté après la fuite d'une vidéo enregistrée lors d'une réunion interne de l'entreprise Gucci. Dans cette séquence, Luca de Meo assimilait les clients les plus dépensiers de la marque à des vaches destinées à être traites. Le dirigeant qualifiait également ces acheteurs fortunés de personnes folles. Selon les informations publiées par le journal The Hindu le 31 décembre 2026 à 09 h 57, ces propos visaient les consommateurs dépensant jusqu'à 100 000 euros par an, soit plus de 106 000 dollars.\n\nLes enregistrements montrent également le dirigeant en train de décrire les employés de Gucci comme des personnes dépressives. Les remarques ont suscité des réactions négatives de la part de la clientèle et du public. À la suite de la divulgation de ces images, la valeur des actions de Kering a enregistré un recul sur les marchés financiers, comme le rapportent le journal ABC et le média Irish News le 30 décembre 2026.\n\nFace aux critiques, la direction de Kering a transmis une déclaration aux médias. Le groupe affirme que ces extraits isolés ne traduisent ni la substance ni l'esprit réel de l'échange tenu lors du rassemblement d'entreprise. La marque Gucci a également présenté des excuses publiques pour ces déclarations.\n\nPlusieurs détails manquent dans les sources disponibles, notamment la date précise de la réunion interne au cours de laquelle ces propos ont été tenus.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "thebusinessjournal.com",
+     "url": "https://thebusinessjournal.com/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows"
+    },
+    {
+     "nom": "irishnews.com",
+     "url": "https://irishnews.com/news/uk/milk-them-like-cows-gucci-owners-shares-drop-after-remarks-by-top-boss-J3YQJMPYYRNALA2OYVO3QY4TGI"
+    },
+    {
+     "nom": "westernadvocate.com.au",
+     "url": "https://westernadvocate.com.au/story/9415504/milk-them-like-cows-gucci-pays-for-fashion-faux-pas"
+    },
+    {
+     "nom": "dissexpress.co.uk",
+     "url": "https://dissexpress.co.uk/national/boss-of-gucci-owner-apologises-after-calling-wealthy-customers-crazies-176043"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c68jj04n48meo"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video"
+    }
+   ],
+   "premiere_parution": "2026-12-30T09:05:27Z",
+   "suite_de": null,
+   "mots": 313,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2026-12-31-monde-001",
+  "2026-12-31-geopolitique-001",
+  "2026-12-31-monde-002",
+  "2026-12-31-geopolitique-002",
+  "2026-12-31-geopolitique-003",
+  "2026-12-31-monde-003",
+  "2026-12-31-culture-001",
+  "2026-12-31-tech-001"
+ ]
+}

@@ -1,6 +1,101 @@
 {
- "maj": "2026-12-31T17:19:34Z",
+ "maj": "2026-12-31T23:44:10Z",
  "alertes": [
+  {
+   "id": "2027-01-01-alerte-01",
+   "date": "2027-01-01",
+   "publiee_a": "2026-12-31T23:43:42Z",
+   "titre": "Donald Trump évoque une alerte israélienne sur des drones cubains visant sa résidence",
+   "texte": "Donald Trump a déclaré jeudi aux États-Unis avoir reçu un rapport du renseignement israélien. Ce document mentionnait un risque de frappe par des drones cubains contre sa propriété de Floride.",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/israel-alerto-eeuu-regimen-cubano-drones-iranies-20261230194906-nt.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-31/ty-article/trump-says-israel-warned-cuba-could-target-his-mar-a-lago-estate/000001a2-cdbf-dc56-a5ef-dfbf31950000"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6d99l5721g3o"
+    }
+   ],
+   "cluster": "2a88eb30440252a9",
+   "urls": [
+    "https://abc.es/internacional/israel-alerto-eeuu-regimen-cubano-drones-iranies-20261230194906-nt.html",
+    "https://aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+    "https://bbc.co.uk/news/articles/c6d99l5721g3o",
+    "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+    "https://haaretz.com/us-news/2026-12-29/ty-article/trump-was-briefed-on-israeli-intel-about-iranian-drones-in-cuba-sources-say/000001a2-c3c4-df37-aff6-dbf637060000",
+    "https://haaretz.com/us-news/2026-12-31/ty-article/trump-says-israel-warned-cuba-could-target-his-mar-a-lago-estate/000001a2-cdbf-dc56-a5ef-dfbf31950000",
+    "https://kval.com/news/nation-world/report-says-israel-tipped-off-white-house-on-cuba-acquiring-iranian-drones-technology",
+    "https://shanghainews.net/news/279534731/cia-assessment-found-cuba-drones-incapable-of-reaching-continental-us-contradicting-trump-justification-for-strikes-report",
+    "https://straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc",
+    "https://straitstimes.com/world/united-states/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say",
+    "https://straitstimes.com/world/united-states/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say1",
+    "https://thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
+    "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml"
+   ]
+  },
+  {
+   "id": "2027-01-01-alerte-02",
+   "date": "2027-01-01",
+   "publiee_a": "2026-12-31T23:44:10Z",
+   "titre": "Soixante-huit morts dans des affrontements armés au Pakistan selon l'armée",
+   "texte": "L'armée pakistanaise a annoncé le 31 décembre 2026 la mort de vingt-trois militaires et de quarante-cinq combattants armés dans deux provinces distinctes. Les combats se sont déroulés au Baloutchistan et au Khyber Pakhtunkhwa, deux zones situées près de la frontière afghane.",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "cluster": "266e26b4d92bbfa4",
+   "urls": [
+    "https://aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+    "https://dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss",
+    "https://spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7",
+    "https://straitstimes.com/asia/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes",
+    "https://straitstimes.com/asia/south-asia/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes",
+    "https://thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+   ]
+  },
   {
    "id": "2026-12-31-alerte-02",
    "date": "2026-12-31",
@@ -984,167 +1079,6 @@
     "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225",
     "https://tvmag.lefigaro.fr/programme-tv/series/harry-potter-dans-les-secrets-de-la-nouvelle-formule-magique-de-la-serie-pharaonique-de-hbo-max-20261224",
     "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
-   ]
-  },
-  {
-   "id": "2026-12-24-alerte-02",
-   "date": "2026-12-24",
-   "publiee_a": "2026-12-24T10:25:11Z",
-   "titre": "Une trêve de quarante-huit heures débute entre l'Ukraine et la Russie",
-   "texte": "La Russie et l'Ukraine appliquent un cessez-le-feu de deux jours depuis le 24 décembre 2026 sur le front ukrainien. Cet accord négocié avec Washington prévoit l'arrêt des combats pour les célébrations de Noël.",
-   "sources": [
-    {
-     "nom": "ONU Info",
-     "url": "https://news.un.org/feed/view/fr/story/2026/12/1160060"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4"
-    }
-   ],
-   "cluster": "14ad648855f9d352",
-   "urls": [
-    "https://ata.gov.al/2026/12/24/ukraine-fillon-i-pari-nga-tri-armepushimet-ne-luften-me-rusine",
-    "https://france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
-    "https://france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
-    "https://france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
-    "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
-    "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/les-treves-ont-elles-ete-respectees-entre-l-ukraine-et-la-russie-depuis-le-debut-de-la-guerre_8341274.html",
-    "https://franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html",
-    "https://la-croix.com/international/guerre-en-ukraine-l-espoir-fragile-que-la-treve-de-noel-soit-prolongee-20261223",
-    "https://la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224",
-    "https://la-croix.com/societe/des-tranchees-de-1914-a-l-ukraine-comment-est-nee-la-tradition-de-la-treve-de-noel-20261223",
-    "https://lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224",
-    "https://lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224",
-    "https://lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
-    "https://lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html",
-    "https://lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html",
-    "https://liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4",
-    "https://news.un.org/feed/view/fr/story/2026/12/1160060",
-    "https://rfi.fr/fr/podcasts/revue-de-presse-internationale/20261224-%C3%A0-la-une-la-tr%C3%AAve-de-no%C3%ABl-entre-l-ukraine-et-la-russie-sera-t-elle-respect%C3%A9e"
-   ]
-  },
-  {
-   "id": "2026-12-24-alerte-03",
-   "date": "2026-12-24",
-   "publiee_a": "2026-12-24T10:27:29Z",
-   "titre": "Une jumelle de trois mois est morte défenestrée à Pantin",
-   "texte": "Un homme a jeté mercredi 23 décembre deux bébés du troisième étage d'un immeuble à Pantin. Le parquet de Bobigny a annoncé jeudi la mort de l'une des sœurs.",
-   "sources": [
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/faits-divers/l-une-des-jumelles-de-3-mois-defenestrees-a-pantin-est-decedee-mercredi-soir_8342546.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224"
-    },
-    {
-     "nom": "La Croix",
-     "url": "https://la-croix.com/societe/bebes-defenestres-a-pantin-une-des-jumelles-de-trois-mois-est-decedee-20261224"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html"
-    }
-   ],
-   "cluster": "b204bc5a1ad2fe72",
-   "urls": [
-    "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-est-choquees-deux-bebes-de-3-mois-jetes-du-3e-etage-d-un-immeuble-a-pantin-le-suspect-place-en-garde-a-vue-3470960.html",
-    "https://franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html",
-    "https://franceinfo.fr/faits-divers/l-une-des-jumelles-de-3-mois-defenestrees-a-pantin-est-decedee-mercredi-soir_8342546.html",
-    "https://franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html",
-    "https://la-croix.com/societe/bebes-defenestres-a-pantin-une-des-jumelles-de-trois-mois-est-decedee-20261224",
-    "https://lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224",
-    "https://lefigaro.fr/faits-divers/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-leur-pronostic-vital-engage-20261223",
-    "https://lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
-    "https://liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY"
-   ]
-  },
-  {
-   "id": "2026-12-24-alerte-01",
-   "date": "2026-12-24",
-   "publiee_a": "2026-12-24T01:38:49Z",
-   "titre": "Les États-Unis et la Chine prolongent leur trêve douanière jusqu'au 10 juillet",
-   "texte": "Le secrétaire américain au Trésor Scott Bessent a annoncé la prolongation pour six mois de la trêve commerciale entre Washington et Pékin, repoussant l'échéance au 10 juillet. Cette décision du 23 décembre 2026 vise à éviter des perturbations économiques pendant la négociation sur les droits de douane.",
-   "sources": [
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/eeuu-china-prorrogan-seis-meses-tregua-arancelaria-20261223224140-nt.html"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
-    },
-    {
-     "nom": "Al Jazeera",
-     "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-    },
-    {
-     "nom": "BBC News",
-     "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o"
-    },
-    {
-     "nom": "Bloomberg",
-     "url": "https://bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video"
-    },
-    {
-     "nom": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
-    }
-   ],
-   "cluster": "00288b05d7cb7b57",
-   "urls": [
-    "https://abc.es/internacional/eeuu-china-prorrogan-seis-meses-tregua-arancelaria-20261223224140-nt.html",
-    "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
-    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
-    "https://bbc.co.uk/news/articles/cwr55m6j35r9o",
-    "https://bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
-    "https://bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
-    "https://bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-    "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-    "https://france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
-    "https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-    "https://lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
-    "https://rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
-    "https://straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
-    "https://thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
-    "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
    ]
   }
  ]

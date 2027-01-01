@@ -1,0 +1,590 @@
+{
+ "date": "2027-01-01",
+ "genere_a": "2027-01-01T07:51:43Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2027-01-01-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump valide le blocage des véhicules chinois pour quinze ans",
+   "chapeau": "Le président Donald Trump a signé aux États-Unis un texte excluant les automobiles chinoises jusqu'en 2042. Cette mesure concerne l'importation, la vente et la production de ces modèles sur le sol américain.",
+   "corps": "Donald Trump a ratifié une loi fermant le marché national aux véhicules en provenance de Chine, après une précédente annonce sur les échanges bilatéraux. Le texte fixe une durée initiale d'exclusion de quinze ans. Le département du Commerce des États-Unis détient l'autorité pour reconduire cette décision. L'administration peut décider de prolongations successives de cinq années sans fixer de limite dans le temps.\n\nLe document porte le titre officiel de Connected Vehicle Security Act. Cette dénomination désigne une règle sur les voitures connectées, soit les engins dotés d'un accès internet. Le dispositif applique des règles strictes sur la circulation des composants. Il interdit de vendre, d'importer et d'assembler des automobiles chinoises sur l'ensemble du territoire des États-Unis.\n\nLe Congrès des États-Unis a voté cette proposition le 17 décembre 2026. Des élus des deux grands partis ont soutenu le dispositif. Les parlementaires américains justifient ce vote par la défense des emplois dans les usines nationales. Les législateurs évoquent également la sécurité nationale face aux technologies venues de l'étranger. La loi fait suite à des règles décidées sous le mandat de l'ancien président Joe Biden.\n\nLes entreprises automobiles des États-Unis ont appuyé cette initiative législative. Les dirigeants de cette filière affirment que les fabricants chinois risquent de capter des parts de marché notables. Selon les industriels américains, une telle progression mettrait en péril le travail des ouvriers du pays. Les partisans du texte mettent en avant le contexte récent autour du fabricant de semi-conducteurs Nvidia. Cette affaire portait sur le transfert détourné de puces électroniques vers la Chine.\n\nLe gouvernement de Pékin a réagi officiellement à la signature de cette loi. Les autorités chinoises font part d'un vif mécontentement face aux mesures décidées à Washington. Le pouvoir chinois annonce son intention de répliquer pour préserver ses intérêts. Le ministère compétent promet des mesures de rétorsion contre les États-Unis sans détailler son plan d'action.\n\n## Ce que disent les sources\n\nBloomberg a écrit le 31 décembre 2026 à 17 h 50 que Donald Trump a validé le texte le mercredi 30 décembre 2026. Libération a affirmé le 1er janvier 2027 à 11 h 19 que le président américain a signé cette loi le jeudi 31 décembre 2026.\n\nLe Monde a précisé le 31 décembre 2026 à 18 h 37 que la loi concerne plusieurs pays aux côtés de la Chine. Les autres sources mentionnent seulement la Chine.\n\nLe texte des sources ne détaille pas la nature exacte des contre-mesures envisagées par la Chine.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/economia/consumi/26_dicembre_31/trump-ha-firmato-una-legge-che-chiude-il-mercato-americano-alle-auto-cinesi-per-i-prossimi-15-anni-fd0b9220-d7d7-4e27-82b2-3fe4006f1xlk.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/flash-eco/projet-de-loi-americain-interdisant-la-vente-de-voitures-chinoises-pekin-exprime-son-vif-mecontentement-20261231"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/c6kgxrvmg0m7o"
+    }
+   ],
+   "premiere_parution": "2026-12-31T03:54:11Z",
+   "suite_de": "2026-12-31-monde-010",
+   "mots": 440,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Une avalanche ensevelit un village au Cachemire sous administration indienne",
+   "chapeau": "Une coulée de neige a recouvert une localité isolée du nord de l'Inde à la fin de décembre 2026. Les autorités et les secours tentent d'évaluer le nombre de victimes dans cette zone de montagne.",
+   "corps": "Une masse de neige s'est détachée et a enseveli des maisons dans la vallée de Gurez. Le sinistre touche la localité de Gund Gul Sheikh, située dans le district de Bandipora. Cette zone se trouve au Cachemire sous administration indienne, à proximité de la frontière avec le Pakistan.\n\nUne tempête hivernale touche le secteur depuis le 25 décembre 2026. Les chutes de neige abondantes et le manque de visibilité compliquent le travail des équipes d'urgence. Les conditions climatiques rendent difficile l'extraction des corps piégés sous le manteau neigeux. Les autorités locales ont déplacé 76 familles vers un endroit abrité pour prévenir de nouveaux incidents.\n\nLe village est resté isolé pendant une semaine. Une interruption des réseaux de communication a retardé l'envoi de l'alerte aux autorités centrales indiennes. La coulée de neige a probablement frappé la bourgade plusieurs jours avant sa découverte. Certains résidents de la vallée dénoncent une réaction insuffisante des services publics face à cette situation.\n\nAvant cet événement, les intempéries dans cette partie de l'Himalaya avaient déjà provoqué 30 décès.\n\n## Ce que disent les sources\n\nLes bilans humains varient selon les déclarations des responsables et les différents médias.\n\nLe journal Folha de S.Paulo mentionne au moins 28 morts et 60 disparus (31/12/2026 à 12:41). Le journal La Croix rapporte également 28 décès et 60 personnes introuvables selon les autorités locales (31/12/2026 à 15:20). La radio RFI cite le chef adjoint de l'exécutif régional pour un constat identique de 28 victimes et 60 disparus (31/12/2026 à 19:44).\n\nLe quotidien espagnol ABC rapporte au moins 60 morts et plusieurs dizaines de disparus d'après le chef adjoint du gouvernement régional Surinder Kumar Choudhary (31/12/2026 à 15:36). Le chef du gouvernement de Jammu-et-Cachemire, Omar Abdullah, déclare à ce média que le total exact des décès n'est pas encore arrêté. BBC News fait aussi état d'au moins 60 morts selon un ministre (01/01/2027 à 05:43).\n\nLe journal The Hindu dénombre au moins 31 morts et 25 disparus (31/12/2026 à 21:33). La BBC évoque également un minimum de 31 décès et plusieurs dizaines de disparus (31/12/2026 à 21:53).\n\nL'agence NPR indique au moins 65 morts selon un ministre indien (31/12/2026 à 15:13). Le quotidien Le Monde attribue un total de 65 décès au ministre indien des sciences (31/12/2026 à 15:46). La chaîne Al Jazeera recense au moins 65 victimes (31/12/2026 à 17:28). La chaîne Deutsche Welle rapporte jusqu'à 65 morts présumés et 34 personnes recherchées (01/01/2027 à 09:22). Le quotidien The Straits Times enregistre au moins 65 morts, tout en signalant un bilan officiel de 30 corps retrouvés et au moins 26 disparus (01/01/2027 à 10:13).\n\nLe nombre total définitif de résidents présents sous la neige demeure inconnu.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-60-pessoas-estariam-soterradas-apos-avalanche-na-caxemira-indiana.shtml"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/cachemire-indien-28-morts-et-plus-de-60-disparus-dans-une-avalanche-20261231"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-31T08:26:47Z",
+   "suite_de": null,
+   "mots": 516,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-003",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump relève les taxes douanières sur les véhicules canadiens",
+   "chapeau": "Le président Donald Trump a ordonné une hausse des droits de douane américains sur les véhicules et pièces automobiles importés du Canada. Cette décision a été officialisée par la Maison-Blanche à Washington entre le 31 décembre 2026 et le 1er janvier 2027.",
+   "corps": "L'exécutif américain a décidé de rehausser les taxes douanières sur les voitures et les composants automobiles venus du territoire canadien. Selon une fiche d'information diffusée par la Maison-Blanche, citée le 1er janvier 2027 à 09:23 par The Hindu, le taux applicable passe de 25% à 35%.\n\nCette disposition concerne les voitures individuelles ainsi que les pièces détachées destinées à l'assemblage. L'AFP a rapporté le 31 décembre 2026 à 16:00 que la mesure intègre également les composants non fabriqués aux États-Unis pour les biens couverts par le traité de libre-échange unissant les États-Unis, le Mexique et le Canada. Ce texte juridique encadre les échanges commerciaux régionaux. Une taxe douanière désigne un impôt prélevé aux frontières sur les marchandises importées.\n\nLe président américain a justifié ce choix par sa volonté de modifier les flux économiques avec son voisin septentrional. Al Jazeera a rapporté le 1er janvier 2027 à 04:17 des propos de Donald Trump, selon lequel le Canada profiterait indûment des relations commerciales bilatérales depuis des années.\n\nCette annonce s'inscrit après d'autres menaces tarifaires formulées par la présidence des États-Unis. Le quotidien El País a rappelé le 1er janvier 2027 à 03:39 que le dirigeant américain avait auparavant évoqué une taxation à hauteur de 50%. Le niveau finalement retenu s'établit à 35%.\n\nL'industrie automobile nord-américaine fonctionne selon une organisation transfrontalière. Les usines canadiennes et étasuniennes échangent quotidiennement des pièces mécaniques nécessaires à la fabrication finale. Selon des experts cités le 1er janvier 2027 à 08:10 par la BBC, la filière automobile d'Amérique du Nord constitue le deuxième ensemble de production mondiale derrière la Chine. The Straits Times a souligné le 1er janvier 2027 à 04:10 que ce changement fiscal risque d'affecter la rentabilité de ce réseau logistique intégré.\n\nLa mesure a provoqué une réaction de l'exécutif canadien. Le média madata.gr a indiqué le 1er janvier 2027 à 09:57 que la signature des décrets présidentiels a suscité des déclarations de la part du premier ministre du Canada face à cette décision unilatérale.\n\nLes sources ne précisent ni la teneur exacte de la réaction du premier ministre canadien, ni le calendrier précis d'entrée en vigueur de ces décrets aux frontières américaines.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "AFP",
+     "url": "https://afp.com/en/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/economia/2026-12-31/trump-sube-al-35-el-arancel-a-los-autos-y-autopartes-de-canada.html"
+    },
+    {
+     "nom": "ghanamma.com",
+     "url": "https://ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-16"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2027/01/01/verenigde-staten-a4944906"
+    }
+   ],
+   "premiere_parution": "2026-12-31T12:00:00Z",
+   "suite_de": null,
+   "mots": 407,
+   "modele": "gemini-3.7-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-004",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump écarte des frappes militaires imminentes contre l'Iran",
+   "chapeau": "Le président des États-Unis Donald Trump a affirmé le 31 décembre 2026 qu'aucune frappe contre l'Iran n'était imminente. Les autorités iraniennes préparent des discussions régionales tout en déclarant leur préparation à un conflit.",
+   "corps": "Donald Trump a précisé qu'aucune intervention militaire américaine n'était prévue à court terme contre le territoire iranien. Le chef d'État américain a formulé cette déclaration au média Axios. Il a toutefois reproché à Téhéran d'avoir une mauvaise conduite. Le président des États-Unis a expliqué qu'il n'avait pas encore arrêté son choix sur une reprise des combats armés.\n\nCette prise de parole intervient après des informations de presse mentionnant des réflexions à Washington sur de nouvelles offensives aériennes. Les craintes d'un retour des hostilités militaires ont fait progresser les cours du pétrole le jeudi 31 décembre 2026, d'après les informations rapportées par le Financial Times le 1er janvier 2027.\n\nLe gouvernement iranien affirme pour sa part se tenir prêt pour la guerre face à toute nouvelle action militaire hostile. Les autorités de Téhéran accusent l'État d'Israël et le gouvernement des États-Unis d'avoir orchestré l'assassinat récent de deux scientifiques iraniens. En réponse aux menaces perçues, Téhéran s'organise pour recevoir des discussions diplomatiques régionales réunissant six pays de la zone.\n\nLes forces de sécurité en Israël maintiennent une vigilance élevée. Les responsables israéliens anticipent la possibilité d'un assaut déclenché par les forces américaines ou une initiative militaire préventive lancée par l'Iran. Les initiatives diplomatiques entre pays voisins progressent afin de réduire les risques de confrontation directe.\n\nL'identité des deux scientifiques iraniens assassinés ainsi que la liste exacte des six pays participant aux pourparlers de Téhéran ne figurent pas dans les sources transmises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+     "nom": "prokerala.com",
+     "url": "https://prokerala.com/news/articles/a1855998.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+    }
+   ],
+   "premiere_parution": "2026-12-31T19:58:43Z",
+   "suite_de": null,
+   "mots": 272,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-005",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Les populations des continents célèbrent le passage à l'année 2027",
+   "chapeau": "Les habitants de la planète ont accueilli le Nouvel An 2027 entre le 31 décembre 2026 et le 1er janvier 2027. Les rassemblements se sont déroulés successivement dans les différentes zones horaires mondiales.",
+   "corps": "Les festivités ont débuté dans l'océan Pacifique. L'île de Kiritimati, située dans l'archipel de Kiribati juste à l'ouest de la ligne de changement de date, a été la première zone terrestre à entrer dans la nouvelle année. Les îles de Samoa, de Tonga puis la Nouvelle-Zélande ont suivi le mouvement chronologique, notamment avec des rassemblements observés à Auckland.\n\nLes célébrations se sont ensuite propagées vers l'Australie, où la baie de Sydney a accueilli des feux d'artifice. En Asie, le passage à l'an 2027 a été marqué par des sonneries de cloches au Japon, ainsi que par des spectacles pyrotechniques à Hong Kong.\n\nLe continent européen et le Moyen-Orient ont également organisé des évènements publics. Les foules se sont réunies autour de monuments et de sites emblématiques à Istanbul, Rome, Madrid, Berlin, Paris et Londres. À Madrid, la tradition de consommation de raisins a accompagné les spectacles lumineux dans le ciel nocturne.\n\nLes festivités ont continué leur progression vers le continent américain à travers les différents fuseaux horaires. La ville de New York a notamment rassemblé des spectateurs sur la place de Times Square pour marquer la transition vers 2027.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece"
+    },
+    {
+     "nom": "euronews.com",
+     "url": "https://euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace"
+    }
+   ],
+   "premiere_parution": "2026-12-31T10:38:07Z",
+   "suite_de": null,
+   "mots": 222,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-006",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Le Nouveau-Mexique détaille les failles ayant permis les abus de Jeffrey Epstein",
+   "chapeau": "La commission d'enquête de la législature du Nouveau-Mexique a détaillé les défaillances des autorités locales dans l'affaire du délinquant sexuel Jeffrey Epstein. Ce rapport de 332 pages publié le 30 décembre 2026 analyse les manquements des forces de l'ordre et des institutions dans cet État américain entre 1994 et 2010.",
+   "corps": "Un rapport parlementaire publié la veille pointait déjà des défaillances institutionnelles sur le ranch Zorro.\n\nLa commission d'enquête sur les survivantes du Nouveau-Mexique indique que Jeffrey Epstein a fait au moins neuf victimes parmi des femmes et des jeunes filles sur son domaine entre 1994 et 2010. Le document précise que les premières signalements relatifs à ces faits remontent à 1996. Parmi les personnes ciblées figure notamment une femme de nationalité britannique transportée vers cette propriété. Ce travail d'investigation constitue la première enquête parlementaire lancée au niveau d'un État américain sur ce dossier.\n\nLes conclusions de la commission mettent en évidence une surveillance judiciaire initiale bien inférieure à celle appliquée aux résidences de Jeffrey Epstein situées à New York ou à Palm Beach. L'utilisation d'accords de confidentialité et le maintien d'un système de secret ont contribué à masquer les exactions commises dans cette propriété isolée. Le rapport mentionne également des contacts et des liens avec d'anciens responsables publics, dont Bill Clinton et Bill Richardson.\n\nLes enquêteurs ont aussi établi que Jeffrey Epstein a exploité des faiblesses réglementaires liées au registre des délinquants sexuels. Cette situation a permis à l'intéressé d'éviter un contrôle strict de la part des services compétents. En outre, le document répertorie de multiples avertissements manqués et plusieurs occasions d'enquêter négligées par les forces de l'ordre au cours de plusieurs décennies.\n\nLors des dépositions, le personnel employé sur le ranch a apporté son témoignage aux parlementaires. Ces salariés ont reconnu avoir vu de jeunes femmes circuler régulièrement dans la propriété. Toutefois, ces employés ont affirmé n'avoir décelé aucun indicateur d'alerte et avoir estimé que ces personnes n'étaient ni mineures ni en danger. De son côté, la détective Deborah Anaya a témoigné d'une visite effectuée en 2011 dans le ranch. Lors de cette intervention, une jeune personne que la détective a identifiée comme une enfant lui a servi un verre d'eau en présence de Jeffrey Epstein.\n\nFace à ces constatations, les parlementaires du Nouveau-Mexique réclament des réformes législatives. Ces modifications visent à corriger les failles du système judiciaire et à offrir des moyens d'action renforcés aux victimes afin de leur permettre de demander justice.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/new-mexico-epstein-report-exposes-missed-chances-to-investigate-abuse"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    },
+    {
+     "nom": "ktep.org",
+     "url": "https://ktep.org/atc-wesaturday-wesunday/2026-12-30/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch"
+    },
+    {
+     "nom": "kfoxtv.com",
+     "url": "https://kfoxtv.com/news/nation-world/a-remote-ranch-signed-ndas-and-missed-warnings-epstein-report-details-alleged-abuse"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece"
+    },
+    {
+     "nom": "inquirer.com",
+     "url": "https://inquirer.com/news/nation-world/jeffrey-epstein-new-mexico-ranch-depositions-20261230.html"
+    },
+    {
+     "nom": "ghanamma.com",
+     "url": "https://ghanamma.com/2026/12/31/institutional-failure-allowed-for-epstein-abuse-at-new-mexico-ranch-new-report-shows-14"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico"
+    }
+   ],
+   "premiere_parution": "2026-12-30T21:50:20Z",
+   "suite_de": "2026-12-31-monde-005",
+   "mots": 405,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-007",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Donald Trump active une ancienne loi contre les groupes liés à Cuba",
+   "chapeau": "Le président américain demande au ministre de la Justice d'enquêter sur les personnes et les organisations connectées au régime cubain. Cette décision utilise une législation de la période de la guerre froide.",
+   "corps": "Le président des États-Unis Donald Trump ordonne une enquête fédérale visant les individus et les entités entretenant des liens avec Cuba selon Bloomberg le 1 janvier 2027 à 03:15. Cette directive emploie une loi adoptée durant la guerre froide qui visait initialement le parti communiste d'après The Hindu le 1 janvier 2027 à 03:20. Une note présidentielle précise que le ministre de la Justice doit examiner l'application de cette loi de 1954 sur le contrôle des communistes d'après Al Jazeera le 1 janvier 2027 à 06:18.\n\n## Ce que disent les sources\n\nLes critiques qualifient cette initiative d'attaque contre la liberté d'expression et expriment des inquiétudes concernant des restrictions potentielles de la contestation politique aux États-Unis selon Deutsche Welle le 1 janvier 2027 à 10:10. Le président Donald Trump présente cette mesure comme une question de sécurité nationale selon la même source.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-31T23:07:20Z",
+   "suite_de": null,
+   "mots": 177,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-monde-008",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "Un accident d'autocar de tourisme fait 23 morts dans l'est de la Turquie",
+   "chapeau": "Un autocar transportant des touristes a chuté dans un ravin jeudi 31 décembre 2026 dans la province d'Erzurum, dans l'est de la Turquie. L'accident a causé la mort de 23 personnes et fait au moins 25 blessés.",
+   "corps": "Le drame s'est produit vers 2 heures 25 du matin au kilomètre 52 de la route reliant Erzurum à Tortum. Le véhicule a dérapé sur une chaussée verglacée avant de faire une chute d'environ 50 mètres le long d'une pente dans une zone montagneuse enneigée. L'autocar transportait 48 personnes, dont 45 passagers et trois membres du personnel.\n\nLe car appartenait à une entreprise privée. Il s'inscriait dans un convoi de sept véhicules effectuant le trajet entre la ville turque de Diyarbakir et les cités géorgiennes de Batoumi et Tbilissi pour les fêtes du Nouvel An. Le président turc Recep Tayyip Erdogan a annoncé l'ouverture d'une enquête approfondie pour déterminer les causes exactes du dérapage.\n\n## Ce que disent les sources\n\nLes bilans sur le nombre de blessés varient légèrement selon les médias. Selon The Hindu, Folha de S.Paulo, France 24, BBC News, ABC et Associated Press au 31 décembre 2026, l'accident a fait 25 blessés. De son côté, Corriere della Sera mentionne un bilan de 26 blessés à la même date.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/autobus-si-ribalta-in-turchia-almeno-23-morti-e-26-feriti-i-soccorsi-sul-luogo-dell-incidente/31eb549e-7567-4766-aa4b-f8381d29exlk"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/turquie/un-accident-d-autocar-fait-23-morts-en-turquie-erdogan-promet-une-enquete_8351027.html"
+    },
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA"
+    }
+   ],
+   "premiere_parution": "2026-12-31T05:57:18Z",
+   "suite_de": null,
+   "mots": 208,
+   "modele": "gemini-3.5-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les États-Unis bombardent des installations de drones à Cuba",
+   "chapeau": "Les forces armées des États-Unis ont frappé des dépôts militaires dans le port de La Havane le lundi 28 décembre 2026. Le gouvernement américain justifie cette action par le développement d'armes cubaines qu'il juge dangereuses pour son territoire national.",
+   "corps": "L'armée des États-Unis a mené une frappe aérienne ciblée contre un complexe militaire situé dans le port de La Havane. Donald Trump a justifié cette opération en affirmant que Cuba fabrique et accumule des armes. Le président américain a déclaré que le régime cubain ne peut pas poursuivre de telles actions sans subir de représailles. Le secrétaire d'État américain Marco Rubio a soutenu cette décision en qualifiant le programme cubain de drones de menace pour la sécurité nationale américaine. L'administration américaine affirme que ces équipements mettent en péril les troupes des États-Unis, les voies de navigation maritime et le sol continental américain.\n\nPour appuyer son intervention militaire, le gouvernement de Donald Trump a publié des photographies d'installations et de matériels militaires. L'ambassadeur américain auprès de l'Organisation des Nations unies a également présenté ces documents visuels en les désignant comme des missiles et des engins sous-marins téléguidés. La Maison-Blanche a présenté ces appareils comme des équipements redoutables et sophistiqués.\n\nPlusieurs analystes militaires et spécialistes de l'armement ont examiné les documents diffusés par la présidence des États-Unis. Samuel Bendett a souligné auprès du magazine Der Spiegel que tout drone commercial peut être transformé en engin de combat. Toutefois, les experts indépendants interrogés par la presse décrivent des appareils de conception élémentaire et de faible coût. D'après les informations rapportées par le quotidien italien Corriere della Sera le 29 décembre 2026 à 13 heures 01, ces aéronefs intègrent un système de positionnement par satellite à 36 dollars. Les spécialistes indiquent que la portée de ces appareils reste trop courte pour permettre d'atteindre l'État de Floride sur le territoire des États-Unis.\n\nLe gouvernement cubain conteste fermement les explications avancées par Washington. Le président cubain Miguel Díaz-Canel a affirmé que ces drones n'ont à aucun moment représenté un danger pour les États-Unis. Les représentants du pouvoir cubain qualifient cette intervention militaire d'attaque sans fondement réel. Les autorités cubaines indiquent qu'elles mettront tout en œuvre pour éviter une aggravation du conflit armé. Elles ont également demandé à l'Organisation des Nations unies d'intervenir pour assurer la défense de l'île des Caraïbes.\n\n## Ce que disent les sources\n\nDes divergences importantes existent entre les gouvernements et les services de renseignement au sujet de l'origine et de la nature des engins présents à Cuba.\n\nUne enquête de l'agence Reuters, citée par le quotidien Corriere della Sera le 30 décembre 2026 à 13 heures 09, rapporte selon des sources confidentielles que le service de renseignement israélien Mossad a averti Washington de la présence de drones suicides iraniens de modèle Shahed sur le territoire cubain. Le journal précise cependant que les services de sécurité des États-Unis n'ont pas confirmé cette allégation sur le terrain. De son côté, le gouvernement iranien dément toute implication dans ce dossier et affirme qu'il n'a fourni aucun drone aux autorités de La Havane, selon les déclarations rapportées par le quotidien italien Corriere della Sera le 1er janvier 2027 à 10 heures 33. Enfin, le ministère américain de la Défense soutient que la Chine utilise le territoire cubain pour recueillir des informations stratégiques sur les activités militaires et politiques des États-Unis, d'après les informations diffusées par le Corriere della Sera le 31 décembre 2026 à 6 heures 37.\n\nLe bilan humain de ces frappes aériennes et l'étendue exacte des dégâts matériels causés dans le port de La Havane ne sont pas précisés par les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/checknews/frappes-americaines-contre-cuba-les-photos-de-drones-publiees-par-trump-montrent-elles-vraiment-des-armes-redoutables-et-sophistiquees-20261229_RJVZRO35NNEUBIPPUR5UR2DU6E"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_29/cuba-esperti-droni-non-minaccia-reale-per-stati-uniti-ec211e25-f1e9-4312-a693-e38aaf6aaxlk.shtml"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.com/russian/articles/c6z99n5zl7llo"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/30/le-president-cubain-miguel-diaz-canel-affirme-que-les-drones-cubains-n-ont-represente-a-aucun-moment-une-menace-pour-les-etats-unis_6826598_3210.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/drohnen-aus-kuba-jede-kommerzielle-drohne-kann-zur-toetungsmaschine-werden-a-b645ee54-e188-434a-a858-e5c75e3e9852"
+    }
+   ],
+   "premiere_parution": "2026-12-29T07:55:11Z",
+   "suite_de": null,
+   "mots": 596,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "La Russie et l'Ukraine achèvent l'échange de prisonniers sous une trêve contestée",
+   "chapeau": "Moscou et Kyiv ont finalisé le transfert de leurs captifs respectifs en Biélorussie les 30 et 31 décembre 2026. Les deux États appliquent un cessez-le-feu temporaire pour le passage à l'an 2027 sur la ligne de front.",
+   "corps": "Moscou et Kyiv ont achevé le rapatriement de 1 400 militaires entre le 30 et le 31 décembre 2026 en territoire biélorusse.\n\nCe jeudi 31 décembre, 350 militaires de chaque camp ont retrouvé leur pays. Cette opération fait suite à une première remise de 350 personnes de chaque côté le mercredi 30 décembre. Le ministère de la Défense russe a communiqué sur ce transfert. Le président ukrainien Volodymyr Zelensky a validé ces chiffres.\n\nCette séquence termine un programme plus vaste. Vladimir Medinsky, négociateur en chef pour la Russie, a écrit le 29 décembre 2026 sur Telegram que l'ensemble de l'opération concerne 3 400 prisonniers. La chaîne France 24 mentionne le 1er janvier 2027 un chiffre global de 3 404 personnes convenu en novembre 2026. Le gouvernement ukrainien prévoit déjà une session supplémentaire de 500 personnes le 7 janvier 2027.\n\nUne suspension des combats pour le Nouvel An encadre ces mouvements. La trêve doit durer 48 heures selon la chaîne Deutsche Welle le 31 décembre 2026 et la BBC le 1er janvier 2027.\n\n## Ce que disent les sources\n\nDes atteintes au cessez-le-feu font l'objet de versions différentes selon les camps.\n\nLe journal La Croix rapporte le 30 décembre 2026 le tir par la Russie de plus de 50 missiles et de 350 drones. Cette offensive a entraîné le blocage souterrain de 223 travailleurs miniers à Kryvyï Rig.\n\nLe journal The Hindu indique le 31 décembre 2026 qu'un gouverneur russe accuse les forces ukrainiennes d'avoir tué cinq personnes dans une zone frontalière.\n\nL'armée ukrainienne affirme le 31 décembre 2026 que trois personnes ont perdu la vie au cours de la première journée de trêve, d'après Al Jazeera et la BBC.\n\nLa Russie soutient le 31 décembre 2026 que les actions militaires ont diminué sur le terrain selon Al Jazeera. La BBC indique le 1er janvier 2027 que l'arrêt des combats est globalement respecté malgré les dénonciations mutuelles.\n\nLes sources ne précisent pas le lieu exact de détention initiale des personnes échangées ni la liste de leur identité.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/russia-ukraine-to-exchange-1400-prisoners-of-war-on-december-30-to-31"
+    },
+    {
+     "nom": "Xinhua",
+     "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/ukraine-russie-jour-1771-point-conflit-ukrainien-poutine-aujourdhui-20261230"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html"
+    }
+   ],
+   "premiere_parution": "2026-12-29T07:31:46Z",
+   "suite_de": "2026-12-31-geopolitique-004",
+   "mots": 372,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "La Turquie espère lever les sanctions américaines après l'évacuation des missiles russes",
+   "chapeau": "Les autorités d'Ankara ont notifié Washington de la sortie complète de leur territoire des équipements militaires russes. Le gouvernement turc demande désormais aux États-Unis l'annulation des mesures punitives et l'accès aux appareils F-35.",
+   "corps": "La Turquie a confirmé le 30 décembre 2026 le départ effectif des batteries antiaériennes S-400 hors de ses frontières nationales. Ce matériel russe constitue un ensemble de missiles de protection du ciel.\n\nLe gouvernement turc attend des autorités américaines l'arrêt des sanctions et des contraintes commerciales imposées à ses industries militaires. Ankara réclame aussi son retour au sein du consortium industriel de l'avion de combat F-35, géré par le constructeur Lockheed Martin. L'exécutif turc souhaite récupérer six appareils F-35 déjà commandés par le passé mais retenus par Washington, d'après les indications fournies le 30 décembre 2026 par The Hindu. Selon Le Monde le 31 décembre 2026, l'exclusion du pays du programme militaire par les États-Unis datait de l'année 2019.\n\nCe processus fait suite à plusieurs semaines de discussions diplomatiques entre les deux gouvernements. Le gouvernement américain a accueilli favorablement cette initiative turque. Washington considérait la présence de ce matériel russe chez un allié de l'Alliance atlantique comme un danger pour la sécurité de ses propres aéronetons furtifs. La législation des États-Unis interdisait la livraison d'avions tant que les forces armées turques conservaient ces armes.\n\n## Ce que disent les sources\n\nLe quotidien El País affirme que plusieurs informateurs signalent le transfert de cet équipement de défense vers l'Indonésie. À l'opposé, les journaux Le Monde et Deutsche Welle indiquent que la nouvelle localisation de ces batteries n'a fait l'objet d'aucune communication officielle par les autorités d'Ankara.\n\nLes détails complets sur les modalités du transfert et le calendrier officiel de levée des mesures punitives américaines manquent encore.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-territoire-20261230"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/europe/turkey-removes-russian-s-400-air-defence-systems-from-country"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-30T09:01:00Z",
+   "suite_de": "2026-12-31-monde-011",
+   "mots": 287,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-01-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Frappes américaines et question du pouvoir à Cuba après les attaques",
+   "chapeau": "Après des frappes américaines à Cuba fin décembre 2026, le président des États-Unis Donald Trump annonce vouloir négocier avec les dirigeants de l'île. La répartition exacte du pouvoir entre le président Miguel Díaz-Canel et la famille Castro interroge les observateurs internationaux.",
+   "corps": "Le président des États-Unis Donald Trump a déclaré le 1 janvier 2027, selon Le Figaro, s'attendre au départ de la famille Castro de Cuba. L'administration américaine affirme mener des discussions avec des représentants cubains après les bombardements survenus à La Havane fin décembre 2026, d'après Libération du 30 décembre 2026 et Al Jazeera du 31 décembre 2026.\n\nMiguel Díaz-Canel exerce la fonction de président de Cuba depuis 2018, d'après RFI du 31 décembre 2026. Le régime politique repose sur le Parti communiste de Cuba et sur les forces armées, selon Le Monde du 30 décembre 2026. La structure étatique associe également le gouvernement et la famille Castro, d'après El País du 29 décembre 2026.\n\n## Ce que disent les sources\n\nRFI indique le 31 décembre 2026 que Raul Castro continue de prendre les décisions stratégiques et que les États-Unis ont échangé avec sa famille. Le Figaro rapporte le 1 janvier 2027 que Donald Trump évoque une possible nouvelle intervention militaire tout en prédisant le départ du clan Castro.\n\nLes sources ne précisent pas la date exacte des frappes américaines mentionnées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Libération",
+     "url": "https://liberation.fr/international/amerique/a-cuba-une-nouvelle-generation-de-castro-dans-les-coulisses-du-pouvoir-20261230_W2YRPUJY3JBHVO63QHHCDXLGVA"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://corriere.it/esteri/26_dicembre_29/chi-comanda-davvero-a-cuba-raul-castro-il-presidente-miguel-diaz-canel-oligarchi-e-tecnocrati-quattro-poteri-paralleli-a-volte-ce051ad0-3e5d-4c4f-ae52-519d0cef4xlk.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://english.elpais.com/international/2026-12-29/cubas-power-labyrinth-who-really-runs-the-island.html"
+    },
+    {
+     "nom": "La Croix",
+     "url": "https://la-croix.com/international/a-cuba-le-clan-castro-resiste-a-la-pression-de-washington-20261229"
+    }
+   ],
+   "premiere_parution": "2026-12-29T13:17:34Z",
+   "suite_de": null,
+   "mots": 220,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  }
+ ],
+ "une": [
+  "2027-01-01-monde-001",
+  "2027-01-01-monde-002",
+  "2027-01-01-monde-003",
+  "2027-01-01-geopolitique-001",
+  "2027-01-01-geopolitique-002",
+  "2027-01-01-monde-004",
+  "2027-01-01-geopolitique-003",
+  "2027-01-01-geopolitique-004"
+ ]
+}

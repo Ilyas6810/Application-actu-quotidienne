@@ -1,6 +1,101 @@
 {
- "maj": "2026-12-31T23:44:10Z",
+ "maj": "2027-01-01T23:43:02Z",
  "alertes": [
+  {
+   "id": "2027-01-02-alerte-01",
+   "date": "2027-01-02",
+   "publiee_a": "2027-01-01T23:40:56Z",
+   "titre": "Les États-Unis et Israël mènent des frappes militaires conjointes en Iran",
+   "texte": "Les forces américaines et israéliennes ont lancé des attaques aériennes coordonnées contre plusieurs villes iraniennes le 2 janvier 2027. Les autorités ont signalé des déflagrations à Téhéran ainsi qu'à Mashhad.",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-army-say/a-80333203?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/israel-intenta-matar-lider-supremo-iran-nueva-20270102002134-nt.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+    }
+   ],
+   "cluster": "9cd64148e4d98ef7",
+   "urls": [
+    "https://abc.es/internacional/israel-intenta-matar-lider-supremo-iran-nueva-20270102002134-nt.html",
+    "https://bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+    "https://bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+    "https://dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-army-say/a-80333203?maca=en-rss-en-all-1573-xml-mrss",
+    "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+    "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "https://haaretz.com/israel-news/israel-security/2027-01-02/ty-article-live/israel-on-alert-for-possible-iran-strike-explosions-reported-in-iran/000001a2-d324-d607-a7ff-fb3d311a0000",
+    "https://nrc.nl/nieuws/2027/01/01/midden-oosten-a4944962",
+    "https://straitstimes.com/world/middle-east/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up",
+    "https://thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+    "https://thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+    "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
+   ]
+  },
+  {
+   "id": "2027-01-02-alerte-02",
+   "date": "2027-01-02",
+   "publiee_a": "2027-01-01T23:43:02Z",
+   "titre": "Les États-Unis et Israël frappent plusieurs villes en Iran",
+   "texte": "Les armées américaine et israélienne ont bombardé Téhéran, Machhad et Ispahan tôt samedi 2 janvier 2027. L'Iran a répliqué en lançant des missiles vers le territoire israélien.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/iran-trois-explosions-entendues-a-machhad-dans-le-nord-est-du-pays-20270101"
+    },
+    {
+     "nom": "RFI",
+     "url": "https://rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+    },
+    {
+     "nom": "Der Spiegel",
+     "url": "https://spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2"
+    },
+    {
+     "nom": "Corriere della Sera",
+     "url": "https://video.corriere.it/esteri/le-immagini-dell-attacco-usa-sull-iran-esplosioni-nella-citta-di-mashhad/62bf7e87-f697-4900-a796-5608ef2efxlk"
+    }
+   ],
+   "cluster": "d73e78e9b61eb597",
+   "urls": [
+    "https://corriere.it/esteri/diretta-live/27_gennaio_01/iran-usa-news-diretta.shtml",
+    "https://lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+    "https://lefigaro.fr/international/iran-trois-explosions-entendues-a-machhad-dans-le-nord-est-du-pays-20270101",
+    "https://lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
+    "https://rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+    "https://spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2",
+    "https://video.corriere.it/esteri/le-immagini-dell-attacco-usa-sull-iran-esplosioni-nella-citta-di-mashhad/62bf7e87-f697-4900-a796-5608ef2efxlk"
+   ]
+  },
   {
    "id": "2027-01-01-alerte-01",
    "date": "2027-01-01",
@@ -970,115 +1065,6 @@
     "https://straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
     "https://straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends",
     "https://thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
-   ]
-  },
-  {
-   "id": "2026-12-25-alerte-02",
-   "date": "2026-12-25",
-   "publiee_a": "2026-12-25T18:46:28Z",
-   "titre": "Helsinki convoque le représentant russe après la destruction d'un missile",
-   "texte": "La ministre finlandaise des Affaires étrangères a convoqué l'ambassadeur russe à Helsinki le vendredi 25 décembre 2026. Cette démarche fait suite à la destruction mercredi d'un engin identifié par le gouvernement finlandais comme un missile de croisière russe armé.",
-   "sources": [
-    {
-     "nom": "El País",
-     "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
-    },
-    {
-     "nom": "France 24",
-     "url": "https://france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine"
-    },
-    {
-     "nom": "Le Monde",
-     "url": "https://lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html"
-    },
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
-    }
-   ],
-   "cluster": "9f33d3bfe4db4d9e",
-   "urls": [
-    "https://abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html",
-    "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-    "https://france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
-    "https://france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
-    "https://france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
-    "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
-    "https://franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html",
-    "https://lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
-    "https://lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
-    "https://lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html",
-    "https://liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY",
-    "https://rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs"
-   ]
-  },
-  {
-   "id": "2026-12-25-alerte-01",
-   "date": "2026-12-25",
-   "publiee_a": "2026-12-25T10:35:58Z",
-   "titre": "La nouvelle série Harry Potter sort ce vendredi sur HBO Max",
-   "texte": "La plateforme HBO Max diffuse la nouvelle série adaptée des romans Harry Potter ce vendredi 25 décembre 2026. Cette diffusion relance les débats parmi le public au sujet des prises de position de l'autrice J.K. Rowling.",
-   "sources": [
-    {
-     "nom": "franceinfo",
-     "url": "https://franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html"
-    },
-    {
-     "nom": "RFI",
-     "url": "https://rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans"
-    },
-    {
-     "nom": "ABC",
-     "url": "https://abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html"
-    },
-    {
-     "nom": "NRC",
-     "url": "https://nrc.nl/nieuws/2026/12/25/in-de-nieuwe-harry-potter-is-er-meer-ruimte-voor-het-sociale-verkeer-en-de-merkwaardigheden-van-het-kostschoolleven-a4943610"
-    },
-    {
-     "nom": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
-    },
-    {
-     "nom": "Der Spiegel",
-     "url": "https://spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa"
-    },
-    {
-     "nom": "Le Figaro",
-     "url": "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225"
-    },
-    {
-     "nom": "Libération",
-     "url": "https://liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI"
-    }
-   ],
-   "cluster": "a9e98eab6981109b",
-   "urls": [
-    "https://abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html",
-    "https://corriere.it/spettacoli/cinema-serie-tv/26_dicembre_24/harry-potter-domani-il-debutto-della-serie-fra-atmosfere-piu-dark-diversity-e-dettagli-anni-90-da-scoprire-73c3d886-d33c-4c2c-bf71-c8fcff88axlk.shtml",
-    "https://franceinfo.fr/culture/livres/harry-potter/elle-a-fait-de-harry-potter-une-figure-clivante-l-encombrante-j-k-rowling-va-t-elle-gacher-la-formule-magique-de-la-serie_8331570.html",
-    "https://franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html",
-    "https://lefigaro.fr/conso/picard-legami-pandora-avant-la-sortie-de-la-serie-comment-la-folie-harry-potter-s-invite-dans-tous-les-rayons-20261225",
-    "https://lefigaro.fr/culture/toujours-poursuivie-par-la-cancel-culture-j-k-rowling-persiste-signe-et-gagne-20261224",
-    "https://liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI",
-    "https://nrc.nl/nieuws/2026/12/25/in-de-nieuwe-harry-potter-is-er-meer-ruimte-voor-het-sociale-verkeer-en-de-merkwaardigheden-van-het-kostschoolleven-a4943610",
-    "https://rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
-    "https://spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa",
-    "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225",
-    "https://tvmag.lefigaro.fr/programme-tv/series/harry-potter-dans-les-secrets-de-la-nouvelle-formule-magique-de-la-serie-pharaonique-de-hbo-max-20261224",
-    "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
    ]
   }
  ]

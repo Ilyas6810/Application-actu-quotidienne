@@ -1,6 +1,44 @@
 {
- "maj": "2027-01-01T23:43:02Z",
+ "maj": "2027-01-02T06:18:47Z",
  "alertes": [
+  {
+   "id": "2027-01-02-alerte-03",
+   "date": "2027-01-02",
+   "publiee_a": "2027-01-02T06:18:47Z",
+   "titre": "Donald Trump ordonne de nouvelles frappes militaires en Iran",
+   "texte": "Le président américain Donald Trump a relancé les attaques militaires contre l'Iran ce samedi 2 janvier 2027, selon plusieurs médias internationaux. Cette offensive intervient quelques jours avant l'installation d'une majorité démocrate au Congrès des États-Unis.",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmkggry0lkxgo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
+    }
+   ],
+   "cluster": "68dbe39650cdbfe5",
+   "urls": [
+    "https://bbc.co.uk/news/articles/cmkggry0lkxgo",
+    "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+    "https://ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+    "https://lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+    "https://straitstimes.com/world/united-states/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress",
+    "https://thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece"
+   ]
+  },
   {
    "id": "2027-01-02-alerte-01",
    "date": "2027-01-02",

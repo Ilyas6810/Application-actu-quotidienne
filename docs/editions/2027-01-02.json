@@ -1,0 +1,409 @@
+{
+ "date": "2027-01-02",
+ "genere_a": "2027-01-02T07:21:42Z",
+ "rubriques": [
+  {
+   "id": "une",
+   "nom": "À la une"
+  },
+  {
+   "id": "monde",
+   "nom": "Monde"
+  },
+  {
+   "id": "france",
+   "nom": "France"
+  },
+  {
+   "id": "geopolitique",
+   "nom": "Géopolitique"
+  },
+  {
+   "id": "economie",
+   "nom": "Économie"
+  },
+  {
+   "id": "tech",
+   "nom": "Tech / IA"
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences"
+  },
+  {
+   "id": "sante",
+   "nom": "Santé"
+  },
+  {
+   "id": "sport",
+   "nom": "Sport"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture"
+  }
+ ],
+ "articles": [
+  {
+   "id": "2027-01-02-monde-001",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Les avalanches au Cachemire indien font au moins soixante-douze morts",
+   "chapeau": "Les équipes de secours recherchent dix personnes disparues au Cachemire sous administration indienne après plusieurs coulées de neige survenues fin décembre 2026. Les autorités et les médias recensent au moins soixante-douze morts dans la vallée de Gurez ce samedi 2 janvier 2027.",
+   "corps": "Une coulée de neige avait recouvert une localité isolée du nord de l'Inde à la fin du mois de décembre 2026.\n\nLe bilan humain s'établit désormais à 72 morts selon les informations publiées par The Hindu le 2 janvier 2027 à 10 h 05, par The Straits Times le 1er janvier 2027 à 22 h 39 et par BBC News le 1er janvier 2027 à 22 h 29. Dix personnes restent portées disparues d'après The Hindu le 2 janvier 2027 à 10 h 05 et The Straits Times le 1er janvier 2027 à 22 h 39. Les intempéries ont touché la vallée de Gurez, située dans le district de Bandipora, au sein du territoire de Jammu-et-Cachemire et du Ladakh.\n\nL'armée de terre et l'armée de l'air indiennes participent aux opérations de secours aux côtés d'autres agences officielles d'après The Hindu le 2 janvier 2027 à 10 h 05. Les secouristes progressent sur un sol difficile et font face à de fortes chutes de neige. Ces conditions météorologiques réduisent la visibilité et compliquent les fouilles selon Deutsche Welle le 1er janvier 2027 à 09 h 22. Les autorités ont évacué 76 familles vers des lieux plus sûrs d'après The Hindu le 31 décembre 2026 à 21 h 33.\n\nLes villages de Gund Gul Sheikh et d'Abdulahan se trouvent coupés du reste du réseau routier selon Al Jazeera le 1er janvier 2027 à 21 h 33. Le village de Gund Gul Sheikh était déjà isolé depuis une semaine selon The Hindu le 31 décembre 2026 à 21 h 33. Le ministre en chef Omar Abdullah a déclaré que des pannes de communication avaient empêché les autorités d'apprendre la survenue de l'avalanche à Gund Gul Sheikh pendant presque trois jours, d'après les déclarations rapportées par The Hindu le 2 janvier 2027 à 10 h 05. Des habitants reprochent à l'administration une réaction insuffisante d'après The Hindu le 31 décembre 2026 à 21 h 33. Des résidents du Cachemire ont célébré des prières funéraires pour les défunts selon Al Jazeera le 1er janvier 2027 à 16 h 01. Un habitant local déplore la perte de 28 membres de sa famille d'après Al Jazeera le 1er janvier 2027 à 19 h 42.\n\nLa région a subi l'une des tempêtes hivernales les plus sévères observées depuis plus de cinquante ans selon The Straits Times le 1er janvier 2027 à 22 h 39.\n\n## Ce que disent les sources\n\nLe nombre de victimes et de disparus a varié selon les médias et les dates de publication. The Hindu indiquait 31 morts et 25 disparus le 31 décembre 2026 à 21 h 33, un bilan également repris par BBC News le 1er janvier 2027 à 21 h 44. Al Jazeera rapportait au moins 65 morts le 31 décembre 2026 à 17 h 28. Deutsche Welle mentionnait 34 disparus et jusqu'à 65 morts craints le 1er janvier 2027 à 09 h 22. Al Jazeera faisait ensuite état d'au moins 73 morts craints le 1er janvier 2027 à 19 h 42, avant de recenser 72 morts le 1er janvier 2027 à 21 h 33. Ce chiffre de 72 morts est confirmé par BBC News le 1er janvier 2027 à 22 h 29, par The Straits Times le 1er janvier 2027 à 22 h 39 et par The Hindu le 2 janvier 2027 à 10 h 05, ces deux derniers médias dénombrant également 10 personnes disparues.\n\nL'identité des victimes et la liste précise des villages sinistrés en dehors de Gund Gul Sheikh et d'Abdulahan ne figurent pas dans les sources.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/asia/south-asia/indian-kashmir-avalanche-death-toll-rises-to-72-with-10-missing"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+    }
+   ],
+   "premiere_parution": "2026-12-31T08:26:47Z",
+   "suite_de": "2027-01-01-monde-002",
+   "mots": 630,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-monde-002",
+   "rubrique": "monde",
+   "format": "standard",
+   "titre": "Donald Trump porte les taxes douanières sur les véhicules canadiens à 35 %",
+   "chapeau": "Le président des États-Unis Donald Trump a fixé à 35 % les droits de douane sur les véhicules et pièces automobiles importés du Canada. Cette décision annoncée par Washington le 31 décembre 2026 suscite l'opposition officielle du gouvernement canadien dirigé par Mark Carney.",
+   "corps": "Donald Trump avait ordonné au tournant de l'année une augmentation des prélèvements douaniers sur les véhicules en provenance du Canada.\n\nLa Maison-Blanche a précisé le niveau de cette mesure dans une fiche d'information, selon The Hindu le 1er janvier 2027 à 09:23. Le taux appliqué aux voitures de tourisme et aux composants détachés passe de 25 % à 35 %, selon The Straits Times le 1er janvier 2027 à 04:10 et Folha de S.Paulo le 1er janvier 2027 à 16:14.\n\nLe Premier ministre canadien Mark Carney a critiqué cette décision, selon Deutsche Welle le 1er janvier 2027 à 12:37. Le chef du gouvernement canadien affirme que ce relèvement tarifaire enfreint un accord commercial existant entre les deux pays partenaires. Ottawa dénonce une promesse rompue et prévient que des mesures de rétorsion suivront, selon Der Spiegel le 1er janvier 2027 à 14:29.\n\nLes taxes visent désormais des éléments industriels jusqu'ici préservés par les traités d'échange bilatéraux, selon Al Jazeera le 1er janvier 2027 à 18:16. La filière nord-américaine de construction automobile constitue le deuxième ensemble de ce secteur à l'échelle planétaire après la Chine, selon BBC News le 1er janvier 2027 à 08:10. Les observateurs indiquent que ces droits de douane peuvent perturber le fonctionnement de ce réseau d'usines partagé de part et d'autre de la frontière.\n\nLa présidence américaine avait menacé plus tôt de doubler ces taxes douanières, mais le taux final n'atteint pas ce niveau, selon Folha de S.Paulo le 1er janvier 2027 à 16:14. En parallèle de cette offensive commerciale contre le Canada, le président américain a promulgué une loi qui interdit l'entrée des voitures chinoises sur le sol des États-Unis pendant quinze ans, selon El País le 2 janvier 2027 à 00:52.\n\nLe calendrier d'application précis des nouvelles taxes douanières et le détail des mesures de riposte envisagées par le Canada ne figurent pas dans les déclarations transmises.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25"
+    },
+    {
+     "nom": "NRC",
+     "url": "https://nrc.nl/nieuws/2027/01/01/verenigde-staten-a4944906"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cxr556j571y1o"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-31T12:00:00Z",
+   "suite_de": "2027-01-01-monde-003",
+   "mots": 362,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-monde-003",
+   "rubrique": "monde",
+   "format": "breve",
+   "titre": "La tempete hivernale persiste en Californie et perturbe le debut de l'annee",
+   "chapeau": "Une tempete hivernale persistante frappe la Californie les 1 et 2 janvier 2027. Elle provoque des inondations, des coulées de boue et des chutes de neige importantes en montagne.",
+   "corps": "Une tempête hivernale touche la Californie depuis plusieurs jours, provoquant des inondations et des coulées de boue selon NPR le 1er janvier 2027 [7]. Cet épisode fait suite à de fortes pluies enregistrées fin décembre 2026 [1]. La tempête perturbe les déplacements et les célébrations du Nouvel An [4]. Deutsche Welle indique le 2 janvier 2027 que le match de football américain Rose Bowl et sa parade annuelle sont reportés en raison des intempéries [9]. Al Jazeera signale des rues inondées à Los Angeles le 2 janvier 2027 [10]. Les services météorologiques maintiennent des alertes aux crues dans le sud de l'État le 2 janvier 2027 selon Al Jazeera [8]. Des experts attribuent cette météo agitée à un phénomène El Nino puissant d'après The Straits Times le 1er janvier 2027 [6]. Certains éléments précis sur le nombre exact de personnes touchées manquent dans les sources consultées.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions"
+    },
+    {
+     "nom": "NPR",
+     "url": "https://npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+    },
+    {
+     "nom": "wknofm.org",
+     "url": "https://wknofm.org/news-from-npr/2026-12-30/california-will-ring-in-the-new-year-with-heavy-rain-and-snow"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/videos/c8wyy7er7zxdo"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-xml-mrss"
+    }
+   ],
+   "premiere_parution": "2026-12-30T14:55:09Z",
+   "suite_de": "2026-12-31-monde-006",
+   "mots": 175,
+   "modele": "gemini-3.5-flash-lite",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-geopolitique-001",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les États-Unis et Israël mènent des frappes conjointes contre le territoire iranien",
+   "chapeau": "Les armées des États-Unis et d'Israël ont exécuté une offensive aérienne conjointe contre plusieurs localités en Iran dans la nuit du premier au deux janvier 2027. Les autorités de Téhéran ont réagi en projetant des engins vers l'État hébreu ainsi que vers plusieurs pays voisins hébergeant des installations militaires étrangères.",
+   "corps": "L'opération menée par les forces armées américaines et israéliennes a débuté dans la nuit de vendredi à samedi. Les tirs ont atteint la capitale Téhéran ainsi que la métropole de Mashhad. Des déflagrations ont retenti dans plusieurs autres agglomérations du pays. Les premières attaques ont mobilisé des aéronefs pilotés à distance, des avions de combat et des projectiles propulsés.\n\nLe président des États-Unis Donald Trump a revendiqué la conduite de cette opération conjointe. Le dirigeant américain a décrit l'action comme une offensive associant projectiles balistiques, interventions aériennes et drones, appareils sans pilote à bord. Il a motivé cette action par des actions hostiles attribuées au pouvoir iranien. Parmi ces motifs, il a mentionné des projets d'assassinat dirigés contre lui et contre d'autres responsables institutionnels.\n\nLe président iranien Masoud Pezeshkian a pris la parole à la suite des frappes. Le dirigeant de la République islamique a affirmé que l'offensive conjointe visait à asservir son pays. Il a qualifié les deux pays assaillants d'ennemis déterminés à imposer leur volonté politique.\n\nL'armée iranienne et le corps des Gardiens de la révolution ont ordonné des tirs de représailles immédiats. L'institution militaire iranienne a nommé cette réplique sous l'appellation d'Alliance véritable. L'Iran a tiré des projectiles vers le territoire israélien dès les premières heures de la nuit. Le gouvernement israélien a immédiatement fermé son espace aérien aux vols civils pour parer aux chutes d'engins.\n\nLes forces iraniennes ont aussi ciblé les installations militaires des pays du Golfe qui accueillent des troupes américaines. Les tirs ont visé l'Arabie saoudite, le Koweït, les Émirats arabes unis et Bahreïn. Selon la presse internationale, des bases situées sur ces territoires ont constitué les cibles principales des salves iraniennes. Le Qatar a également fait l'objet de revendications de tirs selon certaines déclarations iraniennes.\n\nLes bilans humains et matériels commencent à parvenir auprès des rédactions. L'agence officielle iranienne IRNA, citée par le journal The Hindu le 2 janvier 2027 à 10 heures 51, a rapporté la mort d'au moins 13 personnes sur le sol iranien selon une communication du gouverneur adjoint Ahmad Ahmadizadeh. Le média Haaretz a indiqué le 2 janvier 2027 à 10 heures 52 qu'un individu a péri à Dubaï en raison de débris générés par l'interception en vol d'un projectile.\n\nLa communauté internationale observe cette reprise d'hostilités directes. Le Premier ministre indien Narendra Modi a convoqué une réunion ministérielle d'urgence pour examiner la situation militaire créée par cette vague de frappes.\n\n## Ce que disent les sources\n\nLe journal Le Monde indique le 2 janvier 2027 à 9 heures 54 que l'Iran a ciblé les Émirats arabes unis, le Koweït, Bahreïn et l'Arabie saoudite. Le quotidien Le Figaro affirme le 2 janvier 2027 à 10 heures 45 que les frappes revendiquées par Téhéran ont visé Israël, le Koweït, les Émirats, l'Arabie saoudite et le Qatar, sans mentionner Bahreïn.\n\nLe journal ABC rapporte le 2 janvier 2027 à 6 heures 16 que le regain de tensions fait suite à des hostilités survenues au mois de février de l'année précédente. Le média franceinfo précise le 2 janvier 2027 à 10 heures 26 que la guerre a débuté le 28 février 2026. Le journal El País mentionne le 2 janvier 2027 à 6 heures 41 que les derniers tirs iraniens contre Israël remontaient au mois d'avril.\n\nL'étendue précise des dégâts infligés aux sites visés en Iran et dans les pays du Golfe n'est pas connue.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "EFE",
+     "url": "https://efe.com/mundo/2027-01-02/iran-inicio-respuesta-bombardeo-ataques-estados-unidos-israel"
+    },
+    {
+     "nom": "ABC",
+     "url": "https://abc.es/internacional/iran-advierte-respuesta-inmediata-devastadora-ataques-eeuu-20270102012859-nt.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-ter-comecado-resposta-esmagadora-a-ataques-de-eua-e-israel.shtml"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/st-live-us-israel-launch-new-joint-strikes-against-iran"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+    },
+    {
+     "nom": "Bloomberg",
+     "url": "https://bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html"
+    }
+   ],
+   "premiere_parution": "2027-01-01T12:00:00Z",
+   "suite_de": null,
+   "mots": 613,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-geopolitique-002",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Les États-Unis et Israël bombardent des cibles en Iran",
+   "chapeau": "Les armées américaine et israélienne ont exécuté plusieurs frappes aériennes sur le territoire iranien dans la nuit du premier au deux janvier 2027. Donald Trump a motivé ces opérations par le développement d'armes chimiques et des projets d'assassinats attribués au gouvernement de Téhéran.",
+   "corps": "Les forces militaires des États-Unis et d'Israël ont mené une série d'opérations aériennes contre l'Iran dans la nuit de vendredi à samedi. L'armée américaine a employé des avions bombardiers supersoniques durant cette offensive. Elle a également largué sa munition conventionnelle la plus puissante sur une île appartenant à l'Iran.\n\nLe président Donald Trump a exposé les motifs de cette action militaire sur son réseau Truth Social. Le dirigeant américain a déclaré que l'Iran concevait des armes chimiques avec rapidité. Il a également affirmé que les autorités iraniennes planifiaient la diffusion de fentanyl sous forme d'aérosol au-dessus de vastes zones urbaines. Le fentanyl est un produit sédatif très puissant. Donald Trump a soutenu que Téhéran préparait des assassinats de personnalités politiques, dont un complot visant sa propre personne. Il a également accusé l'Iran de préparer des attaques sur le sol occidental et de menacer la navigation marchande internationale ainsi que les échanges commerciaux mondiaux.\n\nÀ la suite de ces déclarations, la présidence américaine a rendu public un document déclassifié des services de renseignement. Le texte comporte de larges passages caviardés. Ce rapport signale la présence en Iran d'un produit chimique non spécifié en quantité suffisante pour fabriquer un engin militaire en quelques semaines.\n\nLe correspondant de France 24 à Washington, Matthieu Mabin, a souligné que les arguments avancés par Donald Trump dépassent le cadre traditionnel des discussions sur le nucléaire. Selon le journaliste, le discours officiel ne se limite plus aux objectifs de non-prolifération des matières atomiques. Le journal espagnol El País et le site Rappler ont tous deux précisé que Donald Trump n'a présenté aucun élément de preuve pour appuyer ses affirmations relatives au projet d'assassinat politique et à la dissémination de fentanyl.\n\nFace à ces frappes, le pouvoir iranien a promis des répliques destructrices. Des détonations et le passage d'engins balistiques ont été signalés dans l'espace aérien de plusieurs pays du Moyen-Orient après le déclenchement des tirs. Le quotidien italien Corriere della Sera a fait état de retombées dans le Golfe le 2 janvier 2027 à 10 h 54, rapportant un bilan d'un mort et deux blessés dans la ville de Dubaï.\n\nL'armée israélienne a soutenu de son côté avoir détruit un bâtiment où elle supposait la présence du guide suprême Ali Khamenei. Les élus du parti démocrate aux États-Unis ont demandé la fin de cette confrontation armée, tandis que Donald Trump a déclaré accorder la priorité à la victoire militaire sur la négociation diplomatique.\n\nLe nom exact du composant chimique mentionné dans le rapport des services de renseignement américains n'est pas précisé dans les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "wfmz.com",
+     "url": "https://wfmz.com/news/ap/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article_d59112e8-1f9b-5491-9dce-7a31240e89f0.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102"
+    },
+    {
+     "nom": "wxii12.com",
+     "url": "https://wxii12.com/article/trump-iran-strikes-chemical-weapons-fentanyl/74828851"
+    },
+    {
+     "nom": "rappler.com",
+     "url": "https://rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
+    },
+    {
+     "nom": "illawarramercury.com.au",
+     "url": "https://illawarramercury.com.au/story/9416330/trump-cites-fentanyl-threat-to-justify-new-iran-strikes"
+    }
+   ],
+   "premiere_parution": "2027-01-02T00:00:00Z",
+   "suite_de": null,
+   "mots": 471,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-geopolitique-003",
+   "rubrique": "geopolitique",
+   "format": "breve",
+   "titre": "Donald Trump relance des frappes militaires en Iran et à Cuba",
+   "chapeau": "Le président des États-Unis a ordonné de nouvelles opérations militaires contre l'Iran et Cuba le 2 janvier 2027. Ces interventions surviennent peu avant l'installation d'une majorité démocrate au Congrès américain.",
+   "corps": "Le président américain Donald Trump a repris les opérations armées en direction du territoire iranien. Ces frappes aériennes ont été menées conjointement par les forces des États-Unis et celles d'Israël, d'après les informations rapportées par The Hindu.\n\nCette nouvelle campagne militaire intervient moins de quarante-huit heures avant le changement de majorité au pouvoir législatif à Washington, selon les éléments publiés par Le Figaro. Les élus du Parti démocrate doivent en effet prendre la direction du Congrès américain dans les prochains jours.\n\nLes initiatives militaires décidées par l'exécutif américain concernent également Cuba. Les correspondants de BBC News et de la rédaction d'El País signalent que des actions armées d'ampleur ont visé à la fois l'île des Caraïbes et la capitale iranienne, Téhéran.\n\nCette relance des combats fait suite à une période de mesures financières restrictives appliquées contre l'Iran. D'après The Hindu, plusieurs mois de contraintes économiques exercées contre Téhéran n'ont pas permis de clore les hostilités initialement déclenchées par Donald Trump en février.\n\nLe chef de l'État américain conduit cette offensive militaire alors que l'opinion publique manifeste son rejet de cet affrontement, soulignent The Hindu et le Financial Times. Le président lie ainsi son bilan politique à la réactivation de cette confrontation armée.\n\nCe choix d'engager des moyens militaires juste avant l'investiture de la nouvelle assemblée ouvre une période de confrontation directe entre la Maison-Blanche et les parlementaires démocrates, rapportent les différentes sources d'information.\n\nLe bilan humain, le détail matériel des frappes ainsi que les réactions officielles des gouvernements d'Iran et de Cuba ne sont pas précisés par les sources disponibles.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "url": "https://lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
+    },
+    {
+     "nom": "BBC News",
+     "url": "https://bbc.co.uk/news/articles/cmkggry0lkxgo"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece"
+    },
+    {
+     "nom": "Financial Times",
+     "url": "https://ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
+    }
+   ],
+   "premiere_parution": "2027-01-02T01:17:33Z",
+   "suite_de": null,
+   "mots": 290,
+   "modele": "gemini-3.8-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-geopolitique-004",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Des frappes israéliennes font plusieurs morts à Gaza le premier janvier",
+   "chapeau": "Des frappes et des tirs menés par l'armée israélienne ont touché la bande de Gaza le vendredi 1er janvier 2027. Ces attaques ont provoqué la mort de plusieurs résidents dans le territoire palestinien.",
+   "corps": "L'armée israélienne a déclaré avoir visé des terroristes au cours de deux frappes le 1er janvier 2027. Des attaques aériennes et des tirs de drones ont ciblé plusieurs zones de la bande de Gaza. Sept membres d'une même famille figurent parmi les personnes tuées. Ces victimes appartenaient à la famille d'Ibrahim al-Khalili, un reporter de la chaîne Al Jazeera. Un enfant âgé de quatre ans et un autre de quinze ans ont perdu la vie. À Istanbul, une manifestation de soutien aux habitants de Gaza a réuni des dizaines de milliers de personnes.\n\nCes frappes surviennent dans un contexte d'attaques quotidiennes menées depuis l'investiture du premier ministre israélien Gadi Eisenkot le 10 décembre. Le chef du gouvernement d'Israël a exprimé son intention de poursuivre le démantèlement du Hamas. Le gouvernement des États-Unis et le conseil de la paix du président américain Donald Trump réclament le désarmement de l'organisation palestinienne. Le journal Libération indique le 1er janvier 2027 que plus de 1 800 personnes ont perdu la vie à Gaza depuis l'accord de trêve conclu entre Israël et le Hamas en octobre 2025.\n\n## Ce que disent les sources\n\nLes bilans humains de la journée du 1er janvier 2027 présentent des différences selon les sources d'information.\n\nLe ministère de la Santé palestinien géré par le Hamas annonce 20 morts le 1er janvier 2027 à 12h33, un chiffre cité par Folha de S.Paulo. Le quotidien El País rapporte également au moins 20 morts le 1er janvier 2027 à 16h26. Le média BBC News fait état de 20 victimes palestiniennes le 2 janvier 2027 à 02h20 d'après des soignants et des témoins.\n\nLe journal The Hindu mentionne au moins 18 personnes tuées le 1er janvier 2027 à 18h10. Le quotidien Libération comptabilise aussi 18 morts dont deux enfants le 1er janvier 2027 à 23h02.\n\nLa chaîne Al Jazeera fait état d'au moins 17 morts le 1er janvier 2027 à 16h54.\n\nLe quotidien Le Monde dénombre 15 morts dont deux enfants le 1er janvier 2027 à 12h10. La chaîne France 24 annonce 15 morts le 1er janvier 2027 à 16h47. Le média franceinfo rapporte au moins 15 morts le 1er janvier 2027 à 18h01. Le journal La Croix attribue le bilan de 15 morts à la Défense civile le 1er janvier 2027 à 18h52.\n\nLe média Deutsche Welle indique au moins 14 morts le 1er janvier 2027 à 16h49. Le magazine Der Spiegel mentionne au moins 14 morts le 2 janvier 2027 à 00h25.\n\nL'armée israélienne n'a pas fourni de détails précis sur la localisation des frappes du 1er janvier 2027.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "url": "https://lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml"
+    },
+    {
+     "nom": "El País",
+     "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html"
+    },
+    {
+     "nom": "France 24",
+     "url": "https://france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "url": "https://dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza"
+    },
+    {
+     "nom": "franceinfo",
+     "url": "https://franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece"
+    }
+   ],
+   "premiere_parution": "2026-12-30T18:00:08Z",
+   "suite_de": null,
+   "mots": 460,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  },
+  {
+   "id": "2027-01-02-geopolitique-005",
+   "rubrique": "geopolitique",
+   "format": "standard",
+   "titre": "Israël et les États-Unis frappent l'Iran et visent Mojtaba Khamenei",
+   "chapeau": "Les armées israélienne et américaine ont mené de nouvelles frappes aériennes sur le territoire iranien le samedi 2 janvier 2027. Ces bombardements ciblés ont frappé la ville de Machhad, où se trouvait le nouveau guide suprême de la République islamique, Mojtaba Khamenei.",
+   "corps": "L'offensive militaire engagée en Iran s'inscrit dans le cadre du conflit armé qui se déroule au Moyen-Orient. Selon des représentants de l'armée israélienne cités le 2 janvier 2027 à 6 h 10 par le journal Haaretz, les frappes menées conjointement par les forces israéliennes et américaines ont pour objectif d'affaiblir l'appareil de direction du régime iranien ainsi que l'ensemble de son programme nucléaire. Dans cette optique, l'aviation militaire a pilonné un complexe immobilier situé dans la ville de Machhad, dans le nord-est du pays. D'après le portail d'information Wikipédia et le média Axios, l'édifice visé accueillait un responsable de haut rang de la République islamique, identifié comme étant le nouveau guide suprême Mojtaba Khamenei.\n\nLes conséquences précises de cette attaque aérienne sur le dirigeant iranien demeurent incertaines. Selon des informations publiées le 2 janvier 2027 à 8 h 39 par le site d'information BNO News à partir d'éléments fournis par le média Axios, le gouvernement d'Israël a informé les autorités des États-Unis qu'il estime avoir éliminé Mojtaba Khamenei au cours du raid mené samedi matin à Machhad. Toutefois, aucune confirmation indépendante ou officielle n'a permis de valider ce décès à ce stade de l'offensive.\n\nFace à ces attaques aériennes, l'armée iranienne a réagi en effectuant des tirs de missiles balistiques. Cette dégradation de la situation sécuritaire a conduit les pays voisins du golfe Persique à se préparer à d'éventuelles attaques et à renforcer leur dispositif de défense, comme l'a rapporté la chaîne d'information Al Jazeera le 2 janvier 2027 à 8 h 35.\n\n## Ce que disent les sources\n\nLes informations diffusées par les différents médias présentent des versions particulières concernant l'état et le sort du souverain iranien. Le journal The Straits Times a indiqué le 2 janvier 2027 à 5 h 06 que Mojtaba Khamenei a été gravement blessé et souffre d'une défiguration faciale consécutive à une frappe antérieure dans laquelle son père a perdu la vie. De leur côté, le quotidien Haaretz le 2 janvier 2027 à 6 h 10 et le site BNO News le 2 janvier 2027 à 8 h 39 indiquent que l'issue exacte du raid mené à Machhad sur les dirigeants iraniens reste inconnue et n'a pas été confirmée.\n\nLe bilan des victimes et l'état de santé du guide suprême à la suite de la frappe ne sont pas connus.",
+   "niveau_de_confiance": "confirme",
+   "sources": [
+    {
+     "nom": "Reuters",
+     "url": "https://reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01"
+    },
+    {
+     "nom": "The Straits Times",
+     "url": "https://straitstimes.com/world/middle-east/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader"
+    },
+    {
+     "nom": "Haaretz",
+     "url": "https://haaretz.com/israel-news/israel-security/2027-01-02/ty-article/.premium/idf-officials-iran-offensive-aims-to-further-weaken-regime-nuclear-program/000001a2-d414-d295-a7ef-dedd1b160000"
+    },
+    {
+     "nom": "The Hindu",
+     "url": "https://thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece"
+    },
+    {
+     "nom": "bnonews.com",
+     "url": "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios"
+    },
+    {
+     "nom": "Wikipédia (portail d'actualité)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2?evenement=2bc8e31909"
+    }
+   ],
+   "premiere_parution": "2027-01-01T12:00:00Z",
+   "suite_de": null,
+   "mots": 427,
+   "modele": "gemini-3.6-flash",
+   "en": null
+  }
+ ],
+ "une": [
+  "2027-01-02-geopolitique-001",
+  "2027-01-02-geopolitique-002",
+  "2027-01-02-geopolitique-003",
+  "2027-01-02-monde-001",
+  "2027-01-02-geopolitique-004",
+  "2027-01-02-geopolitique-005",
+  "2027-01-02-monde-002"
+ ]
+}
